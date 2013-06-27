@@ -10,7 +10,7 @@ Welcome to the hpi wiki!
 
 ## Style
 
-[[Actions]]
+[[Style - Actions]]
 
 ## Actions
 
