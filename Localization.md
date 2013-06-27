@@ -9,6 +9,7 @@ There are few options available.
     * IMO the best option.
 
 Take this mark up welcome.html:
+
     <div>Welcome to HPI</div>
  
 Used in welcome.js
