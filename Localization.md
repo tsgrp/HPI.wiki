@@ -21,6 +21,7 @@ Used in welcome.js
 We don't use it everywhere so you might not be aware of the serialize function. Any view can implement it and return a model to be compiled against the template:
  
 welcome.html:
+
     <div>{{welcomeHeader}}</div>
  
 welcome.js
@@ -36,6 +37,7 @@ welcome.js
  
 That's great! No all you have to do is override the serialize function. Taking it even further:
 welcome.html:
+
     <div>{{welcomeHeader}}</div>
     <p>{{welcomeText}}</p>
  
