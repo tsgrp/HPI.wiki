@@ -15,7 +15,8 @@ Welcome to the hpi wiki!
 [[Add configuration to your actions]]
 
 [[HPI 2.1 Action Conventions]]
-Customizations
+
+## Customizations
 
 [[HPI 2.1 Extension Examples]]
 
