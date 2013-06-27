@@ -1,0 +1,1 @@
+If the button completes the action (Done, OK, Submit, etc) it should have class btn-primary (blue) and if the button cancels the action it should not be colored
