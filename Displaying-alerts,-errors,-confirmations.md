@@ -28,4 +28,5 @@ Example of a Confirmation Alert:
     });
  
 An example of the custom alert:
-* app.trigger("alert:custom", {view : new ViewType({model: this.model})});
+
+    app.trigger("alert:custom", {view : new ViewType({model: this.model})});
