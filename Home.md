@@ -12,6 +12,8 @@ Welcome to the hpi wiki!
 
 ## Style
 
+[[Style - General CSS Guidelines and Stylus (.styl) Usage]]
+
 [[Style - Actions]]
 
 ## Actions
