@@ -8,6 +8,8 @@ Welcome to the hpi wiki!
 
 [[Displaying Alerts, Errors, Confirmations]]
 
+[[Steps For Tomcat Setup]]
+
 ## Style
 
 [[Style - Actions]]
