@@ -2,6 +2,8 @@ Welcome to the hpi wiki!
 
 ## Basics
 
+[[Backbone, Views, ViewModels, and Rendering]]
+
 [[Building And Deploying HPI 2.x]]
 
 [[Working With OC Objects]]
