@@ -4,13 +4,13 @@ Welcome to the hpi wiki!
 
 [[Building And Deploying HPI 2.x]]
 
-[[Working With aOC Objects]]
+[[Working With OC Objects]]
 
-[[Displaying Alerts, Errors, Confirmation]]
+[[Displaying Alerts, Errors, Confirmations]]
 
 ## Actions
 
-[[Intro]]
+[[Intro To Actions]]
 
 [[Add configuration to your actions]]
 
