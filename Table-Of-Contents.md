@@ -1,4 +1,4 @@
-Basics
+## Basics
 
 [[Building And Deploying HPI 2.x]]
 
@@ -6,7 +6,7 @@ Basics
 
 [[Displaying Alerts, Errors, Confirmation]]
 
-Actions
+## Actions
 
 [[Intro]]
 
