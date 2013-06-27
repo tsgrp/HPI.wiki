@@ -8,6 +8,10 @@ Welcome to the hpi wiki!
 
 [[Displaying Alerts, Errors, Confirmations]]
 
+## Style
+
+[[Actions]]
+
 ## Actions
 
 [[Intro To Actions]]
