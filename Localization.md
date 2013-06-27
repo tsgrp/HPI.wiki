@@ -42,6 +42,7 @@ welcome.html:
     <p>{{welcomeText}}</p>
  
 welcome.js
+
     Module.localization = {
          welcomeHeader: "Welcome To HPI",
          welcomeText: "Lorem Ipsum foo bar"
@@ -54,4 +55,5 @@ welcome.js
     }};
  
 Now in my welcome-custom.js if i just want to change the header but not the text:
+
     Module.localization.welcomeHeader = "Welcome to MAX"
