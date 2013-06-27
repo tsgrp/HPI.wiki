@@ -5,7 +5,8 @@ There are few options available.
     * Worst Option
 * Make the things you need ko observables, use the text data-bind and just sett the observables to what you need in your extended View.
     * Also a bad option. Observables are expensive.
-* Use the built in functionality of Handlebar templating. - IMO the best option.
+* Use the built in functionality of Handlebar templating.
+    * IMO the best option.
 
 Take this mark up welcome.html:
     <div>Welcome to HPI</div>
