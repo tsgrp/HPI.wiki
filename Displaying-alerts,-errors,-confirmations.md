@@ -16,7 +16,9 @@ The options hash supports the following keys:
 
 The new format of calling the Alert Module:
 * app.trigger(“alert:error”, {message: “message”, header: “header”})
+
 Example of a Confirmation Alert:
+
     app.trigger("alert:confirmation", {
         message : "message",
         header : "header",
