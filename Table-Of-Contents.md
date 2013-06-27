@@ -1,9 +1,11 @@
 Basics
+
 [[Building And Deploying HPI 2.x]]
 
 [[Working With aOC Objects]]
 
 [[Displaying Alerts, Errors, Confirmation]]
+
 Actions
 
 [[Intro]]
