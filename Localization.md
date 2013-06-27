@@ -2,8 +2,9 @@ Now that we're under way with more of the client customizations type stuff, it's
 
 There are few options available.
 * Override a View and reset the template to a copy of the original where you changed the text you needed to change.
-    -Worst Option
-* Make the things you need ko observables, use the text data-bind and just sett the observables to what you need in your extended View. -Also a bad option. Observables are expensive.
+    * Worst Option
+* Make the things you need ko observables, use the text data-bind and just sett the observables to what you need in your extended View.
+    * Also a bad option. Observables are expensive.
 * Use the built in functionality of Handlebar templating. - IMO the best option.
 
 Take this mark up welcome.html:
