@@ -12,17 +12,17 @@ You can install the first two items, Node.js and Node Package Manager in one sho
 
 * Run the installer
 * Test that you can run NPM
-* Run the cmd 'npm -v' and verify that it output's an installed version
+* Run the cmd ```'npm -v'``` and verify that it output's an installed version
 
 #### Grunt
 Run the following commands:
-* npm install -g grunt-cli
-* Verify that you can run the commmand: grunt (it should just spit out an error about a missing grunt file)
+* ```npm install -g grunt-cli```
+* Verify that you can run the commmand: ```grunt``` (it should just spit out an error about a missing grunt file)
 
 #### Backbone Boilerplate
 Run the following command:
-* npm install -g bbb
-* Run the following to test: bbb You should see a big list of tasks.
+* ```npm install -g bbb```
+* Run the following to test: ```bbb``` You should see a big list of tasks.
 
 ### Envrironment Setup - Linux
 Hey Linux Users, Please add!
@@ -32,4 +32,4 @@ Hey Linux Users, Please add!
 #### Overlays (Optional)
 If you want to provide a project or back-end specific configuration
 * Place your overlay in code/overlays/{overlayName}.js
-* Run the server using bbb tsgServer:{overlayName} - e.g. bbb tsgServer:alfresco if there is a config called 'alfresco'
+* Run the server using ```bbb tsgServer:{overlayName}``` - e.g. ```bbb tsgServer:alfresco``` if there is a config called 'alfresco'
