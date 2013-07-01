@@ -33,3 +33,32 @@ Hey Linux Users, Please add!
 If you want to provide a project or back-end specific configuration
 * Place your overlay in code/overlays/{overlayName}.js
 * Run the server using ```bbb tsgServer:{overlayName}``` - e.g. ```bbb tsgServer:alfresco``` if there is a config called 'alfresco'
+
+## Backend Setup (OC) 
+HPI's main connection to a repository is through OpenContent.  We use its RESTful API to interact with the content server.
+
+### Installing OC in Alfresco
+Alfresco uses OC as a subsystem that we will install using Gradle.
+
+* Install Alfresco using the installer
+* Once Alfresco is installed, pull down OpenContent:
+     
+    * Repo: http://svn.tsgrp.com/repos/tsg/webservices/trunk/SourceCode/OpenContent - Can be placed in C:\Projects\OC\trunk for instance
+
+We are going to install OC as a Subsystem of Alfresco:
+* Make sure you've ran alfresco and it is properly set up and that you have an exploded alfresco.war (alfresco directory in webapps/) **OR** use a zip tool to just explode the war manually.
+* Navigate to the project directory you want to run from: e.g. Trunk/projects/clients/cmhr or Trunk/projects/tsg/wizardAlfresco
+* Create a build-YOURCOMPUTER.properties file and edit the alfrescoHome and warExplodedDir properties:
+
+    * ```alfrescoHome```: points to the root alfresco directory (where tomcat and alf_data are contained) 
+    * ```warExplodedDir```: points to the exploded alfresco webapp that has been created in your tomcat/webapps directory
+* Run the following from cmd line while inside the project directory in OC: ```gradle installDevelopmentAmp```
+* Add servlet mappings to OC's REST API (web.xml):
+
+    * Open alfresco/tomcat/webapps/alfresco/WEB-INF/web.xml
+    * Open OC/Trunk/war/WEB-INF/web.xml
+    * Copy the <servlet> and <servlet-mapping> xml groups from OC's web.xml to Alfresco's web.xml
+
+* Start Alfresco and Verify that you can hit REST endpoints (or just try to log in to HPI)
+
+### Installing OC in Documentum
