@@ -28,3 +28,8 @@ Run the following command:
 Hey Linux Users, Please add!
 
 ## Deployment
+
+#### Overlays (Optional)
+If you want to provide a project or back-end specific configuration
+* Place your overlay in code/overlays/{overlayName}.js
+* Run the server using bbb tsgServer:{overlayName} - e.g. bbb tsgServer:alfresco if there is a config called 'alfresco'
