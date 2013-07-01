@@ -57,7 +57,7 @@ We are going to install OC as a Subsystem of Alfresco:
 
     * Open alfresco/tomcat/webapps/alfresco/WEB-INF/web.xml
     * Open OC/Trunk/war/WEB-INF/web.xml
-    * Copy the <servlet> and <servlet-mapping> xml groups from OC's web.xml to Alfresco's web.xml
+    * Copy the ```<servlet>``` and ```<servlet-mapping>``` xml groups from the source code web.xml to Alfresco's web.xml
 
 * Start Alfresco and Verify that you can hit REST endpoints (or just try to log in to HPI)
 
