@@ -5,7 +5,7 @@ In order to run HPI 2.1 (Backbone App), the following need to be installed on yo
 * Grunt.js - Task Runner for minification, testing, etc - [http://gruntjs.com/](http://gruntjs.com/)
 * Backbone Boilerplate - Boilerplate that gets a nice framework built up for Backbone which we use - [https://github.com/backbone-boilerplate/grunt-bbb](https://github.com/backbone-boilerplate/grunt-bbb)
 
-### Windows Instructions
+### Environemnt Setup - Windows
 
 #### Node.js
 You can install the first two items, Node.js and Node Package Manager in one shot. Download here: [http://nodejs.org/download/](http://nodejs.org/download/)
@@ -24,5 +24,7 @@ Run the following command:
 * npm install -g bbb
 * Run the following to test: bbb You should see a big list of tasks.
 
-### Linux Instructions
+### Envrironment Setup - Linux
 Hey Linux Users, Please add!
+
+## Deployment
