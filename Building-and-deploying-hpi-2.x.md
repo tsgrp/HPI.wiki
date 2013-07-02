@@ -5,7 +5,7 @@ In order to run HPI 2.1 (Backbone App), the following need to be installed on yo
 * Grunt.js - Task Runner for minification, testing, etc - [http://gruntjs.com/](http://gruntjs.com/)
 * Backbone Boilerplate - Boilerplate that gets a nice framework built up for Backbone which we use - [https://github.com/backbone-boilerplate/grunt-bbb](https://github.com/backbone-boilerplate/grunt-bbb)
 
-### Environemnt Setup - Windows
+### Environment Setup - Windows
 
 #### Node.js
 You can install the first two items, Node.js and Node Package Manager in one shot. Download here: [http://nodejs.org/download/](http://nodejs.org/download/)
@@ -33,6 +33,13 @@ Hey Linux Users, Please add!
 If you want to provide a project or back-end specific configuration
 * Place your overlay in code/overlays/{overlayName}.js
 * Run the server using ```bbb tsgServer:{overlayName}``` - e.g. ```bbb tsgServer:alfresco``` if there is a config called 'alfresco'
+
+#### Release Builds
+If deploying to a production environment, evaluation, demos etc, you should create a release build.  This minifies all the js and css and packages everything into one large compiled file.  Simply run the following command to generate the release build (specifying your overlay):
+
+```bbb overlay:dctm release```
+
+There you have it!  Your compiled js / css should be in the dist/release folder.
 
 ## Backend Setup (OC) 
 HPI's main connection to a repository is through OpenContent.  We use its RESTful API to interact with the content server.
