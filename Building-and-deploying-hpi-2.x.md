@@ -69,3 +69,32 @@ We are going to install OC as a Subsystem of Alfresco:
 * Start Alfresco and Verify that you can hit REST endpoints (or just try to log in to HPI)
 
 ### Installing OC in Documentum
+
+**Pull down OpenContent from SVN:**
+* Repo: http://svn.tsgrp.com/repos/tsg/webservices/trunk/SourceCode/OpenContent  - can be placed in C:\Projects\OC\trunk\SourceCode\OpenContent for instance
+
+
+**Pull down SOAP from SVN:**
+* Repo: http://svn.tsgrp.com/repos/tsg/webservices/trunk/SourceCode/SOAPWebServices  - can be placed in C:\Projects\OC\trunk\SourceCode\SOAPWebServices for instance
+
+
+**Pull down HPI from SVN:**
+* Repo: http://svn.tsgrp.com/repos/hpi/trunk/code – can be placed in C:\Projects\HPI\trunk\code for instance
+
+We are going to install OC as a subsystem of Documentum:
+
+* Make sure you have Apache Tomcat and axis2-1.4.1 
+* Go to \SourceCode\OpenContent\projects\tsg\wizardDctm
+* Using WAVELAND’s files as an example, write your own .properties and .bat files using your computer’s given name (e.g., CLIFTON, NEWPORT, OHARE).
+Don’t worry, the files are short
+* For the .properties file, simply change the name to your computer’s name
+* For the .bat file, alter the paths to fit the appropriate directories on your machine
+
+**Please edit this section!**
+* Feel like I’m forgetting something here…  (build OC or something???)
+Run OpenContent.war I think...  It’s in the webapps folder within tomcat.
+Open the bin folder in your tomcat directory and call the command prompt
+In the command prompt, type:  startup.bat
+Navigate to the code folder for HPI, call cmd, and type:  bbb tsgServer:dctm
+Open localhost:9000 in your web browser and wait for the magic
+But first you need to login…
