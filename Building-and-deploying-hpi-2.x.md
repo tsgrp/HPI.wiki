@@ -19,10 +19,9 @@ Run the following commands:
 * ```npm install -g grunt-cli```
 * Verify that you can run the commmand: ```grunt``` (it should just spit out an error about a missing grunt file)
 
-#### Backbone Boilerplate
-Run the following command:
-* ```npm install -g bbb```
-* Run the following to test: ```bbb``` You should see a big list of tasks.
+#### Project Builds
+Navigate to your HPI project (dir with Gruntfile.js) Run the following command:
+* ```npm install```
 
 ### Envrironment Setup - Linux
 Hey Linux Users, Please add!
@@ -30,30 +29,10 @@ Hey Linux Users, Please add!
 ## Deployment
 
 #### Overlays
-Note: There are two phases to overlays available.
-1. Application Overlays - Anything in your overlay/{overlayName}/app/configs/project.js
-2. Asset overlays - This includes things like styles and images that you want wholesale replaced from your overlay/{overlayName}/assets folder
-The second level of overlays can only be used during a release/debug build.
 
-If you want to provide a project or back-end specific configuration
-* Place your overlay in code/overlays/{overlayName}/app/config/project.js
-* Run the server using ```bbb tsgServer:{overlayName}``` - e.g. ```bbb tsgServer:alfresco``` if there is an overlay folder called 'alfresco'
 
 #### Release Builds
-If deploying to a production environment, evaluation, demos etc, you should create a release build.  This minifies all the js and css and packages everything into one large compiled file.  Simply run the following command to generate the release build (specifying your overlay):
 
-The first time you attempt to do a release build, you will have to run
-'''npm install'''
-from the code directory of your project.
-
-The steps to release build are:
-```bbb clean```
--This empties the dist folder
-```grunt handlebars```
--This compiles all the templates to a single file in dist/temp/templates.js. NOTE: If you're running on windows and see an error about module being undefined try grunt.cmd handlebars
-```bbb tsgDebug:{overlayName}:{serverOverlay}``` - e.g bbb tsgDebug:alfresco:debugAlfresco
-
-There you have it!  Your compiled js / css should be in the dist/{overlay} folder.
 
 ## Backend Setup (OC) 
 HPI's main connection to a repository is through OpenContent.  We use its RESTful API to interact with the content server.
