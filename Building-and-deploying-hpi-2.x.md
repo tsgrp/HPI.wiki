@@ -55,6 +55,7 @@ And if this is debug/release does the above plus:
 * optimize all js files into a single file
 * minify the combined require.js and index.jss
 * compress the minified require.js and index.jss
+* Copy all the necessary files from build/ to dist/
 
 #### Overlays
 Creating an overlay is simple:
