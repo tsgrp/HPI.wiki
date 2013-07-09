@@ -23,10 +23,26 @@ Run the following commands:
 Navigate to your HPI project (dir with Gruntfile.js) Run the following command:
 * ```npm install```
 
-### Envrironment Setup - Linux
-Hey Linux Users, Please add!
+You'll also want to create an COMPUTERNAME.json file for your computer. This contains the settings that point to your OC.
+
+### Environment Setup - Linux
+Should be the same as above.
 
 ## Deployment
+There are deployment levels.
+1. dev - Use for development
+2. debug - Optimized - Use for debugging a release build
+3. release - Optimized, minified, compressed - Use for production
+
+The first deployment level is useful for development and runs on a node server. Use the server target to start a server and 'watch' the application files. When you change a file in your application it is automatically deployed to the server. (This can take a few seconds) So all you have to do is refresh the page.
+
+    grunt.cmd server --overlay=myoverlay --env=computername
+
+The next to levels are debug and release, they are almost the same expect in release all js and css files are minified and compressed. With these levels you have two target options
+
+* distDebug/distRelease - These targets place the ready to go application in the dist folder. From there you can copy the files onto a server for deployment
+* serverDebug/serverRelease - If you want to try out the debug/release code on the node server. NOTE: There is no watch setup, so if you make changes you'll have to re-run the build.
+
 
 #### Overlays
 
