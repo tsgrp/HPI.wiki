@@ -86,7 +86,7 @@ This is a very useful file for specifying all sorts of custom configuration, fro
 
 
 #### Release Builds
-Tomcat -- TODO
+Tomcat -- Add the desired Tomcat root path to your computername.json file (see hudson.json for an example) and run the command grunt tomcatDebug --overlay=myoverlay --env=computername. This command will create  war file called hpi.war will be built in the webapps directory of your tomcat, so the only thing you'll have to do is start the tomcat. This webapp will be the same one created by the serverDebug command.
 
 ## Backend Setup (OC) 
 HPI's main connection to a repository is through OpenContent.  We use its RESTful API to interact with the content server.
