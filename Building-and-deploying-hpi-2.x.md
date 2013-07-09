@@ -62,11 +62,22 @@ Creating an overlay is simple:
 * In overlays/ create a folder with whatever you want to call your overlay
 * Create an overlays/OVERLAYNAME/app/configs/config-project.js
 
-Now you can use your overlay with the command line arg --overlay=OVERLAYNAME
+Now you can use your overlay with the command line arg ```--overlay=OVERLAYNAME```
 
 Any additional files you include in OVERLAYNAME/app or OVERLAYNAME/assets will be copied on top of the default application files. In this way you can add/overwrite files.
 
 **Please use EXTREME CAUTION when overriding files. Pay careful attention to your extension strategy and consider if there is an opportunity to extend the core file rather than completely override it.**
+
+#### Using Overlays for Client Styles
+
+Overlays are an effective way to create a customized look and feel for a client:
+* In your overlay folder, create an ```assets``` folder if there is not one already
+* Create a ```css``` folder inside ```assets```
+* Create a ```client.css``` file inside the ```css``` folder that contains imports to your various stylesheeets you would like to customize.  For example:
+```@import "styles/cmhr.styl";```
+You can optionally put the markup right into client.css but this is not best practice and you won't be able to leverage [Stylus](https://github.com/tsgrp/hpi/wiki/Style---general-css-guidelines-and-stylus-%28.styl%29-usage)
+* Add a ```styles``` folder inside ```css``` and add your .styl files and any markup necessary.  **Be sure that you are being HIGHLY SELECTIVE with your CSS Selectors, as to not cause issues with other styles outside of your customization!**
+* Images can be added inside the ```styles``` directory, to a folder called ```img``` - they will be copied into the build img folder.
 
 ####Config-project.js
 This is a very useful file for specifying all sorts of custom configuration, from individual module config to alternate/extended actions. Please see the wiki articles on extension strategy for more.
