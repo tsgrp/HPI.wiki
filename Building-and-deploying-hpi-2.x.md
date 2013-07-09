@@ -43,6 +43,8 @@ The next to levels are debug and release, they are almost the same expect in rel
 * distDebug/distRelease - These targets place the ready to go application in the dist folder. From there you can copy the files onto a server for deployment
 * serverDebug/serverRelease - If you want to try out the debug/release code on the node server. NOTE: There is no watch setup, so if you make changes you'll have to re-run the build.
 
+_Note: You can use the ```--verbose``` flag with any of the build commands to see more loggin info if you are experiencing issues._
+
 ### Build Process Overview
 Here is the basic build process:
 * Copy all of assets/ and app/ to build folder
