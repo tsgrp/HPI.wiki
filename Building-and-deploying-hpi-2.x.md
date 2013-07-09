@@ -28,7 +28,7 @@ You'll also want to create an COMPUTERNAME.json file for your computer. This con
 ### Environment Setup - Linux
 Should be the same as above.
 
-## Deployment
+## Development and Deployment
 There are deployment levels.
 1. dev - Use for development
 2. debug - Optimized - Use for debugging a release build
@@ -43,12 +43,36 @@ The next to levels are debug and release, they are almost the same expect in rel
 * distDebug/distRelease - These targets place the ready to go application in the dist folder. From there you can copy the files onto a server for deployment
 * serverDebug/serverRelease - If you want to try out the debug/release code on the node server. NOTE: There is no watch setup, so if you make changes you'll have to re-run the build.
 
+### Build Process Overview
+Here is the basic build process:
+* Copy all of assets/ and app/ to build folder
+* If an overlay is applied copy the overlay/assets and overlay/app/ into the build directory
+* Combine the Core, Action and Project configs into a single config file.
+* Compile all the styles to a single file
+* Create an index.html file in build/ (different files depending on build level)
+
+And if this is debug/release does the above plus:
+* optimize all js files into a single file
+* minify the combined require.js and index.jss
+* compress the minified require.js and index.jss
 
 #### Overlays
+Creating an overlay is simple:
+* In overlays/ create a folder with whatever you want to call your overlay
+* Create an overlays/OVERLAYNAME/app/configs/config-project.js
+
+Now you can use your overlay with the command line arg --overlay=OVERLAYNAME
+
+Any additional files you include in OVERLAYNAME/app or OVERLAYNAME/assets will be copied on top of the default application files. In this way you can add/overwrite files.
+
+**Please use EXTREME CAUTION when overriding files. Pay careful attention to your extension strategy and consider if there is an opportunity to extend the core file rather than completely override it.**
+
+####Config-project.js
+This is a very useful file for specifying all sorts of custom configuration, from individual module config to alternate/extended actions. Please see the wiki articles on extension strategy for more.
 
 
 #### Release Builds
-
+Tomcat -- TODO
 
 ## Backend Setup (OC) 
 HPI's main connection to a repository is through OpenContent.  We use its RESTful API to interact with the content server.
