@@ -10,6 +10,8 @@ Welcome to the hpi wiki!
 
 [[Displaying Alerts, Errors, Confirmations]]
 
+[[Date Formatting]]
+
 [[Steps For Tomcat Setup]]
 
 ## Style
