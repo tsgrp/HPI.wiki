@@ -124,31 +124,19 @@ We are going to install OC as a Subsystem of Alfresco:
 
 ### Installing OC in Documentum
 
-**Pull down OpenContent from SVN:**
-* Repo: http://svn.tsgrp.com/repos/tsg/webservices/trunk/SourceCode/OpenContent  - can be placed in C:\Projects\OC\trunk\SourceCode\OpenContent for instance
-
-
-**Pull down SOAP from SVN:**
-* Repo: http://svn.tsgrp.com/repos/tsg/webservices/trunk/SourceCode/SOAPWebServices  - can be placed in C:\Projects\OC\trunk\SourceCode\SOAPWebServices for instance
-
+**Pull down OpenContent and SOAP from SVN:**
+* Repo: http://svn.tsgrp.com/repos/tsg/webservices/trunk/SourceCode  - can be placed in C:\Projects\OC\trunk\SourceCode for instance. This will make your SourceCode folder contain both OpenContent and SOAPWebServices folders.
 
 **Pull down HPI from SVN:**
 * Repo: http://svn.tsgrp.com/repos/hpi/trunk/code – can be placed in C:\Projects\HPI\trunk\code for instance
 
 We are going to install OC as a subsystem of Documentum:
 
-* Make sure you have Apache Tomcat and axis2-1.4.1 
+* Required resources: Java JDK (min version 1.6), Apache Ant, Axis2 version 1.4.1 (exact version required), Apache Tomcat 6.x, Gradle
 * Go to \SourceCode\OpenContent\projects\tsg\wizardDctm
-* Using WAVELAND’s files as an example, write your own .properties and .bat files using your computer’s given name (e.g., CLIFTON, NEWPORT, OHARE).
+* Using WAVELAND’s files as an example, write your own build-{computername}.properties and setenv-{computername}.bat files using your computer’s given name (e.g., CLIFTON, NEWPORT, OHARE).
 Don’t worry, the files are short
-* For the .properties file, simply change the name to your computer’s name
+* For the .properties file, simply change the name to your computer’s name. Use this properties file to specify which overlay you intend to use (see the overlay folder for examples. overlays are usually responsible for specifying which Dctm docbase to connect to, as well as any computer-specific files, such as a rebel.xml for jRebel, or any other files that you want overridden only on your personal build).
 * For the .bat file, alter the paths to fit the appropriate directories on your machine
-
-**Please edit this section!**
-* Feel like I’m forgetting something here…  (build OC or something???)
-Run OpenContent.war I think...  It’s in the webapps folder within tomcat.
-Open the bin folder in your tomcat directory and call the command prompt
-In the command prompt, type:  startup.bat
-Navigate to the code folder for HPI, call cmd, and type:  bbb tsgServer:dctm
-Open localhost:9000 in your web browser and wait for the magic
-But first you need to login…
+* Once the .properties and .bat files are set up, open a command prompt in the wizardDctm folder and run "build-OC.bat". If everything has been set up appropriately, and if GRADLE_HOME/bin is on your path, the OpenContent.war will build and deploy to the TOMCAT_HOME/webapps folder specified in your .bat file.
+* In your TOMCAT_HOME/bin folder, open a command prompt and enter the following two commands: "set JAVA_OPTS=-XX:PermSize=128m", then run "catalina start". If you wish to debug OpenContent remotely (using Eclipse or another IDE), instead run "catalina jpda start".
