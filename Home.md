@@ -33,3 +33,7 @@ Welcome to the hpi wiki!
 [[HPI 2.1 Extension Examples]]
 
 [[Localization]]
+
+## Collections
+
+[[Intro to Collections]]
