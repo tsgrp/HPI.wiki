@@ -14,6 +14,8 @@ Welcome to the hpi wiki!
 
 [[Steps For Tomcat Setup]]
 
+[[Documentum Picklists]]
+
 ## Style
 
 [[Style - General CSS Guidelines and Stylus (.styl) Usage]]
