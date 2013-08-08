@@ -22,6 +22,8 @@ Welcome to the hpi wiki!
 
 [[Style - Actions]]
 
+[[Style - Admin]]
+
 ## Actions
 
 [[Intro To Actions]]
