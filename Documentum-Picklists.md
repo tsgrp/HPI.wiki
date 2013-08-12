@@ -1,4 +1,4 @@
-Picklists have always been somewhat of a pain in the past, so we are trying to make this a little bit simpler going forward. This is the basics for how to set up basic picklists (no cascading).
+Picklists have always been somewhat of a pain in the past, so we are trying to make this a little bit simpler going forward. This is the basics for how to set up basic picklists.
 
 ## ProjectPicklists Bean Set-up
 
