@@ -49,7 +49,7 @@ Here is an example ProjectPicklists bean:
         <map>
            <entry key="picklist_one" value="select value_column, label_column from dm_dbo.picklist_one"/>
 	   <entry key="one_column_picklist" value="select value_column from dm_dbo.one_column_picklist"/>
-           <entry key="cascading_picklist" value="select value_column, label_column from dm_dbo.picklist_one where my_attr=${my_attr_val}"/>
+           <entry key="cascading_picklist" value="select value_column, label_column from dm_dbo.picklist_one where my_attr='${my_attr_val}'"/>
            <entry key="double_cascading_picklist" value="select value_column, label_column from dm_dbo.picklist_one where my_attr='${my_attr_val}' and num_attr<${num_attr_val}"/>
         </map>
     </property>
