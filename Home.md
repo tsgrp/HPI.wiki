@@ -5,6 +5,7 @@ Welcome to the hpi wiki!
 [[Backbone, Views, ViewModels, and Rendering]]
 
 [[Building And Deploying HPI 2.x]]
+    [[Configuring A New Instance]]
 
 [[Working With OC Objects]]
 
