@@ -18,6 +18,14 @@ Welcome to the hpi wiki!
 
 [[Documentum Picklists]]
 
+## Design Patterns
+The following should be considered required reading for analysts and developers. 
+
+[[Pattern Intro]]
+
+[[Creating a New Module]] - Modules include (Admin, Search, Dashboard, Stage)
+
+
 ## Style
 
 [[Style - General CSS Guidelines and Stylus (.styl) Usage]]
