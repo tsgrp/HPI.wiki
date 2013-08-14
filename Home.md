@@ -18,6 +18,11 @@ Welcome to the hpi wiki!
 
 [[Documentum Picklists]]
 
+#Developer Resources
+
+[[3rd Party Plugins and FrameWorks]] 
+-Review before re-inventing the wheel or adding new frameworks
+
 ## Design Patterns
 The following should be considered required reading for analysts and developers. 
 
