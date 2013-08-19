@@ -35,9 +35,9 @@ Or:
 
 Your where clause, if needed, will need to be something like this:
 
-`where attr_one='${attr-one-val}'`
+`where attr_one='$attr-one-val$'`
 
-In this case, ${attr-one-val} will be replaced by a value when the query is run. The value will be keyed by what is between the '${' and '}' in the hpi code. In this case, it would be attr-one-val. It is important that these are unique within each query. For example, you couldn't have a second ${attr-one-val} token in the above where clause. Note: for string values, the single quotes must be included in the query!
+In this case, $attr-one-val$ will be replaced by a value when the query is run. The value will be keyed by what is between the '$'s in the hpi code. In this case, it would be attr-one-val. It is important that these are unique within each query. For example, you couldn't have a second $attr-one-val$ token in the above where clause. Note: for string values, the single quotes must be included in the query!
 
 These tokens will be used in cascading queries and possibly other scenarios as well.
 
@@ -49,8 +49,8 @@ Here is an example ProjectPicklists bean:
         <map>
            <entry key="picklist_one" value="select value_column, label_column from dm_dbo.picklist_one"/>
 	   <entry key="one_column_picklist" value="select value_column from dm_dbo.one_column_picklist"/>
-           <entry key="cascading_picklist" value="select value_column, label_column from dm_dbo.picklist_one where my_attr='${my_attr_val}'"/>
-           <entry key="double_cascading_picklist" value="select value_column, label_column from dm_dbo.picklist_one where my_attr='${my_attr_val}' and num_attr<${num_attr_val}"/>
+           <entry key="cascading_picklist" value="select value_column, label_column from dm_dbo.picklist_one where my_attr='$my_attr_val$'"/>
+           <entry key="double_cascading_picklist" value="select value_column, label_column from dm_dbo.picklist_one where my_attr='${my_attr_val}' and num_attr &lt; $num_attr_val$"/>
         </map>
     </property>
 </bean>
@@ -68,6 +68,8 @@ Here is an example ProjectPicklists bean:
 
 5. When finished configuring your picklists, click 'Save Config' to save the changes.
 
-6. In the Object Type Config, click the 'Edit Attributes' button. Change the 'Control Type' of the desired attribute to 'Dropdown' and you should see a dropdown with the list of picklists from the Picklist Config show up. 
+6. In the Object Type Config, click the 'Edit Attributes' button. Change the 'Control Type' of the desired attribute to a picklist-enabled control (dropdown, autocomplete, etc). You will see a dropdown of possible picklists and the question 'Is cascading?'. Select 'true' for this question and another dropdown will show up. 
 
-7. Select the picklist you want to use and save the OTC. Now, when that attribute shows up, the picklist will be used to populate the dropdown.
+7. That dropdown will have a list of all the attributes for that object. Select which one your picklist will rely on.
+
+7. Save the OTC. Now, when that attribute shows up, the picklist will be used to populate the dropdown.
