@@ -49,6 +49,8 @@ The following should be considered required reading for analysts and developers.
 
 [[HPI 2.1 Action Conventions]]
 
+[[Adding Custom Action Configs]]
+
 ## Customizations
 
 [[HPI 2.1 Extension Examples]]
