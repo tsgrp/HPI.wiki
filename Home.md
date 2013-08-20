@@ -28,6 +28,8 @@ The following should be considered required reading for analysts and developers.
 
 [[Pattern Intro]]
 
+[[Adding Custom Action Configs]]
+
 [[Creating a New Module]] - Modules include (Admin, Search, Dashboard, Stage)
 
 
