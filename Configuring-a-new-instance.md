@@ -18,6 +18,22 @@ Create the root config folder using Share/Webtop/DqMan - The path you need to cr
 3. Configure at least one of (grid/table/list) and then advanced searched.
 
 ## Configure Stage
+### Related Objects Config
 
+**Query Based**
+* Add a name for your config
+* Select Query based
+* Choose which child types you'd like to display
+* Drag attributes to be displayed in the info box
+* Select sorting information
+* Select search criteria
+
+
+**Relation Based**
+* Add a name for your config
+* Select Relation based
+* Drag attributes to be displayed in the info box
+* Select sorting information
+* Enter the relation name or 'children'
 
 
