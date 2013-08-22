@@ -16,7 +16,7 @@ To create a custom view, go to the action's javascript file (createfolder.js) an
     Action.CustomConfigView = Backbone.Layout.extend({
 		template: "hpiadmin/actions/customconfig/createfolderconfig",
 		initialize: function(){
-			this.options.viewModel.someOtherProperty = kb.observable(this.options.viewModel.model(), "someOtherProperty");
+		    this.options.viewModel.someOtherProperty = kb.observable(this.options.viewModel.model(), "someOtherProperty");
                     //consider it good practice to provide a default
                     this.options.viewModel.someOtherProperty("myDefaultValue");
 		},
