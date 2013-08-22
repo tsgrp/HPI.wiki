@@ -17,13 +17,15 @@ To create a custom view, go to the action's javascript file (createfolder.js) an
 		template: "hpiadmin/actions/customconfig/createfolderconfig",
 		initialize: function(){
 			this.options.viewModel.someOtherProperty = kb.observable(this.options.viewModel.model(), "someOtherProperty");
+                        //consider it good practice to provide a default
+                        this.options.viewModel.someOtherProperty("myDefaultValue");
 		},
 		afterRender: function(){
 			kb.applyBindings(this.options.viewModel, this.$el[0]);
 		}
     });
     ```
-    
+
 
 Then in the html:
     ```html
