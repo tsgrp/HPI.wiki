@@ -11,6 +11,8 @@ When you click the edit icon on an action, we look to see if the action you are 
     
 The custom view is passed a property on options named viewModel. This is a knockback viewmodel built from the action's backbone config model. You can get the model it self at viewModel.model().
 
+The custom view is also passed the trac on the options hash. this.options.trac, useful for getting other trac configs. var objectTypeConfig = app.context.findOrCreateConfig(OTC.Model, this.options.trac)
+
 To create a custom view, go to the action's javascript file (createfolder.js) and add a View definition on the module at CustomConfigView. In the initalize you can setup observables your custom markup requires, and you then applyBindings in the afterRender
     ```javascript
     Action.CustomConfigView = Backbone.Layout.extend({
