@@ -78,7 +78,7 @@ Here is an example ProjectPicklists bean:
 Static picklists are not currently supported to configure from the frontend, but OC's documentum picklist parsing can interpret static picklists successfully. So you can currently configure static picklists in the same location as the other picklists (in project-bean-config.xml, see above documentation for more info) Note that the current static picklist implementation is not a long term solution. Current implementation supports a mixture of values and labels. Simply separate values and labels with a ",", and separate separate picklist entries (made up of just a value, or of a value and a label) with a ";". If you want your picklist label or value to contain a "," or a ";", escape a character with "\\," or "\\;".
 
 Some examples of valid static picklist configurations:
-* "Indiana,IN;Illinois,IL;Ohio,OH"
-* "Apples;Oranges;Bananas"
-* "Short;ReeeeeaaaaaalllllllyyyyyLooooonnnggggg,RealLong"
-* "Larry\\, Moe\\, Curly,threeStooges;Lana\\, Archer\\, Cyril,archerCharacters"
+* `"Indiana,IN;Illinois,IL;Ohio,OH"`
+* `"Apples;Oranges;Bananas"`
+* `"Short;ReeeeeaaaaaalllllllyyyyyLooooonnnggggg,RealLong"`
+* `"Larry\\, Moe\\, Curly,threeStooges;Lana\\, Archer\\, Cyril,archerCharacters"`
