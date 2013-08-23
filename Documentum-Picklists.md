@@ -1,4 +1,4 @@
-Picklists have always been somewhat of a pain in the past, so we are trying to make this a little bit simpler going forward. This is the basics for how to set up basic picklists.
+Picklists have always been somewhat of a pain in the past, so we are trying to make this a little bit simpler going forward. This is the basics for how to set up basic picklists. NOTE: To set up static picklists, head to the bottom of this page.
 
 ## ProjectPicklists Bean Set-up
 
@@ -73,3 +73,12 @@ Here is an example ProjectPicklists bean:
 7. That dropdown will have a list of all the attributes for that object. Select which one your picklist will rely on.
 
 7. Save the OTC. Now, when that attribute shows up, the picklist will be used to populate the dropdown.
+
+## Static picklists
+Static picklists are not currently supported to configure from the frontend, but OC's documentum picklist parsing can interpret static picklists successfully. So you can currently configure static picklists in the same location as the other picklists (in project-bean-config.xml, see above documentation for more info) Note that the current static picklist implementation is not a long term solution. Current implementation supports a mixture of values and labels. Simply separate values and labels with a ",", and separate separate picklist entries (made up of just a value, or of a value and a label) with a ";". If you want your picklist label or value to contain a "," or a ";", escape a character with "\\," or "\\;".
+
+Some examples of valid static picklist configurations:
+* "Indiana,IN;Illinois,IL;Ohio,OH"
+* "Apples;Oranges;Bananas"
+* "Short;ReeeeeaaaaaalllllllyyyyyLooooonnnggggg,RealLong"
+* "Larry\\, Moe\\, Curly,threeStooges;Lana\\, Archer\\, Cyril,archerCharacters"
