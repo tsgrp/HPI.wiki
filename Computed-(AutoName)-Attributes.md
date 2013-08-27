@@ -17,9 +17,11 @@ Here are a few examples of patterns and what they would look like as attributes:
 * $subject$_$title$ --> Elephants_Extinction Report
 * $site$-$department$-$subject$ --> Greencastle-Balloons-Helium Storage
 * The Hartford - $subject$ --> The Hartford - Quarterly Financial Review
+* $objectName$_$location$_$objectName$_$status$ --> Back_Streets_Back_Alright
 
 ## A Few Notes:
 
 * Do not make a computed attribute depend on a repeating attribute, it will have unsavory results
 * If an attribute that the computed attribute depends on doesn't have a value, the token in the pattern will be replaced by an empty string ($subject$_$title$ --> 'Elephants_' if title is blank). Therefore, if you don't want the computed saved as an 'incomplete' value, make sure the attributes it depends on are required.
 * A computed attribute is not editable by the user (kinda defeats the purpose!), the input is grayed out like a non-repo editable attribute.
+* You can use an attribute more than once in the same pattern, if that's something that you need for some reason
