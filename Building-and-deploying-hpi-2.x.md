@@ -70,6 +70,27 @@ Any additional files you include in OVERLAYNAME/app or OVERLAYNAME/assets will b
 
 **Please use EXTREME CAUTION when overriding files. Pay careful attention to your extension strategy and consider if there is an opportunity to extend the core file rather than completely override it.**
 
+#### Environment Files
+Where overlays should contain contain configurations and customizations common to a specific project, environment files contain configurations specific to the environment the application will run in. Things like urls, ports and paths the application will need to run. These settings will be different for each environment a project is built for. (Dev/QA/Prod/etc)
+
+HPI handles environment settings through the use of env.json files. The file should be named with the convention COMPUTERNAME.json and placed in one of two places:
+* $HPI_HOME/envs/ - This is a good place for env files that you will use across different projects, YOURCOMPUTER.json
+* $HPI_HOME/overlays/$SOME_OVERLAY/ - This is good place for client specific, or project specific environment files.
+
+You specify the env you want to use, with the --env option. If an overlay was provided the build script with look in the overlay directory first before falling back to the main env folder.
+
+``\\This command will look for HPI_HOME/overlays/abbvie/kedzie.json. If not found it will
+``\\fall back to HPI_HOME/envs/kedzie.json. Throwing an error if neither is found.
+``--overlay=abbvie --env=kedzie
+
+You can look at another env for formatting examples, but it should be JSON with the following keys:
+* context: [The location you want your proxy and serviceURLRoot] Defaults to '/OpenContent'
+* port: [The port your proxy should point to] Defaults to 8080
+* tomcatHome: Optional [For tomcat builds, this will auto deploy the war]
+* serviceURLRoot: Defaults to context + '/rest'
+* configOverrides : This object will be overlayed on top of the requirejs config last. Useful for certain scenarios where the app needs properties that change by env. (openannotate url for instance)
+
+ 
 #### Using Overlays for Client Styles
 
 Overlays are an effective way to create a customized look and feel for a client:
