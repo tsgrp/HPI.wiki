@@ -74,13 +74,13 @@ Any additional files you include in OVERLAYNAME/app or OVERLAYNAME/assets will b
 Where overlays should contain contain configurations and customizations common to a specific project, environment files contain configurations specific to the environment the application will run in. Things like urls, ports and paths the application will need to run. These settings will be different for each environment a project is built for. (Dev/QA/Prod/etc)
 
 HPI handles environment settings through the use of env.json files. The file should be named with the convention COMPUTERNAME.json and placed in one of two places:
-* $HPI_HOME/envs/ - This is a good place for env files that you will use across different projects, YOURCOMPUTER.json
-* $HPI_HOME/overlays/$SOME_OVERLAY/ - This is good place for client specific, or project specific environment files.
+* $HPI_HOME/env/ - This is a good place for env files that you will use across different projects, YOURCOMPUTER.json
+* $HPI_HOME/overlays/$SOME_OVERLAY/env - This is good place for client specific, or project specific environment files.
 
 You specify the env you want to use, with the --env option. If an overlay was provided the build script with look in the overlay directory first before falling back to the main env folder.
 
-``\\This command will look for HPI_HOME/overlays/abbvie/kedzie.json. If not found it will
-``\\fall back to HPI_HOME/envs/kedzie.json. Throwing an error if neither is found.
+``\\This command will look for HPI_HOME/overlays/abbvie/env/kedzie.json. If not found it will
+``\\fall back to HPI_HOME/env/kedzie.json. Throwing an error if neither is found.
 ``--overlay=abbvie --env=kedzie
 
 
