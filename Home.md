@@ -60,3 +60,7 @@ The following should be considered required reading for analysts and developers.
 ## Collections
 
 [[Intro to Collections]]
+
+## Dashlets
+
+[[Creating HPI 2.1 Dashlets]]
