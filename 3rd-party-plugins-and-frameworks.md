@@ -7,4 +7,4 @@
 * Knockback - library that provides integration between Knockout JS and Backbone
 * jQuery File Upload - https://github.com/blueimp/jQuery-File-Upload
 * SlickGrid - used for tableview, dynamic table renderer, works well with Backbone Collections
-* TODO add more
+* TODO
