@@ -112,10 +112,9 @@ This is a very useful file for specifying all sorts of custom configuration, fro
 #### Release Builds
 ##### Tomcat
 Add the desired Tomcat root path to your computername.json file (see cambridge.json for an example):
-    {
-        ....,
-    	"tomcatHome" : "C:/apache/apache-tomcat-6.0.37"
-    }
+
+    "tomcatHome" : "C:/apache/apache-tomcat-6.0.37"
+
 and run the command:
 
     grunt tomcatDebug --overlay=myoverlay --env=computername
