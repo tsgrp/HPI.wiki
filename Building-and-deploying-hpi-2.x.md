@@ -111,13 +111,16 @@ This is a very useful file for specifying all sorts of custom configuration, fro
 
 #### Release Builds
 ##### Tomcat
-Add the desired Tomcat root path to your computername.json file (see hudson.json for an example) and run the command:
+Add the desired Tomcat root path to your computername.json file (see cambridge.json for an example):
+    {
+        ....,
+    	"tomcatHome" : "C:/apache/apache-tomcat-6.0.37"
+    }
+and run the command:
 
     grunt tomcatDebug --overlay=myoverlay --env=computername
 
-This command will create  war file called hpi.war in the DIST folder. If you have a tomcat root path specified it will also copy to to tomcatRoot+/webapps/. If you are developing and wish to have the webapp files copied straight into the deployed hpi/ folder. You can run:
-
-    grunt tomcatDebug:fast --overlay={overlay} --env={comp}
+This command will create  war file called hpi.war in the DIST folder. If you have a tomcat root path specified it will also copy to to tomcatRoot+/webapps/.
 
 ## Backend Setup (OC) 
 HPI's main connection to a repository is through OpenContent.  We use its RESTful API to interact with the content server.
