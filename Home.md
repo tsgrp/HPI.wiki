@@ -18,7 +18,7 @@ Welcome to the hpi wiki!
 
 [[Documentum Picklists]]
 
-#Developer Resources
+## Developer Resources
 
 [[3rd Party Plugins and FrameWorks]] 
 -Review before re-inventing the wheel or adding new frameworks
