@@ -120,6 +120,13 @@ and run the command:
 
 This command will create  war file called hpi.war in the DIST folder. If you have a tomcat root path specified it will also copy to to tomcatRoot+/webapps/.
 
+##### Apache HTTP Server
+To create a static directory for use with an Apache HTTP Server, run the following command:
+
+    grunt distDebug --overlay=myoverlay --env=computername
+
+This command will create a static web directory in the DIST folder. This can be placed in a directory specified in your Apache httpd.conf file. Note that your configuration will have to rewrite all incoming requests to /index.html.
+
 ## Backend Setup (OC) 
 HPI's main connection to a repository is through OpenContent.  We use its RESTful API to interact with the content server.
 
