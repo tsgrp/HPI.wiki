@@ -16,11 +16,11 @@ Debugging is very easy. In Chrome connect to http://localhost:9876. (If that's n
 2. Karma runs in the background, if you want to see errors in Karma start up you will need to move it to the foreground by editing the background property in the Karma task configuration in GruntFile.js
 
 ###If no testing browser is launching:
-*Check the browsers property in karma.conf.js. Is that browser installed?
-*Do you have {BROWSER}_BIN environment variable configured? Karma needs to know where the executable for the browser is, if the exe is not where karma expects it will look for a variable with the path. For instance, Firefox need a FIREFOX_BIN environment variable. On windows you will use:
+* Check the browsers property in karma.conf.js. Is that browser installed?
+* Do you have {BROWSER}_BIN environment variable configured? Karma needs to know where the executable for the browser is, if the exe is not where karma expects it will look for a variable with the path. For instance, Firefox need a FIREFOX_BIN environment variable. On windows you will use:
     set FIREFOX_BIN=C:\program files\firefox\firefox.exe
 where the path points to your firefox.exe.
-*The default is Firefox, but you can try switching to chrome. That seems to work better on windows machines.
+* The default is Firefox, but you can try switching to chrome. That seems to work better on windows machines.
 * If you close the browser or cannot get it to launch, you can always just navigate to http://localhost:9876 in a new tab of any browser.
 
 
