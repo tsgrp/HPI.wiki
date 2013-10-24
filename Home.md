@@ -25,6 +25,8 @@ Welcome to the hpi wiki!
 [[3rd Party Plugins and FrameWorks]] 
 -Review before re-inventing the wheel or adding new frameworks
 
+[[Unit Testing]]
+
 ## Design Patterns
 The following should be considered required reading for analysts and developers. 
 
