@@ -1,0 +1,27 @@
+# Overview
+Unit testing in HPI is done with the [Jamine](http://pivotal.github.io/jasmine/) testing framework. Please visit their site and review the docs on how the API works. It's very simple.
+
+Karma is the test runner. Specifically grunt-karma the grunt plugin for Karma.
+
+## Running Tests
+When you start up HPI via the grunt server command, karma should launch the configured testing browsers. They should connect to localhost:9876 and show a ready message. A watch task is configured to monitor all the app/**/*.js and test/**/*Spec.js files. If those files are changed the tests will run. The output goes to the console running grunt. (NOT the browser)
+
+##Debugging Tests
+Debugging is very easy. In Chrome connect to http://localhost:9876. (If that's not the browser auto launched) Click the debug button. A new tab will open. Open developer tools and search for your spec file or any HPI javascript file and set your breakpoints. Refresh the page to trigger the tests. You can edit your test/app files and refresh the page to run the updated tests.
+
+##Troubleshooting
+
+### General
+1. The first thing to try is bouncing your hpi server.
+2. Karma runs in the background, if you want to see errors in Karma start up you will need to move it to the foreground by editing the background property in the Karma task configuration in GruntFile.js
+
+###If no testing browser is launching:
+*Check the browsers property in karma.conf.js. Is that browser installed?
+*Do you have {BROWSER}_BIN environment variable configured? Karma needs to know where the executable for the browser is, if the exe is not where karma expects it will look for a variable with the path. For instance, Firefox need a FIREFOX_BIN environment variable. On windows you will use:
+    set FIREFOX_BIN=C:\program files\firefox\firefox.exe
+where the path points to your firefox.exe.
+*The default is Firefox, but you can try switching to chrome. That seems to work better on windows machines.
+* If you close the browser or cannot get it to launch, you can always just navigate to http://localhost:9876 in a new tab of any browser.
+
+
+
