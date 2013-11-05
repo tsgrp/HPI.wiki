@@ -35,7 +35,7 @@ There are deployment levels.
 
 The first deployment level is useful for development and runs on a node server. Use the server target to start a server and 'watch' the application files. When you change a file in your application it is automatically deployed to the server. (This can take a few seconds) So all you have to do is refresh the page.
 
-    grunt.cmd server --overlay=myoverlay --env=computername
+    grunt.cmd server --project=myproject --env=computername
 
 The next to levels are debug and release, they are almost the same expect in release all js and css files are minified and compressed. With these levels you have two target options
 
@@ -117,14 +117,14 @@ Add the desired Tomcat root path to your computername.json file (see cambridge.j
 
 and run the command:
 
-    grunt tomcatDebug --overlay=myoverlay --env=computername
+    grunt tomcatDebug --project=myproject --env=computername
 
 This command will create  war file called hpi.war in the DIST folder. If you have a tomcat root path specified it will also copy to to tomcatRoot+/webapps/.
 
 ##### Apache HTTP Server
 To create a static directory for use with an Apache HTTP Server, run the following command:
 
-    grunt distDebug --overlay=myoverlay --env=computername
+    grunt distDebug --project=myproject --env=computername
 
 This command will create a static web directory in the DIST folder. This can be placed in a directory specified in your Apache httpd.conf file. Note that your configuration will have to rewrite all incoming requests to /index.html.
 
