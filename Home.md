@@ -1,5 +1,8 @@
 Welcome to the hpi wiki!
 
+## TSG Development Practices
+[README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices)
+
 ## Basics
 
 [[Backbone, Views, ViewModels, and Rendering]]
