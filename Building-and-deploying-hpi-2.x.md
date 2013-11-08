@@ -141,7 +141,7 @@ Alfresco uses OC as a subsystem that we will install using Gradle.
 
 We are going to install OC as a Subsystem of Alfresco:
 * Make sure you've ran alfresco and it is properly set up and that you have an exploded alfresco.war (alfresco directory in webapps/) **OR** use a zip tool to just explode the war manually.
-* Navigate to the project directory you want to run from: e.g. Trunk/projects/clients/cmhr or Trunk/projects/tsg/wizardAlfresco
+* Navigate to the project directory you want to run from: e.g. OC/projects/clients/cmhr or OC/projects/tsg/hpiAlfresco
 * Create a build-YOURCOMPUTER.properties file and edit the alfrescoHome and warExplodedDir properties:
 
     * ```alfrescoHome```: points to the root alfresco directory (where tomcat and alf_data are contained) 
