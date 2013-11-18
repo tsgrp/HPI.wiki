@@ -75,3 +75,5 @@ The following should be considered required reading for analysts and developers.
 ## HPI Features
 
 [[Folder Tags]]
+
+[[Folder Notes]]
