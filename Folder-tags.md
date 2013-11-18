@@ -1,16 +1,12 @@
 ## What are Folder Tags?
 
-Originally a feature in HPI 1.x, folder tags allow business users to apply a tag to the related objects attached to a document.
+Originally a feature in HPI 1.x, folder tags sort child documents on the stage based off a repeating attribute shared by both the parent folder and any child documents. It sorts them under fake sub folders keyed by the values of the folder tags attribute.
 
 ## Configuration
 
-In the Admin panel>Stage Config>Related Objects there is a new Relation Type called Folder Tags (in addition to relation and query based). The expected result should be Document. The resolver type is set to the Stage and the trac set to default.
-
-**Label**: Folder Tags
+In the Admin panel>Stage Config>Related Objects there is a new Relation Type called Folder Tags (in addition to relation and query based). From there, set it up as you would normally.
 
 **Relation Type**: Folder Tags
 
-**Expected Result**: Document
-
-Your config should look something like this:
+If you want to change the folder tags attribute from the default: keywords, edit your project-placeholders.properties file and set the attribute restHpi.folderTagsAttr to the desired attribute.
 
