@@ -8,7 +8,7 @@ Originally in HPI 1.x, folder notes are a folder action where users can attach n
 
 These notes are now stored in a hidden folder inside the parent container called .folder-notes, not .hpi-info.
 
-Notes can also be attached to individual documents with the Document Notes action (found in the Stage Config> Doc Viewer). All document notes, along with folder notes, are stored in the folder they were created in.
+Notes can also be attached to individual documents with the Document Notes action (found in the Stage Config> Doc Viewer). All document notes, along with folder notes, are stored in the .folder-notes folder of the parent folder of the document.
 
 **Configuration**
 
