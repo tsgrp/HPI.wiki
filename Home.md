@@ -76,4 +76,4 @@ The following should be considered required reading for analysts and developers.
 
 [[Folder Tags]]
 
-[[Folder Notes]]
+[[Folder Notes & Document Notes]]
