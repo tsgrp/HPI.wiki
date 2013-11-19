@@ -11,3 +11,5 @@ To override the default dm_note, in the action config for Folder Notes, add an a
 **key**: note_object_type
 
 **value**: *yourNoteType* (default is hpi_note)
+
+Document notes are configured in the same way and should reflect the same configuration as Folder Notes
