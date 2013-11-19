@@ -14,7 +14,7 @@ Notes can also be attached to individual documents with the Document Notes actio
 
 Just like any other folder action, in the admin panel>Stage Config>Folder Actions, you'll find the Folder Notes action. Configure either *Modal* or *Right-Side*.
 
-To override the default dm_note, in the action config for Folder Notes, add an additional property configured like the example below:
+To override the default hpi_note, in the action config for Folder Notes, add an additional property configured like the example below:
 
 **key**: note_object_type
 
