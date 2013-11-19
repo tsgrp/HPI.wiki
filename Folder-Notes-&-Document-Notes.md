@@ -1,6 +1,14 @@
 **What are Folder Notes?**
 
-Originally in HPI 1.x, folder notes are a folder action where users can attach notes to folders. Each note has a creation date, an author, note type, and of course content (restricted to < 6000 characters). Notes can also be attached to individual documents with the Document Notes action (found in the Stage Config> Doc Viewer). All document notes, along with folder notes, are stored in the folder they were created in.
+Originally in HPI 1.x, folder notes are a folder action where users can attach notes to folders. The new default note type is hpi_note. An hpi_note has the following attributes:
+
+* note_detail: abbreviated note_content <= 3000 characters
+* note_type: a classification given to each note, such as "Authority", "Corrspondance, "Procedural", etc. pulled from form support in a note_type picklist
+* note_attachment: if the note was created from Document Notes, note_attachment is the objectId of the parent document. Otherwise, it is undefined
+
+These notes are now stored in a hidden folder inside the parent container called .folder-notes, not .hpi-info.
+
+Notes can also be attached to individual documents with the Document Notes action (found in the Stage Config> Doc Viewer). All document notes, along with folder notes, are stored in the folder they were created in.
 
 **Configuration**
 
@@ -12,4 +20,6 @@ To override the default dm_note, in the action config for Folder Notes, add an a
 
 **value**: *yourNoteType* (default is hpi_note)
 
-Document notes are configured in the same way and should reflect the same configuration as Folder Notes
+This note_object_type configuration also must be configured as such in OpenContent.
+
+Document notes is a document action and folder notes is a folder action. If their configurations don't match, they will not work as expected.
