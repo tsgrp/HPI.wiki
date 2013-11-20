@@ -25,4 +25,4 @@ Have a button next to each result to view it in 'dual screen' mode with the curr
 ### Number of Results Displayed
 Set the number of results visible on loading of the relation, if there are more than this, a user must click to see them. 
 ### Expand With Folder Tags
-When a subfolder expands, sort its contents using [folder tags](https://github.com/tsgrp/hpi/wiki/Folder-tags).
+When a subfolder expands, sort its contents using [folder tags](https://github.com/tsgrp/hpi/wiki/Related-Objects#folder-tags).
