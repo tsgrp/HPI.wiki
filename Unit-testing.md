@@ -10,7 +10,11 @@ When you start up HPI via the grunt server command, karma should launch the conf
 Debugging is very easy. In Chrome connect to http://localhost:9876. (If that's not the browser auto launched) Click the debug button. A new tab will open. Open developer tools and search for your spec file or any HPI javascript file and set your breakpoints. Refresh the page to trigger the tests. You can edit your test/app files and refresh the page to run the updated tests.
 
 ##Generating and Viewing Coverage Reports
-In karma.conf:
+The easiest way is just to run:
+
+`grunt karma:coverage --project=myproject`
+
+If you want the coverage to run everytime, in karma.conf:
 - uncomment the line inside the "preprocessors" object
 - add to "reporters" array a string called 'coverage'
 Then run your node server and trigger execution of unit tests. Now look in your HPI folder. There should be a folder "coverage". Inside the "coverage" folder should be another folder (named after the browser that your tests ran against). Open the folder and within, manually open the "index.html" file in your browser. Tada you have coverage reports.
