@@ -16,6 +16,7 @@ You can install the first two items, Node.js and Node Package Manager in one sho
 #### Grunt
 Run the following commands:
 * ```npm install -g grunt-cli```
+* NOTE: if you have multiple versions of HPI on your machine, you may want to run '''npm install grunt-cli''' to avoid anything clashing with your global npm loaded libraries.
 * Verify that you can run the commmand: ```grunt``` (it should just spit out an error about a missing grunt file)
 
 #### Project Builds
