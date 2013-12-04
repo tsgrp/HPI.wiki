@@ -77,3 +77,5 @@ The following should be considered required reading for analysts and developers.
 [[Related Objects]]
 
 [[Folder Notes & Document Notes]]
+
+[[Send Email]]
