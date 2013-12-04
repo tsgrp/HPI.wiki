@@ -4,6 +4,22 @@ An email may be sent with an optional attachment from the parent folder's childr
 
 ##Configuration##
 
+###Max Subject Length###
+
+The maximum number of characters allowed in the subject line of an email. If left blank, the default maximum is ten (10) characters.
+
+###Email Storage Location###
+
+The subfolder of all correspondence sent from the parent folder. If left blank, all correspondence will be stored in the parent folder.
+  
+###Email Object Type###
+
+This is the object type for Send Email. The default object type is *HPIEmailMessage*. It can be overridden with a custom object type.
+
+###Email Relationship###
+
+Is the relationship between an email and its attachments. For example, in a related objects view, it would show the attachments of an email and vice versa.
+
 ###Folder Tags###
 
 In the Stage Config, under Folder Action and Doc Viewer respectively, you can add 'tags' to the correspondence  . In the Correspondence folder, these 'tags' will group together any correspondence with that tag. Any correspondence without a tag will be stored in the parent folder.
