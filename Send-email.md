@@ -25,3 +25,7 @@ Is the relationship between an email and its attachments. For example, in a rela
 In the Stage Config, under Folder Action and Doc Viewer respectively, you can add 'tags' to the correspondence  . In the Correspondence folder, these 'tags' will group together any correspondence with that tag. Any correspondence without a tag will be stored in the parent folder.
 
 **Note:** If you have both the folder and document action configured for send email, you will want to have the same tags in both configurations.
+
+###Folder Notes Integration###
+
+Users can toggle attaching a folder note in addition to the rest of their email. Just like regular folder notes, a note requires a Note Object Type (defaults to *hpi_note*) and a Note Type (defaults to *Correspondence*). When Folder Notes Integration is enabled, a second editor will appear under the email body called Folder Note. The note is just like a Document Note, where the parent document is linked to the note.
