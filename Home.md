@@ -79,3 +79,5 @@ The following should be considered required reading for analysts and developers.
 [[Folder Notes & Document Notes]]
 
 [[Send Email]]
+
+[[Chained Actions]]
