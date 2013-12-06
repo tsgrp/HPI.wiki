@@ -28,4 +28,4 @@ In the Stage Config, under Folder Action and Doc Viewer respectively, you can ad
 
 ###Folder Notes Integration###
 
-Users can toggle attaching a folder note in addition to the rest of their email. Just like regular folder notes, a note requires a Note Object Type (defaults to *hpi_note*) and a Note Type (defaults to *Correspondence*). When Folder Notes Integration is enabled, a second editor will appear under the email body called Folder Note. The note is just like a Document Note, where the parent document is linked to the note.
+Users can toggle attaching a folder note in addition to the rest of their email. Just like regular folder notes, a note requires a Note Object Type (defaults to *hpi_note*) and a Note Type (defaults to *Correspondence*). When Folder Notes Integration is enabled, a second editor will appear under the email body called Folder Note. The note is just like a Document Note, where the parent document is linked to the note and stored at the same location as other Folder Notes.
