@@ -30,6 +30,8 @@ Welcome to the hpi wiki!
 
 [[Unit Testing]]
 
+[[Continuous Integration]]
+
 ## Design Patterns
 The following should be considered required reading for analysts and developers. 
 
