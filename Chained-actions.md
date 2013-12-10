@@ -2,7 +2,7 @@ Chained actions allow multiple actions to be fired in sequence.
 
 ###Configuration###
 
-Within OpenContent, in the core-action-bean-config.xml, create a bean that lists the actions in the order they should be fired. In addition to the list of actions, you'll need to set both required and non-required properties to always be true so that the chained executor can process all of the actions' conditions.
+Within OpenContent, where you are configuring your action (probably project-bean-config), create a bean that lists the actions in the order they should be fired. In addition to the list of actions, you'll need to set both required and non-required properties to always be true so that the chained executor can process all of the actions' conditions.
 
 Here's an example, from Send Email with Folder Notes:
 
