@@ -93,6 +93,24 @@ You can look at another env for formatting examples, but it should be JSON with 
 * appRoot: For node you can leave this off, for tomcat, if you want anything other than hpi set it here.
 * configOverrides : This object will be overlayed on top of the requirejs config last. Useful for certain scenarios where the app needs properties that change by env. (openannotate url for instance)
 
+Here's an example of an env file (works with tomcat builds):
+
+```json
+{
+	"port": 8080,
+	"context" : "/OpenContent",
+	"host" : "localhost",
+	"tomcatHome" : "C:/apache/apache-tomcat-6.0.37",
+	"configOverride" : {
+		"config" : {
+			"app" : {
+				"root" : "/hpi/"
+			}
+		}
+	}
+}
+```
+
 Additionally you can also provide ocContext, ocServer, and ocPort options on the command line for on the fly env swaps.
 `` --ocContext=/oc-wizardDctm --ocPort=9080 --ocServer=10.1.1.140
 #### Using Overlays for Client Styles
