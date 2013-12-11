@@ -23,7 +23,7 @@ Welcome to the hpi wiki!
 
 [[Documentum Picklists]]
 
-[[Configuring HPI for a Demo]]
+[[Demo Servers]]
 
 ## Developer Resources
 
