@@ -1,6 +1,6 @@
 ##Configuration##
 
-Export Folder is expected to be configured as a Folder Action since the action expects the objectId to be the folderId of the container.
+Export folder must be configured as a folder action - it will throw an error if it is a document action.
 
 The zip created will be the *folder name*.zip
 
