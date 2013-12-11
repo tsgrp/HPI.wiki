@@ -23,6 +23,8 @@ Welcome to the hpi wiki!
 
 [[Documentum Picklists]]
 
+[[Configuring HPI for a Demo]]
+
 ## Developer Resources
 
 [[3rd Party Plugins and FrameWorks]] 
