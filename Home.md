@@ -62,6 +62,8 @@ The following should be considered required reading for analysts and developers.
 
 [[Adding Custom Action Configs]]
 
+[[Overriding an Action]]
+
 ## Customizations
 
 [[HPI 2.1 Extension Examples]]
