@@ -10,6 +10,10 @@ Originally a feature in HPI 1.x, folder tags sort child documents on the stage b
 
 If you want to change the folder tags attribute from the default: keywords, edit your project-placeholders.properties file in OC and set the attribute restHpi.folderTagsAttr to the desired attribute.
 
+**Note** - to get Folder Tags to work properly, you must:
+* The type 'Folder' type configured in your trac's Object Type Config (OTC)
+* The 'Folder' must be configured to be a container.  This defaults to false for all types as of Dec 2013.
+
 ## Options
 
 ### Enable Auto Expand
