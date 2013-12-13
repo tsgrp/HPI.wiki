@@ -1,8 +1,20 @@
 ## Relation Types
 
 ### Relation Based
+Relation-based related objects should be used when you want to display related content based on an actual repository relationship or association.  For example:
+
+* When displaying a document, also display the emails that the document has been attached to.
+* When displaying an email, display the list of documents that were attached to the email.
+
+Since HPI creates a relationship between the email (parent) and the attached documents (children), a relation-based Related Objects module makes sense.
 
 ### Query Based
+Query-based related objects should be used when no repository relationship is available, but you can construct a simple query to find related objects.  For example, say we have in our OTC:
+
+* A folder subtype called 'Policy' that has a policy_number attribute
+* A folder subtype called 'Claim' that has claim_number and policy_number attributes
+
+In the above case, we could setup a query based relationship to show related claims.  You would set up a query-based relationship that looks for 'Claim' objects that have a policy_number equal to the policy_number of the current folder loaded in the stage.
 
 ### Folder Tags 
 
