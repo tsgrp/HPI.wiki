@@ -73,15 +73,13 @@ The following should be considered required reading for analysts and developers.
 
 [[Localization]]
 
-## Collections
-
-[[Intro to Collections]]
-
 ## Dashlets
 
 [[Creating HPI 2.1 Dashlets]]
 
 ## HPI Features
+
+[[Intro to Collections]]
 
 [[Related Objects]]
 
