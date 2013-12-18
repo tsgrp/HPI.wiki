@@ -5,7 +5,7 @@ Every commit to HPI is pulled down by our CI server and built, then the unit tes
 First thing to do is verify that the unit tests work on your machine. Run an SVN update and From your HPI code directory, run:
 
 ```
-grunt build karma:jenkins --project=hpi-demo-dctm
+grunt uglify:assets build karma:jenkins --project=hpi-demo-dctm
 ```
 
 If that command passes, it's likely you just forgot to commit a file. Confirm that all your files are add/commit.
