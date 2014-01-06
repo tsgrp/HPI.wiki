@@ -9,8 +9,8 @@ Also, please note that this document should not be used as a Functional Requirem
 Feature | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | ---
 Tableview | Yes | Yes | Yes
-Gridview | Yes - thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
-Listview | Yes - thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
+Gridview | Yes, but thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
+Listview | Yes, but thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
 Faceted Search | No - need to integrate with xPlore for facets | Yes | No, need to integrate with Lucene for facets
 Cascading Attributes | Yes | Yes | No (scheduled for Q1 2014)
 
