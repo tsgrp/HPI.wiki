@@ -78,6 +78,7 @@ The following should be considered required reading for analysts and developers.
 [[Creating HPI 2.1 Dashlets]]
 
 ## HPI Features
+[[Feature Matrix]]
 
 [[Intro to Collections]]
 
