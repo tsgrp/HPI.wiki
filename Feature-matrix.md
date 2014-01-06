@@ -19,13 +19,13 @@ Cascading Attributes | Yes | Yes | No (scheduled for Q1 2014)
 Feature | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | ---
 Acquire Workflow Task <sup>1</sup> | Yes | No | No
-Add Documents <sup>2</sup>| Yes | Yes | N/A
+Add Documents <sup>2</sup>| Yes | Yes | No
 Add Relationship | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
 Add to Collection | Yes | Yes | ???
 Add to Collection (Doc Viewer) | Yes | Yes | ???
 Annotate | Yes | Yes | No
 Bulk Properties | Yes | Not Tested | N/A
-Bulk Upload <sup>2</sup>| Yes | Not Tested | Not Tested
+Bulk Upload <sup>2</sup>| Yes | Not Tested | No
 Cancel Checkout | Yes | Yes | No
 Cancel Form <sup>1</sup> | Yes | No | No
 Cancel Workflow <sup>1</sup> | Yes | No | No
