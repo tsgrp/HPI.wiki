@@ -21,42 +21,58 @@ Feature | Documentum | Alfresco | Lucene/Solr
 Acquire Workflow Task <sup>1</sup> | dctm | alf | portal
 Add Documents <sup>2</sup>| dctm | alf | portal
 Add Relationship | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
+Add to Collection | Yes | Yes | ???
 Add to Collection (Doc Viewer) | Yes | Yes | ???
 Annotate | Yes | Yes | No
+Bulk Properties | Yes | Not Tested | N/A
 Bulk Upload <sup>2</sup>| Yes | Not Tested | Not Tested
 Cancel Checkout | Yes | Yes | No
 Cancel Form <sup>1</sup> | Yes | No | No
 Cancel Workflow <sup>1</sup> | Yes | No | No
-Checkin | Yes | Yes | No
-Checkout | Yes | Yes | No
+Change Collection Visibility | Yes | Yes | ???
+Checkin | Yes | Yes | N/A
+Checkout | Yes | Yes | N/A
 Close Form <sup>1</sup> | Yes | No | No
+Combine PDF | Yes | ??? | ???
 Complete Approval Route <sup>1</sup> | Yes | No | No
 Complete Review Route <sup>1</sup> | Yes | No | No
-Complete Task | Yes | Yes | No
+Complete Task <sup>3</sup> | No | No | No
 Create Folder | Yes | Yes | No
 Create Folder (No Context) | Yes | Yes | No
 Create Related Form <sup>1</sup>| No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No
 Create Wizard Form <sup>1</sup>| Yes | No | No
+Create Wizard Form (From Workflow Docs) <sup>1</sup>| Yes | No | No
 Delegate Workflow Task <sup>1</sup>| Yes | No | No
 Delete Document | Yes | Yes | No
+Delete Documents | Yes | ??? | ???
 Delete Notification | Yes | Yes | No
 Document Notes | Yes | ??? | ???
+Download As Zip | Yes | Yes | Yes
 Download Document | Yes | Yes | Yes
 Export Folder | Yes | Not Tested | No
+Export Search Results | Yes | Yes | Yes
 Folder Notes | Yes | No (planned for Q1 2014) | No
 Get Lock Owner | Yes | Yes | N/A
 OpenContent URL | ??? | ??? | ???
 Power Promote <sup>1</sup> | Yes | No | No
+Power Promote (From Collection) <sup>1</sup> | Yes | No | No
 Reassign Workflow Task <sup>1</sup> | Yes | No | No
+Remove From Collection | Yes | Yes | ???
 Remove Relationship | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
 Resume (Edit) Form <sup>1</sup> | Yes | No | No
 Run Impact Assessment <sup>1</sup>| No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No
 Send Email | Yes | No (planned for Q1 2014) | No
 Send Notification | Yes | No (planned for Q1 2014) | No
 Set Effective Dates <sup>1</sup> | Yes | No | No
-template | dctm | alf | ptl
-
-View Properties | Yes | Yes | Yes
+Set Effective Dates (From Collection) <sup>1</sup> | Yes | No | No
+Simple Add Document <sup>4</sup>| Yes | Not Tested | No
+Start Wizard Approval Workflow <sup>1</sup> | Yes | No | No
+Start Wizard Review Workflow <sup>1</sup> | Yes | No | No
+Start Workflow <sup>3</sup> | No | No | No
+Upload New Version | ??? | ??? | N/A
+View Versions | Yes | Yes | N/A
+View Workflow Status <sup>1</sup> | Yes | No | No
+View Properties | Yes | Yes | Yes (view) No (edit)
 
 Notes:
 - <sup>1</sup> These tasks are Active Wizard specific.  More notes:
@@ -64,4 +80,6 @@ Notes:
     - Lucene/Solr support of AW would be a major effort.
     - Some of these could be generic in the future.  For example, the Complete Task action.  At some point, we may end up renaming wizard specific actions to have an 'AW' prefix.
 - <sup>2</sup> The Add Documents action is deprecated.  We're moving towards using the Bulk Upload action exclusively, but cannot remove the add documents action until all features are ported over (ex: scanning integration)
+- <sup>3></sup> These are experimental actions that are not fully developed.
+- <sup>4</sup> Action is deprecated and will be removed.
 
