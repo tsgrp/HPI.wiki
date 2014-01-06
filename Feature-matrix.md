@@ -24,15 +24,44 @@ Add Relationship | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | N
 Add to Collection (Doc Viewer) | Yes | Yes | ???
 Annotate | Yes | Yes | No
 Bulk Upload <sup>2</sup>| Yes | Not Tested | Not Tested
-template | dctm | alf | portal
-template | dctm | alf | portal
-template | dctm | alf | portal
-template | dctm | alf | portal
+Cancel Checkout | Yes | Yes | No
+Cancel Form <sup>1</sup> | Yes | No | No
+Cancel Workflow <sup>1</sup> | Yes | No | No
+Checkin | Yes | Yes | No
+Checkout | Yes | Yes | No
+Close Form <sup>1</sup> | Yes | No | No
+Complete Approval Route <sup>1</sup> | Yes | No | No
+Complete Review Route <sup>1</sup> | Yes | No | No
+Complete Task | Yes | Yes | No
+Create Folder | Yes | Yes | No
+Create Folder (No Context) | Yes | Yes | No
+Create Related Form <sup>1</sup>| No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No
+Create Wizard Form <sup>1</sup>| Yes | No | No
+Delegate Workflow Task <sup>1</sup>| Yes | No | No
+Delete Document | Yes | Yes | No
+Delete Notification | Yes | Yes | No
+Document Notes | Yes | ??? | ???
+Download Document | Yes | Yes | Yes
+Export Folder | Yes | Not Tested | No
+Folder Notes | Yes | No (planned for Q1 2014) | No
+Get Lock Owner | Yes | Yes | N/A
+OpenContent URL | ??? | ??? | ???
+Power Promote <sup>1</sup> | Yes | No | No
+Reassign Workflow Task <sup>1</sup> | Yes | No | No
+Remove Relationship | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
+Resume (Edit) Form <sup>1</sup> | Yes | No | No
+Run Impact Assessment <sup>1</sup>| No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No
+Send Email | Yes | No (planned for Q1 2014) | No
+Send Notification | Yes | No (planned for Q1 2014) | No
+Set Effective Dates <sup>1</sup> | Yes | No | No
+template | dctm | alf | ptl
+
+View Properties | Yes | Yes | Yes
 
 Notes:
-- <sup>1</sup> These tasks are Active Wizard specific.  Some of these could be generic in the future.  For example, the Complete Task action.  At some point, we may end up renaming wizard specific actions to have an 'AW' prefix.
+- <sup>1</sup> These tasks are Active Wizard specific.  More notes:
+    - Alfresco support of AW on HPI 2.1+ is close, but not quite there.
+    - Lucene/Solr support of AW would be a major effort.
+    - Some of these could be generic in the future.  For example, the Complete Task action.  At some point, we may end up renaming wizard specific actions to have an 'AW' prefix.
 - <sup>2</sup> The Add Documents action is deprecated.  We're moving towards using the Bulk Upload action exclusively, but cannot remove the add documents action until all features are ported over (ex: scanning integration)
 
-View Properties | dctm | alf | portal
-Bulk Import | dctm | alf | portal
-Folder Notes | dctm | alf | portal
