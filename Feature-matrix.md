@@ -13,6 +13,7 @@ Gridview | Yes, but thumbnails will not show until we integrate with thumbnail s
 Listview | Yes, but thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
 Faceted Search | No - need to integrate with xPlore for facets | Yes | No, need to integrate with Lucene for facets
 Cascading Attributes | Yes | Yes | No (scheduled for Q1 2014)
+Quick Search | Yes (searches full text, object_name and title) | Yes (searches full text and ???) | Yes (searches full text and ???)
 
 
 ### HPI Actions
