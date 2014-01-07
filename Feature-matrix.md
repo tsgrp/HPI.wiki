@@ -46,7 +46,7 @@ Delegate Workflow Task <sup>1</sup>| Yes | No | No
 Delete Document | Yes | Yes | No
 Delete Documents | Yes | ??? | ???
 Delete Notification | Yes | Yes | No
-Document Notes | Yes | ??? | ???
+Document Notes | Yes | ??? | No
 Download As Zip | Yes | Yes | Yes
 Download Document | Yes | Yes | Yes
 Export Folder | Yes | Not Tested | No
