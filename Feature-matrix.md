@@ -53,7 +53,7 @@ Export Folder | Yes | Not Tested | No
 Export Search Results | Yes | Yes | Yes
 Folder Notes | Yes | No (planned for Q1 2014) | No
 Get Lock Owner | Yes | Yes | N/A
-OpenContent URL | ??? | ??? | ???
+OpenContent URL | Yes (limited functionality for only r_object_id) | No | No
 Power Promote <sup>1</sup> | Yes | No | No
 Power Promote (From Collection) <sup>1</sup> | Yes | No | No
 Reassign Workflow Task <sup>1</sup> | Yes | No | No
