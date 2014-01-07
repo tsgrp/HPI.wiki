@@ -83,3 +83,17 @@ Notes:
 - <sup>3></sup> These are experimental actions that are not fully developed.
 - <sup>4</sup> Action is deprecated and will be removed.
 
+### HPI Dashboard
+Feature | Documentum | Alfresco | Lucene/Solr
+--- | --- | --- | ---
+Saved Search (Admin) | Yes | Yes | Yes
+Inbox (Indexer) | No | Yes | N/A
+Active Wizard Inbox | Yes | No | N/A
+Recent Objects | Yes | Not Tested? | Not Tested?
+
+### HPI Indexer
+The HPI indexer has only been implemented on Alfresco, so this section will be pretty simple.
+
+Feature | Documentum | Alfresco | Lucene/Solr
+--- | --- | --- | ---
+HPI Indexer | No | Yes | No
