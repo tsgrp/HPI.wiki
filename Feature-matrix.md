@@ -15,7 +15,10 @@ Faceted Search | No - need to integrate with xPlore for facets | Yes | No, need 
 Cascading Attributes | Yes | Yes | No (scheduled for Q1 2014)
 Quick Search | Yes (searches full text, object_name and title) | Yes (searches 0full text and ???) | Yes (searches full text and ???)
 User Saved Search | Yes | Yes??? | Yes???
-Search on all versions | Planned for Jan 2013 | No??? | N/A
+Search on all versions | Planned for Jan 2013 | No???<sup>1</sup> | N/A
+
+Notes:
+- <sup>1</sup> Although we have not implemented search on all versions in Alfresco, this is not an issue for the Compliance Solution module in the Active Wizard.  This is because every major version is a new node in the repository.  In other words, versions 1.0 & 2.0 Superseded can be searched with no issues for users that have access to them even though v3.0 is Effective.  This is because all three versions are separate nodes in the repository.
 
 ### HPI Actions
 Feature | Documentum | Alfresco | Lucene/Solr
