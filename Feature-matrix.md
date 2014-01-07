@@ -13,7 +13,7 @@ Gridview | Yes, but thumbnails will not show until we integrate with thumbnail s
 Listview | Yes, but thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
 Faceted Search | No - need to integrate with xPlore for facets | Yes | No, need to integrate with Lucene for facets
 Cascading Attributes | Yes | Yes | No (scheduled for Q1 2014)
-Quick Search | Yes (searches full text, object_name and title) | Yes (searches 0full text and ???) | Yes (searches full text and ???)
+Quick Search | Yes (searches full text, object_name and title) | Yes (searches full text and ???) | Yes (searches full text and ???)
 User Saved Search | Yes | Yes??? | Yes???
 Search on all versions | Planned for Jan 2013 | No<sup>1</sup> | N/A
 
@@ -85,7 +85,7 @@ Notes:
     - Lucene/Solr support of AW would be a major effort.
     - Some of these could be generic in the future.  For example, the Complete Task action.  At some point, we may end up renaming wizard specific actions to have an 'AW' prefix.
 - <sup>2</sup> The Add Documents action is deprecated.  We're moving towards using the Bulk Upload action exclusively, but cannot remove the add documents action until all features are ported over (ex: scanning integration)
-- <sup>3></sup> These are experimental actions that are not fully developed.
+- <sup>3</sup> These are experimental actions that are not fully developed.
 - <sup>4</sup> Action is deprecated and will be removed.
 
 ### HPI Dashboard
