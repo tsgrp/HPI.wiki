@@ -21,15 +21,15 @@ Feature | Documentum | Alfresco | Lucene/Solr
 Acquire Workflow Task <sup>1</sup> | Yes | No | No
 Add Documents <sup>2</sup>| Yes | Yes | No
 Add Relationship | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
-Add to Collection | Yes | Yes | ???
-Add to Collection (Doc Viewer) | Yes | Yes | ???
+Add to Collection | Yes | Yes | No
+Add to Collection (Doc Viewer) | Yes | Yes | No
 Annotate | Yes | Yes | No
 Bulk Properties | Yes | Not Tested | N/A
 Bulk Upload <sup>2</sup>| Yes | Not Tested | No
 Cancel Checkout | Yes | Yes | No
 Cancel Form <sup>1</sup> | Yes | No | No
 Cancel Workflow <sup>1</sup> | Yes | No | No
-Change Collection Visibility | Yes | Yes | ???
+Change Collection Visibility | Yes | Yes | No
 Checkin | Yes | Yes | N/A
 Checkout | Yes | Yes | N/A
 Close Form <sup>1</sup> | Yes | No | No
@@ -57,7 +57,7 @@ OpenContent URL | Yes (limited functionality for only r_object_id) | No | No
 Power Promote <sup>1</sup> | Yes | No | No
 Power Promote (From Collection) <sup>1</sup> | Yes | No | No
 Reassign Workflow Task <sup>1</sup> | Yes | No | No
-Remove From Collection | Yes | Yes | ???
+Remove From Collection | Yes | Yes | No
 Remove Relationship | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
 Resume (Edit) Form <sup>1</sup> | Yes | No | No
 Run Impact Assessment <sup>1</sup>| No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No
