@@ -92,7 +92,7 @@ Active Wizard Inbox | Yes | No | N/A
 Recent Objects | Yes | Not Tested? | Not Tested?
 
 ### HPI Indexer
-The HPI indexer has only been implemented on Alfresco, so this section will be pretty simple.
+The HPI indexer has only been implemented on Alfresco, so this section will be pretty simple for now.
 
 Feature | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | ---
