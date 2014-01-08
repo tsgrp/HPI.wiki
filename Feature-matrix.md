@@ -12,7 +12,7 @@ Tableview | Yes | Yes | Yes
 Gridview | Yes, but thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
 Listview | Yes, but thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
 Faceted Search | No - need to integrate with xPlore for facets | Yes | No, need to integrate with Lucene for facets
-Cascading Attributes | Yes | Yes | No (scheduled for Q1 2014)
+Cascading Attributes | Yes | No (scheduled for Q1 2014) | No (scheduled for Q1 2014)
 Quick Search | Yes (searches full text, object_name and title) | Yes (searches full text and ???) | Yes (searches full text and ???)
 User Saved Search | Yes | Yes??? | Yes???
 Search on all versions | Planned for Jan 2013 | No<sup>1</sup> | N/A
@@ -101,4 +101,6 @@ The HPI indexer has only been implemented on Alfresco, so this section will be p
 
 Feature | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | ---
-HPI Indexer | No | Yes | No
+HPI Indexer | No | Yes* | No
+
+*The scenario is fairly specific currently and will need additional development before it's truely out of the box
