@@ -10,6 +10,7 @@ Once you have a GitHub user account, talk to George or Max S. about getting adde
 ## Email Notifications
 If you used your personal GitHub account above, then you may be annoyed that all of the notification emails for HPI issues, etc. go to your personal email address.  This is easy to fix:
 
-1. one
-1. two
-1. three
+1. Login to GitHub and go to [https://github.com/settings/emails](https://github.com/settings/emails)
+1. Add your tsgrp email to your account
+1. Go to [https://github.com/settings/notifications](https://github.com/settings/notifications)
+1. Under the 'Notification email' section, setup custom routing for the tsgrp organization to go to your @tsgrp.com email address
