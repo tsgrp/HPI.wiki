@@ -1,10 +1,12 @@
 Welcome to the hpi wiki!
 
-## Documentation
+## Official Documentation
 [[Installation Guide]]
 
 ## TSG Development Practices
 [README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices)
+
+[[GitHub Information]]
 
 ## Basics
 
