@@ -120,4 +120,4 @@ Feature | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | ---
 HPI Indexer | No | Yes* | No
 
-*The scenario is fairly specific currently and will need additional development before it's truely out of the box
+*The scenario is fairly specific currently and will need additional development before it's truly out of the box
