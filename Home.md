@@ -26,9 +26,7 @@ Welcome to the hpi wiki!
 
 [[Configuring an Apache HTTP Server]]
 
-[[Documentum Picklists]]
-
-[[Alfresco Picklists]]
+[[Picklists]]
 
 [[Demo Servers]]
 
