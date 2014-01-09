@@ -28,6 +28,8 @@ Welcome to the hpi wiki!
 
 [[Documentum Picklists]]
 
+[[Alfresco Picklists]]
+
 [[Demo Servers]]
 
 ## Developer Resources
