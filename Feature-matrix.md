@@ -7,7 +7,7 @@ This page details common HPI features and the level of support for Documentum, A
 
 ## HPI Feature Matrix
 
-### Search
+### HPI Search
 Feature | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | ---
 Tableview | Yes | Yes | Yes
@@ -23,7 +23,7 @@ Notes:
 - <sup>1</sup> Although we have not implemented search on all versions in Alfresco, this is not an issue for the Compliance Solution module in the Active Wizard.  This is because every major version is a new node in the repository.  In other words, versions 1.0 & 2.0 Superseded can be searched with no issues for users that have access to them even though v3.0 is Effective.  This is because all three versions are separate nodes in the repository.
 - <sup>2</sup> Alfresco's allproperties construct includes full text.
 
-### Stage
+### HPI Stage (sometimes called the HPI Desktop)
 Notes:
 
 - Items here are for features of the stage that are not OpenContent Actions.  See below for OC Action support.
