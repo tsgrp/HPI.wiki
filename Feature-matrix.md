@@ -1,5 +1,5 @@
 ## Introduction 
-This page details common HPI features and the level of support for Documentum, Alfresco, and Lucene/Solr.  Assuming this page is up to date, you can assume that big missing features are supported on both.  This way, we don't need to list *everything*.  For example, search works on all three.  Also for brevity, this page is not going to list items that are not repository specific.  For example, in the admin you can choose whether or not to show the quick search.  Since that functionality is not repository specific, it's not included here.  If there's something missing there that interacts with the repository, please check with the HPI Product Manager and ask that it be added to the matrix.
+This page details common HPI features and the level of support for Documentum, Alfresco, and Lucene/Solr.  Assuming this page is up to date, you can assume that big missing features are supported on both.  This way, we don't need to list *everything*.  For example, search works on all three.  Also for brevity, this page is not going to list items that are not repository specific.  For example, in the admin you can choose whether or not to show the quick search.  Since that functionality is not repository specific, it's not included here.  If there's something missing here that interacts with the repository, please check with the HPI Product Manager and ask that it be added to the matrix.
 
 **Notes**
 * This document should not be used as a Functional Requirements Spec (FRS).
@@ -15,7 +15,7 @@ Gridview | Yes, but thumbnails will not show until we integrate with thumbnail s
 Listview | Yes, but thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
 Faceted Search | No - need to integrate with xPlore for facets | Yes | No, need to integrate with Lucene for facets
 Cascading Attributes | Yes | No (scheduled for Q1 2014) | No (scheduled for Q1 2014)
-Quick Search | Yes (searches full text, object_name and title) | Yes (uses alfresco's 'allproperties'<sup>2</sup>) | Yes (searches full text, object name and title)
+Quick Search | Yes (searches full text, object_name and title) | Yes (uses Alfresco's 'allproperties'<sup>2</sup>) | Yes (searches full text, object name and title)
 User Saved Search | Yes | Yes | No
 Search on all versions | Planned for Jan 2014 | No<sup>1</sup> | N/A
 
