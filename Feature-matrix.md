@@ -24,11 +24,18 @@ Notes:
 - <sup>2</sup> Alfresco's allproperties construct includes full text.
 
 ### Stage
-Note that items here are for features of the stage that are not OpenContent Actions.  See below for OC Action support.
+Notes:
 
-Feature | Documentum | Alfresco | Lucene/Solr
+- Items here are for features of the stage that are not OpenContent Actions.  See below for OC Action support.
+- The HPI Stage is not supported for 'HPI Portal' implementations against Lucene/Solr
+
+Feature | Documentum | Alfresco
 --- | --- | --- | ---
-Recent Documents | Yes | Not Tested | Not Tested
+Recent Documents | Yes | Not Tested
+Relation-based Relationships | Yes | Yes
+Query-based Relationships | Yes | Planned for Q1 2014
+Folder Tags | Yes | Planned for Q1 2014 
+Show Annotated PDF | Yes | Not Tested
 
 ### OpenContent Actions
 Feature | Documentum | Alfresco | Lucene/Solr
