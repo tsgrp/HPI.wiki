@@ -1,7 +1,7 @@
 This page details how to set up picklists for both Documentum and Alfresco. Unless otherwise noted, everything that follows applies to both Documentum and Alfresco. NOTE: To set up static picklists, head to the bottom of this page.
 
 
-# ProjectPicklists Bean Set-up
+## ProjectPicklists Bean Set-up
 
 project-bean-config.xml - This is the file where you will create your picklists. This should be the only file you need to alter to make your picklists work. Picklists will be stored as a map in OC, read in from a spring bean. First, create your bean as below (the bean id, class, and property name must match this for your picklist bean to be picked up):
 ```
@@ -14,14 +14,14 @@ project-bean-config.xml - This is the file where you will create your picklists.
 ```
 
 
-# Map Entries
+## Map Entries
 
 Now that your map bean is set up, it is time to add entries. The key will be the name of the picklist that will show up in HPI Admin when you want to use it for a dropdown. It can be whatever you want, but the names must be unique. The value for the entry will be either the query to get the label/value pairs from a Documentum table, or the query and other paramters to fetch the label/value pairs for Alfresco. If the query that gets run does not return any rows/results, an empty list of items will be returned.
 
 
-# How To Set-Up Your Picklist Entries
+## How To Set-Up Your Picklist Entries
 
-## Documentum
+### Documentum
 
 Basic set-up for all queries should be something like this:
 
@@ -61,7 +61,7 @@ Here is an example ProjectPicklists bean:
 </bean>
 ```
 
-## Alfresco
+### Alfresco
 
 Basic set-up for all entries should be in the following format:
 
@@ -93,7 +93,7 @@ Here is an example ProjectPicklists bean:
 ```
 
 
-# HPI Admin Set-up
+## HPI Admin Set-up
 
 _**Please note that cascading picklists have not been tested in Alfresco.**_
 
@@ -114,7 +114,7 @@ _**Please note that cascading picklists have not been tested in Alfresco.**_
 7. Save the OTC. Now, when that attribute shows up, the picklist will be used to populate the dropdown.
 
 
-# Static picklists
+## Static picklists
 Static picklists are not currently supported to configure from the frontend, but OC's picklist parsing can interpret static picklists successfully. So you can currently configure static picklists in the same location as the other picklists (in project-bean-config.xml, see above documentation for more info) Note that the current static picklist implementation is not a long term solution. Current implementation supports a mixture of values and labels. Simply separate values and labels with a ",", and separate separate picklist entries (made up of just a value, or of a value and a label) with a ";". If you want your picklist label or value to contain a "," or a ";", escape a character with "\\," or "\\;". 
 
 Note: It is assumed that the string before the comma is the label and the string following the comma is the value. ("Item_Label,Item_Value;Item_Label_2,Item_Value_2")
