@@ -58,7 +58,7 @@ Create Wizard Form <sup>1</sup>| Yes | No | No
 Create Wizard Form (From Workflow Docs) <sup>1</sup>| Yes | No | No
 Delegate Workflow Task <sup>1</sup>| Yes | No | No
 Delete Document | Yes | Yes | No
-Delete Documents | Yes | ??? | ???
+Delete Documents | Yes | Yes | No
 Delete Notification | Yes | Yes | No
 Document Notes | Yes | Not Tested | No
 Download As Zip | Yes | Yes | Yes
