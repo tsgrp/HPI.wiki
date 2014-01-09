@@ -39,7 +39,7 @@ Change Collection Visibility | Yes | Yes | No
 Checkin | Yes | Yes | N/A
 Checkout | Yes | Yes | N/A
 Close Form <sup>1</sup> | Yes | No | No
-Combine PDF | Yes | ??? | ???
+Combine PDF | Yes | Not Tested | Not Tested
 Complete Approval Route <sup>1</sup> | Yes | No | No
 Complete Review Route <sup>1</sup> | Yes | No | No
 Complete Task <sup>3</sup> | No | No | No
