@@ -20,6 +20,7 @@ Search on all versions | Planned for Jan 2014 | No<sup>1</sup> | N/A
 Notes:
 - <sup>1</sup> Although we have not implemented search on all versions in Alfresco, this is not an issue for the Compliance Solution module in the Active Wizard.  This is because every major version is a new node in the repository.  In other words, versions 1.0 & 2.0 Superseded can be searched with no issues for users that have access to them even though v3.0 is Effective.  This is because all three versions are separate nodes in the repository.
 - <sup>2</sup> Alfresco's allproperties construct includes full text.
+
 ### HPI Actions
 Feature | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | ---
