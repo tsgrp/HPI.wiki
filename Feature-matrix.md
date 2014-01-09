@@ -16,7 +16,7 @@ Listview | Yes, but thumbnails will not show until we integrate with thumbnail s
 Faceted Search | No - need to integrate with xPlore for facets | Yes | No, need to integrate with Lucene for facets
 Cascading Attributes | Yes | No (scheduled for Q1 2014) | No (scheduled for Q1 2014)
 Quick Search | Yes (searches full text, object_name and title) | Yes (uses Alfresco's 'allproperties'<sup>2</sup>) | Yes (searches full text, object name and title)
-User Saved Search | Yes | Yes | No
+User Saved Search | Yes | Yes | Not Tested
 Search on all versions | Planned for Jan 2014 | No<sup>1</sup> | N/A
 
 Notes:
