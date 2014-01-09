@@ -25,6 +25,7 @@ Notes:
 
 ### Stage
 Note that items here are for features of the stage that are not OpenContent Actions.  See below for OC Action support.
+
 Feature | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | ---
 Recent Documents | Yes | Not Tested | Not Tested
@@ -83,7 +84,7 @@ Simple Add Document <sup>4</sup>| Yes | Not Tested | No
 Start Wizard Approval Workflow <sup>1</sup> | Yes | No | No
 Start Wizard Review Workflow <sup>1</sup> | Yes | No | No
 Start Workflow <sup>3</sup> | No | No | No
-Upload New Version | ??? | ??? | N/A
+Upload New Version<sup>4</sup> | Yes | Not Tested | N/A
 View/Edit Properties | Yes | Yes | Yes (view) No (edit)
 View Versions | Yes | Yes | N/A
 View Workflow Status <sup>1</sup> | Yes | No | No
