@@ -92,6 +92,8 @@ Here is an example ProjectPicklists bean:
 </bean>
 ```
 
+Check out [Lucene Alfresco syntax page](http://wiki.alfresco.com/wiki/Search#Simple_Queries) for more detailed information on writing queries. The [Apache Lucene Syntax page](http://lucene.apache.org/core/2_9_4/queryparsersyntax.html) is also helpful, but note there may be differences as the parser it uses may be different.
+
 
 ## HPI Admin Set-up
 
