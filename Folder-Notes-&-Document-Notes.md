@@ -1,25 +1,38 @@
-**What are Folder Notes?**
+## What are Folder and Document Notes?
 
-Originally in HPI 1.x, folder notes are a folder action where users can attach notes to folders. The new default note type is hpi_note. An hpi_note has the following attributes:
+### Folder Notes
+
+Folder notes are notes attached to a folder. The default note type is hpi_note. An hpi_note has the following attributes:
 
 * note_detail: abbreviated note_content <= 3000 characters
 * note_type: a classification given to each note, such as "Authority", "Corrspondance, "Procedural", etc. pulled from form support in a note_type picklist
 * note_attachment: if the note was created from Document Notes, note_attachment is the objectId of the parent document. Otherwise, it is undefined
 
-These notes are now stored in a hidden folder inside the parent container called .folder-notes, not .hpi-info.
+These notes are stored in a hidden folder inside the parent container called .folder-notes (originally called .hpi-info).
 
-Notes can also be attached to individual documents with the Document Notes action (found in the Stage Config> Doc Viewer). All document notes, along with folder notes, are stored in the .folder-notes folder of the parent folder of the document.
+### Document Notes
 
-**Configuration**
+Notes can also be attached to individual documents with the Document Notes action. All document notes are stored in the .folder-notes folder of the parent folder of the document.
 
-Just like any other folder action, in the admin panel>Stage Config>Folder Actions, you'll find the Folder Notes action. Configure either *Modal* or *Right-Side*.
+## Configuration
 
-To override the default hpi_note, in the action config for Folder Notes, add an additional property configured like the example below:
+To configure Folder Notes, navigate to the admin panel > Stage Config > Folder Actions, and find the Folder Notes action in the list of available actions. This action can be configured as either a *Modal* action or a *Right-Side* action.
 
-**key**: note_object_type
+To configure Document Notes, navigate to the admin panel > Stage Config > DocViewer, and find the Document Notes action in the list of available actions.
 
-**value**: *yourNoteType* (default is hpi_note)
+The following additional properties are available for configuration:
 
-This note_object_type configuration also must be configured as such in OpenContent.
+1. Note Object Type
+2. Note Relationship (required)
 
-Document notes is a document action and folder notes is a folder action. If their configurations don't match, they will not work as expected.
+#### Note Object Type
+
+The default note object type is "hpi_note". To configure otherwise, replace this value with the appropriate object type. 
+
+#### Note Relationship (required)
+
+Update the Note Relationship option to indicate if you are on Documentum or Alfresco as follows:
+
+Documentum: **hpi_folder_note (dctm)**
+
+Alfresco: **hpi:folder_note (alfresco)**
