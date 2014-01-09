@@ -75,7 +75,7 @@ Start Wizard Approval Workflow <sup>1</sup> | Yes | No | No
 Start Wizard Review Workflow <sup>1</sup> | Yes | No | No
 Start Workflow <sup>3</sup> | No | No | No
 Upload New Version | ??? | ??? | N/A
-View Properties | Yes | Yes | Yes (view) No (edit)
+View/Edit Properties | Yes | Yes | Yes (view) No (edit)
 View Versions | Yes | Yes | N/A
 View Workflow Status <sup>1</sup> | Yes | No | No
 
