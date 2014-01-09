@@ -109,7 +109,7 @@ Notes:
 Feature | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | ---
 Saved Search (Admin) | Yes | Yes | Yes
-Inbox (Indexer) | No | Yes | N/A
+Indexer Inbox | No | Yes | N/A
 Active Wizard Inbox | Yes | No | N/A
 Recent Objects | Yes | Yes | Not Tested
 
