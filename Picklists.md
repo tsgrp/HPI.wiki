@@ -1,0 +1,126 @@
+This page details how to set up picklists for both Documentum and Alfresco. Unless otherwise noted, everything that follows applies to both Documentum and Alfresco. NOTE: To set up static picklists, head to the bottom of this page.
+
+
+# ProjectPicklists Bean Set-up
+
+project-bean-config.xml - This is the file where you will create your picklists. This should be the only file you need to alter to make your picklists work. Picklists will be stored as a map in OC, read in from a spring bean. First, create your bean as below (the bean id, class, and property name must match this for your picklist bean to be picked up):
+```
+<bean id="ProjectPicklists" class="org.springframework.beans.factory.config.MapFactoryBean">
+    <property name="sourceMap">
+        <map>
+        </map>
+    </property>
+</bean>
+```
+
+
+# Map Entries
+
+Now that your map bean is set up, it is time to add entries. The key will be the name of the picklist that will show up in HPI Admin when you want to use it for a dropdown. It can be whatever you want, but the names must be unique. The value for the entry will be either the query to get the label/value pairs from a Documentum table, or the query and other paramters to fetch the label/value pairs for Alfresco. If the query that gets run does not return any rows/results, an empty list of items will be returned.
+
+
+# How To Set-Up Your Picklist Entries
+
+## Documentum
+
+Basic set-up for all queries should be something like this:
+
+`select value_column, label_column from your_table`
+
+Or:
+
+`select value_and_label_column from dm_dbo.picklist_table`
+
+Your where clause, if needed, will need to be something like this:
+
+`where attr_one='$attr-one-val$'`
+
+In this case, $attr-one-val$ will be replaced by a value when the query is run. The value will be keyed by what is between the '$'s in the hpi code. In this case, it would be attr-one-val. It is important that these are unique within each query. For example, you couldn't have a second $attr-one-val$ token in the above where clause. Note: for string values, the single quotes must be included in the query!
+
+These tokens will be used in cascading queries and possibly other scenarios as well.
+
+A few things to note when setting up your query:
+
+1. The value must be the first column/attribute of the query to come back, i.e. the first thing listed in the select clause of the query.
+
+2. If there is only one column/attribute returned in the query, the values in that column/attribute will be used for each picklist entry's value and label.
+
+3. If there are more than one column/attribute returned, only the first two will be used. The first column/attribute will be used for the value, and the second will be used for the label.
+
+Here is an example ProjectPicklists bean:
+```
+<bean id="ProjectPicklists" class="org.springframework.beans.factory.config.MapFactoryBean">
+   <property name="sourceMap">
+        <map>
+           <entry key="picklist_one" value="select value_column, label_column from dm_dbo.picklist_one"/>
+	   <entry key="one_column_picklist" value="select value_column from dm_dbo.one_column_picklist"/>
+           <entry key="cascading_picklist" value="select value_column, label_column from dm_dbo.picklist_one where my_attr='$my_attr_val$'"/>
+           <entry key="double_cascading_picklist" value="select value_column, label_column from dm_dbo.picklist_one where my_attr='$my_attr_val$' and num_attr &lt; $num_attr_val$"/>
+        </map>
+    </property>
+</bean>
+```
+
+## Alfresco
+
+Basic set-up for all entries should be in the following format:
+
+`lucene|labelColumn,valueColumn|query|sortAttr`
+
+In the above setup there are four parts:
+
+1. The language to use for searching - currently **only lucene queries** are supported.
+2. The label and value columns to use. The value column is optional.
+3. The actual query to execute.
+4. The attribute to sort the returned results by (optional).
+
+Here is an example ProjectPicklists bean:
+```
+<bean id="ProjectPicklists" class="org.springframework.beans.factory.config.MapFactoryBean">
+   <property name="sourceMap">
+        <map>
+           <!-- selects cm:name (label) and sys:node-uuid (value) for all objects of type cm:content that contain the phrase 'banana' in their name. -->
+           <entry key="twoColumnPicklist" value="lucene|cm:name,sys:node-uuid|TYPE:cm\:content AND @cm\:name:'banana'"/>
+           <!-- selects cm:name (label and value) for all objects of type cm:content that contain the phrase 'banana' in their name. -->
+	   <entry key="oneColumnPicklist" value="lucene|cm:name|TYPE:cm\:content AND @cm\:name:'banana'"/>
+           <!-- selects cm:name (label and value) for all objects of type cm:content that contain the letters 'ban' followed by anything else in their name. -->
+	   <entry key="wildCardCharPicklist" value="lucene|cm:name|TYPE:cm\:content AND @cm\:name:ban*"/>
+           <!-- selects cm:name (label and value) for all objects of type cm:content that contain the phrase 'banana' in their name and sorts the results by cm:modified. -->
+	   <entry key="sortPicklist" value="lucene|cm:name,sys:node-uuid|TYPE:cm\:content AND @cm\:name:'banana'|cm:modified"/>
+        </map>
+    </property>
+</bean>
+```
+
+
+# HPI Admin Set-up
+
+_**Please note that cascading picklists have not been tested in Alfresco.**_
+
+1. If it hasn't been created yet, you will need to create your picklist config by clicking 'Create Config'. The name isn't important.
+
+2. In the dropdown, choose 'OpenContent'. You should now see a dropdown appear with the name of the keys in your 'ProjectPicklists' bean you created. 
+
+3. Pick the picklist you want to use and give it a name. Click 'Add'. It should be added to the list of picklists. 
+
+4. Select a picklist in the list and you can see all the possible values for the picklist and you can choose a value in the list to be the default for the input that the picklist is used for. Delete the picklist by clicking the x next to the name of the picklist (below the list of picklists) after selecting it.
+
+5. When finished configuring your picklists, click 'Save Config' to save the changes.
+
+6. In the Object Type Config, click the 'Edit Attributes' button. Change the 'Control Type' of the desired attribute to a picklist-enabled control (dropdown, autocomplete, etc). You will see a dropdown of possible picklists and the question 'Is cascading?'. Select 'true' for this question and another dropdown will show up. 
+
+7. That dropdown will have a list of all the attributes for that object. Select which one your picklist will rely on.
+
+7. Save the OTC. Now, when that attribute shows up, the picklist will be used to populate the dropdown.
+
+
+# Static picklists
+Static picklists are not currently supported to configure from the frontend, but OC's picklist parsing can interpret static picklists successfully. So you can currently configure static picklists in the same location as the other picklists (in project-bean-config.xml, see above documentation for more info) Note that the current static picklist implementation is not a long term solution. Current implementation supports a mixture of values and labels. Simply separate values and labels with a ",", and separate separate picklist entries (made up of just a value, or of a value and a label) with a ";". If you want your picklist label or value to contain a "," or a ";", escape a character with "\\," or "\\;". 
+
+Note: It is assumed that the string before the comma is the label and the string following the comma is the value. ("Item_Label,Item_Value;Item_Label_2,Item_Value_2")
+
+Some examples of valid static picklist configurations:
+* `"Indiana,IN;Illinois,IL;Ohio,OH"`
+* `"Apples;Oranges;Bananas"`
+* `"Short;ReeeeeaaaaaalllllllyyyyyLooooonnnggggg,RealLong"`
+* `"Larry\\, Moe\\, Curly,threeStooges;Lana\\, Archer\\, Cyril,archerCharacters"`
