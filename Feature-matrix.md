@@ -1,7 +1,9 @@
 ## Introduction 
 This page details common HPI features and the level of support for Documentum, Alfresco, and Lucene/Solr.  Assuming this page is up to date, you can assume that big missing features are supported on both.  This way, we don't need to list *everything*.  For example, search works on all three.  Also for brevity, this page is not going to list items that are not repository specific.  For example, in the admin you can choose whether or not to show the quick search.  Since that functionality is not repository specific, it's not included here.  If there's something missing there that interacts with the repository, please check with the HPI Product Manager and ask that it be added to the matrix.
 
-Also, please note that this document should not be used as a Functional Requirements Spec (FRS).
+**Notes**
+* This document should not be used as a Functional Requirements Spec (FRS).
+* A feature marked 'Not Tested' means that it was written in generic code and tested for one of our backend repositories, but has not yet been tested for others.  Based on how HPI and OC work, the action *should* work.  Most likely, this scenario arises when a client wants to implement a feature and their chosen back-end is Alfresco.  If we write the feature using generic code, the feature *should* work for Documentum as well, but since the client is Alfresco, it hasn't been tested yet.
 
 ## HPI Feature Matrix
 
@@ -21,7 +23,13 @@ Notes:
 - <sup>1</sup> Although we have not implemented search on all versions in Alfresco, this is not an issue for the Compliance Solution module in the Active Wizard.  This is because every major version is a new node in the repository.  In other words, versions 1.0 & 2.0 Superseded can be searched with no issues for users that have access to them even though v3.0 is Effective.  This is because all three versions are separate nodes in the repository.
 - <sup>2</sup> Alfresco's allproperties construct includes full text.
 
-### HPI Actions
+### Stage
+Note that items here are for features of the stage that are not OpenContent Actions.  See below for OC Action support.
+Feature | Documentum | Alfresco | Lucene/Solr
+--- | --- | --- | ---
+Recent Documents | Yes | Not Tested | Not Tested
+
+### OpenContent Actions
 Feature | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | ---
 Acquire Workflow Task <sup>1</sup> | Yes | No | No
@@ -52,7 +60,7 @@ Delegate Workflow Task <sup>1</sup>| Yes | No | No
 Delete Document | Yes | Yes | No
 Delete Documents | Yes | ??? | ???
 Delete Notification | Yes | Yes | No
-Document Notes | Yes | ??? | No
+Document Notes | Yes | Not Tested | No
 Download As Zip | Yes | Yes | Yes
 Download Document | Yes | Yes | Yes
 Export Folder | Yes | Not Tested | No
@@ -95,7 +103,7 @@ Feature | Documentum | Alfresco | Lucene/Solr
 Saved Search (Admin) | Yes | Yes | Yes
 Inbox (Indexer) | No | Yes | N/A
 Active Wizard Inbox | Yes | No | N/A
-Recent Objects | Yes | Not Tested? | Not Tested?
+Recent Objects | Yes | Yes | Not Tested
 
 ### HPI Indexer
 The HPI indexer has only been implemented on Alfresco, so this section will be pretty simple for now.
