@@ -8,6 +8,9 @@ Welcome to the hpi wiki!
 
 [[GitHub Information]]
 
+[[TSG HTML Standards]]
+--read me before writing html
+
 ## Basics
 
 [[Backbone, Views, ViewModels, and Rendering]]
