@@ -99,5 +99,3 @@ The following should be considered required reading for analysts and developers.
 [[Chained Actions]]
 
 [[Export Folder]]
-
-![A client's office after a successful deployment of HPI 2.0](https://www.dropbox.com/s/cp20zd1gr7f1abj/photo.JPG)
