@@ -11,6 +11,9 @@ Welcome to the hpi wiki!
 [[TSG HTML Standards]]
 --read me before writing html
 
+[[Best Practices]]
+--Just a dump of some random notes
+
 ## Basics
 
 [[Backbone, Views, ViewModels, and Rendering]]
