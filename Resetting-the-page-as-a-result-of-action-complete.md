@@ -1,0 +1,3 @@
+It's important to remember that actions should be able to be run from any view. Stage/dashboard/search. In light of this, if you're action causes and object to update, or disappear or anything like that, we want to dispatch generic events that the router can determine how to handle. So the handler logic for these is in router, searchrouter, dashboardrouter, etc.
+
+Here is a link to the specifics. Please keep this updated. https://docs.google.com/a/tsgrp.com/spreadsheet/ccc?key=0Atw17HVIC0c9dC12ZzVVd0hVQVdXcTBfRFp5czEwRHc&usp=sharing
