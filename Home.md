@@ -14,6 +14,9 @@ Welcome to the hpi wiki!
 [[Best Practices]]
 --Just a dump of some random notes
 
+[[Editorials]]
+--Some opinionated throughts
+
 ## Basics
 
 [[Backbone, Views, ViewModels, and Rendering]]
