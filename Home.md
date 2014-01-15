@@ -78,6 +78,8 @@ The following should be considered required reading for analysts and developers.
 
 [[Overriding an Action]]
 
+[[Resetting the page as a result of action complete]]
+
 ## Customizations
 
 [[HPI 2.1 Extension Examples]]
