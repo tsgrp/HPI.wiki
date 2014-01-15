@@ -15,7 +15,7 @@ Welcome to the hpi wiki!
 --Just a dump of some random notes
 
 [[Editorials]]
---Some opinionated throughts
+--Some opinionated thoughts
 
 ## Basics
 
