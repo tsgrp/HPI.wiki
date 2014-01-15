@@ -1,4 +1,18 @@
+##Favorite Modules
+
+Some examples you can look to as good examples of the current best practices:
+
+savedsearch.js
+startworkflow.js (no knockout)
+completetask.js (knockout)
+
 ##Views
+
+###Rendering and Knockout
+If you are using knockout, you need to becareful about how your view renders. Because we apply bindings in the afterRender, if you render twice you will double apply bindings (bad). You also need to consider if a subview uses knockout, if that's the case, you can only render once....(rendering a parent re-renders the children)
+
+Moral: don't use knockout
+
 
 ###Never render() in the initialize method. The parent view that creates the view should render the child
 
