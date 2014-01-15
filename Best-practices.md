@@ -2,9 +2,9 @@
 
 Some examples you can look to as good examples of the current best practices:
 
-savedsearch.js
-startworkflow.js (no knockout)
-completetask.js (knockout)
+* savedsearch.js
+* startworkflow.js (no knockout)
+* completetask.js (knockout)
 
 ##Views
 
