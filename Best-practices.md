@@ -10,7 +10,7 @@ Some examples you can look to as good examples of the current best practices:
 
 ###Rendering and Knockout
 If you are using knockout, you need to becareful about how your view renders. Because we apply bindings in the afterRender, if you render twice you will double apply bindings (bad). You also need to consider if a subview uses knockout, if that's the case, you can only render once....(rendering a parent re-renders the children)
-
+[More...](https://github.com/tsgrp/hpi/wiki/Backbone%2C-Views%2C-ViewModels%2C-and-Rendering)
 Moral: don't use knockout
 
 
