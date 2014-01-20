@@ -1,3 +1,9 @@
+
+**********************************************************************************************
+## Outdated Information
+**The below information is outdated. Please see [[Overriding-an-action]] for up-to-date details on extending an action.**
+**********************************************************************************************
+
 Clean Extension in Javascript has always been a tricky thing. Between the psuedo-object-oriented-but-really-functional nature of javascript and the lack of compilation and enforced structure of projects, it's not always clear how to extend and so many people just copy the original into a new file, change what they want and call it day.
 
 This is not the way to go.
