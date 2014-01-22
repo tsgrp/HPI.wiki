@@ -60,22 +60,22 @@ And if this is debug/release does the above plus:
 * compress the minified require.js and index.jss
 * Copy all the necessary files from build/ to dist/
 
-#### Overlays
-Creating an overlay is simple:
-* In overlays/ create a folder with whatever you want to call your overlay
-* Create an overlays/OVERLAYNAME/app/configs/config-project.js
+#### Projects (formally overlays)
+Creating a project is simple:
+* In project/ create a folder with whatever you want to call your project
+* Create an project/PROJECTNAME/app/configs/config-project.js
 
-Now you can use your overlay with the command line arg ```--overlay=OVERLAYNAME```
+Now you can use your project with the command line arg ```--project=PROJECTNAME```
 
-Any additional files you include in OVERLAYNAME/app or OVERLAYNAME/assets will be copied on top of the default application files. In this way you can add/overwrite files.
+Any additional files you include in PROJECTNAME/app or PROJECTNAME/assets will be copied on top of the default application files. In this way you can add/overwrite files.
 
 **Please use EXTREME CAUTION when overriding files. Pay careful attention to your extension strategy and consider if there is an opportunity to extend the core file rather than completely override it.**
 
 #### Environment Files
-Where overlays should contain contain configurations and customizations common to a specific project, environment files contain configurations specific to the environment the application will run in. Things like urls, ports and paths the application will need to run. These settings will be different for each environment a project is built for. (Dev/QA/Prod/etc)
+Where projects should contain configurations and customization common to a specific project, environment files contain configurations specific to the environment the application will run in. Things like urls, ports and paths the application will need to run. These settings will be different for each environment a project is built for. (Dev/QA/Prod/etc)
 
 HPI handles environment settings through the use of env.json files. The file should be named with the convention COMPUTERNAME.json and placed:
-* $HPI_HOME/overlays/$SOME_OVERLAY/env/COMPUTERNAME
+* $HPI_HOME/project/$SOME_PROJECT/env/COMPUTERNAME
 
 You can also provide app, asset, and hpi-wrapper overrides at this level if you have to change a file by enviornment.
 
