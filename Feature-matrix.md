@@ -10,8 +10,10 @@ This page details common HPI features and the level of support for Documentum, A
 ### General
 Feature | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | ---
-Picklist - OpenContent | Yes | Yes | Yes
-
+Picklist - Static (Admin defined adhoc) | No | No | No
+Picklist - OpenContent | Yes (SELECT xxx queries AND static values) | Yes | Yes
+Picklist - Web Service | No | No | No
+Picklist - Data Dictionary | No | ? | No
 
 ### HPI Search
 Feature | Documentum | Alfresco | Lucene/Solr
