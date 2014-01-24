@@ -7,6 +7,12 @@ This page details common HPI features and the level of support for Documentum, A
 
 ## HPI Feature Matrix
 
+### General
+Feature | Documentum | Alfresco | Lucene/Solr
+--- | --- | --- | ---
+Picklist - OpenContent | Yes | Yes | Yes
+
+
 ### HPI Search
 Feature | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | ---
