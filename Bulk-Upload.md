@@ -1,0 +1,3 @@
+Bulk Upload now encompasses the functionality of the deprecated Add Documents action. In addition to drag & drop, scanning, and normal file selection, Bulk Upload is divided into two modes: HTML5 Drag & Drop or Uploadify Flash. Currently, drag & drop functionality is supported in browsers > IE 8. If a user's browser is Firefox, Chrome, > IE 8, then a user can select and delete files from a common list of files. The flash version uses normal file selection through the flash plugin.
+
+In regards to scanning functionality, the licence key from dynasoft must be set in the admin. When that's configured, the user will have the option to scan multiple documents and upload them as if they were selected from the user's computer.
