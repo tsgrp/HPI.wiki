@@ -92,7 +92,8 @@ Remove Relationship | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No 
 Resume (Edit) Form <sup>1</sup> | Yes | No | No
 Run Impact Assessment <sup>1</sup>| No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No
 Send Email | Yes | No (planned for Q1 2014) | No
-Send Notification | Yes | No (planned for Q1 2014) | No
+Send Notification - Document | Yes | No (planned for Q1 2014) | No
+Send Notification - Folder (Not yet working) | No | No | No
 Set Effective Dates <sup>1</sup> | Yes | No | No
 Set Effective Dates (From Collection) <sup>1</sup> | Yes | No | No
 Simple Add Document <sup>4</sup>| Yes | Not Tested | No
