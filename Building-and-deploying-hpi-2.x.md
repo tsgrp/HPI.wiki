@@ -184,6 +184,7 @@ We are going to install OC as a Subsystem of Alfresco:
     * ```alfrescoHome```: points to the root alfresco directory (where tomcat and alf_data are contained) 
     * ```warExplodedDir```: points to the exploded alfresco webapp that has been created in your tomcat/webapps directory
 * Run the following from cmd line while inside the project directory in OC: ```gradle installDevelopmentAmp```
+    * **NOTE:** You must be building with at least Java 6 - otherwise the gradle command will fail
 * Add servlet mappings to OC's REST API (web.xml):
 
     * Open alfresco/tomcat/webapps/alfresco/WEB-INF/web.xml
