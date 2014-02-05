@@ -101,6 +101,8 @@ The following should be considered required reading for analysts and developers.
 
 [[Send Email]]
 
+[[Drag and Drop Outlook MSG Files]]
+
 [[Chained Actions]]
 
 [[Export Folder]]
