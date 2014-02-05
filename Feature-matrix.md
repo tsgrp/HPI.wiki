@@ -12,8 +12,8 @@ Feature | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | ---
 Picklist - Static (Admin defined adhoc) | No | No | No
 Picklist - OpenContent (also static lists in OC) | Yes (via DQL) | Yes (via Lucene) | Yes (via SQL)
-Picklist - Web Service | No | No | No
-Picklist - Data Dictionary | No | ? | No
+Picklist - Web Service | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)
+Picklist - Data Dictionary | No | Yes | No
 
 ### HPI Search
 Feature | Documentum | Alfresco | Lucene/Solr
