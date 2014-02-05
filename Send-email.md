@@ -18,7 +18,7 @@ This is the object type for Send Email. The default object type is *HPIEmailMess
 
 ###Email Relationship###
 
-Is the relationship between an email and its attachments. For example, in a related objects view, it would show the attachments of an email and vice versa. If you are using a Documentum repository, you must select the "hpi_folder_note (dctm)" option. For Alfresco repositories, select the "hpi:folder_note (alfresco)" option.
+Is the relationship between an email and its attachments. For example, in a related objects view, it would show the attachments of an email and vice versa. If you are using a Documentum repository, you must select the "hpi_emailed (dctm)" option. For Alfresco repositories, select the "hpi:emailed (alfresco)" option.
 
 ###Folder Tags###
 You can optionally add a tag to the email object after it's created, typically set to 'Correspondence'.  Usually, this is set when the folder is displayed using [Folder Tags](https://github.com/tsgrp/hpi/wiki/Related-Objects#folder-tags).  If this is the case, you will typically want to set the Email Storage Location to empty.  This way, the email will be stored in the parent folder, but displayed in a 'Correspondence' tag in the folder.
