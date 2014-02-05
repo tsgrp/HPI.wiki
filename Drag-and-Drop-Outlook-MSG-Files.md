@@ -15,4 +15,4 @@ Out of the box functionality is meant to be a good starting point for this featu
 * MSG file attachments are not supported by the version of POI we are using.  These attachments will be skipped.
 
 ## Alfresco Notes
-TODO - supported?
+This feature has not been implemented on Alfresco yet (as of Q1 2014).  To get this to work, we would need to write an Alfresco behavior based on the functionality in the Documentum TBO above.
