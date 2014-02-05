@@ -7,14 +7,6 @@ This page details common HPI features and the level of support for Documentum, A
 
 ## HPI Feature Matrix
 
-### General
-Feature | Documentum | Alfresco | Lucene/Solr
---- | --- | --- | ---
-Picklist - Static (Admin defined adhoc) | No | No | No
-Picklist - OpenContent (also static lists in OC) | Yes (via DQL) | Yes (via Lucene) | Yes (via SQL)
-Picklist - Web Service | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)
-Picklist - Data Dictionary | No | Yes | No
-
 ### HPI Search
 Feature | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | ---
@@ -132,3 +124,12 @@ Feature | Documentum | Alfresco | Lucene/Solr
 HPI Indexer | No | Yes* | No
 
 *The scenario is fairly specific currently and will need additional development before it's truly out of the box
+
+### Other HPI Features
+Feature | Documentum | Alfresco | Lucene/Solr
+--- | --- | --- | ---
+Picklist - Static (Admin defined adhoc) | No | No | No
+Picklist - OpenContent (also static lists in OC) | Yes (via DQL) | Yes (via Lucene) | Yes (via SQL)
+Picklist - Web Service | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)
+Picklist - Data Dictionary | No | Yes | No
+MSG Email Processing Upon Import - see [here] (https://github.com/tsgrp/hpi/wiki/Drag-and-Drop-Outlook-MSG-Files) | Yes | No | N/A
