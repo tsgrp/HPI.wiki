@@ -5,7 +5,7 @@ If you want to participate in making updates to the TSG products' GitHub pages, 
 1. Easily identifiable as you.  We don't want to see that awesomecoder123 added an issue and have to hunt down who that actually is.
 
 ## Get added to the TSGRP Organization
-Once you have a GitHub user account, talk to George or Max S. about getting added to the TSGRP organization.  We'll just need to know your GitHub user ID.
+Once you have a GitHub user account, talk to George or another TSG admin about getting added to the TSGRP organization.  We'll just need to know your GitHub user ID.
 
 ## Email Notifications
 If you used your personal GitHub account above, then you may be annoyed that all of the notification emails for the TSG repositories go to your personal email address.  This is easy to fix:
