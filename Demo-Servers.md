@@ -50,6 +50,16 @@ The following users are available to use for demo purposes.  See the HPI Product
     - mscott
     - dschrute
 - edge1.tsgrp.com
+  - HPI Administrators / Wizard Administrators
+    - ballen
+    - dgrumieaux
+    - gsteimer
+    - jhof (hpi admin only)
+  - Other users
+    - mstein
+    - cobrien
+    - ldavid
+    - doceditor1
 - release2.tsgrp.com
   - HPI Administrators
     - ballen
