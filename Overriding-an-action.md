@@ -81,3 +81,5 @@ function(FolderNotes, actionModules) {
 });
 require(["abbspiraFolderNotes"]);
 ```
+
+Now, in the admin, you will want to use your overridden action in place of the original. Both ids will show up in the list (above, both 'folderNotes' and 'abbspiraFolderNotes' will be in the list), so you could theoretically use your overridden action in one place and the non-overridden one somewhere else. You can also have two different implementations of the same overridden action. For folder notes, for example, in one trac you may want write access only for the creator, but in another place you may want write access for anyone, but within a certain time constraint.
