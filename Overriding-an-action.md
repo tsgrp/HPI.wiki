@@ -43,21 +43,41 @@ activeActionPackages.push(*your project name*);
 
 ##Overridden Action##
 
-Similar to a regular action, an overridden action requires a define array, a main function, and a require, but you don't need to re-register the action (`actionModules.registerAction`). Here's a template:
+Similar to a regular action, an overridden action requires a define array, a main function, and a require. In the function, you need to use the [underscore extend function](http://underscorejs.org/#extend) to override your function or attribute. You will return the result of this function. Before doing that, though, you will need to register your action. You will use a unique string name for the first parameter, but for the 'actionId' property in the third parameter, use the name of the action you are overriding.  Here's a template:
 ```javascript
 //customActionName should be the same as the one defined in config-project.js
-define("customActionName",[
+define("abbspiraFolderNotes",[
 	//Dependencies
-	"coreAction" //the core action being overridden, look at config-actions.js for the exact name
+	"foldernotes", //the core action being overridden, look at config-actions.js for the exact name
+        "modules/actions/actionmodules"
 ],
 //main function
-function(CoreAction) {
+function(FolderNotes, actionModules) {
 	"use strict";
-	//override a function, it must be on the action, not the view or view model
-        CoreAction.someFunction(){}
+	//set a local variable equal to the result of the underscore extend function
+	//first param is an empty object, second is the original action module (param above)
+	//third param will contain the action property that you are overriding (function or string or w/e)
+        
+	var AbbspiraFolderNotes = _.extend({}, FolderNotes, {
+		writePermissionEvaluator: function(note){
+			//anyone at any time can edit a note
+			return true;
+		}
+	});
+        
+	//first param is the unique name (will show up in the available actions in admin
+	//second param is our augmented action module
+	//in third param, actionId is the same as the one used for the original folder notes
+	//the other values in the third param can be whatever you'd like, they are overrideable
+	//in the admin.
+	actionModules.registerAction("abbspiraFolderNotes", AbbspiraFolderNotes, {
+		"actionId" : "folderNotes",
+		"label" : "Folder Notes",
+		"icon" : "envelope",
+		"handler" : "modalActionHandler"
+	});
 
-	return CoreAction;
+	return AbbspiraFolderNotes;
 });
-require(["customActionName"]);
+require(["abbspiraFolderNotes"]);
 ```
-Essentially, you are passing in the core action, overriding any functions on that action, and passing it back.
