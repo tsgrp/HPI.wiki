@@ -10,7 +10,7 @@ Notifications have been updated to use a simple Activiti workflow. To use the ol
 Using a basic Activiti workflow is beneficial so built-in workflow functionality can be used for notifications, and they will be repository agnostic. Due dates are built in, and future enhancements could include setting a timer on notification tasks so they expire after a predefined length of time, among other things.
 
 1. Include the **2.activiti** module in your project **build.gradle**.
-2. Import the **activiti-bean-context.xml** into your **project-bean-config.xml**.
+2. Import the **activiti-bean-config.xml** into your **project-bean-config.xml**.
 3. Rebuild and deploy your project. The **hpi_notification.bpmn20.xml** will be deployed automatically on startup.
 4. In HPI admin, configure the Send Notification action on your Stage configs as a Folder or Doc Viewer action. (Need more info here?)
 
