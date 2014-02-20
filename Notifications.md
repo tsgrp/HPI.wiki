@@ -7,7 +7,7 @@ Users who have received a notification can either click the link in the email re
 Notifications have been updated to use a simple Activiti workflow. To use the older Documentum method that creates contentless objects in the repository, see **Contentless Object Configuration (Documentum Only).**
 
 ### Activiti Configuration
-Using a basic Activiti workflow is beneficial so built-in workflow functionality can be used for notifications. Due dates are built in, and future enhancements could include setting a timer on notification tasks so they expire after a predefined length of time, among other things.
+Using a basic Activiti workflow is beneficial so built-in workflow functionality can be used for notifications, and they will be repository agnostic. Due dates are built in, and future enhancements could include setting a timer on notification tasks so they expire after a predefined length of time, among other things.
 
 1. Include the 2.activiti module in your project build.gradle.
 2. Import the activiti-bean-context.xml into your project-bean-config.xml.
