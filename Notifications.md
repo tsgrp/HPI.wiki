@@ -15,4 +15,4 @@ Using a basic Activiti workflow is beneficial so built-in workflow functionality
 4. In HPI admin, configure the Send Notification action on your Stage configs as a Folder or Doc Viewer action.
 
 ### Contentless Object Configuration (Documentum Only)
-If you want to use the old Documentum method of notifications (the newer Activiti implementation is the default), which creates contentless objects in the repository, you must copy the Notification bean that is commented out in **dctm-bean-config.xml** to your **project-bean-config.xml.**
+If you want to use the old Documentum method of notifications (the newer Activiti implementation is the default), which creates dmi_queue_item objects in the repository, you must copy the Notification bean that is commented out in **dctm-bean-config.xml** to your **project-bean-config.xml.**
