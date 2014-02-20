@@ -12,7 +12,7 @@ Using a basic Activiti workflow is beneficial so built-in workflow functionality
 1. Include the **2.activiti** module in your project **build.gradle**.
 2. Import the **activiti-bean-config.xml** into your **project-bean-config.xml**.
 3. Rebuild and deploy your project. The **hpi_notification.bpmn20.xml** will be deployed automatically on startup.
-4. In HPI admin, configure the Send Notification action on your Stage configs as a Folder or Doc Viewer action. (Need more info here?)
+4. In HPI admin, configure the Send Notification action on your Stage configs as a Folder or Doc Viewer action.
 
 ### Contentless Object Configuration (Documentum Only)
 If you want to use the old Documentum method of notifications (the newer Activiti implementation is the default), which creates contentless objects in the repository, you must copy the Notification bean that is commented out in **dctm-bean-config.xml** to your **project-bean-config.xml.**
