@@ -49,7 +49,7 @@ Similar to a regular action, an overridden action requires a define array, a mai
 define("abbspiraFolderNotes",[
 	//Dependencies
 	"foldernotes", //the core action being overridden, look at config-actions.js for the exact name
-        "modules/actions/actionmodules"
+	"modules/actions/actionmodules"
 ],
 //main function
 function(FolderNotes, actionModules) {
@@ -59,7 +59,7 @@ function(FolderNotes, actionModules) {
 	var AbbspiraFolderNotes = _.extend({}, FolderNotes);
         
 	//function that we are going to use to override the original FolderNotes
-	//writePermissionEvaluatorFunction
+	//writePermissionEvaluator function
 	var writePermissionEvaluator = function(note){
 	    return true;
 	}
