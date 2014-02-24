@@ -43,7 +43,7 @@ activeActionPackages.push(*your project name*);
 
 ##Overridden Action##
 
-Similar to a regular action, an overridden action requires a define array, a main function, and a require. In the function, you need to use the [underscore extend function](http://underscorejs.org/#extend) to override your function or attribute. You will return the result of this function. Before doing that, though, you will need to register your action. You will use a unique string name for the first parameter, but for the 'actionId' property in the third parameter, use the name of the action you are overriding.  Here's a template:
+Similar to a regular action, an overridden action requires a define array, a main function, and a require. In the function, you need to use the [underscore extend function](http://underscorejs.org/#extend) to override your function or attribute. You will return the result of this function. Before doing that, though, you will need to register your action. You will use a unique string name for the first parameter, but for the 'actionId' property in the third parameter, use the name of the action you are overriding. In the config parameter of the registerAction module, you will put your overriding function/parameter. Here's a template:
 ```javascript
 //customActionName should be the same as the one defined in config-project.js
 define("abbspiraFolderNotes",[
@@ -55,26 +55,27 @@ define("abbspiraFolderNotes",[
 function(FolderNotes, actionModules) {
 	"use strict";
 	//set a local variable equal to the result of the underscore extend function
-	//first param is an empty object, second is the original action module (param above)
-	//third param will contain the action property that you are overriding (function or string or w/e)
+	//first param is an empty object, second is the original action module (param above)        
+	var AbbspiraFolderNotes = _.extend({}, FolderNotes);
         
-	var AbbspiraFolderNotes = _.extend({}, FolderNotes, {
-		writePermissionEvaluator: function(note){
-			//anyone at any time can edit a note
-			return true;
-		}
-	});
-        
+	//function that we are going to use to override the original FolderNotes
+	//writePermissionEvaluatorFunction
+	var writePermissionEvaluator = function(note){
+	    return true;
+	}
 	//first param is the unique name (will show up in the available actions in admin
 	//second param is our augmented action module
 	//in third param, actionId is the same as the one used for the original folder notes
-	//the other values in the third param can be whatever you'd like, they are overrideable
-	//in the admin.
+	//Also, we populate 'runtimeOptions' which is where we override our permission evaluator
 	actionModules.registerAction("abbspiraFolderNotes", AbbspiraFolderNotes, {
 		"actionId" : "folderNotes",
 		"label" : "Folder Notes",
 		"icon" : "envelope",
-		"handler" : "modalActionHandler"
+		"handler" : "modalActionHandler",
+		//here is where our overriding happens
+		"runtimeOptions" : {
+		   "writePermissionEvaluator" : writePermissionEvaluator
+		}
 	});
 
 	return AbbspiraFolderNotes;
