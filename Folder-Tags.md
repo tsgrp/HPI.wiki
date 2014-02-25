@@ -1,1 +1,1 @@
-Folder tags are a type of related objects section in HPI.  For more information see: https://github.com/tsgrp/hpi/wiki/Related-Objects#wiki-folder-tags
+Folder tags are a type of related objects section in HPI.  For more information on how to configure folder tags see: https://github.com/tsgrp/hpi/wiki/Related-Objects#wiki-folder-tags
