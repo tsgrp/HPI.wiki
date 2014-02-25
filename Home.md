@@ -99,6 +99,8 @@ The following should be considered required reading for analysts and developers.
 
 [[Folder Notes & Document Notes]]
 
+[[Folder Tags]]
+
 [[Send Email]]
 
 [[Notifications]]
