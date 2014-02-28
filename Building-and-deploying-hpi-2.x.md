@@ -21,6 +21,8 @@ Run the following commands:
 #### Project Builds
 Navigate to your HPI project (dir with Gruntfile.js) and run the following command:
 * ```npm install```
+* NOTE: if you are having problems downloading some packages due to SSL errors, run the following command:
+```npm config set strict-ssl false``` - or better yet, update the npm version you are using
 
 This will install the required node-modules for HPI.
 
