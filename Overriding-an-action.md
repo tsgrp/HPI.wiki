@@ -1,32 +1,48 @@
-In HPI 2.2, the way actions are brought into projects has changed to a project-specific model, where individual actions can be configured for a particular project, without affecting other client projects. This strategy can be found in config-actions.js, here's an example configuration:
+Overriding an action in HPI 2.2 has changed since the introduction of 'self-registering' actions. To override parts of an action now, we store the overridden part of the action on the action module when the action is registered. This then gets put on the action's config when the action is loaded in the app. 
+
+Before, the overrideable part of the action (function, attribute, etc) was stored on the action module. This is no longer the case. Now, it can just be a local param. Then, you should pass this as an attribute on the object you pass as the fourth parameter when you register the action. Then, when this needs to get used in the action's view model, you use it by calling it off of the config.
+
+```javascript
+
+var MyAction = {};
+
+var funcToOverride = function(param1){
+   //does something
+   if(param1){
+      return true;
+   }
+   else{
+      return false;
+   }
+};
+
+function ViewModel(action, myHandler, config){
+//...view model stuff...
+   self.showEditView = config.funcToOverride(myParam);
+//...more view model stuff...
+};
+
+//...view stuff would go here...
+
+//now, here's how to register the action
+actionModules.registerAction("myAction", MyAction, {
+   "actionId" : "myAction",
+   "label" : "My Action",
+   "icon" : "comment",
+   "handler" : "modalActionHandler"
+},
+//this is where we will put our overrideable function
+{
+   "funcToOverride" : funcToOverride
+});
+```
+
+**Note:** For legacy support reasons, this final parameter is not required when registering an action. Therefore, you may need to make changes to the original action module to make it register an action correctly. You will want it to follow the format shown above. For examples, see folder notes and send email.
 
 ##Configuration##
 
-```javascript
-actions.base = {
-    checkout : "modules/actions/checkout",
-    checkin : "modules/actions/checkin",
-    uploadnewversion : "modules/actions/uploadnewversion",
-    cancelcheckout : "modules/actions/cancelcheckout",
-    viewproperties : "modules/actions/viewproperties",
-    viewversions : "modules/actions/viewversions",
-    deletedocument : "modules/actions/deletedocument",
-    adddocuments : "modules/actions/adddocuments",
-    downloaddocument : "modules/actions/downloaddocument",
-    downloadaszip : "modules/actions/downloadaszip",
-    exportfolder : "modules/actions/exportfolder",
-    exportsearchresults : "modules/actions/exportsearchresults",
-    createfolder: "modules/actions/createfolder",
-    sendnotification : "modules/actions/sendnotification",
-    sendemail : "modules/actions/sendemail",
-    foldernotes : "modules/actions/foldernotes",
-    documentnotes : "modules/actions/documentnotes",
-    bulkupload : "modules/actions/bulkupload",
-    bulkproperties : "modules/actions/bulkproperties"
-};
-```
-
-Using the same structure, we can override individual methods of an action, or even the entire action.
+In HPI 2.2, the way actions are brought into projects has changed to a project-specific model, where individual actions can be configured for a particular project, without affecting other client projects.
+We can override individual methods of an action, or even the entire action.
 
 In project/*your client*/app/configs/config-project.js, you can create your own project-specific set of actions to override:
 
@@ -43,7 +59,7 @@ activeActionPackages.push(*your project name*);
 
 ##Overridden Action##
 
-Similar to a regular action, an overridden action requires a define array, a main function, and a require. In the function, you need to use the [underscore extend function](http://underscorejs.org/#extend) to override your function or attribute. You will return the result of this function. Before doing that, though, you will need to register your action. You will use a unique string name for the first parameter, but for the 'actionId' property in the third parameter, use the name of the action you are overriding. In the config parameter of the registerAction module, you will put your overriding function/parameter. Here's a template:
+Similar to a regular action, an overridden action requires a define array, a main function, and a require. In the function, you need to use the [underscore extend function](http://underscorejs.org/#extend) to override your function or attribute. You will return the result of this function. Before doing that, though, you will need to register your action. You will use a unique string name for the first parameter, but for the 'actionId' property in the third parameter, use the name of the action you are overriding. The fourth parameter is an object that contains the part of the action you are overriding. Here's a template:
 ```javascript
 //customActionName should be the same as the one defined in config-project.js
 define("abbspiraFolderNotes",[
@@ -65,17 +81,22 @@ function(FolderNotes, actionModules) {
 	}
 	//first param is the unique name (will show up in the available actions in admin
 	//second param is our augmented action module
-	//in third param, actionId is the same as the one used for the original folder notes
-	//Also, we populate 'runtimeOptions' which is where we override our permission evaluator
+	//in third param, actionId (or ocActionId or both) is the same as 
+	//the one used for the original folder notes
+	//fourth param is an object with our overridden writePermissionEvaluator function
 	actionModules.registerAction("abbspiraFolderNotes", AbbspiraFolderNotes, {
 		"actionId" : "folderNotes",
+		//this is new, not required, but specifies to OC which action
+		//executer to use. It should match the 'actionId' of the action
+		//you are overriding. If not provided, it will use the 
+		//"actionId" param above. Both are not needed, but at least one must be provided.
+		"ocActionId" : "folderNotes",
 		"label" : "Folder Notes",
 		"icon" : "envelope",
-		"handler" : "modalActionHandler",
-		//here is where our overriding happens
-		"runtimeOptions" : {
-		   "writePermissionEvaluator" : writePermissionEvaluator
-		}
+		"handler" : "modalActionHandler"
+	},
+	{
+		"writePermissionEvaluator" : writePermissionEvaluator
 	});
 
 	return AbbspiraFolderNotes;
