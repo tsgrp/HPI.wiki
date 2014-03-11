@@ -173,27 +173,28 @@ HPI's main connection to a repository is through OpenContent.  We use its RESTfu
 ### Installing OC in Alfresco
 Alfresco uses OC as a subsystem that we will install using Gradle.
 
-* Install Alfresco using the installer
-* Once Alfresco is installed, pull down OpenContent:
-     
+* Install Alfresco using the installer for your OS.
+* Once Alfresco is installed, pull down OpenContent:     
     * Repo: http://svn.tsgrp.com/repos/tsg/webservices/trunk/SourceCode/OpenContent - Can be placed in C:\Projects\OC\trunk for instance
 
 We are going to install OC as a Subsystem of Alfresco:
-* Make sure you've ran alfresco and it is properly set up and that you have an exploded alfresco.war (alfresco directory in webapps/) **OR** use a zip tool to just explode the war manually.
+* Start up Alfresco normally to allow it to initialize and create the database.
 * Navigate to the project directory you want to run from: e.g. OC/projects/clients/cmhr or OC/projects/tsg/hpiAlfresco
-* Create a build-YOURCOMPUTER.properties file and edit the alfrescoHome and warExplodedDir properties:
+* Create a build-YOURCOMPUTER.properties file and create the alfrescoHome property:
 
-    * ```alfrescoHome```: points to the root alfresco directory (where tomcat and alf_data are contained) 
-    * ```warExplodedDir```: points to the exploded alfresco webapp that has been created in your tomcat/webapps directory
-* Run the following from cmd line while inside the project directory in OC: ```gradle installDevelopmentAmp```
-    * **NOTE:** You must be building with at least Java 6 - otherwise the gradle command will fail
+    * ```alfrescoHome```: points to the root alfresco directory (where tomcat and alf_data are contained, e.g. C:/Alfresco/alfresco-enterprise-4.2.1) 
+
+* Run the following from cmd line while inside the project directory in OC: ```gradle installAmp```
+* *The ```gradle installAmp``` command will attempt to delete your ALFRESCO_HOME/webapps/alfresco directory. Gradle does not do this quickly, so feel free to delete alfresco directory yourself to save build time.
+* **NOTE: You must be building with at least Java 6 - otherwise the gradle command will fail. If you are building with Alfresco 4.1.+, you must use Java 7.**
+* You can also run the following command to deploy files directly into your exploded webapp: ```gradle installDevelopmentAmp```
 * Add servlet mappings to OC's REST API (web.xml):
 
     * Open alfresco/tomcat/webapps/alfresco/WEB-INF/web.xml
     * Open OC/Trunk/war/WEB-INF/web.xml
     * Copy the ```<servlet>``` and ```<servlet-mapping>``` xml groups from the source code web.xml to Alfresco's web.xml
 
-* Start Alfresco and Verify that you can hit REST endpoints (or just try to log in to HPI)
+* Start Alfresco and verify that you can hit REST endpoints (or just try to log in to HPI)
 
 ### Installing OC in Documentum
 
