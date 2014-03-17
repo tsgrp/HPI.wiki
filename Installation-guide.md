@@ -9,7 +9,7 @@ TODO - installation guide needed.  Some thoughts:
 ## Install
 
 ### OpenContent
-Refer to OC Documentation
+Please refer to the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide)for information on how to install OpenContent.
 
 ### OpenAnnotate (Optional)
 
