@@ -9,10 +9,7 @@ TODO - installation guide needed.  Some thoughts:
 ## Install
 
 ### OpenContent
-Update before install:
-- WEB-INF/classes/dfc.properties
-- WEB-INF/classes/dctm-defaults.properties ? or tell users to put in project-placeholders.properties?
-- WEB-INF/classes/project-placeholders.properties
+Refer to OC Documentation
 
 ### OpenAnnotate (Optional)
 
