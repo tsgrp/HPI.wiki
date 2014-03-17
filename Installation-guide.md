@@ -1,7 +1,6 @@
-# Documentum Installation
 ## Download
 
-## Install
+## Documentum Installation
 
 ### OpenContent
 Please refer to the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for information on how to install OpenContent.
