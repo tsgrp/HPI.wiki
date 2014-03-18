@@ -9,3 +9,9 @@ Please refer to the [OpenContent Installation Guide](https://github.com/tsgrp/Op
 
 ### HPI
 Update before install:
+
+## Alfresco Installation
+Notes:
+
+- create hpi_administrators group
+- Will need to run webscript (or ACP?) to setup /hpi folder
