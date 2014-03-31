@@ -1,4 +1,7 @@
+**NOTE** - this guide is in development and not complete
+
 ## Download
+Download HPI from the [TSG downloads page](http://www.tsgrp.com/misc/SourceCode.jsp)
 
 ## Documentum Installation
 
