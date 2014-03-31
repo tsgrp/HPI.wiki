@@ -36,6 +36,8 @@ The following DARs must be installed to the repository that OpenContent will be 
 
 The getting started DAR is technically not required, but provides a good starting point for HPI configuration files.  It is recommended to use the default configuration and tweak it to your needs.
 
+After the DARs above are installed, ensure that there is at least one user in the `hpi_administrators` group.  Login to HPI with a user in this group to get started configuring HPI for your environment.
+
 ## Alfresco Installation
 Notes:
 
