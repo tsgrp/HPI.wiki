@@ -39,6 +39,16 @@ The getting started DAR is technically not required, but provides a good startin
 After the DARs above are installed, ensure that there is at least one user in the `hpi_administrators` group.  Login to HPI with a user in this group to get started configuring HPI for your environment.
 
 ## Alfresco Installation
+
+### OpenContent
+Please refer to the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for information on how to install OpenContent.
+
+### OpenAnnotate (Optional)
+See the OpenAnnotate install instructions above
+
+### HPI
+TODO - same as above, but no docbases
+
 Notes:
 
 - create hpi_administrators group
