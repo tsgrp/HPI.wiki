@@ -49,7 +49,7 @@ See the OpenAnnotate install instructions above
 ### HPI
 TODO - same as above, but:
 
-- no docbases, just set to one string, doesn't matter
+- no security / docbases section
 - mention that the easiest way to avoid cross domain issues is to just install the hpi.war to the alfresco tomcat
 
 Notes:
