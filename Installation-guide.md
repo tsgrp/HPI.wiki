@@ -47,7 +47,10 @@ Please refer to the [OpenContent Installation Guide](https://github.com/tsgrp/Op
 See the OpenAnnotate install instructions above
 
 ### HPI
-TODO - same as above, but no docbases
+TODO - same as above, but:
+
+- no docbases, just set to one string, doesn't matter
+- mention that the easiest way to avoid cross domain issues is to just install the hpi.war to the alfresco tomcat
 
 Notes:
 
