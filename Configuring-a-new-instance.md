@@ -1,7 +1,20 @@
 When you log into a new HPI, if a default config cannot be found, you will be redirected to the admin. Here are the basic steps for configuring HPI 2.1.
 
 ## Setup Repo
-Create the root config folder using Share/Webtop/DqMan - The path you need to create your OC project-placholders file. It Defaults to /hpi/configs
+
+**Documentum**
+Nothing to do - if you've installed the HPI dar, the folders and permissions are already setup at /hpi.
+
+**Alfresco**
+Using share, first create the hpi_administrators group and add some users to it.  Then, create the following folders:
+
+Path | Permissions
+--- | ---
+/hpi | Everyone - Contributor
+/hpi/user | Inherit permissions
+/hpi/configs | Do not inherit permissions.  Everyone - Consumer. hpi_administrators - Coordinator
+
+*Note* - this will change in the near future to be an automated WebScript
 
 ## Create an Application Config
 1. Click the plus sign by the ApplicationConfig link
