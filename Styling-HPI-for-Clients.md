@@ -6,6 +6,9 @@ To do any of the following, first create the folders **assets/css/styles** in yo
 To override default variables or mixins, copy **{HPI_ROOT}/assets/css/styles/core.styl** to your project. Change any variables for your client.
 
 ### Overriding Logos & the Favicon
+TODO
 
+To override the 'H' favicon, create the **assets/img** folders in your client project folder. Then create a favicon.ico file that is the same size as the default favicon and place it in the img folder. 
 
 ### Creating Styles for Your Client's Modules and Actions
+TODO
