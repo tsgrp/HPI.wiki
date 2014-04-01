@@ -64,7 +64,7 @@ The following should be considered required reading for analysts and developers.
 
 [[Stylus in HPI]]
 
-[[Styling your HPI Modules]]
+[[Styling Your HPI Modules]]
 
 [[Styling HPI for Clients]]
 
