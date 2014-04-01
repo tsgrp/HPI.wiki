@@ -18,6 +18,9 @@ Path | Permissions
 
 *Note* - this will change in the near future to be an automated WebScript
 
+## HPI 2.2
+TODO...
+
 ## HPI 2.1
 
 ### Create an Application Config
