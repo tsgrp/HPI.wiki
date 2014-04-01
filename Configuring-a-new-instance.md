@@ -3,9 +3,11 @@ When you log into a new HPI, if a default config cannot be found, you will be re
 ## Setup Repo
 
 **Documentum**
+
 Nothing to do - if you've installed the HPI dar, the folders and permissions are already setup at /hpi.
 
 **Alfresco**
+
 Using share, first create the hpi_administrators group and add some users to it.  Then, create the following folders:
 
 Path | Permissions
