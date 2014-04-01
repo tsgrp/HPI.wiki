@@ -25,9 +25,10 @@ Basic variables and mixins for HPI are found in **{HPI_ROOT}/assets/css/styles/c
 
 ```html
 $color-primary = #ff6e41;               // main color for headers, links, etc
-$color-primary-fadeto = #E83A00;        // used for gradients, should be a slightly darker color than $color-primary
-$color-primary-dark = #4b4b4b;		// secondary contrasting color for headers, links, etc
-$font-color-primary = #4b4b4b;
+$font-color-primary = #4b4b4b;          // main font color
+...
 ```
 
 General HPI styles you shouldn't override for your client are found in **{HPI_ROOT}/assets/css/styles/hpi.styl**. These are high level styles that apply to the entire application.
+
+
