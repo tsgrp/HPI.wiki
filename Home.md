@@ -60,7 +60,7 @@ The following should be considered required reading for analysts and developers.
 
 ## Style
 
-[[Style - General CSS Guidelines and Stylus (.styl) Usage]]
+[[General CSS and Stylus Guidelines]]
 
 [[Style - Actions]]
 
