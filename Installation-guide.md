@@ -18,7 +18,7 @@ To install OpenAnnotate, simply deploy the OpenAnnotate.war file to your Java ap
 ### HPI
 Before installing HPI, you must update configurations based on your environment.  Open the hpi.war file using a Zip viewer such as 7-zip and edit the assets/require.js file.  Alternatively, you can explode the war file, edit the file, and then re-create the war file.
 
-1. Open the assets/require.js file and search for the following string (include double quotes): "config"
+1. Open the assets/require.js file and search for the following string (include double quotes and colon at the end): `"config":`
 1. Update the following configurations:
   - Under app:
     - openAnnotateURL - set to the full URL of OpenAnnotate if you are deploying OA
