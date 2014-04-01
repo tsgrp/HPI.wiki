@@ -1,4 +1,4 @@
-### Stylus File Location
+### File Locations
 Module-specific Stylus files are found in **{HPI_ROOT}/assets/css/styles/{modulename}/{modulename}.styl**
 - If you are creating a new module, follow the above folder structure.
 - If you are modifying an existing module, look for a .styl file first, and feel free to create one if one doesn't exist.
@@ -37,3 +37,8 @@ In order to make sure your styles don’t interfere with HPI core or other modul
 	}
 	```
 
+### General Tips
+If you're not sure where to start when laying out and styling your module:
+1. First, familiarize yourself with all the elements Bootstrap 2 already provides. http://getbootstrap.com/2.3.2/
+2. Then look at existing modules in HPI to find good layouts similar to what you need and mimic them. This will also help maintain consistency across the app.
+3. Work with others with CSS experience for suggestions.
