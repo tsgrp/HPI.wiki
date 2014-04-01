@@ -62,7 +62,9 @@ The following should be considered required reading for analysts and developers.
 
 [[General CSS and Stylus Guidelines]]
 
-[[Stylus in HPI & Styling Your Modules]]
+[[Stylus in HPI]]
+
+[[Styling your HPI Modules]]
 
 [[Styling HPI for Clients]]
 
