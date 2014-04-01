@@ -39,6 +39,6 @@ In order to make sure your styles don’t interfere with HPI core or other modul
 
 ## General Tips
 If you're not sure where to start when laying out and styling your module:
-1. First, familiarize yourself with all the elements Bootstrap 2 already provides. http://getbootstrap.com/2.3.2/
-2. Then look at existing modules in HPI to find good layouts similar to what you need and mimic them. This will also help maintain consistency across the app.
-3. Work with others with CSS experience for suggestions.
+- First, familiarize yourself with all the elements Bootstrap 2 already provides. http://getbootstrap.com/2.3.2/
+- Then look at existing modules in HPI to find good layouts similar to what you need and mimic them. This will also help maintain consistency across the app.
+- Work with others with CSS experience for suggestions.
