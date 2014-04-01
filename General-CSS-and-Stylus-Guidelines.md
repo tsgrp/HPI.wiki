@@ -2,7 +2,9 @@
 
 ## General Style Guidelines & Stylus Usage
 
-HPI employs the use of [Stylus](http://learnboost.github.io/stylus/) which is a CSS preprocessor. It allows us to simplify CSS syntax, reduce file sizes, and includes functions and variables to make our stylesheets more dynamic... all while outputting plain ol' CSS in the end.
+HPI employs the use of [Stylus](http://learnboost.github.io/stylus/) which is a CSS preprocessor (like SASS or LESS). It allows us to simplify CSS syntax, reduce file sizes, and includes functions and variables to make our stylesheets more dynamic... all while outputting plain ol' CSS in the end.
+
+Stylus can be installed with node and works well with grunt, making it a good preprocessor candidate for HPI. Done properly, we can easily control the color scheme and other look and feel items for our clients.
 
 There is no point in re-documenting the [Stylus docs](https://github.com/LearnBoost/stylus) -- they'll provide most of the helpful shortcuts and conventions that make up the syntax, but we'll go over some of the more common cases in HPI here.
 
