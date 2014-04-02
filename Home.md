@@ -60,7 +60,7 @@ The following should be considered required reading for analysts and developers.
 
 ## Style
 
-[[General CSS and Stylus Guidelines]]
+[[Stylus and General CSS Guidelines]]
 
 [[Stylus in HPI]]
 
