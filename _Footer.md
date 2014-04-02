@@ -1,2 +1,1 @@
-**Footer**
-Copyright 2014 Technology Services Group
+&copy; 2014 Technology Services Group
