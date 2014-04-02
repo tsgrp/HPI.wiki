@@ -16,18 +16,12 @@ To override the HPI logo on the login page and in the top left corner of the app
 
 4. **Option 2:** If you want to rename the logos with your client name, save them in your img folder and in your **{clientname}.styl**, add the following:
 
-
-
-
-
-
-
 	```css
 	div.navbar div.logo-and-loading .nav-logo {
-		background-image: url('styles/img/{myclientlogosmall}.png');
+		background-image: url('styles/img/{clientlogonamesmall}.png');
 	}
 	body.login div.login-form div.login-form-logo {
-		background-image: url('styles/img/{myclientlogolight}.png');
+		background-image: url('styles/img/{clientlogonamelight}.png');
 	}
 	```
 
