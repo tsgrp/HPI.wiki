@@ -1,5 +1,4 @@
-![Stylus](http://learnboost.github.io/stylus/docs/graphics/Logos/stylus.png)
-![Stylus](images/stylus-logo.jpg)
+![Stylus](images/stylus-logo.png)
 
 ## General Style Guidelines & Stylus Usage
 
