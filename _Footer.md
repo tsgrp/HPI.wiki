@@ -1,1 +1,1 @@
-&copy; 2014 Technology Services Group
+High Performance Interface (HPI) &copy; 2014 Technology Services Group
