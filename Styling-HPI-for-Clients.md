@@ -18,10 +18,10 @@ To override the HPI logo on the login page and in the top left corner of the app
 
 	```css
 	div.navbar div.logo-and-loading .nav-logo {
-		background-image: url('styles/img/{clientlogonamesmall}.png');
+		background-image: url('styles/img/{clientlogonamesmall}.png');
 	}
-	body.login div.login-form div.login-form-logo {
-		background-image: url('styles/img/{clientlogonamelight}.png');
+	body.login div.login-form div.login-form-logo {
+		background-image: url('styles/img/{clientlogonamelight}.png');
 	}
 	```
 
@@ -29,7 +29,7 @@ To override the HPI logo on the login page and in the top left corner of the app
 To override the 'H' favicon, create the **assets/img** folders in your client project folder. Then create a favicon.ico file that is the same size as the default favicon and place it in the img folder. 
 
 ## Creating Styles for Your Client's Modules and Actions
-If you have client-specific modules or general CSS overrides, create the file **{yourclientname}.styl** in the styles folder you created above. Copy **{HPI_ROOT}/assets/css/client.css** to your project css folder and add the following import:
+If you have client-specific modules or general CSS overrides, create the file **{yourclientname}.styl** in the styles folder you created above. Copy **{HPI_ROOT}/assets/css/client.css** to your project css folder and add the following import:
 ```css
 @import "styles/{yourclientname}.styl";
 ```
