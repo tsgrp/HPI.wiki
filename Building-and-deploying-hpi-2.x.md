@@ -138,7 +138,9 @@ There are a few deployment levels as follows:
 
 The first deployment level is useful for development and runs on a node server. Use the server target to start a server and 'watch' the application files. When you change a file in your application it is automatically deployed to the server (this can take a few seconds). So all you have to do is refresh the page.
 
-    grunt server --project=myproject --env=computername
+    grunt clean server --project=myproject --env=computername
+
+The clean command is important, because if you deleted files, they will remain in the BUILD folder the next time you build, which will cause a false sense of security since these files are really gone.
 
 The next two levels are debug and release. They are almost the same, expect in release all js and css files are minified and compressed. With these levels you have two target options:
 
