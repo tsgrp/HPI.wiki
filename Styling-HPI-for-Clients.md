@@ -35,7 +35,7 @@ Then you have two options:
 To override the 'H' favicon, create the **assets/img** folders in your client project folder. Then create a favicon.ico file that is the same size as the default favicon and place it in the img folder. 
 
 ## Creating Styles for Your Client's Modules and Actions
-If you have client-specific modules or general CSS overrides, create the file **{yourclientname}.styl** in the styles folder you created above. Copy **{HPI_ROOT}/assets/css/client.css** to your project css folder and add the following import:
+If you have client-specific modules, actions, or general CSS overrides, **do not add your styles in core stylus files.** Instead, create the file **{yourclientname}.styl** in the styles folder you created above. Copy **{HPI_ROOT}/assets/css/client.css** to your project css folder and add the following import:
 ```css
 @import "styles/{yourclientname}.styl";
 ```
