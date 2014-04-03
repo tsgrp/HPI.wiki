@@ -9,6 +9,9 @@ Download HPI from the [TSG downloads page](http://www.tsgrp.com/misc/SourceCode.
 Please refer to the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for information on how to install OpenContent.
 
 ### OpenAnnotate (Optional)
+
+**TODO** - need to update the OC URL property
+
 To install OpenAnnotate, simply deploy the OpenAnnotate.war file to your Java application server of choice.  Using Apache Tomcat as an example:
 
 1. Stop Tomcat
