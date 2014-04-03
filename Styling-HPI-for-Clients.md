@@ -16,7 +16,7 @@ To override the HPI logo on the login page and in the top left corner of the app
 
 Then you have two options:
 
-1. **Option 1:** Save the logos with the same names as the core logos (logo-small.png and logo-small-light.png) and save them in your client img folder.
+1. **Option 1:** Save the logos with the same names as the core logos (logo-small.png and logo-small-light.png) and save them in the client img folder you just created.
 
 2. **Option 2:** If you want to rename the logos with your client name, save them in your img folder and in your **{clientname}.styl**, add the following:
 
