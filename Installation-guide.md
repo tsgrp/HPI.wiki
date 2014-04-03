@@ -47,12 +47,12 @@ Please refer to the [OpenContent Installation Guide](https://github.com/tsgrp/Op
 See the OpenAnnotate install instructions above
 
 ### HPI
-TODO - same as above, but:
+See the HPI install instructions above, keeping in mind the following notes:
 
-- no security / docbases section
-- mention that the easiest way to avoid cross domain issues is to just install the hpi.war to the alfresco tomcat
+- Since OpenContent is installed as a subsystem to a single Alfresco repository, there is no security / docbases section in the config
+- The easiest way to avoid cross domain issues is to simply install the hpi.war to the tomcat embedded into Alfresco.  As mentioned above, HPI can be installed to a different server, but must be fronted with Apache so that it looks like to the browser that both HPI and OpenContent are on the same server & port.
 
-Notes:
+After installing OpenContent and HPI, follow these steps to get started using HPI:
 
-- create hpi_administrators group
-- Will need to run webscript (or ACP?) to setup /hpi folder
+1. Login to Alfresco Share as an administrator.  Create a group called 'hpi_administrators' and add at least one user.
+1. TODO - ACP description here..
