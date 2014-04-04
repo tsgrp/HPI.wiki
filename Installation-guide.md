@@ -52,7 +52,10 @@ After the DARs above are installed, ensure that there is at least one user in th
 Please refer to the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for information on how to install OpenContent.
 
 ### OpenAnnotate (Optional)
-See the OpenAnnotate install instructions above
+See the OpenAnnotate install instructions above.  However, the endpoint address when using Alfresco is:
+
+    endpointAddress=http://${alf-tomcat-server}:${alf-tomcat-port}/alfresco/rest
+
 
 ### HPI
 See the HPI install instructions above, keeping in mind the following notes:
