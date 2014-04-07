@@ -21,6 +21,8 @@ To install OpenAnnotate, simply deploy the updated OpenAnnotate.war file to your
 1. Place the OpenAnnotate.war file in the ${tomcat.home}/webapps folder
 1. Start Tomcat
 
+Please note that HPI and OpenAnnotate are not on the same release schedule.  If you would like, check to see if a more recent version of OpenAnnotate has been released on our downloads page.  
+
 ### HPI
 Before installing HPI, you must update configurations based on your environment.  Open the hpi.war file using a Zip viewer such as 7-zip and edit the assets/require.js file.  Alternatively, you can explode the war file, edit the file, and then re-create the war file.
 
