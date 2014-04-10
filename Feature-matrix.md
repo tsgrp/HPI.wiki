@@ -131,7 +131,7 @@ HPI Indexer | 2.1 | No | Yes* | No
 *The scenario is fairly specific currently and will need additional development before it's truly out of the box
 
 ### Other HPI Features
-Feature | Version Documentum | Alfresco | Lucene/Solr
+Feature | Version | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | --- | ---
 Picklist - Static (Admin defined adhoc) |  | No | No | No
 Picklist - OpenContent (also static lists in OC) | 2.1 | Yes (via DQL) | Yes (via Lucene) | Yes (via SQL)
