@@ -4,20 +4,21 @@ This page details common HPI features and the level of support for Documentum, A
 **Notes**
 * This document should not be used as a Functional Requirements Spec (FRS).
 * A feature marked 'Not Tested' means that it was written in generic code and tested for one of our backend repositories, but has not yet been tested for others.  Based on how HPI and OC work, the action *should* work.  Most likely, this scenario arises when a client wants to implement a feature and their chosen back-end is Alfresco.  If we write the feature using generic code, the feature *should* work for Documentum as well, but since the client is Alfresco, it hasn't been tested yet.
+* The version column notes the initial version the feature was introduced.  However, it may not have been implemented on all platforms.  So, you may see some rows where there is a version number in parentheses next to 'Yes'.  This means that it was implemented for the corresponding repository for that release.
 
 ## HPI Feature Matrix
 
 ### HPI Search
-Feature | Documentum | Alfresco | Lucene/Solr
---- | --- | --- | ---
-Tableview | Yes | Yes | Yes
-Gridview | Yes, but thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
-Listview | Yes, but thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
-Faceted Search | No - need to integrate with xPlore for facets | Yes | No, need to integrate with Lucene for facets
-Cascading Attributes | Yes | No (scheduled for Q1 2014) | No (scheduled for Q1 2014)
-Quick Search | Yes (searches full text, object_name and title) | Yes (uses Alfresco's 'allproperties'<sup>2</sup>) | Yes (searches full text, object name and title)
-User Saved Search | Yes | Yes | No
-Search on all versions | Planned for Jan 2014 | No<sup>1</sup> | N/A
+Feature | Version | Documentum | Alfresco | Lucene/Solr
+--- | --- | --- | --- | ---
+Tableview | 2.1 | Yes | Yes | Yes
+Gridview | 2.1 |Yes, but thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
+Listview | 2.1 |Yes, but thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
+Faceted Search | 2.1 |No - need to integrate with xPlore for facets | Yes | No, need to integrate with Lucene for facets
+Cascading Attributes | 2.1 | Yes | No | Yes (2.2)
+Quick Search | 2.1 | Yes (searches full text, object_name and title) | Yes (uses Alfresco's 'allproperties'<sup>2</sup>) | Yes (searches full text, object name and title)
+User Saved Search | 2.1 | Yes | Yes | No
+Search on all versions | 2.1 | Yes | No<sup>1</sup> | N/A
 
 Notes:
 - <sup>1</sup> Although we have not implemented search on all versions in Alfresco, this is not an issue for the Compliance Solution module in the Active Wizard.  This is because every major version is a new node in the repository.  In other words, versions 1.0 & 2.0 Superseded can be searched with no issues for users that have access to them even though v3.0 is Effective.  This is because all three versions are separate nodes in the repository.
