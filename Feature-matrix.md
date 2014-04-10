@@ -49,7 +49,7 @@ Add to Collection | 2.1 | Yes | Yes | No
 Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No
 Annotate | 2.1 | Yes | Yes | No
 Bulk Properties | 2.1 | Yes | Not Tested | N/A
-Bulk Upload <sup>2</sup>| N/A | Planned for 2.2 | Not Tested | No
+Bulk Upload <sup>2</sup>|  | Planned for 2.2 | Not Tested | No
 Cancel Checkout | 2.1 | Yes | Yes | No
 Cancel Form <sup>1</sup> | 2.1 | Yes | No | No
 Cancel Workflow <sup>1</sup> | 2.1 | Yes | No | No
@@ -109,29 +109,29 @@ Notes:
 - <sup>4</sup> Action is deprecated and will be removed.
 
 ### HPI Dashboard
-Feature | Documentum | Alfresco | Lucene/Solr
---- | --- | --- | ---
-Saved Search (Admin) | Yes | Yes | Yes
-Indexer Inbox | No | Yes | N/A
-Active Wizard Inbox | Yes | No | N/A
-Recent Objects | Yes | Yes | Not Tested
+Feature | Version | Documentum | Alfresco | Lucene/Solr
+--- | --- | --- | --- | ---
+Saved Search (Admin) | 2.1 | Yes | Yes | Yes
+Indexer Inbox | 2.1 | No | Yes | N/A
+Active Wizard Inbox | 2.1 | Yes | No | N/A
+Recent Objects | 2.2 | Yes | Yes | Not Tested
 
 ### HPI Indexer
 The HPI indexer has only been implemented on Alfresco, so this section will be pretty simple for now.
 
 Also - The Indexer admin needs some work to be integrated into the HPI 2.2 admin.
 
-Feature | Documentum | Alfresco | Lucene/Solr
---- | --- | --- | ---
-HPI Indexer | No | Yes* | No
+Feature | Version | Documentum | Alfresco | Lucene/Solr
+--- | --- | --- | --- | ---
+HPI Indexer | 2.1 | No | Yes* | No
 
 *The scenario is fairly specific currently and will need additional development before it's truly out of the box
 
 ### Other HPI Features
-Feature | Documentum | Alfresco | Lucene/Solr
---- | --- | --- | ---
-Picklist - Static (Admin defined adhoc) | No | No | No
-Picklist - OpenContent (also static lists in OC) | Yes (via DQL) | Yes (via Lucene) | Yes (via SQL)
-Picklist - Web Service | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)
-Picklist - Data Dictionary | No | Yes | No
-MSG Email Processing Upon Import - see [here] (https://github.com/tsgrp/hpi/wiki/Drag-and-Drop-Outlook-MSG-Files) | Yes | No | N/A
+Feature | Version Documentum | Alfresco | Lucene/Solr
+--- | --- | --- | --- | ---
+Picklist - Static (Admin defined adhoc) |  | No | No | No
+Picklist - OpenContent (also static lists in OC) | 2.1 | Yes (via DQL) | Yes (via Lucene) | Yes (via SQL)
+Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)
+Picklist - Data Dictionary | 2.1 | No | Yes | No
+MSG Email Processing Upon Import - see [here] (https://github.com/tsgrp/hpi/wiki/Drag-and-Drop-Outlook-MSG-Files) | 2.1 | Yes | No | N/A
