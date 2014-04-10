@@ -30,73 +30,74 @@ Notes:
 - Items here are for features of the stage that are not OpenContent Actions.  See below for OC Action support.
 - The HPI Stage is not supported for 'HPI Portal' implementations against Lucene/Solr
 
-Feature | Documentum | Alfresco
---- | --- | --- | ---
-Recent Documents | Yes | Not Tested
-Relation-based Relationships | Yes | Yes
-Query-based Relationships | Yes | Planned for Q1 2014
-Folder Tags | Yes | Planned for Q1 2014 
-Show Annotated PDF | Yes | Not Tested
+Feature | Version | Documentum | Alfresco
+--- | --- | --- | --- | ---
+Recent Documents | 2.2 | Yes | Not Tested
+Relation-based Relationships | 2.1 | Yes | Yes
+Query-based Relationships | 2.2 | Yes | Yes
+Folder Tags | 2.1 | Yes | Yes (2.2) 
+Show Annotated PDF | 2.1 | Yes | Not Tested
 
 ### OpenContent Actions
-Feature | Documentum | Alfresco | Lucene/Solr
---- | --- | --- | ---
-Acquire Workflow Task <sup>1</sup> | Yes | No | No
-Add Documents <sup>2</sup>| Yes | Yes | No
-Add Relationship | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
-Add to Collection | Yes | Yes | No
-Add to Collection (Doc Viewer) | Yes | Yes | No
-Annotate | Yes | Yes | No
-Bulk Properties | Yes | Not Tested | N/A
-Bulk Upload <sup>2</sup>| Yes | Not Tested | No
-Cancel Checkout | Yes | Yes | No
-Cancel Form <sup>1</sup> | Yes | No | No
-Cancel Workflow <sup>1</sup> | Yes | No | No
-Change Collection Visibility | Yes | Yes | No
-Checkin | Yes | Yes | N/A
-Checkout | Yes | Yes | N/A
-Close Form <sup>1</sup> | Yes | No | No
-Combine PDF | Yes | Not Tested | Not Tested
-Complete Approval Route <sup>1</sup> | Yes | No | No
-Complete Review Route <sup>1</sup> | Yes | No | No
-Complete Task <sup>3</sup> | No | No | No
-Create Folder | Yes | Yes | No
-Create Folder (No Context) | Yes | Yes | No
-Create Related Form <sup>1</sup>| No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No
-Create Wizard Form <sup>1</sup>| Yes | No | No
-Create Wizard Form (From Workflow Docs) <sup>1</sup>| Yes | No | No
-Delegate Workflow Task <sup>1</sup>| Yes | No | No
-Delete Document | Yes | Yes | No
-Delete Documents | Yes | Yes | No
-Delete Notification | Yes | Yes | No
-Document Notes | Yes | Not Tested | No
-Download As Zip | Yes | Yes | Yes
-Download Document | Yes | Yes | Yes
-Export Folder | Yes | Not Tested | No
-Export Search Results | Yes | Yes | Yes
-Folder Notes | Yes | No (planned for Q1 2014) | No
-Get Lock Owner | Yes | Yes | N/A
-OpenContent URL | Yes (limited functionality for only r_object_id) | No | No
-Power Promote <sup>1</sup> | Yes | No | No
-Power Promote (From Collection) <sup>1</sup> | Yes | No | No
-Reassign Workflow Task <sup>1</sup> | Yes | No | No
-Remove From Collection | Yes | Yes | No
-Remove Relationship | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
-Resume (Edit) Form <sup>1</sup> | Yes | No | No
-Run Impact Assessment <sup>1</sup>| No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No
-Send Email | Yes | No (planned for Q1 2014) | No
-Send Notification - Document | Yes | Yes | No
-Send Notification - Folder (Not yet working) | No | No | No
-Set Effective Dates <sup>1</sup> | Yes | No | No
-Set Effective Dates (From Collection) <sup>1</sup> | Yes | No | No
-Simple Add Document <sup>4</sup>| Yes | Not Tested | No
-Start Wizard Approval Workflow <sup>1</sup> | Yes | No | No
-Start Wizard Review Workflow <sup>1</sup> | Yes | No | No
-Start Workflow <sup>3</sup> | No | No | No
-Upload New Version<sup>4</sup> | Yes | Not Tested | N/A
-View/Edit Properties | Yes | Yes | Yes (view) No (edit)
-View Versions | Yes | Yes | N/A
-View Workflow Status <sup>1</sup> | Yes | No | No
+
+Feature | Version | Documentum | Alfresco | Lucene/Solr
+--- | --- | --- | --- | ---
+Acquire Workflow Task <sup>1</sup> | 2.1 | Yes | No | No
+Add Documents <sup>2</sup>| 2.1 | Yes | Yes | No
+Add Relationship | 2.0 | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
+Add to Collection | 2.1 | Yes | Yes | No
+Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No
+Annotate | 2.1 | Yes | Yes | No
+Bulk Properties | 2.1 | Yes | Not Tested | N/A
+Bulk Upload <sup>2</sup>| N/A | Planned for 2.2 | Not Tested | No
+Cancel Checkout | 2.1 | Yes | Yes | No
+Cancel Form <sup>1</sup> | 2.1 | Yes | No | No
+Cancel Workflow <sup>1</sup> | 2.1 | Yes | No | No
+Change Collection Visibility | 2.1 | Yes | Yes | No
+Checkin | 2.1 | Yes | Yes | N/A
+Checkout | 2.1 | Yes | Yes | N/A
+Close Form <sup>1</sup> | 2.1 | Yes | No | No
+Combine PDF | 2.1 | Yes | Not Tested | Not Tested
+Complete Approval Route <sup>1</sup> | 2.1 | Yes | No | No
+Complete Review Route <sup>1</sup> | 2.1 | Yes | No | No
+Complete Task <sup>3</sup> | 2.1 | No | No | No
+Create Folder | 2.1 | Yes | Yes | No
+Create Folder (No Context) | 2.1 | Yes | Yes | No
+Create Related Form <sup>1</sup> | 2.1 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No
+Create Wizard Form <sup>1</sup> | 2.1 | Yes | No | No
+Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | No | No
+Delegate Workflow Task <sup>1</sup> | 2.1 | Yes | No | No
+Delete Document | 2.1 | Yes | Yes | No
+Delete Documents | 2.1 | Yes | Yes | No
+Delete Notification | 2.1 | Yes | Yes | No
+Document Notes | 2.1 | Yes | Not Tested | No
+Download As Zip | 2.1 | Yes | Yes | Yes
+Download Document | 2.1 | Yes | Yes | Yes
+Export Folder | 2.2 | Yes | Not Tested | No
+Export Search Results | 2.1 | Yes | Yes | Yes
+Folder Notes | 2.1 | Yes | Yes (2.2) | No
+Get Lock Owner | 2.1 | Yes | Yes | N/A
+OpenContent URL | 2.1 | Yes (limited functionality for only r_object_id) | No | No
+Power Promote <sup>1</sup> | 2.1 | Yes | No | No
+Power Promote (From Collection) <sup>1</sup> | 2.1 | Yes | No | No
+Reassign Workflow Task <sup>1</sup> | 2.1 | Yes | No | No
+Remove From Collection | 2.1 | Yes | Yes | No
+Remove Relationship | 2.0 | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
+Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | No | No
+Run Impact Assessment <sup>1</sup> | 2.0 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No
+Send Email | 2.1 | Yes | Yes (2.2) | No
+Send Notification - Document | 2.1 | Yes | Yes | No
+Send Notification - Folder (Placeholder) |  | No | No | No
+Set Effective Dates <sup>1</sup> | 2.1 | Yes | No | No
+Set Effective Dates (From Collection) <sup>1</sup> | 2.1 | Yes | No | No
+Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No
+Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | No | No
+Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | No | No
+Start Workflow <sup>3</sup> | 2.1 | No | No | No
+Upload New Version<sup>4</sup> | 2.1 | Yes | Not Tested | N/A
+View/Edit Properties | 2.1 | Yes | Yes | Yes (view) No (edit)
+View Versions | 2.1 | Yes | Yes | N/A
+View Workflow Status <sup>1</sup> | 2.1 | Yes | No | No
 
 Notes:
 - <sup>1</sup> These tasks are Active Wizard specific.  More notes:
