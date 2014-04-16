@@ -18,7 +18,7 @@ In the above case, we could setup a query based relationship to show related cla
 
 ### Folder Tags 
 
-Originally a feature in HPI 1.x, folder tags sort child documents on the stage based off a repeating attribute shared by the parent folder and any child documents. It sorts them under fake sub folders keyed by the values of the 'folder tags' attribute. The default attribute is 'keywords'.
+Originally a feature in HPI 1.x, folder tags (also known as categories) sort child documents on the stage based off a repeating attribute shared by the parent folder and any child documents. It sorts them under fake sub folders keyed by the values of the 'folder tags' attribute. The default attribute is 'keywords'.
 
 If you want to change the folder tags attribute from the default: keywords, edit your project-placeholders.properties file in OC and set the attribute restHpi.folderTagsAttr to the desired attribute.
 
