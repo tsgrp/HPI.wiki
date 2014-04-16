@@ -64,7 +64,10 @@ The following users are available to use for demo purposes.  See the HPI Product
   - HPI Administrators
     - ballen
     - gsteimer
+    - clewis
 - edge2.tsgrp.com
   - HPI Administrators
     - ballen
     - gsteimer
+    - clewis
+
