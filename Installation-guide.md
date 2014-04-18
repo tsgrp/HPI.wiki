@@ -78,3 +78,4 @@ After installing OpenContent and HPI, follow these steps to get started using HP
     /configs
     /user
   ```
+1. Navigate to `http://{alfresco-server}:{alfresco-port}/hpi` and log into HPI as an hpi_administrator
