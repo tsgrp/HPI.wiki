@@ -46,6 +46,15 @@ The getting started DAR is technically not required, but provides a good startin
 
 After the DARs above are installed, ensure that there is at least one user in the `hpi_administrators` group.  Login to HPI with a user in this group to get started configuring HPI for your environment.
 
+### Trac Setup
+In order for HPI to process any custom types properly, you must follow these steps:
+
+1. Login to HPI as an hpi_administrator
+1. In the admin, edit the 'default' Object Type Config (OTC)
+  - In hpi 2.2, this will be found under the 'default' trac
+1. And any folder and document types to the default OTC that you would like to view in HPI
+  - Optionally, setup labels for the attributes as well as configure other attribute settings (ex: required / not required)
+
 ## Alfresco Installation
 
 ### OpenContent
@@ -79,3 +88,4 @@ After installing OpenContent and HPI, follow these steps to get started using HP
     /user
   ```
 1. Navigate to `http://{alfresco-server}:{alfresco-port}/hpi` and log into HPI as an hpi_administrator
+1. Follow the Trac Setup instructions above
