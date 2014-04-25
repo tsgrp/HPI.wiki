@@ -1,14 +1,16 @@
 Follow the steps on this page to setup Scanning paper documents into HPI.  Note that at this time, HPI only supports the **plugin** version of ICS, which will only work on Chrome and FireFox.  IE support will be added at a later time, upon client request.
 
 ## Install Dynamsoft Image Capture Suite
-- For TSGers, you can find ICS in the setup/dynamsoft folder in SVN
+- For TSGers, you can find ICS and license information in the setup/dynamsoft folder in SVN
   - TSG has a NFR (Not for Resale) license.  **DO NOT GIVE OUT** this license key.
 - If you're evaluating HPI, go to https://www.dynamsoft.com/ to get a trial license.
 
 **Installation Instructions**
+
 1. TBD
 
 **Generate license key**
+
 1. Open up the Dynamsoft Licensing Tool (under Image Capture Suite 9.0 folder in your start menu)
 1. Add License numbers for the ICS tool and OCR modules
 1. Select the "Web TWAIN Plug-in" item in the table and click "Generate Key"
