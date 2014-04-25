@@ -1,7 +1,7 @@
 Follow the steps on this page to setup Scanning paper documents into HPI.  Note that at this time, HPI only supports the **plugin** version of ICS, which will only work on Chrome and FireFox.  IE support will be added at a later time, upon client request.
 
 ## Install Scanner Drivers
-You must have a TWAIN-compliant scanner plugged into your machine in order to scan documents. 
+You must have a TWAIN-compliant scanner plugged into your machine with the proper drivers installed in order to scan documents. 
 
 For TSGers, talk to Tony about getting the portable Ambir bar scanner and software.
 
