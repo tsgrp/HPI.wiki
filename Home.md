@@ -107,6 +107,8 @@ The following should be considered required reading for analysts and developers.
 
 [[Notifications]]
 
+[[Scanning with OpenCapture]]
+
 [[Drag and Drop Outlook MSG Files]]
 
 [[Chained Actions]]
