@@ -40,7 +40,7 @@ Take the login form (abridged):
 
 	<div class="login-field">
 		<div class="border-wrapper">
-			<input id="login-password-input type="password" placeholder="Your Password" data-bind="value: password"/>
+			<input id="login-password-input" type="password" placeholder="Your Password" data-bind="value: password"/>
 		</div>
 		<div class="clearfix"></div>
 	</div>
