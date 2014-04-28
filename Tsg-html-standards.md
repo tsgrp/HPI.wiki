@@ -33,7 +33,7 @@ Take the login form (abridged):
 <form class="login">
 	<div class="login-field">
 		<div class="border-wrapper">
-			<input id="login-username-input" type="text" placeholder="Your Username" data-bind="value: username"/ autofocus>
+			<input id="login-username-input" type="text" placeholder="Your Username" data-bind="value: username" autofocus />
 		</div>
 		<div class="clearfix"></div>
 	</div>
