@@ -13,7 +13,7 @@ This will create files in the **DIST** folder that can be placed into an directo
         * Include conf/extra/httpd-vhosts.conf
 
 
-#### Defining a Directory (Pointing to your files)
+#### Defining a Directory (Pointing to your files if serving hpi directly from Apache)
 Although Apache servers can be set up in any number of ways, these instructions will assume a vanilla build from source code found at [the Apache HTTP Server Project website](http://httpd.apache.org/). In your **apache2/conf** directory, you'll find **httpd.conf** which defines the configuration for your server. This configuration file will define a default directory (**apache2/htdocs**) to place the files you found in the DIST folder after building with Grunt. You could modify this directory to specify a more obvious location such as /var/www/<directoryName>/.
 
 #### Defining a VirtualHost (Proxying OpenContent)
