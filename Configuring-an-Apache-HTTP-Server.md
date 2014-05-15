@@ -30,15 +30,12 @@ AllowEncodedSlashes On
 
 #proxy /alfresco calls to the alfresco server
 ProxyPass /alfresco http://alfrescoServerName:8080/alfresco
-ProxyPassReverse /alfresco http://alfrescoServerName:8080/alfresco
 
-#can optionally use ajp instead of http to make the requests
+#could optionally use ajp instead of http to make the requests
 #ProxyPass /alfresco ajp://alfrescoServerName:8009/alfresco
-#ProxyPassReverse /alfresco ajp://alfrescoServerName:8009/alfresco
 
 #if running hpi on Tomcat (a separate tomcat from the Alfresco tomcat) then proxy to that tomcat to allow users to go to http://foo.com and direct them to the hpi running on 
 #ProxyPass /hpi ajp://tomcatServerName:8009/hpi
-#ProxyPassReverse /hpi ajp://tomcatServerName:8009/hpi
 
 </VirtualHost>
 ```
