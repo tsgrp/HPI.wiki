@@ -89,7 +89,7 @@ Run Impact Assessment <sup>1</sup> | 2.0 | No | Worked only in HPI 2.0.  Has not
 Send Email | 2.1 | Yes | Yes (2.2) | No
 Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A
 Send Notification - Document | 2.1 | Yes | Yes | No
-Send Notification - Folder (Placeholder) |  | No | No | No
+Send Notification - Folder | 2.2 | Yes | Yes | N/A
 Set Effective Dates <sup>1</sup> | 2.1 | Yes | No | No
 Set Effective Dates (From Collection) <sup>1</sup> | 2.1 | Yes | No | No
 Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No
