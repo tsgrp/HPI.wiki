@@ -39,6 +39,8 @@ Welcome to the hpi wiki!
 
 [[Demo Servers]]
 
+[[HPI Upgrade Information]]
+
 ## Developer Resources
 
 [[3rd Party Plugins and FrameWorks]] 
