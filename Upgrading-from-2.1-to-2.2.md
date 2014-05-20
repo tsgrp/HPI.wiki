@@ -1,3 +1,6 @@
+## Alfresco
+No updates needed.
+
 ## Documentum
 
 ### hpi_emailed relationship type
@@ -5,6 +8,3 @@ In HPI 2.2, the hpi_emailed relationship type changed slightly.  In the 2.2 code
 
 - Write up a quick Java main to query the objects and make the updates.
 - Make the updates via DQL.  In the past, we've used an excel spreadsheet to dump the data and generate the queries quickly.
-
-## Alfresco
-No updates needed.
