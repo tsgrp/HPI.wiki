@@ -1,0 +1,10 @@
+## Documentum
+
+### hpi_emailed relationship type
+In HPI 2.2, the hpi_emailed relationship type changed slightly.  In the 2.2 codebase, we expect the hpi_email_message object to be the parent type in the relationship and dm_document to be the child type.  HPI 2.1 was reversed.  If you are upgrading from 2.1 to 2.2 and use the hpi_emailed relationship, you'll have to swap the object ID's in all of the dm_relation objects where the relation_name is 'hpi_emailed'.  This can be done in a number of ways:
+
+- Write up a quick Java main to query the objects and make the updates.
+- Make the updates via DQL.  In the past, we've used an excel spreadsheet to dump the data and generate the queries quickly.
+
+## Alfresco
+No updates needed.
