@@ -12,9 +12,9 @@ Using share, first create the hpi_administrators group and add some users to it.
 
 Path | Permissions
 --- | ---
-/hpi | Everyone - Contributor
-/hpi/user | Inherit permissions
-/hpi/configs | Do not inherit permissions.  Everyone - Consumer. hpi_administrators - Coordinator
+/hpi | Do not inherit permissions. EVERYONE - Contributor
+/hpi/user | Inherit permissions (This is default.)
+/hpi/configs | Do not inherit permissions.  EVERYONE - Consumer. hpi_administrators - Coordinator
 
 *Notes:*
 - This may change in the near future to be an automated WebScript
