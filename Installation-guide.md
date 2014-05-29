@@ -48,7 +48,7 @@ After the DARs above are installed, ensure that there is at least one user in th
 
 By default, HPI does not direct OpenContent to limit search results.  If you plan on using the limit search results feature in the HPI admin, you must execute the following steps on the target content server:
 
-1. On the content server, edit the `server.ini`
+1. On the content server, edit the `${DOCUMENTUM}/dba/config/${target.repository.name}/server.ini` file
 1. Set the following value: `return_top_results_row_based=false`
 1. Restart the docbase and content server
 
