@@ -46,6 +46,12 @@ The getting started DAR is technically not required, but provides a good startin
 
 After the DARs above are installed, ensure that there is at least one user in the `hpi_administrators` group.  Login to HPI with a user in this group to get started configuring HPI for your environment.
 
+By default, HPI does not direct OpenContent to limit search results.  If you plan on using the limit search results feature in the HPI admin, you must execute the following steps on the target content server:
+
+1. On the content server, edit the `server.ini`
+1. Set the following value: `return_top_results_row_based=false`
+1. Restart the docbase and content server
+
 ### Trac Setup
 In order for HPI to process any custom types properly, you must follow these steps:
 
