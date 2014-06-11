@@ -118,3 +118,5 @@ The following should be considered required reading for analysts and developers.
 [[Export Folder]]
 
 [[Bulk Upload]]
+
+[[Download Document / Export Native Content]]
