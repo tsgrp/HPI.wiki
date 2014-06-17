@@ -36,6 +36,7 @@ The following users are available to use for demo purposes.  See the HPI Product
 
 - release1.tsgrp.com
   - HPI Administrators / Wizard Administrators
+    - hpiadmin1
     - ballen
     - gsteimer
     - eryan
@@ -49,12 +50,16 @@ The following users are available to use for demo purposes.  See the HPI Product
     - pbeesly
     - mscott
     - dschrute
+    - wizarduser1
+    - wizarduser2
+    - wizardconsumer1
 - edge1.tsgrp.com
   - HPI Administrators / Wizard Administrators
     - ballen
     - dgrumieaux
     - gsteimer
     - jhof (hpi admin only)
+    - hpiadmin1
   - Other users
     - mstein
     - cobrien
