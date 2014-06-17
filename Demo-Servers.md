@@ -1,4 +1,4 @@
-TSG has Four demo servers to use:
+TSG has the following demo servers to use:
 
 - Documentum Release - [http://release1.tsgrp.com](http://release1.tsgrp.com)
   - Built from the HPI 2.1 Tag
@@ -7,8 +7,11 @@ TSG has Four demo servers to use:
 - Alfresco Release - [http://release2.tsgrp.com](http://release2.tsgrp.com)
   - Built on demand.  Will eventually be pinned to the HPI 2.2 tag
 - Alfresco Edge - [http://edge2.tsgrp.com](http://edge2.tsgrp.com)
-  - Built on demand for demo purposes.  Will eventually be built nightly from trunk.
-
+  - Built on demand. Will eventually be built nightly from trunk.
+- Solr Release - [http://release3.tsgrp.com](http://release3.tsgrp.com)
+  - Built on demand.  Will eventually be pinned to the HPI 2.2 tag
+- Solr Edge - [http://edge3.tsgrp.com](http://edge3.tsgrp.com)
+  - Built on demand. Will eventually be built nightly from trunk.
 
 ## Out of the Box Demos
 Please keep the configs located at /hpi/configs pristine, especially in the release environment.  This means that **No client specific objects types or other HPI configs** should be placed here.  
