@@ -91,7 +91,7 @@ Here's an example of an env file (works with tomcat builds):
 {
 	"port": 8080,
 	"context" : "/OpenContent",
-        "restServiceContext": "/rest",
+    "restServiceContext": "/rest",
 	"host" : "localhost",
 	"tomcatHome" : "C:/apache/apache-tomcat-6.0.37",
 	"configOverride" : {
