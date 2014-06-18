@@ -4,7 +4,7 @@ Currently (as of June 2014) a single HPI instance can only connect to **one** EC
 In an Alfresco environment, this is easy.  Since OC is embedded as an Alfresco subsystem, HPI can only access the OC in that Alfresco repository.  HPI cannot connect to a separate Alfresco repository.
 
 ## Documentum
-IN a documentum environment, you can have a login page with a repository dropdown.  However, since HPI only knows about one OC URL, you'll really only be able to connect to one of these repositories.  Trying to connect to any other will require a rebuild of OC.  
+In a documentum environment, you can configure the login page with a repository dropdown.  However, since HPI only knows about one OC URL, you'll really only be able to connect to one of these repositories.  Trying to connect to any other will require a rebuild of OC.  
 
 To see which repository is the one you should connect to, follow these steps:
 
