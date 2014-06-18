@@ -18,6 +18,7 @@ Welcome to the hpi wiki!
 --Some opinionated thoughts
 
 ## Basics
+[[HPI and the Repository Connection]]
 
 [[Backbone, Views, ViewModels, and Rendering]]
 
