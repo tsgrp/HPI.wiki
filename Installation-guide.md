@@ -69,7 +69,7 @@ Please refer to the [OpenContent Installation Guide](https://github.com/tsgrp/Op
 ### OpenAnnotate (Optional)
 See the OpenAnnotate install instructions above.  However, the endpoint address when using Alfresco is:
 
-    endpointAddress=http://${alf-tomcat-server}:${alf-tomcat-port}/alfresco/rest
+    endpointAddress=http://${alf-tomcat-server}:${alf-tomcat-port}/alfresco/OpenContent
 
 
 ### HPI
