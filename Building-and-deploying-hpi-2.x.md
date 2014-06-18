@@ -10,7 +10,7 @@ In order to run HPI 2.1, the following need to be installed on your system:
 You can install the first two items, Node.js and Node Package Manager in one shot. Download here: [http://nodejs.org/download/](http://nodejs.org/download/)
 
 * Run the installer
-* Test that you can run NPM by opening a command window, running the command ```'npm -v'``` and verifying that it outputs an installed version
+* Test that you can run NPM by opening a command window, running the command ```npm -v``` and verifying that it outputs an installed version
 
 #### Grunt
 Run the following commands:
@@ -32,8 +32,8 @@ This will install the required node-modules for HPI.
 
 #### Project Folder (formally an overlay)
 Creating a project folder is simple:
-* In $HPI_HOME$/project/ create a folder with whatever you want to call your project
-* Create a project/PROJECTNAME/app/configs/config-project.js file. This is a very useful file for specifying all sorts of custom configuration, from individual module config to alternate/extended actions. Please see the wiki articles on extension strategy for more.
+* In `$HPI_HOME$/project/` create a folder with whatever you want to call your project
+* Create a `project/PROJECTNAME/app/configs/config-project.js` file. This is a very useful file for specifying all sorts of custom configuration, from individual module config to alternate/extended actions. Please see the wiki articles on extension strategy for more.
 
 Now you can use your project with the command line arg ```--project=PROJECTNAME```, detailed in the "Building and Running HPI" section below.
 
@@ -51,37 +51,37 @@ For example, if I wanted to override the file:
 
 I would add the following file to my project folder:
 
-    $HPI_HOME$/project/$PROJECT_NAME$/app/modules/actions/checkin.js
+    $HPI_HOME$/project/PROJECTNAME/app/modules/actions/checkin.js
 
 
 #### Adding a project specific file
-Any additional files you include in PROJECTNAME/app or PROJECTNAME/assets will be copied on top of the default application files.
+Any additional files you include in `PROJECTNAME/app` or `PROJECTNAME/assets` will be copied on top of the default application files.
 
 So if I have a new action for my project I need to add, I can add the file to the following location:
 
-    $HPI_HOME$/project/$PROJECT_NAME$/app/modules/actions/myNewAction.js
+    $HPI_HOME$/project/PROJECTNAME/app/modules/actions/myNewAction.js
 
 #### Environment Files
 Where projects should contain configurations and customization common to a specific project, environment files contain configurations specific to the environment the application will run in. Things like URLs, ports and paths the application will need to run. These settings will be different for each environment a project is built for (Dev/QA/Prod/etc.).
 
-HPI handles environment settings through the use of env.json files. The file should be named with the convention COMPUTERNAME.json and be placed in:
+HPI handles environment settings through the use of `env.json` files. The file should be named with the convention `COMPUTERNAME.json` and be placed in:
     
-    $HPI_HOME/project/$SOME_PROJECT/env/COMPUTERNAME
+    $HPI_HOME/project/PROJECTNAME/env/COMPUTERNAME
 
-You can also provide app, asset, and hpi-wrapper overrides at this level if you have to change a file by enviornment.
+You can also provide app, asset, and hpi-wrapper overrides at this level if you have to change a file by environment.
 
-You specify the env you want to use with the --env option. If a project was provided the build script will look in the project directory first before falling back to the main env folder.
+You specify the env you want to use with the `--env` option. If a project was provided the build script will look in the project directory first before falling back to the main env folder.
 
     \\This command will look for HPI_HOME/project/abbvie/env/kedzie.json, throwing a warning if neither is found.
     --project=abbvie --env=kedzie
 
 
 You can look at another env for formatting examples, but it should be JSON with the following keys:
-* context: [The location you want your proxy (node.js) or serviceURLRoot (apache/tomcat) to make calls to] Defaults to '/OpenContent', but need to change to '/alfresco' if running on alfresco.
-* port: [node.js only: The port your node.js proxy should point to] Defaults to 8080
-* tomcatHome: Optional [Tomcat only: this will auto deploy the war]
-* restServiceContext: The REST servlet mapping to use in constructing the serviceUrlRoot. Defaults to context + '/OpenContent'. This will override any value specified in your config-project.js file.
-* configOverrides : This object will be overlayed on top of the requirejs config last. Useful for certain scenarios where the app needs properties that change by env (openannotate url for instance).
+* context: The location you want your proxy (node.js) or serviceURLRoot (apache/tomcat) to make calls to. Defaults to `/OpenContent`, but need to change to `/alfresco` if running on Alfresco.
+* port: [node.js only:] The port your node.js proxy should point to. Defaults to `8080`.
+* tomcatHome: [Optional - Tomcat only] The Tomcat home location to deploy the built `hpi.war` file to.
+* restServiceContext: The REST servlet mapping to use in constructing the serviceUrlRoot. Defaults to `context + '/OpenContent'`. This will override any value specified in your `config-project.js` file.
+* configOverrides : This object will be overlayed on top of the requirejs config last. Useful for certain scenarios where the app needs properties that change by env (OpenAnnotate url for instance).
 
 Here's an example of an env file (works with tomcat builds):
 
@@ -101,8 +101,9 @@ Here's an example of an env file (works with tomcat builds):
 }
 ```
 
-Additionally you can also provide ocContext, ocServer, and ocPort options on the command line for on the fly env swaps.
-`` --ocContext=/oc-wizardDctm --ocPort=9080 --ocServer=10.1.1.140
+Additionally you can also provide ocContext, ocServer, and ocPort options on the command line for on the fly env swaps:
+
+    --ocContext=/oc-wizardDctm --ocPort=9080 --ocServer=10.1.1.140
 
 #### Using Project folders for Client Styles
 
@@ -117,18 +118,18 @@ You can optionally put the markup right into client.css but this is not best pra
 
 ### Building and Running HPI
 Here is the basic build process:
-* Copy all of assets/ and app/ to build folder
-* If an overlay is applied copy the overlay/assets and overlay/app/ into the build directory
-* If an env is supplied copy the overlay/env/{ENVNAME}/assets and overlay/env/{ENVNAME}/app/ into the build directory on top of the core folders (overriding)
+* Copy all of `assets/` and `app/` to `BUILD` directory
+* If an project is applied copy the `project/assets` and `project/app/` into the `BUILD` directory
+* If an env is supplied copy the `project/env/{ENVNAME}/assets` and `project/env/{ENVNAME}/app/` into the `BUILD` directory on top of the core folders (overriding)
 * Combine the Core, Action and Project configs into a single config file.
 * Compile all the styles to a single file
-* Create an index.html file in build/ (different files depending on build level)
+* Create an `index.html` file in the `BUILD` directory (different files depending on build level)
 
 And if this is debug/release does the above plus:
 * optimize all js files into a single file
-* minify the combined require.js and index.jss
-* compress the minified require.js and index.jss
-* Copy all the necessary files from build/ to dist/
+* minify the combined `require.js` and `index.css`
+* compress the minified `require.js` and `index.css`
+* Copy all the necessary files from the `BUILD` directory to the `dist` directory
 
 There are a few deployment levels as follows:
 
@@ -142,16 +143,16 @@ The first deployment level is useful for development and runs on a node server. 
 
 The clean command is important, because if you deleted files, they will remain in the BUILD folder the next time you build, which will cause a false sense of security since these files are really gone.
 
-The next two levels are debug and release. They are almost the same, expect in release all js and css files are minified and compressed. With these levels you have two target options:
+The next two levels are debug and release. They are almost the same, except in release, all `js` and `css` files are minified and compressed. With these levels you have two target options:
 
-* distDebug/distRelease - These targets place the ready to go application in the dist folder. From there you can copy the files onto a server for deployment
+* distDebug/distRelease - These targets place the ready to go application in the `DIST` directory. From there you can copy the files onto a server for deployment.
 * serverDebug/serverRelease - If you want to try out the debug/release code on the node server. NOTE: There is no watch setup, so if you make changes you'll have to re-run the build.
 
 _Note: You can use the ```--verbose``` flag with any of the build commands to see more log info if you are experiencing issues._
 
 #### Deploying HPI
 ##### Tomcat
-Add the desired Tomcat root path to your computername.json file (see cambridge.json for an example):
+Add the desired Tomcat root path to your `computername.json` env file (see `cambridge.json` for an example):
 
     "tomcatHome" : "C:/apache/apache-tomcat-6.0.37"
 
@@ -159,14 +160,14 @@ and run the command:
 
     grunt tomcatDebug --project=myproject --env=computername
 
-This command will create  war file called hpi.war in the DIST folder. If you have a tomcat root path specified it will also copy to to tomcatRoot+/webapps/.
+This command will create a war file called `hpi.war` in the `DIST` directory. If you have a tomcat root path specified it will also copy the built war file to `tomcatRoot + /webapps/`.
 
 ##### Apache HTTP Server
 To create a static directory for use with an Apache HTTP Server, run the following command:
 
     grunt distDebug --project=myproject --env=computername
 
-This command will create a static web directory in the DIST folder. This can be placed in a directory specified in your Apache httpd.conf file. Note that your configuration will have to rewrite all incoming requests to /index.html.
+This command will create a static web directory in the DIST folder. This can be placed in a directory specified in your Apache httpd.conf file. Note that your configuration will have to rewrite all incoming requests to `/index.html`.
 
 
 ## Backend Setup (OC) 
