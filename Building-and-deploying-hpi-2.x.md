@@ -80,7 +80,7 @@ You can look at another env for formatting examples, but it should be JSON with 
 * context: [The location you want your proxy (node.js) or serviceURLRoot (apache/tomcat) to make calls to] Defaults to '/OpenContent', but need to change to '/alfresco' if running on alfresco.
 * port: [node.js only: The port your node.js proxy should point to] Defaults to 8080
 * tomcatHome: Optional [Tomcat only: this will auto deploy the war]
-* serviceURLRoot: Defaults to context + '/rest'
+* restServiceContext: The REST servlet mapping to use in constructing the serviceUrlRoot. Defaults to context + '/OpenContent'. This will override any value specified in your config-project.js file.
 * configOverrides : This object will be overlayed on top of the requirejs config last. Useful for certain scenarios where the app needs properties that change by env (openannotate url for instance).
 
 Here's an example of an env file (works with tomcat builds):
