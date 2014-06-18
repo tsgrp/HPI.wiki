@@ -33,7 +33,9 @@ This will install the required node-modules for HPI.
 #### Project Folder (formally an overlay)
 Creating a project folder is simple:
 * In `$HPI_HOME$/project/` create a folder with whatever you want to call your project
-* Create a `project/PROJECTNAME/app/configs/config-project.js` file. This is a very useful file for specifying all sorts of custom configuration, from individual module config to alternate/extended actions. Please see the wiki articles on extension strategy for more.
+* Create a `project/PROJECTNAME/app/configs/config-project.js` file. This file is used for specifying custom configuration options, such as URL paths and custom actions for clients.
+
+The `config-project.js` file is useful for action customizations for clients. Please see the article on [Overriding an action](https://github.com/tsgrp/hpi/wiki/Overriding-an-action) for more information on customizing actions for a client.
 
 Now you can use your project with the command line arg ```--project=PROJECTNAME```, detailed in the "Building and Running HPI" section below.
 
@@ -80,7 +82,7 @@ You can look at another env for formatting examples, but it should be JSON with 
 * context: The location you want your proxy (node.js) or serviceURLRoot (apache/tomcat) to make calls to. Defaults to `/OpenContent`, but need to change to `/alfresco` if running on Alfresco.
 * port: [node.js only:] The port your node.js proxy should point to. Defaults to `8080`.
 * tomcatHome: [Optional - Tomcat only] The Tomcat home location to deploy the built `hpi.war` file to.
-* restServiceContext: The REST servlet mapping to use in constructing the serviceUrlRoot. Defaults to `context + '/OpenContent'`. This will override any value specified in your `config-project.js` file.
+* restServiceContext: The REST endpoint to use in constructing the serviceUrlRoot. Defaults to `context + '/rest'`.
 * configOverrides : This object will be overlayed on top of the requirejs config last. Useful for certain scenarios where the app needs properties that change by env (OpenAnnotate url for instance).
 
 Here's an example of an env file (works with tomcat builds):
@@ -89,6 +91,7 @@ Here's an example of an env file (works with tomcat builds):
 {
 	"port": 8080,
 	"context" : "/OpenContent",
+        "restServiceContext": "/rest",
 	"host" : "localhost",
 	"tomcatHome" : "C:/apache/apache-tomcat-6.0.37",
 	"configOverride" : {
