@@ -110,7 +110,7 @@ Notes:
     - Alfresco support of AW on HPI 2.1+ is close, but not quite there.
     - Lucene/Solr support of AW would be a major effort.
     - Some of these could be generic in the future.  For example, the Complete Task action.  At some point, we may end up renaming wizard specific actions to have an 'AW' prefix.
-- <sup>2</sup> The Add Documents action is deprecated.  We're moving towards using the Bulk Upload action exclusively, but cannot remove the add documents action until all features are ported over (ex: scanning integration)
+- <sup>2</sup> The Add Documents action is deprecated.  We're moving towards using the Bulk Upload action exclusively, and will remove Add Documents at some point.
 - <sup>3</sup> These are experimental actions that are not fully developed.
 - <sup>4</sup> Action is deprecated and will be removed.
 
