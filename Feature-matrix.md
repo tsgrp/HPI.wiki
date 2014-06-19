@@ -52,8 +52,8 @@ Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No
 Annotate | 2.1 | Yes | Yes | No
 Bulk Properties | 2.1 | Yes | Not Tested | N/A
 Bulk Upload <sup>2</sup>| 2.2 | Yes | Yes | N/A
-Bulk Upload - OpenCapture scanning | 2.2 | Yes | Not Tested | N/A
-Bulk Upload - Drop Off Scanning (Cover Page) | 2.2 | No - some issues will need to be addressed | Yes | N/A
+Bulk Upload - OpenCapture Integration | 2.2 | Yes | Not Tested | N/A
+Bulk Upload - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A
 Cancel Checkout | 2.1 | Yes | Yes | No
 Cancel Form <sup>1</sup> | 2.1 | Yes | No | No
 Cancel Workflow <sup>1</sup> | 2.1 | Yes | No | No
