@@ -4,7 +4,7 @@ Unit testing in HPI is done with the [Jamine](http://jasmine.github.io/) testing
 Karma is the test runner. Specifically grunt-karma the grunt plugin for Karma.
 
 ## Running Tests
-When you start up HPI via the grunt server command, karma should launch the configured testing browsers. They should connect to localhost:9876 and show a ready message. A watch task is configured to monitor all the test/**/*Spec.js files. If those files are changed the tests will run. The output goes to the console running grunt. (NOT the browser)
+When you start up HPI via the grunt server command, karma should launch the configured testing browsers. If not, manually open `http://localhost:9876` in Chrome or FireFox, which should show a ready message. A watch task monitors all the `test/**/*Spec.js` files. To run the tests, save any *Spec.js file and the tests will run.  If those files are changed the tests will run. The output goes to the console running grunt. (NOT the browser)
 
 ##Debugging Tests
 Debugging is very easy. In Chrome connect to http://localhost:9876. (If that's not the browser auto launched) Click the debug button. A new tab will open. Open developer tools and search for your spec file or any HPI javascript file and set your breakpoints. Refresh the page to trigger the tests. You can edit your test/app files and refresh the page to run the updated tests.
