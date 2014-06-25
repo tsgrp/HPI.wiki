@@ -1,5 +1,4 @@
 ***
-## Outdated Information
 **Please see [[Overriding-an-action]] for up-to-date details on extending an action.**
 ***
 
