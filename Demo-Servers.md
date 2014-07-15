@@ -5,11 +5,11 @@ TSG has the following demo servers to use:
 - Documentum Edge - [http://edge1.tsgrp.com] (http://edge1.tsgrp.com)
   - Built nightly from trunk
 - Alfresco Release - [http://release2.tsgrp.com](http://release2.tsgrp.com)
-  - Built on demand.  Will eventually be pinned to the HPI 2.2 tag
+  - Built from the HPI 2.2 beta2 tag
 - Alfresco Edge - [http://edge2.tsgrp.com](http://edge2.tsgrp.com)
   - Built on demand. Will eventually be built nightly from trunk.
 - Solr Release - [http://release3.tsgrp.com](http://release3.tsgrp.com)
-  - Built on demand.  Will eventually be pinned to the HPI 2.2 tag
+  - Built from the HPI 2.2 beta2 tag
 - Solr Edge - [http://edge3.tsgrp.com](http://edge3.tsgrp.com)
   - Built on demand. Will eventually be built nightly from trunk.
 
@@ -39,43 +39,20 @@ The following users are available to use for demo purposes.  See the HPI Product
 
 - release1.tsgrp.com
   - HPI Administrators / Wizard Administrators
-    - hpiadmin1
-    - ballen
-    - gsteimer
-    - eryan
-    - jhof
-    - tparzgnat
+    - hpiadmin1, ballen, gsteimer, eryan, jhof, tparzgnat
   - Other users
-    - bloblaw
-    - jbourne
-    - bgriffin
-    - jhalpert
-    - pbeesly
-    - mscott
-    - dschrute
-    - wizarduser1
-    - wizarduser2
-    - wizardconsumer1
+    - bloblaw, jbourne, bgriffin, jhalpert, pbeesly, mscott, dschrute, wizarduser1, wizarduser2, wizardconsumer1
 - edge1.tsgrp.com
   - HPI Administrators / Wizard Administrators
-    - ballen
-    - dgrumieaux
-    - gsteimer
-    - jhof (hpi admin only)
-    - hpiadmin1
+    - ballen, dgrumieaux, gsteimer, jhof (hpi admin only), hpiadmin1
   - Other users
-    - mstein
-    - cobrien
-    - ldavid
-    - doceditor1
+    - mstein, cobrien, ldavid, doceditor1
 - release2.tsgrp.com
-  - HPI Administrators
-    - ballen
-    - gsteimer
-    - clewis
+  - HPI Administrators / Wizard Administrators
+    - ballen, gsteimer
+  - Other users
+    - dgrumieaux, dhartman, mbowen, cobrien, dschrute, jhalpert
 - edge2.tsgrp.com
   - HPI Administrators
-    - ballen
-    - gsteimer
-    - clewis
+    - ballen, gsteimer, clewis
 
