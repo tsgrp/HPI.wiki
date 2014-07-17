@@ -12,3 +12,6 @@ In HPI 2.2, the hpi_emailed relationship type changed slightly.  In the 2.2 code
 
 ### Max Search Results Feature
 If you plan on using the max search results feature in any of your tracs, follow the `server.ini` instructions on the installation guide in the [repository setup] (https://github.com/tsgrp/hpi/wiki/Installation-guide#repository-setup) section
+
+### hpi_email_message TBO
+The TBO and related jar definitions for iText and Apache POI can be removed from the repository.  If this TBO is left in place, emails will have attachments pulled off twice - once by HPI/OC and once by the TBO. 
