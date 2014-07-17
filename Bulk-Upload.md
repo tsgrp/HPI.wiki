@@ -1,3 +1,63 @@
-Bulk Upload now encompasses the functionality of the deprecated Add Documents action. In addition to drag & drop, scanning, and normal file selection, Bulk Upload is divided into two modes: HTML5 Drag & Drop or Uploadify Flash. Currently, drag & drop functionality is supported in browsers > IE 8. If a user's browser is Firefox, Chrome, > IE 8, then a user can select and delete files from a common list of files. The flash version uses normal file selection through the flash plugin.
+The Bulk Upload action encompasses the functionality of the deprecated Add Documents action. Bulk Upload allows a user to select multiples files to upload, edit common properties for all documents, edit individual document properties and upload all documents. Additionally, Bulk Upload has support for scanning, generating a cover page (drop-off scanning) and MSG file parsing.
 
-In regards to scanning functionality, the licence key from dynasoft must be set in the admin. When that's configured, the user will have the option to scan multiple documents and upload them as if they were selected from the user's computer.
+## Browser Differences
+
+In browsers that support HTML5, Bulk Upload allows a user to utilize Drag & Drop functionality as well as a more complete document status navigation bar along the top of the action. Most notably, the status bar allows a user to scroll between the list of documents being uploaded and jump to a specific document to edit. Additionally, the user is able to return to the list of documents to upload and remove or add more documents without closing the Bulk Upload action.
+
+In browsers that do not support HTML5 (IE8 and IE9), Bulk Upload is rendered using the Uploadify Flash plugin for file uploads. The main differences are that once a user selects the list of documents to upload, that list can not be edited without closing and re-opening the action. Additionally, there is no way to "jump" between documents as there is no document status bar - the user must navigate the documents one at a time using the "Next" and "Previous" buttons.
+
+## General Configuration
+
+The general Bulk Upload action configuration options are as follows (see below for special functionality configuration):
+
+#### Inherit Folder Attributes
+
+Enable this configuration option to automatically inherit attribute values from the parent folder (these can be removed individual for each document or modified as a whole from the Bulk Property Editing Page).
+
+#### Hide File Extensions
+
+Enable this configuration option to hide the file extensions on the `objectName` of documents from view in the Bulk Upload action.
+
+**NOTE:** This does not control whether or not file extensions are added / removed from the `objectName` of documents when they are created in the repository. That is handled by a Spring configuration property for the `AddDocumentActionExecuter`.
+
+#### Limiting Types
+
+Enable this configuration option to choose specific document types to allow users to select when setting the object type for the uploaded documents.
+
+## Additional Functionality
+
+The Bulk Upload action also provides additional functionality out-of-the-box. The features currently implemented are as follows:
+
+* Scanning - **must be enabled in the admin**
+* Generating a cover page / drop-off scanning - **must be enabled in the admin**
+* Parsing MSG files for attachments (and recursively parsing attached MSG files)
+
+### Scanning
+
+The Bulk Upload scanning functionality allows a user to scan multiple documents and upload them.
+
+#### Configuration Options
+
+**License Key:** The licence key from Dynasoft - this must be configured properly for the functionality to work as expected.
+
+### Cover Page / Drop-off Scanning
+
+The Bulk Upload action provides the user the ability to generate a cover page for drop-off scanning functionality.
+
+#### Configuration Options
+
+**Button Name:** The text to display on the button used to initiate the generation of a cover page.
+
+**Attribute to Generate Barcode With:** The attribute to use for generating the barcode on the cover page. _A **common** string property must be used for this configuration option._
+
+**Cover Page Title:** The title to display at the top of the generated cover page.
+
+**Attributes to Display on Cover Page:** Enable this option to choose attributes by object type to display in a table on the generated cover page.
+
+### Parsing MSG Files
+
+The Bulk Upload action provides support for parsing MSG files - for more information see the [Drag and Drop Outlook MSG Files wiki page](https://github.com/tsgrp/hpi/wiki/Drag-and-Drop-Outlook-MSG-Files).
+
+#### Configuration Options
+
+**Email Relation Type:** In order for parsed attachments to be properly associated with the parent email repository object, the email relation type **_must_** be specified. Choose the appropriate relation type selection depending on whether the repository is Alfreso (`hpi:emailed`) or Documentum (`hpi_emailed`).
