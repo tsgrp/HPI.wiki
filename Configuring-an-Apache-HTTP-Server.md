@@ -1,6 +1,8 @@
 #### Building a Directory with Grunt
 Using grunt, run the following command:
-     grunt distDebug --overlay=myoverlay --env=computername
+     
+    grunt distDebug --overlay=myoverlay --env=computername
+
 This will create files in the **DIST** folder that can be placed into an directory to create a static web application.
 
 #### Allowing Proxying OpenContent calls to work with Apache
