@@ -121,3 +121,5 @@ The following should be considered required reading for analysts and developers.
 [[Bulk Upload]]
 
 [[Download Document / Export Native Content]]
+
+[[HPI Spinners]]
