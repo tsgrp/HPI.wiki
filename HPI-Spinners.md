@@ -15,7 +15,7 @@ Likewise, the following Handlebars example only shows the `img` tag if the value
         <img src="assets/css/styles/img/loading.gif" />
     {{/if}}
 
-To style the loading image GIF, it is **strongly recommended** to style it using CSS (in fact, don't even style it inline). You could accomplish your styling by first giving your `img` tag an `id` or `class` attribute, and then adding some style via CSS:
+To style the loading image GIF, it is **strongly recommended** to style it using CSS (in fact, don't ever style it inline). You could accomplish your styling by first giving your `img` tag an `id` or `class` attribute, and then adding some style via CSS:
 
     <!-- HTML -->
     <img class="autoCompleteLoadingSpinner" src="assets/css/styles/img/loading.gif" />
