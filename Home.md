@@ -26,8 +26,6 @@ Welcome to the hpi wiki!
 
 [[Configuring A New Instance]]
 
-[[Working With OC Objects]]
-
 [[Displaying Alerts, Errors, Confirmations]]
 
 [[Date Formatting]]
