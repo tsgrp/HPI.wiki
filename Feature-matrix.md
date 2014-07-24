@@ -37,7 +37,7 @@ Recent Documents | 2.2 | Yes | Not Tested
 Relation-based Relationships | 2.1 | Yes | Yes
 Query-based Relationships | 2.2 | Yes | Yes
 Folder Tags | 2.1 | Yes | Yes (2.2) 
-Show Annotated PDF | 2.1 | Yes | Not Tested
+Show Annotated PDF | 2.1 | Yes | Yes
 View All Documents | 2.2 | Yes | Yes
 
 ### OpenContent Actions
