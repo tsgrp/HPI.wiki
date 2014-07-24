@@ -61,6 +61,8 @@ In order for HPI to process any custom types properly, you must follow these ste
 1. And any folder and document types to the default OTC that you would like to view in HPI
   - Optionally, setup labels for the attributes as well as configure other attribute settings (ex: required / not required)
 
+**Note** - if you do not execute this step, you will only be able to properly search and view objects of types ``dm_document`` and ``cm:content`` for Documentum and Alfresco repositories, respectively.
+
 ## Alfresco Installation
 
 ### OpenContent
