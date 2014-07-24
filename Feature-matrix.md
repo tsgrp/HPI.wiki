@@ -61,7 +61,8 @@ Change Collection Visibility | 2.1 | Yes | Yes | No
 Checkin | 2.1 | Yes | Yes | N/A
 Checkout | 2.1 | Yes | Yes | N/A
 Close Form <sup>1</sup> | 2.1 | Yes | No | No
-Combine PDF | 2.1 | Yes | Not Tested | Not Tested
+Combine PDF <sup>5</sup> | 2.1 | Yes | Not Tested | Not Tested
+Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A
 Complete Approval Route <sup>1</sup> | 2.1 | Yes | No | No
 Complete Review Route <sup>1</sup> | 2.1 | Yes | No | No
 Complete Task <sup>3</sup> | 2.1 | No | No | No
@@ -113,6 +114,7 @@ Notes:
 - <sup>2</sup> The Add Documents action is deprecated.  We're moving towards using the Bulk Upload action exclusively, and will remove Add Documents at some point.
 - <sup>3</sup> These are experimental actions that are not fully developed.
 - <sup>4</sup> Action is deprecated and will be removed.
+- <sup>5</sup> The Combine PDF action is being replaced by the Advanced Combine to PDF action.  Currently the advanced action created for HPI 2.2 cannot be used as a bulk action from search results or collections.  Once we can run the advanced version from search results and collections, the 2.1 Combine PDF action will be retired.  The advanced version has a much nicer interface where the user can choose document order, select to add/remove docuemnts.  It also adds bookmarks to the combined PDF.
 
 ### HPI Dashboard
 Feature | Version | Documentum | Alfresco | Lucene/Solr
