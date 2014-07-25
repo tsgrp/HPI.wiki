@@ -3,6 +3,8 @@ Welcome to the hpi wiki!
 ## Official Documentation
 [[Installation Guide]]
 
+[[HPI Upgrade Information]]
+
 ## TSG Development Practices
 [README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
 
@@ -37,8 +39,6 @@ Welcome to the hpi wiki!
 [[Picklists]]
 
 [[Demo Servers]]
-
-[[HPI Upgrade Information]]
 
 ## Developer Resources
 
