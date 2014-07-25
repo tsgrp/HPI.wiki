@@ -5,6 +5,8 @@ Welcome to the hpi wiki!
 
 [[HPI Upgrade Information]]
 
+[[Feature Matrix]]
+
 ## TSG Development Practices
 [README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
 
@@ -94,8 +96,6 @@ The following should be considered required reading for analysts and developers.
 [[Creating HPI 2.1 Dashlets]]
 
 ## HPI Features
-[[Feature Matrix]]
-
 [[Intro to Collections]]
 
 [[Related Objects]]
