@@ -1,3 +1,7 @@
+Please reference the following for general CSS best practices.  This is Github's official styleguide and has some good points / do's / don'ts:
+
+https://github.com/styleguide/css
+
 ![Stylus](images/stylus-logo.png)
 
 ## General Style Guidelines & Stylus Usage
