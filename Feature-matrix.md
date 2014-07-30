@@ -33,12 +33,12 @@ Notes:
 
 Feature | Version | Documentum | Alfresco
 --- | --- | --- | --- | ---
-Recent Documents | 2.2 | Yes | Not Tested
-Relation-based Relationships | 2.1 | Yes | Yes
-Query-based Relationships | 2.2 | Yes | Yes
+Export Native Content | 2.2 | Yes | Yes
 Folder Tags | 2.1 | Yes | Yes (2.2) 
+Query-based Relationships | 2.2 | Yes | Yes
+Relation-based Relationships | 2.1 | Yes | Yes
 Show Annotated PDF | 2.1 | Yes | Yes
-View All Documents | 2.2 | Yes | Yes
+View All Documents / Recent Documents | 2.2 | Yes | Yes
 
 ### OpenContent Actions
 
