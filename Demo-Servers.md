@@ -51,7 +51,7 @@ The following users are available to use for demo purposes.  See the HPI Product
   - HPI Administrators / Wizard Administrators
     - ballen, gsteimer
   - Wizard contributors / doc editors
-    - dgrumieaux, dhartman, mbowen, cobrien, dschrute, jhalpert
+    - dgrumieaux, dhartman, mbowen, cobrien, dschrute, jhalpert, jrubins
   - Consumers
     - jconsumer
 - edge2.tsgrp.com
