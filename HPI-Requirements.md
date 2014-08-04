@@ -3,9 +3,9 @@ The server setup required to run HPI vary based on client needs as well as the t
 **Application Components for Every Installation**
 - HPI - web application
 - OpenContent - web services layer.  See the [OpenContent Install Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for information specific to OpenContent.
-- Java Application server - required to run OpenContent and potentially HPI, OpenAnnotate, and Active Wizard Admin.  TSG recommends Apache Tomcat.
+- Java Application server - required to run OpenContent and potentially HPI, OpenAnnotate, and Active Wizard Admin.  TSG recommends Apache Tomcat 6.x or above.
 
-**Overall**
+**Server Requirements**
 - Both physical and virtual servers are acceptable.  TSG clients have used Windows, Linux and UNIX servers in production successfully.
 - TSG recommends 64-bit architecture servers
 - Application servers can be load balanced for performance as well as HA/DR, however *sticky sessions* are required.  In other words, if a user accesses HPI on Server A, that HPI instance must communicate with the same OpenContent for the entire session.
@@ -60,5 +60,6 @@ The following sections discuss requirements for each of the major HPI applicatio
 - Plan hard drive space accordingly:
   - Cached content from the source repository - any PDFs, Word, Excel, etc files being cached
   - The Solr index - typically 10-20% of content size.  As a benchmark, one client had 20 million documents and an approximately 10GB Solr index.
+  - OpenMigrate - depending on a configurable document size threshold, some documents may be temporarily written to disk during the migration. 
 - OpenMigrate should have at least 1-2GB of RAM depending on the migration size
 - The application server running HPI/OpenContent should have at least 2GB of RAM.
