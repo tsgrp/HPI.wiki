@@ -9,7 +9,7 @@ The server specs required to run HPI vary based on client needs as well as the t
 - TSG recommends 64-bit architecture servers
 - Servers can be load balanced for performance as well as HA/DR, however *sticky sessions* are required.  In other words, if a user accesses HPI on Server A, that HPI instance must communicate with the same OpenContent for the entire session.
 - HPI can be installed as a Java Web Application (WAR) or as a JavaScript application on the web server.  If Single Sign-On (SSO) is required, then HPI must be installed as a WAR to a Java application server.
-- As always, the more RAM the better.
+- As always, the more RAM the better.  TSG typically recommends at least a 2GB heap on the application server.
 - OpenContent requires 256MB of PermGen space in the heap.  See the [OpenContent Install Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide#memory-requirements).
 
 The following sections discuss requirements for each of the major HPI application categories:
