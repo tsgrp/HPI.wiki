@@ -7,6 +7,8 @@ Welcome to the hpi wiki!
 
 [[Feature Matrix]]
 
+[[Server Requirements]]
+
 ## TSG Development Practices
 [README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
 
