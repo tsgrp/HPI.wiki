@@ -16,9 +16,30 @@ The following sections discuss requirements for each of the major HPI applicatio
 
 ## HPI for Alfresco
 
+**Additional Application Components**
+- Alfresco 4.0.2.9 and above
+- OpenAnnotate (WAR) - required if using OpenAnnotate for document annotations
+- Active Wizard admin (WAR) - required if using Active Wizard for forms and workflow
+
+**Notes**
+- OpenContent is deployed as an Alfresco subsystem rather than a separate WAR file.
+- TSG recommends installing HPI, OpenAnnotate, and AW admin to a separate application server (not on the Alfresco tomcat).
 
 ## HPI for Documentum
+**Additional Application Components**
+- Documentum 6.5 SP6 and above
+- OpenAnnotate (WAR) - required if using OpenAnnotate for document annotations
+- Active Wizard admin (WAR) - required if using Active Wizard for forms and workflow
+- Activiti Database
+  - Required if using either of the following:
+    - Active Wizard workflow
+    - HPI notifications on Activiti.  Alternatively, `dmi_queue_item` objects can be used for notifications, but functionality is limited.
+  - See the [Activiti FAQ](http://activiti.org/faq.html#WhichDatabasesDoesActivitiSupport) for a list of the databases that Activiti supports.
+  - Using a separate tablespace within the same database that Documentum sits on top of is acceptable.
 
+**Notes**
+- TSG recommends installing HPI, OpenContent OpenAnnotate, and AW admin to a separate application server (not on the Documentum Content Server).  
+  - Depending on application server load, these applications can be installed to the same application server as Webtop.  However, this setup may not be desirable based on server load.
 
 ## HPI for Solr
 
