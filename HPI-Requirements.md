@@ -12,6 +12,12 @@ The server specs required to run HPI vary based on client needs as well as the t
 - As always, the more RAM the better.  TSG typically recommends at least a 2GB heap on the application server.
 - OpenContent requires 256MB of PermGen space in the heap.  See the [OpenContent Memory Requirements](https://github.com/tsgrp/OpenContent/wiki/Installation-guide#memory-requirements).
 
+**Client Requirements**
+The following web browsers are supported:
+- Internet Explorer 8 and above.  IE10+ desired.
+- Chrome (any recent version)
+- Firefox (any recent version)
+
 The following sections discuss requirements for each of the major HPI application categories:
 
 ## HPI for Alfresco
@@ -27,7 +33,7 @@ The following sections discuss requirements for each of the major HPI applicatio
 
 ## HPI for Documentum
 **Additional Application Components**
-- Documentum 6.5 SP6 and above
+- Documentum 5.3 SP6 and above.  Version 6.6 or above preferred.
 - OpenAnnotate (WAR) - required if using OpenAnnotate for document annotations
 - Active Wizard admin (WAR) - required if using Active Wizard for forms and workflow
 - Activiti Database
@@ -40,6 +46,8 @@ The following sections discuss requirements for each of the major HPI applicatio
 **Notes**
 - TSG recommends installing HPI, OpenContent OpenAnnotate, and AW admin to a separate application server (not on the Documentum Content Server).  
   - Depending on application server load, these applications can be installed to the same application server as Webtop.  However, this setup may not be desirable based on server load.
+- If full text search is required, the xPlore full text search engine is preferred.  The FAST engine will work if needed for content servers 6.5 and prior.
+- The Documentum docbroker and docbase ports must be open to the application server running OpenContent.
 
 ## HPI for Solr
 
