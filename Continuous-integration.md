@@ -5,7 +5,7 @@ Every commit to HPI is pulled down by our CI server and built, then the unit tes
 First thing to do is verify that the unit tests work on your machine. Run an SVN update and From your HPI code directory, run:
 
 ```
-grunt uglify:assets build karma:jenkins --project=your-project-name
+grunt clean uglify:assets build karma:jenkins --project=your-project-name
 ```
 
 This will run the phantomjs tests against your local code. If that command passes, it's likely you just forgot to commit a file. Confirm that all your files are added/commited.
