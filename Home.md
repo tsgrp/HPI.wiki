@@ -95,7 +95,7 @@ The following should be considered required reading for analysts and developers.
 
 ## Dashlets
 
-[[Creating HPI 2.1 Dashlets]]
+[[Creating Dashlets]]
 
 ## HPI Features
 [[Intro to Collections]]
