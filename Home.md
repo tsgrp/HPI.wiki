@@ -53,6 +53,8 @@ Welcome to the hpi wiki!
 
 [[Continuous Integration]]
 
+[[Creating Dashlets]]
+
 ## Design Patterns
 The following should be considered required reading for analysts and developers. 
 
@@ -61,7 +63,6 @@ The following should be considered required reading for analysts and developers.
 [[Adding Custom Action Configs]]
 
 [[Creating a New Module]] - Modules include (Admin, Search, Dashboard, Stage)
-
 
 ## Style
 
@@ -92,10 +93,6 @@ The following should be considered required reading for analysts and developers.
 [[HPI 2.1 Extension Examples]]
 
 [[Localization]]
-
-## Dashlets
-
-[[Creating Dashlets]]
 
 ## HPI Features
 [[Intro to Collections]]
