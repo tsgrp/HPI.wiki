@@ -11,12 +11,12 @@ To include a subset or custom groups add code to the top of your config-project.
 
 ```
 //client package
-actions.pepsi = {
-     myAction : "pepsi/actions/myaction"
+actions.myclient = {
+     myAction : "myclient/actions/myaction"
 }
 
-//only include base and pepsi actions
-activeActionPackages = ['base', 'pepsi']
-//or all plus pepsi
-//activeActionPackages.push('pepsi')
+//only include base and myclient actions
+activeActionPackages = ['base', 'myclient']
+//or all plus myclient
+//activeActionPackages.push('myclient')
 ```
