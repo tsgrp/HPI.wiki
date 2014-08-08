@@ -69,7 +69,7 @@ Basic set-up for all entries should be in the following format:
 
 In the above setup there are four parts:
 
-1. The language to use for searching - currently **only lucene queries** are supported.
+1. The language to use for searching - currently **only lucene queries** are supported. **see below about datalist picklists**
 2. The label and value columns to use. The value column is optional.
 3. The actual query to execute.
 4. The attribute to sort the returned results by (optional).
@@ -94,6 +94,15 @@ Here is an example ProjectPicklists bean:
 
 Check out [Lucene Alfresco syntax page](http://wiki.alfresco.com/wiki/Search#Simple_Queries) for more detailed information on writing queries. The [Apache Lucene Syntax page](http://lucene.apache.org/core/2_9_4/queryparsersyntax.html) is also helpful, but note there may be differences as the parser it uses may be different.
 
+**Datalists**
+
+Picklists with a datalist source may be configured, if the Alfresco and Share repositories have had the TSG Datalist AMPs installed. This configuration option is useful because this allows business users to maintain picklist values without IT involvement. To configure datalists once the AMPs are installed, use the following syntax:
+
+`datalist|datalistName`
+
+For example, if a user has created a datalist named 'Business Departments', the entry key in the ProjectPicklists map would look like this:
+
+<entry key="businessDepartments" value="datalist|Business Departments"/>
 
 ## HPI Admin Set-up for Cascading
 
