@@ -102,9 +102,9 @@ Picklists with a datalist source may be configured, if the Alfresco and Share re
 
 For example, if a user has created a datalist named 'Business Departments', the entry key in the ProjectPicklists map would look like this:
 
-...
+```
 <entry key="businessDepartments" value="datalist|Business Departments"/>
-...
+```
 ## HPI Admin Set-up for Cascading
 
 _**Please note that cascading picklists have not been tested in Alfresco.**_
