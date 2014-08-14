@@ -1,8 +1,11 @@
+## HPI Config Updates
+In HPI 2.2, tracs now have their own configs.  Therefore, it is possible to share stage and search configs between tracs if desired.  Also, there's no need to have separate Object Type Configs (OTC) per trac.  In fact, coming up in 2.3 it will most likely be restricted to *one* default OTC.  While not necessary for 2.2, it's recommended to configure all object types on one OTC and delete the others in order to prep for HPI 2.3.  The only reason to have more than one default OTC in HPI 2.2 is if you need to show different Object Type configurations on different tracs.  In HPI 2.3 this will be handled by the Form Config module.  
+
 ## Alfresco
-No updates needed.
+No repository updates needed other than an updated OpenContent install.
 
 ## Documentum
-Aside from installing the updated hpi.dar (which will most likely be required for every HPI release, the following items should be evaluated during the upgrade:
+Aside from installing the updated hpi.dar, the following items should be evaluated during the upgrade:
 
 ### hpi_emailed relationship type
 In HPI 2.2, the hpi_emailed relationship type changed slightly.  In the 2.2 codebase, we expect the hpi_email_message object to be the parent type in the relationship and dm_document to be the child type.  HPI 2.1 was reversed.  If you are upgrading from 2.1 to 2.2 and use the hpi_emailed relationship, you'll have to swap the object ID's in all of the dm_relation objects where the relation_name is 'hpi_emailed'.  This can be done in a number of ways:
