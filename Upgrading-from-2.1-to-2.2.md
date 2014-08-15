@@ -1,4 +1,6 @@
 ## HPI Config Updates
+When migrating an existing HPI application from 2.1 to 2.2, it is recommended to backup your existing `/hpi/configs` folder, delete the configs and re-configure HPI.  While it may be possible to update existing configs, it's most likely faster to reconfigure HPI.
+
 In HPI 2.2, tracs now have their own configs.  Therefore, it is possible to share stage and search configs between tracs if desired.  Also, there's no need to have separate Object Type Configs (OTC) per trac.  In fact, coming up in 2.3 HPI will only have *one* default OTC.  While not necessary for 2.2, it's recommended to configure all object types on one OTC and delete the others in order to prep for HPI 2.3.  The only reason to have more than one default OTC in HPI 2.2 is if you need to show different Object Type configurations on different tracs.  In HPI 2.3 this will be handled by the Form Config module.  
 
 The following actions have been replaced and should be re-configured:
