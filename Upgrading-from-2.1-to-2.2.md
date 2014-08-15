@@ -18,3 +18,8 @@ If you plan on using the max search results feature in any of your tracs, follow
 
 ### hpi_email_message TBO
 The TBO and related jar definitions for iText and Apache POI must be removed from the repository.  If this TBO is left in place, emails will have attachments pulled off twice - once by HPI/OC and once by the TBO. 
+
+1. Login to DA as dmadmin or a system administrator
+1. Navigate to `/System/Modules/TBO/` directory
+1. Delete the `hpi_email_message` folder
+1. Optional: Stop all client server instances and clear the TBO cache.  This change should take effect right away.  If you see issues, delete the TBO cache and try again.
