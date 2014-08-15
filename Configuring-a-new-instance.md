@@ -4,7 +4,14 @@ When you log into a new HPI, if a default config cannot be found, you will be re
 
 **Documentum**
 
-Nothing to do - if you've installed the HPI dar, the folders and permissions are already setup at /hpi.
+Nothing to do - if you've installed the HPI dar, the folders and permissions are already setup at /hpi.  For reference, the folder structure should look like:
+
+Path | ACL
+--- | ---
+/hpi | hpi_user_acl
+/hpi/user | hpi_user_acl
+/hpi/configs | hpi_admin_acl
+
 
 **Alfresco**
 
