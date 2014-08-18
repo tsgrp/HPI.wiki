@@ -4,10 +4,10 @@ HPI provides some out of the box components to allow the repository to process M
 1. Store any attachments in the repository and relate them back to the original email.  The email is the parent, any attachments are children (if a nested MSG file has an attachment, it is related to the top level email, not the nested MSG file).
 1. Generate a PDF rendition for the uploaded MSG file.  This is only done by OC if the property "createEmailPdfRendition" is set to true in the core-action-bean-config.xml file (it is false by default). Otherwise, the repository is responsible for adding PDF renditions to the uploaded MSG file.
   1. Documentum - in order for the repository to rendition MSG to PDF, ADTS must be installed.
-  1. Alfresco - renditioning MSG to PDF can be done OOTB with a couple tweaks
-    1. Ensure createEmailPdfRendition is set to false in core-action-bean-config.xml
-    1. In `2.alfrescoEmb\config\alfresco\module\com.tsgrp.opencontent\module-context.xml`, add the bean in the code snippet below.
-    1. In `2.alfrescoEmb\config\alfresco-defaults.properties` add the below property:
+  1. Alfresco - renditioning MSG to PDF is available OOTB. To take advantage of it, ensure you have the below settings.
+    1. The property createEmailPdfRendition is set to false for the bulkUpload action in core-action-bean-config.xml
+    1. In `module-context.xml`, the bean in the code snippet below exists.
+    1. In `alfresco-defaults.properties`, the below property exists:
       1. `content.transformer.complex.OcMsg2PdfTransformer.pipeline=OutlookMsg|txt|*|pdf|Pdf2swf`
 
 **module-context.xml bean**
