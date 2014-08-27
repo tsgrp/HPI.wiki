@@ -23,12 +23,11 @@ Client demo configs should be in /hpi/*my-client-demo*
 
 To create your configs, follow these steps:
 
-1. Login to Webtop or DA on demos2.tsgrp.com as an hpi_administrator
+1. Login to Webtop or DA on demos2.tsgrp.com or Share on release2 as an hpi_administrator
 1. Navigate to /hpi and create a folder for your demo.  For example 'myclient-demo'.
 1. Navigate to /hpi/configs and select all folders.
-1. Choose Edit -> Add to Clipboard
-1. Navigate to /hpi/myclient-demo
-1. Choose Edit -> **Copy Here**.  If you accidentally move the configs rather than copy, immediately move them back to /hpi/configs and try again.
+1. Copy the folders to /hpi/myclient-demo. 
+1. If you accidentally move the configs rather than copy, immediately move them back to /hpi/configs and try again.
 
 Now, in the HPI admin, switch OC's config directory to /hpi/my-client-demo and configure your demo!  After your demo is complete, please switch the config directory back to /hpi/configs.  Note that the Edge environment will do this automatically every night.
 
