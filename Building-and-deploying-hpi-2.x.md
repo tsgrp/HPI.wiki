@@ -7,7 +7,9 @@ In order to run HPI 2.1, the following need to be installed on your system:
 ## Environment Setup - Windows and Linux
 
 #### Node.js
-You can install the first two items, Node.js and Node Package Manager in one shot. Download here: [http://nodejs.org/download/](http://nodejs.org/download/)
+Various releases of Node, as well as upgrading to the latest version, is made easy with nodist. Grab it from 
+[https://github.com/marcelklehr/nodist](https://github.com/marcelklehr/nodist)
+and follow the installation instructions. (NOTE: the git command will install it to the directory the command is run from)
 
 * Run the installer
 * Test that you can run NPM by opening a command window, running the command ```npm -v``` and verifying that it outputs an installed version
