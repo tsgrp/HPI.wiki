@@ -4,6 +4,7 @@ In order to run HPI 2.1, the following need to be installed on your system:
 * Node.js - Application Server Platform - [http://nodejs.org/](http://nodejs.org/)
 * Node Package Manager (NPM) - Manages node packages
 * Grunt.js - Task Runner for minification, testing, etc - [http://gruntjs.com/](http://gruntjs.com/)
+* Git (*optional*) - Allows you to pull github repos, which some node modules require.  Also makes the installation of nodist easier. [http://git-scm.com/download/win](http://git-scm.com/download/win)
 
 ## Environment Setup - Windows and Linux
 
