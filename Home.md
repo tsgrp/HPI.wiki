@@ -24,13 +24,13 @@ Welcome to the hpi wiki!
 --Some opinionated thoughts
 
 ## Basics
-[[HPI and the Repository Connection]]
-
-[[Backbone, Views, ViewModels, and Rendering]]
-
 [[Building And Deploying HPI 2.x]]
 
 [[Configuring A New Instance]]
+
+[[HPI and the Repository Connection]]
+
+[[Backbone, Views, ViewModels, and Rendering]]
 
 [[Displaying Alerts, Errors, Confirmations]]
 
