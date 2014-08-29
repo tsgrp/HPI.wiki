@@ -1,3 +1,8 @@
+## Linting Guidelines / Tips 
+
+* Understand the error! - Search for your error and look for the result on [http://jslinterrors.com/](http://jslinterrors.com/). You'll find great detail about why there is an error reported and how you can fix it.
+* It is possible to supress errors using the /*jshint*/ syntax, BUT **Do not suppress errors unless CR'd by Analyst** - Supression is is bad practice unless there is a very good reason.  Sometimes though, there are errors that are produced by odd use of a plugin and suppression can be justified.
+
 ## Setting up Sublime Linter for Sublime 
 _this is optional but recommended_
 
