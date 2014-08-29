@@ -14,3 +14,13 @@ Installation:
 * When prompted find `SublimeLinter` and install
 * `Ctrl-Shift-P` again and install `SublimeLinter-jshint`
 * Restart Sublime Text and Load a file with a lintable error in it!
+
+## Running The Linter
+* It is possible at this point that the linter is running whenever you save a file, or perhaps at build time, but if not, you can run the jshint task at any time to see all issues in hpi.
+* At command prompt run the following: `grunt jshint --project=[your project]
+* You should see output detailing all issues.  Fix them!
+
+## Running JSHint Reporting Output
+* If you would like to run the jshint reporting in order to list all problems in a printer friendly format:
+* Run: `grunt --no-color jshint:report --project=[your project]`
+* The file should be output as jshintReport.txt in the code/ folder
