@@ -20,6 +20,9 @@ Welcome to the hpi wiki!
 [[Best Practices]]
 --Just a dump of some random notes
 
+[[Linting]]
+-- Information on how to lint your code, generate reports, etc.
+
 [[Editorials]]
 --Some opinionated thoughts
 
