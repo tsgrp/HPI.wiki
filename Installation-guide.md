@@ -1,5 +1,5 @@
-## Download
-Download HPI from the [TSG downloads page](http://www.tsgrp.com/misc/SourceCode.jsp)
+## Obtain Installation files
+You can download HPI from the [TSG downloads page](http://www.tsgrp.com/misc/SourceCode.jsp).  If you are a TSG client, TSG will provide installation files tailored to your environment and application.
 
 ## Documentum Installation
 
