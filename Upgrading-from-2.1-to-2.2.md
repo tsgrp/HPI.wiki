@@ -31,4 +31,4 @@ The TBO and related jar definitions for iText and Apache POI must be removed fro
 1. Login to DA as dmadmin or a system administrator
 1. Navigate to `/System/Modules/TBO/` directory
 1. Delete the `hpi_email_message` folder
-1. This change should take effect right away.  However, if you see issues, stop all client instances (Tomcats, JMS, xPlore, etc) and clear the TBO cache. 
+1. This change should take effect right away.  However, if you see issues, stop all client instances (Tomcats, JMS, etc) and clear their TBO cache. 
