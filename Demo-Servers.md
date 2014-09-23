@@ -66,11 +66,9 @@ Demo Type | Group | Users
  | No Group (Consumers) | any non HPI Engineering user
 
 ### Edge Environments
-- edge1.tsgrp.com
+- Edge1
   - HPI Administrators / Wizard Administrators
     - ballen, dgrumieaux, gsteimer, jhof (hpi admin only), hpiadmin1
   - Other users
     - mstein, cobrien, ldavid, doceditor1
-- edge2.tsgrp.com
-  - HPI Administrators
-    - ballen, gsteimer, clewis
+- Edge2 (N/A)
