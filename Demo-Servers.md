@@ -7,7 +7,7 @@ TSG has the following demo servers to use:
 - Alfresco Release - [http://release2.tsgrp.com](http://release2.tsgrp.com)
   - Built from the HPI 2.2 beta2 tag
 - Alfresco Edge - [http://edge2.tsgrp.com](http://edge2.tsgrp.com)
-  - Built on demand. Will eventually be built nightly from trunk.
+  - Reserved for future use.  Currently non-operational.
 - Solr Release - [http://release3.tsgrp.com](http://release3.tsgrp.com)
   - Built from the HPI 2.2 beta2 tag
 - Solr Edge - [http://edge3.tsgrp.com](http://edge3.tsgrp.com)
