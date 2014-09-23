@@ -31,12 +31,12 @@ To create your configs, follow these steps:
 
 Now, in the HPI admin, switch OC's config directory to /hpi/my-client-demo and configure your demo!  After your demo is complete, please switch the config directory back to /hpi/configs.  Note that the Edge environment will do this automatically every night.
 
-## User Login Information
-The following users are available to use for demo purposes.  See the HPI Product Manager or Infrastructure Manager for password information.
-
+## Demo Environment Users and Scenarios
 **Note** - The dmadmin (Documentum) and admin (Alfresco) passwords are **not** available for general use.  You should NOT be logging in as these users for demos or edge testing!
 
 ### Release1
+
+#### Users
 Demo Type | Group | Users
 --- | --- | ---
 **HPI Admin** | HPI Administrators | ballen, gsteimer, eryan, jhof, tparzgnat
@@ -47,13 +47,11 @@ Demo Type | Group | Users
  | HPI Administrators (can create content) | see above
  | No Group (Consumers) | any non HPI Insurance user or wizard administrator, including: jconsumer, btee, mscott, dschrute, jhalpert, pbeesley, etc.
 
-- release1.tsgrp.com
-  - HPI Administrators / Wizard Administrators
-    - hpiadmin1, ballen, gsteimer, eryan, jhof, tparzgnat
-  - Other users
-    - 
+#### Demo Notes
+TODO...
 
 ### Release2
+#### Users
 Demo Type | Group | Users
 --- | --- | ---
 **HPI Admin** | HPI Administrators | gsteimer, ballen, jhof
@@ -64,6 +62,27 @@ Demo Type | Group | Users
  | No Group (Consumers) | any non HPI Insurance user
 **Engineering** | HPI Engineering (can create content) | ballen, gsteimer
  | No Group (Consumers) | any non HPI Engineering user
+
+#### Demo Notes
+**AW / Compliance Solution** 
+- Use any form if you're doing a generic demo.  We have the Corrective Action Request and Simple CR forms out there
+- For the Compliance solution, I use the TSG-### documents.  Just search for Document Number = 'TSG' and Status = 'Effective' and that should get you off to a good start.  Use the Simple CR form.
+
+**Insurance Demo**
+- Search for policies based on policy ID or Policy year 2014
+  - Remember we have that search tokenization issue with Alfresco, so searching for '12' will not work.  You have to search for '12*'
+- The 121212 policy and it's associated claims is good for client demos
+- You can use the 777777 policy, but just know that I use that policy for my release2 testing
+
+**Engineering Solution**
+- Check to see what template folders exist by searching template folders for '*'
+- If you want to create a template folder, make sure it doesn't already exist. The code will fail if it does.  
+- Typically, this demo involves creating a new folder to show how the project starts.  Some notes:
+  - Use the header action and choose engineering, project folder
+  - Make sure the project type has an associated templates folder
+  - Set the client to whatever you want
+  - Set the project number to something unique.
+  - The resulting folder will be named with the above three attributes.  If your combo isn't unique the create folder process will fail. 
 
 ### Edge Environments
 - Edge1
