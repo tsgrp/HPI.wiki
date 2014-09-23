@@ -36,24 +36,41 @@ The following users are available to use for demo purposes.  See the HPI Product
 
 **Note** - The dmadmin (Documentum) and admin (Alfresco) passwords are **not** available for general use.  You should NOT be logging in as these users for demos or edge testing!
 
+### Release1
+Demo Type | Group | Users
+--- | --- | ---
+**HPI Admin** | HPI Administrators | ballen, gsteimer, eryan, jhof, tparzgnat
+**Active Wizard / Compliance Solution** | Wizard Administrators | ballen, gsteimer, eryan, tparzgnat, wizarduser1
+ | Wizard Contributors & Doc Editors | bloblaw, jbourne, bgriffin, jhalpert, pbeesly, mscott, dschrute, wizarduser1, wizarduser2, wizardconsumer1, gsteimer, eryan, ballen, jhof, tparzgnat, wizarduser1, wizarduser2
+ | No Group (Consumers) | Any other user, including: jconsumer, btee, mstein, gamin
+**Insurance** | HPI Insurance (can create content) | eadjuster, jsupervisor
+ | HPI Administrators (can create content) | see above
+ | No Group (Consumers) | any non HPI Insurance user or wizard administrator, including: jconsumer, btee, mscott, dschrute, jhalpert, pbeesley, etc.
+
 - release1.tsgrp.com
   - HPI Administrators / Wizard Administrators
     - hpiadmin1, ballen, gsteimer, eryan, jhof, tparzgnat
   - Other users
-    - bloblaw, jbourne, bgriffin, jhalpert, pbeesly, mscott, dschrute, wizarduser1, wizarduser2, wizardconsumer1
+    - 
+
+### Release2
+Demo Type | Group | Users
+--- | --- | ---
+**HPI Admin** | HPI Administrators | gsteimer, ballen, jhof
+**Active Wizard / Compliance Solution** | Wizard Administrators | gsteimer, ballen
+ | Wizard Contributors & Doc Editors | abeecher, ballen, cobrien, dgrumieaux, dhartman, dschrute, gsteimer, jhalpert, jrubins, mbowen, mjackson
+ | No Group (Consumers) | jconsumer
+**Insurance** | HPI Insurance (can create content) | ballen, dgrumieaux, dgiordano, gsteimer, jhof
+ | No Group (Consumers) | any non HPI Insurance user
+**Engineering** | HPI Engineering (can create content) | ballen, gsteimer
+ | No Group (Consumers) | any non HPI Engineering user
+
+### Edge Environments
 - edge1.tsgrp.com
   - HPI Administrators / Wizard Administrators
     - ballen, dgrumieaux, gsteimer, jhof (hpi admin only), hpiadmin1
   - Other users
     - mstein, cobrien, ldavid, doceditor1
-- release2.tsgrp.com
-  - HPI Administrators / Wizard Administrators
-    - ballen, gsteimer
-  - Wizard contributors / doc editors
-    - dgrumieaux, dhartman, mbowen, cobrien, dschrute, jhalpert, jrubins
-  - Consumers
-    - jconsumer
 - edge2.tsgrp.com
   - HPI Administrators
     - ballen, gsteimer, clewis
-
