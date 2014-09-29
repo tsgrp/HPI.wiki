@@ -60,7 +60,7 @@ It is expected that the Backbone.Collection you pass in has already gone through
 
 ```valueAttr: ``` In addition to the displayAttr, you can specify a valueAttr for extending other project-specific functionality.
 
-```enableAddRemove``` This creates left and rights arrows that act as add/remove actions between the collections.
+```enableAddRemove: ``` This creates left and rights arrows that act as add/remove actions between the collections.
 
 ----
 
