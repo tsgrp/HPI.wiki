@@ -10,7 +10,7 @@ Here's what an instantiation looks like:
 
 ````javascript
 
-var test = new TossAcross({
+var test = new TossAcross.Layout({
 	srcCollection: {
 		title: 'Source',
 		filter: true,
