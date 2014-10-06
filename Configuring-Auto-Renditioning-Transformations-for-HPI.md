@@ -1,0 +1,49 @@
+When configured properly, HPI will automatically generate PDF renditions needed to preview files in the Stage. See below for how to configure auto-renditioning.
+
+## Alfresco
+1 - Make sure Alfresco is shut down. In ALFRESCO_HOME/tomcat/shared/classes/alfresco-global.properties, enable both OpenOffice and JOD Converter and set them on different ports:
+```
+ooo.enabled=true
+ooo.port=8100
+jodconverter.enabled=true
+jodconverter.portNumbers=8101
+```
+2 - Also add the following to alfresco-global.properties:
+```
+### HPI - Configure auto renditioning for Office mimetypes
+content.transformer.complex.JodConverter.PdfBox.extensions.xlsm.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.pptm.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.xls.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.sldm.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.xltx.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.docx.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.potx.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.xlsx.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.pptx.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.xlam.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.ppt.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.docm.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.xltm.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.dotx.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.sldx.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.ppsm.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.ppam.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.dotm.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.doc.txt.supported=true
+content.transformer.complex.JodConverter.PdfBox.extensions.ppsx.txt.supported=true
+```
+
+3 - When creating your content model, any types that should be automatically renditioned to PDF for display in the stage must have the following mandatory aspect:
+```xml
+<type name="my:type">
+	<title>My Auto-Renditioning Type</title>
+	<parent>cm:content</parent>
+	...
+	<mandatory-aspects>
+		<aspect>tsg:renditioned</aspect>
+	</mandatory-aspects>
+</type>
+```
+
+## Documentum
+TODO
