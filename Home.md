@@ -30,6 +30,7 @@ Welcome to the hpi wiki!
 [[Building And Deploying HPI 2.x]]
 
 [[Configuring A New Instance]]
+[[Configuring Auto-Renditioning and Transformations for HPI]]
 
 [[HPI and the Repository Connection]]
 
