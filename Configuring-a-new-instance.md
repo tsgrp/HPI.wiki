@@ -45,8 +45,12 @@ The following config sections are only set up once per HPI installation.  Naviga
 - **Collections** - configuration for how collections are displayed in the Collections tab (optional)
 
 ### Forms
+Create forms for the types you would like users to interact with in the Forms tab.  You will need forms for items such as Advanced Search, View/Edit Properties, Add Documents, Bulk Edit Properties, etc.
+
+Note that forms can be reused.  For example, you may choose to use the same form for View/Edit Properties and Bulk Edit Properties.
 
 ### Search Config
+Configure search, including modules for Advanced Search, Search Results View (Table/Grid/List), Search Facets, etc.
 
 ### Stage Config
 
