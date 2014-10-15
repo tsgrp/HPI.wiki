@@ -23,12 +23,12 @@ Path | Permissions
 /hpi/user | Inherit permissions (This is default.)
 /hpi/configs | Do not inherit permissions.  EVERYONE - Consumer. hpi_administrators - Coordinator
 
-**Next, see [[Configuring Auto-Renditioning and Transformations for HPI]]**
-
 *Notes:*
 - This may change in the near future to be an automated WebScript
 - If you'd like, you can start off by installing the "Getting Started" ACP file.  See the official [installation guide](https://github.com/tsgrp/hpi/wiki/Installation-guide) for instructions.  The ACP is located in SVN under /trunk/setup/alfresco
 
+## Setup Transformation Engine
+See [[Configuring Auto-Renditioning and Transformations for HPI]]
 
 ## HPI 2.2
 TODO...
