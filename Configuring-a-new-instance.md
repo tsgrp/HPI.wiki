@@ -39,7 +39,7 @@ Upon entering the admin, you will automatically be taken to this config.  Fill o
 ### Other single-file configs
 The following config sections are only set up once per HPI installation.  Navigate to the following tabs to configure:
 
-- **Object Type** - Add all types that will be used in HPI.  Configure labels and other settings as needed.
+- **Object Type** - Add all types that will be used in HPI.  Configure labels and other settings as needed.  Types must be added to the Object Type config before continuing. 
 - **Picklists** - Add any picklists that will be used throughout the application (optional)
 - **Dashboard** - Configure dashlets that appear on the Dashboard (optional)
 - **Collections** - configuration for how collections are displayed in the Collections tab (optional)
@@ -50,11 +50,19 @@ Create forms for the types you would like users to interact with in the Forms ta
 Note that forms can be reused.  For example, you may choose to use the same form for View/Edit Properties and Bulk Edit Properties.
 
 ### Search Config
-Configure search, including modules for Advanced Search, Search Results View (Table/Grid/List), Search Facets, etc.
+Configure search, including modules for Advanced Search, Search Results View (Table/Grid/List), Search Facets, etc.  Typically search configurations are named the same as the trac name; however, you can apply a search config to multiple tracs.
 
 ### Stage Config
+Configure how documents should appear in the HPI stage.  This includes configurations for modules such as Stage Info, Doc Viewer, Folder Tags and Related Objects.  As with search configs, stage configs are typically named with the trac name.
 
 ### Trac Config
+Add a trac config for every trac in your application.  Select the appropriate search config and stage config that your trac will use.
+
+**Types Used In Trac**
+Select the types that this trac will use.  This configuration is used so that HPI knows what trac to put documents on if there is no trac context.  HPI uses the following logic:
+
+1. If coming from a trac-aware module, the document will be sent to the stage on the context trac.  For example, if you search for a document in the 'Engineering' trac, clicking on the document will take you to the document using the Engineering Trac's stage config.
+1. If coming from a non trac-aware module, the document will be sent to the stage on the trac as configured in the trac config.  For example, if the user clicks on an Engineering document in the Dashboard or in a Notification, HPI will look for any trac configs that contain the Engineering document's type in the "Types used in trac" list.  If only one trac is found, the user will be taken to the stage for that trac.  If the Engineering document's type is found in more than one trac, the user will be given a choice as to what trac to use.
 
 ## HPI 2.2
 Largely the same as HPI 2.2, except the Admin has been updated to use tabs rather than the navigation bar on the right.
