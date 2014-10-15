@@ -30,10 +30,33 @@ Path | Permissions
 ## Setup Transformation Engine
 See [[Configuring Auto-Renditioning and Transformations for HPI]]
 
+## HPI 2.3
+Login to HPI as an `hpi_administrator`.  Navigate to the admin and:
+
+### Application Config
+Upon entering the admin, you will automatically be taken to this config.  Fill out the sections as directed.  Be sure to configure `hpi_administrators` as an allowed group to the HPI Admin.  Other groups can be added as well depending on your security settings.
+
+### Other single-file configs
+The following config sections are only set up once per HPI installation.  Navigate to the following tabs to configure:
+
+- **Object Type** - Add all types that will be used in HPI.  Configure labels and other settings as needed.
+- **Picklists** - Add any picklists that will be used throughout the application (optional)
+- **Dashboard** - Configure dashlets that appear on the Dashboard (optional)
+- **Collections** - configuration for how collections are displayed in the Collections tab (optional)
+
+### Forms
+
+### Search Config
+
+### Stage Config
+
+### Trac Config
+
 ## HPI 2.2
-TODO...
+Largely the same as HPI 2.2, except the Admin has been updated to use tabs rather than the navigation bar on the right.
 
 ## HPI 2.1
+Login to HPI as an `hpi_administrator`.  Navigate to the admin and:
 
 ### Create an Application Config
 1. Click the plus sign by the ApplicationConfig link
