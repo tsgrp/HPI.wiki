@@ -31,7 +31,7 @@ Path | Permissions
 See [[Configuring Auto-Renditioning and Transformations for HPI]]
 
 ## HPI 2.3
-Login to HPI as an `hpi_administrator`.  Navigate to the admin and:
+Login to HPI as an `hpi_administrator`.  Navigate to the admin and visit the following sections:
 
 ### Application Config
 Upon entering the admin, you will automatically be taken to this config.  Fill out the sections as directed.  Be sure to configure `hpi_administrators` as an allowed group to the HPI Admin.  Other groups can be added as well depending on your security settings.
