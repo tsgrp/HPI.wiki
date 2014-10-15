@@ -35,7 +35,7 @@ Select the types that this trac will use.  This configuration is used so that HP
 1. If coming from a non trac-aware module, the document will be sent to the stage on the trac as configured in the trac config.  For example, if the user clicks on an Engineering document in the Dashboard or in a Notification, HPI will look for any trac configs that contain the Engineering document's type in the "Types used in trac" list.  If only one trac is found, the user will be taken to the stage for that trac.  If the Engineering document's type is found in more than one trac, the user will be given a choice as to what trac to use.
 
 ## HPI 2.2
-Largely the same as HPI 2.2, except the Admin has been updated to use tabs rather than the navigation bar on the right.
+Largely the same as HPI 2.1, except the Admin has been updated to use tabs rather than the navigation bar on the right.
 
 ## HPI 2.1
 Login to HPI as an `hpi_administrator`.  Navigate to the admin and:
