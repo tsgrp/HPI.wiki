@@ -6,10 +6,19 @@ Login to HPI as an HPI Administrator.  Navigate to the admin and visit the follo
 ### Application Config
 Upon entering the admin, you will automatically be taken to this config.  Fill out the sections as directed.  Be sure to configure `hpi_administrators` as an allowed group to the HPI Admin.  Other groups can be added as well depending on your security settings.
 
+### Object Type Config
+Add all types that will be used in HPI.  Configure labels and other settings as needed.  Types must be added to the Object Type config before continuing. 
+
+**Notes:**
+
+- The Object Type Config must contain at least one type for much of the rest of the HPI admin to work properly.  Be sure to configure your types before continuing.
+- Be sure to configure any container types as having `Container` set to `true`.  Common types that require this setting:
+  - Any folder types
+  - Active Wizard Page Set Instance (Form Instance) object and any subtypes
+
 ### Other single-file configs
 The following config sections are only set up once per HPI installation.  Navigate to the following tabs to configure:
 
-- **Object Type** - Add all types that will be used in HPI.  Configure labels and other settings as needed.  Types must be added to the Object Type config before continuing. 
 - **Picklists** - Add any picklists that will be used throughout the application (optional)
 - **Dashboard** - Configure dashlets that appear on the Dashboard (optional)
 - **Collections** - configuration for how collections are displayed in the Collections tab (optional)
