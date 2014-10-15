@@ -46,4 +46,7 @@ content.transformer.complex.JodConverter.PdfBox.extensions.ppsx.txt.supported=tr
 ```
 
 ## Documentum
-TODO
+TODO - Detail this out more.  At a high level:
+
+1. Install DTS or ADTS
+1. Configure ADTS to automatically rendition your document types to PDF.
