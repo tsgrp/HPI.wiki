@@ -9,6 +9,10 @@ Welcome to the hpi wiki!
 
 [[HPI Installation Requirements]]
 
+[[Configuring A New Instance]]
+
+[[HPI Administration Guide]]
+
 ## TSG Development Practices
 [README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
 
@@ -28,8 +32,6 @@ Welcome to the hpi wiki!
 
 ## Basics
 [[Building And Deploying HPI 2.x]]
-
-[[Configuring A New Instance]]
 
 [[Configuring Auto-Renditioning and Transformations for HPI]]
 
