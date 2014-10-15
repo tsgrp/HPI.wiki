@@ -97,3 +97,6 @@ After installing OpenContent and HPI, follow these steps to get started using HP
   ```
 1. Navigate to `http://{alfresco-server}:{alfresco-port}/hpi` and log into HPI as an hpi_administrator
 1. Follow the Trac Setup instructions above
+
+## Transformation Engine Setup
+HPI works best when documents are auto-renditioned to PDF upon creation or versioning.  See [[Configuring Auto-Renditioning and Transformations for HPI]] for more information on setting up auto-renditioning.
