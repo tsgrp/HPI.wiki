@@ -31,8 +31,24 @@ Note that forms can be reused.  For example, you may choose to use the same form
 ### Search Config
 Configure search, including modules for Advanced Search, Search Results View (Table/Grid/List), Search Facets, etc.  Typically search configurations are named the same as the trac name; however, you can apply a search config to multiple tracs.
 
+#### Grid View, List View, Table View
+
+#### Advanced Search
+
+#### Facets
+
+#### Group Actions
+
 ### Stage Config
 Configure how documents should appear in the HPI stage.  This includes configurations for modules such as Stage Info, Doc Viewer, Folder Tags and Related Objects.  As with search configs, stage configs are typically named with the trac name.
+
+#### Stage Info
+
+#### Related Objects
+
+#### Folder Actions
+
+#### Doc Viewer
 
 ### Trac Config
 Add a trac config for every trac in your application.  Select the appropriate search config and stage config that your trac will use.
