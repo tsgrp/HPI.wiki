@@ -43,12 +43,25 @@ Configure search, including modules for Advanced Search, Search Results View (Ta
 Configure how documents should appear in the HPI stage.  This includes configurations for modules such as Stage Info, Doc Viewer, Folder Tags and Related Objects.  As with search configs, stage configs are typically named with the trac name.
 
 #### Stage Info
+Configure the properties that appear for each type in the stage.  Can be configured for the folder loaded into the stage, or the document currently in view.
 
-#### Related Objects
+#### [[Related Objects]]
+Used to display related documents.  This can include:
+
+- Listing folder contents
+- Displaying folder tags
+- Related objects based on repository relationships
+- Related objects based on a query.  For example: When viewing a Policy Folder in the stage, List the Claim Folders that have the same `policy_number`.
 
 #### Folder Actions
+Configure the available actions on the folder (or Active Wizard form) loaded in the stage.
 
 #### Doc Viewer
+Configure:
+
+- Which file types should be streamed vs. downloaded in HPI.
+- Actions that should display above the document when loaded in the stage
+- Whether or not to burn in Annotations when viewing PDFs
 
 ### Trac Config
 Add a trac config for every trac in your application.  Select the appropriate search config and stage config that your trac will use.
