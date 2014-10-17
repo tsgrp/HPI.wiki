@@ -31,13 +31,32 @@ Note that forms can be reused.  For example, you may choose to use the same form
 ### Search Config
 Configure search, including modules for Advanced Search, Search Results View (Table/Grid/List), Search Facets, etc.  Typically search configurations are named the same as the trac name; however, you can apply a search config to multiple tracs.
 
-#### Grid View, List View, Table View
+#### Table View, Grid View, List View
+These modules control how search results are displayed to the user, per object type.  
+
+* Table View - display results in a table.  Good for users that are more concerned with metadata
+* Grid View - display results in a grid with a thumbnail along with a few attributes.  Good for users that want a thumbnail preview.
+* List View - display results in a vertical list and with a thumbnail (smaller than grid view) along with a few attributes.  Often used along with Grid View.
+
+Behavior that can be configured include:
+
+* Which attributes are displayed to the user
+* Which attributes are returned in the results, but initially hidden to the user (table view only)
+* What should happen when a user clicks on a result
+  * Navigate to the HPI stage
+  * Navigate to the HPI stage in "Wizard" mode (container ID and document ID are the same)
+  * Stream the object contents
+
+Additionally, the admin can configure a set of actions that can be executed on a single search result item.  Grid and list view present these as an actions button next to each item.  Table view present these actions as a right click menu.
 
 #### Advanced Search
+Allows the administrator to configure advanced search forms for each object type in a given trac.  Typically, the admin is configuring about 3-5 attributes a primary search criteria, with other attributes as secondary.  Secondary attributes appear below the "more fields" button.
 
 #### Facets
+Configure attributes that HPI will facet on after search results are returned.  Currently, this is only supported when the back-end repository is Alfresco.
 
 #### Group Actions
+Configure actions that can be executed on multiple search results at once.
 
 ### Stage Config
 Configure how documents should appear in the HPI stage.  This includes configurations for modules such as Stage Info, Doc Viewer, Folder Tags and Related Objects.  As with search configs, stage configs are typically named with the trac name.
