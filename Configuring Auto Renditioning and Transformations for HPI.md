@@ -1,6 +1,6 @@
 When configured properly, OpenContent will automatically generate PDF renditions needed to preview files in the Stage. See below for how to configure auto-renditioning.
 
-## Alfresco
+## Alfresco (Internal JOD / OO Transformation Server)
 1 - Make sure Alfresco is shut down. In ALFRESCO_HOME/tomcat/shared/classes/alfresco-global.properties, enable both OpenOffice and JOD Converter and set them on different ports. Enabling OpenOffice catches some of the transformations the JOD Converter has problems with.
 ```
 ooo.enabled=true
@@ -44,6 +44,11 @@ content.transformer.complex.JodConverter.PdfBox.extensions.ppsx.txt.supported=tr
 	</mandatory-aspects>
 </type>
 ```
+
+## Alfresco (External Transformation Server)
+TODO - Detail this out more. At a high level:
+
+1. 
 
 ## Documentum
 TODO - Detail this out more.  At a high level:
