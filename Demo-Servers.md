@@ -9,11 +9,13 @@ TSG has the following demo servers to use:
 
 These servers should be used for most of our demos.  They are stable, reliable, and have been demoed many times.  If you are looking to do a demo of cutting edge features, consider using one of the [[Edge Servers]].  These servers are built nightly from the latest and greatest codebases.
 
-## Out of the Box Demos
-Please keep the configs located at /hpi/configs pristine, especially in the release environment.  This means that **No client specific objects types or other HPI configs** should be placed here.  
+## HPI Demos
+Please keep the configs located at /hpi/configs pristine in the release environment.  This means that **No client specific objects types or other HPI configs** should be placed here.  
+
+Do not change any of the configs in the release environments without talking to the HPI Product Manager.
 
 ## Client Demos
-If you have a client demo, it's completely fine to use the release or edge environment provided that you are not adding any code to the application.  Your demo must be config-only.  If you need to update code to fake out a feature for a demo, use a different environment.
+If you have a client specific demo, it's completely fine to use the release or edge environment provided that you are not adding any code to the application.  Your demo must be config-only.  If you need to update code to fake out a feature for a demo, use a different environment.
 
 Client demo configs should be in /hpi/*my-client-demo*
 
@@ -25,7 +27,7 @@ To create your configs, follow these steps:
 1. Copy the folders to /hpi/myclient-demo. 
 1. If you accidentally move the configs rather than copy, immediately move them back to /hpi/configs and try again.
 
-Now, in the HPI admin, switch OC's config directory to /hpi/my-client-demo and configure your demo!  After your demo is complete, please switch the config directory back to /hpi/configs.  Note that the Edge environment will do this automatically every night.
+Now, in the HPI admin, switch OC's config directory to /hpi/my-client-demo and configure your demo!  After your demo is complete, please switch the config directory back to /hpi/configs.  Note that the Edge environments will do this automatically every night.
 
 ## Demo Environment Users and Scenarios
 **Note** - The dmadmin (Documentum) and admin (Alfresco) passwords are **not** available for general use.  You should NOT be logging in as these users for demos or edge testing!
