@@ -7,7 +7,21 @@ TSG has the following edge servers:
 - Solr Edge (Reserved, not yet functional) - [http://edge3.tsgrp.com](http://edge3.tsgrp.com)
   - Built on demand. Will eventually be built nightly from trunk.
 
-These servers can be used to test the latest functionality in a real deployment environment.  If you'd like a tried and true, stable demo environment, use one of the [[Release Servers]].
+These servers can be used to test the latest functionality in a real deployment environment.  If you'd like a tried and true, stable demo environment, use one of the [[Demo Servers]].
+
+## Configs
+If you would like to test functionality on the Edge servers, that's fine - but be sure to undo any changes you make to our reference tracs.  In general, if you're going to make a lot of changes, it may be better to just create a new trac and associated configs.  You can copy the reference configs to make it easier.
+
+### Reference Tracs
+If you come across configs in the following tracs, do not make any permanent changes.  You can change something, test, and then change it back if you like.
+
+Environment | Trac Name
+--- | ---
+**Edge1** | Trac1
+ | Trac2
+**Edge2** | Trac
+ | Trac2
+
 
 ## Users
 ### Edge1
