@@ -51,6 +51,8 @@ Welcome to the hpi wiki!
 
 [[Demo Servers]]
 
+[[Edge Servers]]
+
 ## Developer Resources
 
 [[3rd Party Plugins and FrameWorks]] 
