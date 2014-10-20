@@ -2,16 +2,12 @@ TSG has the following demo servers to use:
 
 - Documentum Release - [http://release1.tsgrp.com](http://release1.tsgrp.com)
   - Built from the HPI 2.1 Tag
-- Documentum Edge - [http://edge1.tsgrp.com] (http://edge1.tsgrp.com)
-  - Built nightly from trunk
 - Alfresco Release - [http://release2.tsgrp.com](http://release2.tsgrp.com)
   - Built from the HPI 2.2 beta2 tag
-- Alfresco Edge - [http://edge2.tsgrp.com](http://edge2.tsgrp.com)
-  - Reserved for future use.  Currently non-operational.
-- Solr Release - [http://release3.tsgrp.com](http://release3.tsgrp.com)
+- Solr Release (Reserved, not yet functional) - [http://release3.tsgrp.com](http://release3.tsgrp.com)
   - Built from the HPI 2.2 beta2 tag
-- Solr Edge - [http://edge3.tsgrp.com](http://edge3.tsgrp.com)
-  - Built on demand. Will eventually be built nightly from trunk.
+
+These servers should be used for most of our demos.  They are stable, reliable, and have been demoed many times.  If you are looking to do a demo of cutting edge features, consider using one of the [[Edge Servers]].  These servers are built nightly from the latest and greatest codebases.
 
 ## Out of the Box Demos
 Please keep the configs located at /hpi/configs pristine, especially in the release environment.  This means that **No client specific objects types or other HPI configs** should be placed here.  
@@ -83,11 +79,3 @@ Demo Type | Group | Users
   - Set the client to whatever you want
   - Set the project number to something unique.
   - The resulting folder will be named with the above three attributes.  If your combo isn't unique the create folder process will fail. 
-
-### Edge Environments
-- Edge1
-  - HPI Administrators / Wizard Administrators
-    - ballen, dgrumieaux, gsteimer, jhof (hpi admin only), hpiadmin1
-  - Other users
-    - mstein, cobrien, ldavid, doceditor1
-- Edge2 (N/A)
