@@ -26,6 +26,8 @@ Environment | Trac Name
 
 
 ## Users
+The users below are already configured for use in the Edge environments.  Feel free to use any of the "fake" users (like jhalpert and dschrute, etc).  Use your real TSG username if you're doing extensive testing.  Talk to the HPI product manager to create new users as needed.
+
 ### Edge1
 Demo Type | Group | Users
 --- | --- | ---
