@@ -53,3 +53,10 @@ Demo Type | Group | Users
  | No Group (Consumers) | Any non wizard contributor or doc editor, including: jconsumer
 **Insurance** | HPI Insurance (can create content) | abeecher, gsteimer, jhof, mjackson
  | No Group (Consumers) | any non HPI Insurance user
+
+## Notes
+
+### Edge1
+Note that Edge1 has the out of the box Activiti database configured, which is H2.  This is an in-memory database, which means that **all workflows are cleared every night**.  Be sure to finish any Active Wizard workflows you start, otherwise the Form and Controlled Document's Lifecycles will get out of synch.  If you forget, talk to the HPI Product Manager to reset any forms and controlled docs.
+
+This limitation will be removed if/when we update edge1 to use MySQL or another database for Activiti.
