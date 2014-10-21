@@ -26,7 +26,11 @@ Environment | Trac Name
 
 
 ## Users
-The users below are already configured for use in the Edge environments.  Feel free to use any of the "fake" users (like jhalpert and dschrute, etc).  Use your real TSG username if you're doing extensive testing.  Talk to the HPI product manager to create new users as needed.
+**Note** - The dmadmin (Documentum) and admin (Alfresco) passwords are **not** available for general use.  You should NOT be logging in as these users for demos or edge testing!
+
+The users below are already configured for use in the edge environments.  Feel free to use any of the "fake" users (like jhalpert and dschrute, etc).  Use your real TSG username if you're doing extensive testing.  Talk to the HPI product manager to create new users.  If everyone logs in as 'gsteimer', issues can arise!
+
+Talk to the HPI Product Manager if you need passwords for the users below.
 
 ### Edge1
 Demo Type | Group | Users
