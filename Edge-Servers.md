@@ -12,10 +12,8 @@ These servers can be used to test the latest functionality in a real deployment 
 ## Configs
 If you would like to test functionality on the Edge servers, that's fine - but be sure to undo any changes you make to our reference tracs.  In general, if you're going to make a lot of changes, it may be better to just create a new trac and associated configs.  You can copy the reference configs to make it easier.  From time to time, non-reference trac configs will be removed so if you create one that you want available for a long period of time, be sure to let the HPI Product Manager know.
 
-**Do not** make a permanent change to a reference trac without talking to the HPI Product Manager first.
-
 ### Reference Tracs
-If you come across configs in the following tracs, do not make any permanent changes.  You can change something, test, and then change it back if you like.
+**Do not** make a permanent change to a reference trac without talking to the HPI Product Manager first.  You can change something, test, and then change it back if you like.
 
 Environment | Trac Name
 --- | ---
