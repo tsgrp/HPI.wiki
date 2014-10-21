@@ -29,12 +29,12 @@ Environment | Trac Name
 ### Edge1
 Demo Type | Group | Users
 --- | --- | ---
-**HPI Admin** | HPI Administrators | 
-**Active Wizard / Compliance Solution** | Wizard Administrators | users here
- | Wizard Contributors & Doc Editors | users here
- | No Group (Consumers) | Any other user, including: users here
+**HPI Admin** | HPI Administrators | ballen, dgrumieaux,gsteimer, hpiadmin1, jhof, nwoodbine, tparzgnat
+**Active Wizard / Compliance Solution** | Wizard Administrators | ballen, dgrumieaux,gsteimer, nwoodbine, tparzgnat
+ | Wizard Contributors & Doc Editors | ballen, cobrien, dgrumieaux, gsteimer, mstein, nwoodbine, tparzgnat
+ | No Group (Consumers) | Any other user, including: ldavid
 **Insurance** | HPI Insurance (can create content) | users here
- | HPI Insurance (can create content) | 
+ | HPI Insurance (can create content) | gsteimer, nwoodbine
  | No Group (Consumers) | any non HPI Insurance user
 
 ### Edge2
