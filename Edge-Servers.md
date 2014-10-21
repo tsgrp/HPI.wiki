@@ -33,17 +33,15 @@ Demo Type | Group | Users
 **Active Wizard / Compliance Solution** | Wizard Administrators | ballen, dgrumieaux,gsteimer, nwoodbine, tparzgnat
  | Wizard Contributors & Doc Editors | ballen, cobrien, dgrumieaux, gsteimer, mstein, nwoodbine, tparzgnat
  | No Group (Consumers) | Any other user, including: ldavid
-**Insurance** | HPI Insurance (can create content) | users here
- | HPI Insurance (can create content) | gsteimer, nwoodbine
+**Insurance** | HPI Insurance (can create content) | gsteimer, nwoodbine
  | No Group (Consumers) | any non HPI Insurance user
 
 ### Edge2
 Demo Type | Group | Users
 --- | --- | ---
-**HPI Admin** | HPI Administrators | 
-**Active Wizard / Compliance Solution** | Wizard Administrators | users here
- | Wizard Contributors & Doc Editors | users here
- | No Group (Consumers) | Any other user, including: users here
-**Insurance** | HPI Insurance (can create content) | users here
- | HPI Insurance (can create content) | 
+**HPI Admin** | HPI Administrators | ballen, clewis, dgrumieaux, gsteimer, jhof, mbowen
+**Active Wizard / Compliance Solution** | Wizard Administrators | ballen, dgrumieaux, gsteimer
+ | Wizard Contributors & Doc Editors | abeecher, ballen, dgrumieaux, dschrute, gsteimer, jhalpert, mjackson
+ | No Group (Consumers) | Any other user, including: jconsumer
+**Insurance** | HPI Insurance (can create content) | abeecher, gsteimer, jhof, mjackson
  | No Group (Consumers) | any non HPI Insurance user
