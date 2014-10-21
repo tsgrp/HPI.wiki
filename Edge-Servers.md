@@ -10,17 +10,19 @@ TSG has the following edge servers:
 These servers can be used to test the latest functionality in a real deployment environment.  If you'd like a tried and true, stable demo environment, use one of the [[Demo Servers]].
 
 ## Configs
-If you would like to test functionality on the Edge servers, that's fine - but be sure to undo any changes you make to our reference tracs.  In general, if you're going to make a lot of changes, it may be better to just create a new trac and associated configs.  You can copy the reference configs to make it easier.
+If you would like to test functionality on the Edge servers, that's fine - but be sure to undo any changes you make to our reference tracs.  In general, if you're going to make a lot of changes, it may be better to just create a new trac and associated configs.  You can copy the reference configs to make it easier.  From time to time, non-reference trac configs will be removed so if you create one that you want available for a long period of time, be sure to let the HPI Product Manager know.
 
 ### Reference Tracs
 If you come across configs in the following tracs, do not make any permanent changes.  You can change something, test, and then change it back if you like.
 
 Environment | Trac Name
 --- | ---
-**Edge1** | Trac1
- | Trac2
-**Edge2** | Trac
- | Trac2
+**Edge1** | Controlled Docs
+ | Wizard
+ | Insurance
+**Edge2** | Controlled Docs
+ | Wizard
+ | Insurance
 
 
 ## Users
