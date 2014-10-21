@@ -32,6 +32,8 @@ Now, in the HPI admin, switch OC's config directory to /hpi/my-client-demo and c
 ## Demo Environment Users and Scenarios
 **Note** - The dmadmin (Documentum) and admin (Alfresco) passwords are **not** available for general use.  You should NOT be logging in as these users for demos or edge testing!
 
+Talk to the HPI Product Manager if you need passwords for the users below.
+
 ### Release1
 
 #### Users
