@@ -49,7 +49,7 @@ Demo Type | Group | Users
 **Active Wizard / Compliance Solution** | Wizard Administrators | ballen, dgrumieaux, gsteimer
  | Wizard Contributors & Doc Editors | abeecher, ballen, dgrumieaux, dschrute, gsteimer, jhalpert, mjackson
  | No Group (Consumers) | Any non wizard contributor or doc editor, including: jconsumer
-**Insurance** | HPI Insurance (can create content) | abeecher, gsteimer, jhof, mjackson
+**Insurance** | HPI Insurance (can create content) | abeecher, gsteimer, jhof, mjackson, aunderwriter, eadjuster
  | No Group (Consumers) | any non HPI Insurance user
 
 ## Notes
