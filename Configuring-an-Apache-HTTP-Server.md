@@ -23,21 +23,22 @@ Since HPI assumes that it can call /OpenContent or /alfresco with your hostname 
 
 ```
 <VirtualHost *:80>
-ServerName apacheComputerName
-AllowEncodedSlashes On
+    ServerName apacheComputerName
+    AllowEncodedSlashes On
 
-#Optionally forward all root requests (ex. http://foo.com redirects to http://foo.com/hpi)
-#RewriteEngine on
-#RewriteRule ^/$ /hpi [PT]
+    #Optionally forward all root requests (ex. http://foo.com redirects to http://foo.com/hpi)
+    #RewriteEngine on
+    #RewriteRule ^/$ /hpi [PT]
 
-#proxy /alfresco calls to the alfresco server
-ProxyPass /alfresco http://alfrescoServerName:8080/alfresco
+    #proxy /alfresco and /share calls to the alfresco server
+    ProxyPass /alfresco http://alfrescoServerName:8080/alfresco
+    ProxyPass /share http://alfrescoServerName:8080/share
 
-#could optionally use ajp instead of http to make the requests
-#ProxyPass /alfresco ajp://alfrescoServerName:8009/alfresco
+    #could optionally use ajp instead of http to make the requests
+    #ProxyPass /alfresco ajp://alfrescoServerName:8009/alfresco
 
-#if running hpi on Tomcat (a separate tomcat from the Alfresco tomcat) then proxy to that tomcat to allow users to go to http://foo.com and direct them to the hpi running on 
-#ProxyPass /hpi ajp://tomcatServerName:8009/hpi
+    #if running hpi on Tomcat (a separate tomcat from the Alfresco tomcat) then proxy to that tomcat to allow users to go to http://foo.com and direct them to the hpi running on 
+    #ProxyPass /hpi ajp://tomcatServerName:8009/hpi
 
 </VirtualHost>
 ```
