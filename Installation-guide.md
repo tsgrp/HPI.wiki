@@ -1,4 +1,4 @@
-## Obtain Installation files
+# ## ### ## # ## Obtain Installation files
 You can download HPI from the [TSG downloads page](http://www.tsgrp.com/misc/SourceCode.jsp).  If you are a TSG client, TSG will provide installation files tailored to your environment and application.
 
 ## Documentum Installation
@@ -52,16 +52,16 @@ By default, HPI does not direct OpenContent to limit search results.  If you pla
 1. Set the following value: `return_top_results_row_based=false`
 1. Restart the docbase and content server
 
-### Trac Setup
-In order for HPI to process any custom types properly, you must follow these steps:
-
-1. Login to HPI as an hpi_administrator
-1. In the admin, edit the 'default' Object Type Config (OTC)
-  - In hpi 2.2, this will be found under the 'default' trac
-1. And any folder and document types to the default OTC that you would like to view in HPI
-  - Optionally, setup labels for the attributes as well as configure other attribute settings (ex: required / not required)
+### HPI Configuration
+In order for HPI to process any custom types properly, you must configure these types in the HPI Admin.  For more information see the [[HPI Administration Guide]].
 
 **Note** - if you do not execute this step, you will only be able to properly search and view objects of types ``dm_document`` and ``cm:content`` for Documentum and Alfresco repositories, respectively.
+
+In general, you will have to:
+
+1. Login to HPI as an hpi_administrator
+1. In the admin, edit the Object Type Config (OTC), and any folder and document types to the default OTC that you would like to view in HPI
+1. Optionally, add additional tracs to segment types based on business functions.  This is only recommended once you are familiar with how HPI is configured.  If you are evaluating the HPI Open Source release, TSG recommends only using one 'default' trac.
 
 ## Alfresco Installation
 
