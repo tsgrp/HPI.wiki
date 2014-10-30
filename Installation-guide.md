@@ -1,4 +1,7 @@
-# ## ### ## # ## Obtain Installation files
+# HPI Installation Guide
+This document explains how to install HPI from the Open Source release.  While this guide may be helpful when building from source, we recommend following the [[Building and deploying hpi 2.x]] guide instead.
+
+## Obtain Installation files
 You can download HPI from the [TSG downloads page](http://www.tsgrp.com/misc/SourceCode.jsp).  If you are a TSG client, TSG will provide installation files tailored to your environment and application.
 
 ## Documentum Installation
