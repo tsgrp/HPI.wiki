@@ -34,7 +34,7 @@ This will install the required node-modules for HPI.
 
 ### Organizing an HPI Project
 
-#### Project Folder (formally an overlay)
+#### Project Folder
 Creating a project folder is simple:
 * In `$HPI_HOME$/project/` create a folder with whatever you want to call your project
 * Create a `project/PROJECTNAME/app/configs/config-project.js` file. This file is used for specifying custom configuration options, such as URL paths and custom actions for clients.
