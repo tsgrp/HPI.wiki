@@ -30,6 +30,13 @@ Welcome to the hpi wiki!
 [[Editorials]]
 --Some opinionated thoughts
 
+## Continuous Integration
+[[Continuous Integration]]
+
+[[Demo Servers]]
+
+[[Edge Servers]]
+
 ## Basics
 [[Building And Deploying HPI 2.x]]
 
@@ -49,18 +56,12 @@ Welcome to the hpi wiki!
 
 [[Picklists]]
 
-[[Demo Servers]]
-
-[[Edge Servers]]
-
 ## Developer Resources
 
 [[3rd Party Plugins and FrameWorks]] 
 -Review before re-inventing the wheel or adding new frameworks
 
 [[Unit Testing]]
-
-[[Continuous Integration]]
 
 [[Creating Dashlets]]
 
