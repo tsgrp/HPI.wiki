@@ -45,9 +45,9 @@ Demo Type | Group | Users
 ### Edge2
 Demo Type | Group | Users
 --- | --- | ---
-**HPI Admin** | HPI Administrators | ballen, clewis, dgrumieaux, gsteimer, jhof, mbowen
-**Active Wizard / Compliance Solution** | Wizard Administrators | ballen, dgrumieaux, gsteimer
- | Wizard Contributors & Doc Editors | abeecher, ballen, dgrumieaux, dschrute, gsteimer, jhalpert, mjackson
+**HPI Admin** | HPI Administrators | ballen, clewis, dgrumieaux, gsteimer, jhof, mbowen, nmccabe
+**Active Wizard / Compliance Solution** | Wizard Administrators | ballen, dgrumieaux, gsteimer, nmccabe
+ | Wizard Contributors & Doc Editors | abeecher, ballen, dgrumieaux, dschrute, gsteimer, jhalpert, mjackson, nmccabe
  | No Group (Consumers) | Any non wizard contributor or doc editor, including: jconsumer
 **Insurance** | HPI Insurance (can create content) | abeecher, gsteimer, jhof, mjackson, aunderwriter, eadjuster
  | No Group (Consumers) | any non HPI Insurance user
