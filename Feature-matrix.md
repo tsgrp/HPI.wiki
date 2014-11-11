@@ -44,7 +44,8 @@ View All Documents / Recent Documents | 2.2 | Yes | Yes
 
 Feature | Version | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | --- | ---
-Acquire Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Acquire Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Acquire Workflow Task | 2.3 | Yes | Yes | No
 Add Documents <sup>2</sup>| 2.1 | Yes | Yes | No
 Add Relationship | 2.0 | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
 Add to Collection | 2.1 | Yes | Yes | No
@@ -55,23 +56,23 @@ Bulk Upload <sup>2</sup>| 2.2 | Yes | Yes | N/A
 Bulk Upload - OpenCapture Integration | 2.2 | Yes | Not Tested | N/A
 Bulk Upload - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A
 Cancel Checkout | 2.1 | Yes | Yes | No
-Cancel Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
-Cancel Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Change Collection Visibility | 2.1 | Yes | Yes | No
 Checkin | 2.1 | Yes | Yes | N/A
 Checkout | 2.1 | Yes | Yes | N/A
-Close Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Close Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Combine PDF <sup>5</sup> | 2.1 | Yes | Not Tested | Not Tested
 Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A
-Complete Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
-Complete Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Complete Task <sup>3</sup> | 2.1 | No | No | No
 Create Folder | 2.1 | Yes | Yes | No
 Create Folder (No Context) | 2.1 | Yes | Yes | No
 Create Related Form <sup>1</sup> | 2.1 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No
 Create Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
-Delegate Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Delegate Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Delete Document | 2.1 | Yes | Yes | No
 Delete Documents | 2.1 | Yes | Yes | No
 Delete Notification | 2.1 | Yes | Yes | No
@@ -79,10 +80,15 @@ Document Notes | 2.1 | Yes | Not Tested | No
 Download As Zip | 2.1 | Yes | Yes | Yes
 Download Document | 2.1 | Yes | Yes | Yes
 Export Folder | 2.2 | Yes | Not Tested | No
+Export Form Data | 2.3 | Yes | Not Tested | No
 Export Search Results | 2.1 | Yes | Yes | Yes
+Edit Doc with Google Docs | 2.3 | No | Yes | No
 Folder Notes | 2.1 | Yes | Yes (2.2) | No
 Get Lock Owner | 2.1 | Yes | Yes | N/A
+Manage Relationships | 2.3 | Yes | Not Tested | N/A
+Obsolete Document | 2.3 | No | Yes | No
 OpenContent URL | 2.1 | Yes (limited functionality for only r_object_id) | No | No
+Periodic Review | 2.3 | No | Yes | No
 Power Promote <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Power Promote (From Collection) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Reassign Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
@@ -104,13 +110,12 @@ Upload New Version<sup>4</sup> | 2.1 | Yes | Not Tested | N/A
 View All Documents | 2.2 | Yes | Not Tested | N/A
 View/Edit Properties | 2.1 | Yes | Yes | Yes (view) No (edit)
 View Versions | 2.1 | Yes | Yes | N/A
-View Workflow Status <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+View Wizard Workflow Status <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 
 Notes:
-- <sup>1</sup> These tasks are Active Wizard specific.  More notes:
-    - Lucene/Solr support of AW would be a major effort.
-    - Some of these could be generic in the future.  For example, the Complete Task action.  At some point, we may end up renaming wizard specific actions to have an 'AW' prefix.
-- <sup>2</sup> The Add Documents action is deprecated.  We're moving towards using the Bulk Upload action exclusively, and will remove Add Documents at some point.
+- <sup>1</sup> These tasks are Active Wizard specific.  Lucene/Solr support of AW would be a major effort.
+end up renaming wizard specific actions to have an 'AW' prefix.
+- <sup>2</sup> The Add Documents action was removed in HPI 2.3.  Use the Bulk Upload action instead.
 - <sup>3</sup> These are experimental actions that are not fully developed.
 - <sup>4</sup> Action is deprecated and will be removed.
 - <sup>5</sup> The Combine PDF action is being replaced by the Advanced Combine to PDF action.  Currently the advanced action created for HPI 2.2 cannot be used as a bulk action from search results or collections.  Once we can run the advanced version from search results and collections, the 2.1 Combine PDF action will be retired.  The advanced version has a much nicer interface where the user can choose document order, select to add/remove docuemnts.  It also adds bookmarks to the combined PDF.
@@ -141,4 +146,4 @@ Picklist - Static (Admin defined adhoc) |  | No | No | No
 Picklist - OpenContent (also static lists in OC) | 2.1 | Yes (via DQL) | Yes (via Lucene) | Yes (via SQL)
 Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)
 Picklist - Data Dictionary | 2.1 | No | Yes | No
-MSG Email Processing Upon Import - see [here] (https://github.com/tsgrp/hpi/wiki/Drag-and-Drop-Outlook-MSG-Files) | 2.1 | Yes | No | N/A
+MSG Email Processing Upon Import - [see here] (https://github.com/tsgrp/hpi/wiki/Drag-and-Drop-Outlook-MSG-Files) | 2.1 | Yes | No | N/A
