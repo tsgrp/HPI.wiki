@@ -130,3 +130,5 @@ The following should be considered required reading for analysts and developers.
 [[Download Document / Export Native Content]]
 
 [[HPI Spinners]]
+
+[[Google Docs Integration]]
