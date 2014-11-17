@@ -60,7 +60,16 @@ It is expected that the Backbone.Collection you pass in has already gone through
 
 ```valueAttr: ``` In addition to the displayAttr, you can specify a valueAttr for extending other project-specific functionality.
 
+#####Global Attributes#####
+
 ```enableAddRemove: ``` This creates left and rights arrows that act as add/remove actions between the collections.
+
+```clickAcross: ``` Disables tossing across elements and allows for clicking and moving elements, rather thend ragging them. 
+
+**Note:** 
+
+clickAcross only works if there is a single source collection and a single target collection. Multiple target collections will cause unintended behavior. 
+
 
 ----
 
