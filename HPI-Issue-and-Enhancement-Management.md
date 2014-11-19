@@ -33,6 +33,9 @@ When adding an item, be sure to supply the following:
 - Add a **milestone** based on the Item Priority section above
 - Add one or more **labels** based on the Item Labels section above.  At a minimum, items should be tagged as either `issue` or `enhancement`.
 
+## Client Names
+Since GitHub is a public site, be sure that TSG client names are not present in your issue title, description or comment.  Also ensure any screenshots do not have client logos.
+
 ## Filtering and Searching Items
 When you first come into the issue tracker, all items will be shown.  However, you can use the quick filter controls at the top to easily filter the list of items:
 
