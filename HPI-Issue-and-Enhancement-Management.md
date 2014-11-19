@@ -33,7 +33,7 @@ When adding an item, be sure to supply the following:
 - Add a **milestone** based on the Item Priority section above
 - Add one or more **labels** based on the Item Labels section above.  At a minimum, items should be tagged as either `issue` or `enhancement`.
 
-## Narrowing down what you're looking for
+## Filtering and Searching Items
 When you first come into the issue tracker, all items will be shown.  However, you can use the quick filter controls at the top to easily filter the list of items:
 
 ![GitHub Issue Tracker Quick Filter](https://raw.githubusercontent.com/tsgrp/hpi/master/wiki-images/issue-tracker-quick-filter.jpg)
