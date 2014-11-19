@@ -51,7 +51,9 @@ Query | Filter Settings
 
 What if you're saying to yourself, "I want to be a GitHub issue searching ninja!".  Ok, well then [check out this page](https://help.github.com/articles/searching-issues/).  You'll want to use your new skilz in this section above the issue list:
 
-![GitHub Issue Tracker Quick Filter](https://raw.githubusercontent.com/tsgrp/hpi/master/wiki-images/issue-tracker-adv-filter.jpg)
+![GitHub Issue Tracker Advanced Filters](https://raw.githubusercontent.com/tsgrp/hpi/master/wiki-images/issue-tracker-adv-filter.jpg)
+
+Even if you don't want to be an Issue searching ninja, you can always just use the filters as described above and then just type in some keywords at the end.
 
 ## Issue Notifications
 GitHub can email you when issues are added and/or updated.  See the following links for more information:
