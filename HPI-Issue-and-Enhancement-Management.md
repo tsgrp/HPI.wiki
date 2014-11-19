@@ -56,7 +56,9 @@ What if you're saying to yourself, "I want to be a GitHub issue searching ninja!
 
 ![GitHub Issue Tracker Advanced Filters](https://raw.githubusercontent.com/tsgrp/hpi/master/wiki-images/issue-tracker-adv-filter.jpg)
 
-Even if you don't want to be an Issue searching ninja, you can always just use the filters as described above and then just type in some keywords at the end.
+Even if you don't want to be an Issue searching ninja, you can always just use the quick filters as described above and then just type in some keywords at the end of the filters textbox.  For example:
+
+![Advanced Filters with Keywords](https://raw.githubusercontent.com/tsgrp/hpi/master/wiki-images/issue-tracker-adv-search-with-keywords.jpg)
 
 ## Issue Notifications
 GitHub can email you when issues are added and/or updated.  See the following links for more information:
