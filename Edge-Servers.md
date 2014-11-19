@@ -35,7 +35,7 @@ Talk to the HPI Product Manager if you need passwords for the users below.
 ### Edge1
 Demo Type | Group | Users
 --- | --- | ---
-**HPI Admin** | HPI Administrators | ballen, dgrumieaux,gsteimer, hpiadmin1, jhof, nwoodbine, tparzgnat
+**HPI Admin** | HPI Administrators | ballen, dgrumieaux,gsteimer, hpiadmin1, jhof, jrubins, nwoodbine, tparzgnat
 **Active Wizard / Compliance Solution** | Wizard Administrators | ballen, dgrumieaux,gsteimer, nwoodbine, tparzgnat
  | Wizard Contributors & Doc Editors | ballen, cobrien, dgrumieaux, gsteimer, mstein, nwoodbine, tparzgnat
  | No Group (Consumers) | Any non wizard contributor or doc editor, including: ldavid
@@ -45,7 +45,7 @@ Demo Type | Group | Users
 ### Edge2
 Demo Type | Group | Users
 --- | --- | ---
-**HPI Admin** | HPI Administrators | ballen, clewis, dgrumieaux, gsteimer, jhof, mbowen, nmccabe, tparzgnat
+**HPI Admin** | HPI Administrators | ballen, clewis, dgrumieaux, gsteimer, jhof, jrubins, mbowen, nmccabe, tparzgnat
 **Active Wizard / Compliance Solution** | Wizard Administrators | ballen, dgrumieaux, gsteimer, nmccabe, tparzgnat
  | Wizard Contributors & Doc Editors | abeecher, ballen, dgrumieaux, dschrute, gsteimer, jhalpert, mjackson, nmccabe, tparzgnat
  | No Group (Consumers) | Any non wizard contributor or doc editor, including: jconsumer
