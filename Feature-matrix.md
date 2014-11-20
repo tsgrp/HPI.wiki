@@ -53,7 +53,7 @@ Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No
 Annotate | 2.1 | Yes | Yes | No
 Bulk Properties | 2.1 | Yes | Not Tested | N/A
 Bulk Upload <sup>2</sup>| 2.2 | Yes | Yes | N/A
-Bulk Upload - OpenCapture Integration | 2.2 | Yes | Not Tested | N/A
+Bulk Upload - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Not Tested | N/A
 Bulk Upload - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A
 Cancel Checkout | 2.1 | Yes | Yes | No
 Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
@@ -119,6 +119,7 @@ end up renaming wizard specific actions to have an 'AW' prefix.
 - <sup>3</sup> These are experimental actions that are not fully developed.
 - <sup>4</sup> Action is deprecated and will be removed.
 - <sup>5</sup> The Combine PDF action is being replaced by the Advanced Combine to PDF action.  Currently the advanced action created for HPI 2.2 cannot be used as a bulk action from search results or collections.  Once we can run the advanced version from search results and collections, the 2.1 Combine PDF action will be retired.  The advanced version has a much nicer interface where the user can choose document order, select to add/remove docuemnts.  It also adds bookmarks to the combined PDF.
+- <sup>6</sup> OpenCapture currently is only supported on the Plugin version of Dynamsoft Image Capture Suite (ICS).  This means that OpenCapture will only work on Chrome and Firefox.  Internet Explorer support will only be available if we [implement the ActiveX version](https://github.com/tsgrp/hpi/issues/397) of ICS.
 
 ### HPI Dashboard
 Feature | Version | Documentum | Alfresco | Lucene/Solr
