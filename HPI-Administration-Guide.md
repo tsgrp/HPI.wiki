@@ -33,7 +33,7 @@ Forms allow for a broad range of flexibility in HPI.  So much so, that starting 
 
 Form Name | Configured Types | Notes
 --- | --- | ---
-**createObject** | Any type that can be created using an HPI form.  Examples: Documents, Folders, HPI Notes.  | Active Wizard Form Instances do not need to be configured here since they are not generated with an HPI form. The createObject form should be selected for actions such as: bulkUpload, createFolder, folderNotes
+**createObject{tracName}** | Any type that can be created using an HPI form.  Examples: Documents, Folders, HPI Notes.  | Active Wizard Form Instances do not need to be configured here since they are not generated with an HPI form. The createObject form should be selected for actions such as: bulkUpload, createFolder, folderNotes.  This form name should contain a trac name if certain tracs only allow certain types.  Or, a generic 'createObject' form could be used across tracs if desired.
 **search{tracName}** | Any type that can be searched for on the given Trac. | Using the typical trac names for the TSG Controlled Document Solution, this would give us two search configs: searchWizard and searchControlledDocs.  This form should be selected for the Advanced Search for the given trac.
 **viewProperties** | Any type that can utilize the view/edit properties action in HPI | This form should be used for the viewProperties and bulkProperties actions.
 
