@@ -52,9 +52,11 @@ Add to Collection | 2.1 | Yes | Yes | No
 Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No
 Annotate | 2.1 | Yes | Yes | No
 Bulk Properties | 2.1 | Yes | Not Tested | N/A
-Bulk Upload <sup>2</sup>| 2.2 | Yes | Yes | N/A
-Bulk Upload - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Not Tested | N/A
-Bulk Upload - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A
+Bulk Import <sup>2</sup>| 2.2 | Yes | Yes | N/A
+Bulk Import - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Not Tested | N/A
+Bulk Import - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A
+Bulk Import - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A
+Bulk Import - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A
 Cancel Checkout | 2.1 | Yes | Yes | No
 Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
