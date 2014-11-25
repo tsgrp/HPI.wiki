@@ -56,6 +56,8 @@ Welcome to the hpi wiki!
 
 [[Running HPI on an Apache HTTP Server]]
 
+[[Front Tomcat with Apache for HPI]]
+
 [[Picklists]]
 
 ## Developer Resources
