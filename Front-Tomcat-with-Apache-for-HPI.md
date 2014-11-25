@@ -4,7 +4,9 @@ To begin:
 
 1. Download and Install Apache Web Server
 -Follow this link to find the latest installer of version 2.2.* http://archive.apache.org/dist/httpd/binaries/win32/
--Run the installer
+Select the 2.2.*-win32-x86-openssl-0.9.8*.msi
+
+---Run the installer
 
 2. Verify the Server Information 
     
