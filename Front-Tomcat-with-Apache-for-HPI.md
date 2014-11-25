@@ -20,7 +20,7 @@ Use the Instructions below to front HPI installed on a webserver such as Tomcat 
 
 1. Destination Folder
 
-           C:\Apache2.2\ (this should be used for `${apache.home}` below)
+           C:\Apache2.2\ (this should be used for ${apache.home} below)
 
 1. Click Install
 1. Click Finish
