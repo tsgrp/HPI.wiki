@@ -25,10 +25,10 @@ To begin:
 **Connect Apache Web Server to Alfresco Tomcat**
 
 1. Modify httpd.conf (C:\Apache2.2\conf\httpd.conf) to load the Virtual Hosts configuration file, and the Proxy, ProxyAJP, and Rewrite modules.
--Uncomment the line: Include conf/extra/httpd-vshosts.conf
--Uncomment the line: LoadModule proxy_module modules/mod_proxy.so
--Uncomment the line: LoadModule proxy_ajp_module modules/mod_proxy_ajp.so
--Uncomment the line: LoadModule rewrite_module modules/mod_rewrite.so
+           Uncomment the line: Include conf/extra/httpd-vshosts.conf
+           Uncomment the line: LoadModule proxy_module modules/mod_proxy.so
+           Uncomment the line: LoadModule proxy_ajp_module modules/mod_proxy_ajp.so
+           Uncomment the line: LoadModule rewrite_module modules/mod_rewrite.so
 
 2. Modify the httpd-vhosts.conf file (C:\Apache2.2\conf\extra\httpd-vhosts.conf)
 -Remove the sample virtual hosts from the file by deleting the following lines:
