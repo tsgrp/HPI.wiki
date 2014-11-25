@@ -1,8 +1,7 @@
 Use the Instructions below to front HPI installed on a webserver such as Tomcat with Apache.  This page assumes you're on the TSG network.  For a client environment, appropriate server values should be used.
 
-## Windows
-
-### Install Apache 
+## Install Apache 
+### Windows
 1. Download and Install Apache Web Server
 -Follow this link to find the latest installer of version 2.2.* http://archive.apache.org/dist/httpd/binaries/win32/
 
@@ -21,26 +20,27 @@ Use the Instructions below to front HPI installed on a webserver such as Tomcat 
 
 1. Destination Folder
 
-           C:\Apache2.2\
+           C:\Apache2.2\ (this should be used for `${apache.home}` below)
 
 1. Click Install
 1. Click Finish
 
-### Connect Apache Web Server to Alfresco Tomcat
+## Connect Apache Web Server to Alfresco Tomcat
+Note, remember to replace `${apache.home}` in all steps below with the Apache installation home folder from your installation.
 
-1. Modify httpd.conf (C:\Apache2.2\conf\httpd.conf) to load the Virtual Hosts configuration file, and the Proxy, ProxyAJP, and Rewrite modules.
+1. Modify httpd.conf (${apache.home}\conf\httpd.conf) to load the Virtual Hosts configuration file, and the Proxy, ProxyAJP, and Rewrite modules.
 
            Uncomment the line: Include conf/extra/httpd-vshosts.conf
            Uncomment the line: LoadModule proxy_module modules/mod_proxy.so
            Uncomment the line: LoadModule proxy_ajp_module modules/mod_proxy_ajp.so
            Uncomment the line: LoadModule rewrite_module modules/mod_rewrite.so
 
-2. Modify the httpd-vhosts.conf file (C:\Apache2.2\conf\extra\httpd-vhosts.conf)
+2. Modify the httpd-vhosts.conf file (${apache.home}\conf\extra\httpd-vhosts.conf)
 -Remove the sample virtual hosts from the file by deleting the following lines:
 
         <VirtualHost *:80>
             ServerAdmin webmaster@dummy-host.tsg.office
-            DocumentRoot "C:/Apache2.2/docs/dummy-host.tsg.office"
+            DocumentRoot "${apache.home}/docs/dummy-host.tsg.office"
             ServerName dummy-host.tsg.office
             ServerAlias www.dummy-host.tsg.office
             ErrorLog "logs/dummy-host.tsg.office-error.log"
@@ -49,7 +49,7 @@ Use the Instructions below to front HPI installed on a webserver such as Tomcat 
 
         <VirtualHost *:80>
             ServerAdmin webmaster@dummy-host2.tsg.office
-            DocumentRoot "C:/Apache2.2/docs/dummy-host2.tsg.office"
+            DocumentRoot "${apache.home}/docs/dummy-host2.tsg.office"
             ServerName dummy-host2.tsg.office
             ErrorLog "logs/dummy-host2.tsg.office-error.log"
             CustomLog "logs/dummy-host2.tsg.office-access.log" common
