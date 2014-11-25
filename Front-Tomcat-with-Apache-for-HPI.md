@@ -31,6 +31,7 @@ To begin:
 
 2. Modify the httpd-vhosts.conf file (C:\Apache2.2\conf\extra\httpd-vhosts.conf)
 -Remove the sample virtual hosts from the file by deleting the following lines:
+
         <VirtualHost *:80>
             ServerAdmin webmaster@dummy-host.tsg.office
             DocumentRoot "C:/Apache2.2/docs/dummy-host.tsg.office"
