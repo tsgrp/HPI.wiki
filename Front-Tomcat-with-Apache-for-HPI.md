@@ -7,10 +7,10 @@ To begin:
 -Run the installer
 
 2. Verify the Server Information
-* Network Domain: tsg.office
-* Server Name: <COMPUTER_NAME>.tsg.office
-* Administrator's Email: <YOUR_TSG_EMAIL>
-* On Port 80 for all users should be checked
+            + Network Domain: tsg.office
+            + Server Name: <COMPUTER_NAME>.tsg.office
+            + Administrator's Email: <YOUR_TSG_EMAIL>
+            + On Port 80 for all users should be checked
 
 3. Setup Type
 -Select Typical
