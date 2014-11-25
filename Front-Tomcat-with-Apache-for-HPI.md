@@ -6,7 +6,7 @@ To begin:
 -Follow this link to find the latest installer of version 2.2.* http://archive.apache.org/dist/httpd/binaries/win32/
 -Run the installer
 
-2. Verify the Server Information
+2. Verify the Server Information     
 + Network Domain: tsg.office
 + Server Name: <COMPUTER_NAME>.tsg.office
 + Administrator's Email: <YOUR_TSG_EMAIL>
