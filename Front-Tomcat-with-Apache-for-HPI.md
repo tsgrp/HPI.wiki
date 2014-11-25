@@ -31,7 +31,7 @@ To begin:
 
 2. Modify the httpd-vhosts.conf file (C:\Apache2.2\conf\extra\httpd-vhosts.conf)
 -Remove the sample virtual hosts from the file by deleting the following lines:
-    <VirtualHost *:80>
+    `<VirtualHost *:80>
         ServerAdmin webmaster@dummy-host.tsg.office
         DocumentRoot "C:/Apache2.2/docs/dummy-host.tsg.office"
        ServerName dummy-host.tsg.office
@@ -46,7 +46,7 @@ To begin:
         ServerName dummy-host2.tsg.office
         ErrorLog "logs/dummy-host2.tsg.office-error.log"
         CustomLog "logs/dummy-host2.tsg.office-access.log" common
-    </VirtualHost>
+    </VirtualHost>`
 
 3. Add a new virtual host that points to the Alfresco Tomcat AJP connector by adding the following lines, making updates to server names and paths as needed:
 
