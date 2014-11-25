@@ -54,7 +54,7 @@ Welcome to the hpi wiki!
 
 [[Steps For Tomcat Setup]]
 
-[[Configuring an Apache HTTP Server]]
+[[Running HPI on an Apache HTTP Server]]
 
 [[Picklists]]
 
