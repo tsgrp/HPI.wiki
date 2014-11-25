@@ -38,7 +38,7 @@ To begin:
             ServerAlias www.dummy-host.tsg.office
             ErrorLog "logs/dummy-host.tsg.office-error.log"
             CustomLog "logs/dummy-host.tsg.office-access.log" common
-       </VirtualHost>
+        </VirtualHost>
 
         <VirtualHost *:80>
             ServerAdmin webmaster@dummy-host2.tsg.office
