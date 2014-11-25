@@ -16,7 +16,8 @@ To begin:
 3. Select Typical for Type
 
 4. Destination Folder
--  C:\Apache2.2\
+
+           C:\Apache2.2\
 
 5. Click Install
 6. Click Finish
