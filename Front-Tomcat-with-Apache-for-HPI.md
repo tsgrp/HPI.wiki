@@ -31,55 +31,55 @@ To begin:
 
 2. Modify the httpd-vhosts.conf file (C:\Apache2.2\conf\extra\httpd-vhosts.conf)
 -Remove the sample virtual hosts from the file by deleting the following lines:
-    `<VirtualHost *:80>
-        ServerAdmin webmaster@dummy-host.tsg.office
-        DocumentRoot "C:/Apache2.2/docs/dummy-host.tsg.office"
-       ServerName dummy-host.tsg.office
-        ServerAlias www.dummy-host.tsg.office
-        ErrorLog "logs/dummy-host.tsg.office-error.log"
-        CustomLog "logs/dummy-host.tsg.office-access.log" common
-    </VirtualHost>
+    `   <VirtualHost *:80>
+            ServerAdmin webmaster@dummy-host.tsg.office
+            DocumentRoot "C:/Apache2.2/docs/dummy-host.tsg.office"
+            ServerName dummy-host.tsg.office
+            ServerAlias www.dummy-host.tsg.office
+            ErrorLog "logs/dummy-host.tsg.office-error.log"
+            CustomLog "logs/dummy-host.tsg.office-access.log" common
+       </VirtualHost>
 
-    <VirtualHost *:80>
-        ServerAdmin webmaster@dummy-host2.tsg.office
-        DocumentRoot "C:/Apache2.2/docs/dummy-host2.tsg.office"
-        ServerName dummy-host2.tsg.office
-        ErrorLog "logs/dummy-host2.tsg.office-error.log"
-        CustomLog "logs/dummy-host2.tsg.office-access.log" common
-    </VirtualHost>`
+        <VirtualHost *:80>
+            ServerAdmin webmaster@dummy-host2.tsg.office
+            DocumentRoot "C:/Apache2.2/docs/dummy-host2.tsg.office"
+            ServerName dummy-host2.tsg.office
+            ErrorLog "logs/dummy-host2.tsg.office-error.log"
+            CustomLog "logs/dummy-host2.tsg.office-access.log" common
+        </VirtualHost>`
 
 3. Add a new virtual host that points to the Alfresco Tomcat AJP connector by adding the following lines, making updates to server names and paths as needed:
 
-    <VirtualHost *:80>
-	ServerName <COMPUTER_NAME>
-	ErrorLog "logs/<COMPUTER_NAME>-error.log"
-	CustomLog "logs/<COMPUTER_NAME>-access.log" common
-	ServerAlias <COMPUTER_NAME>
+        <VirtualHost *:80>
+	    ServerName <COMPUTER_NAME>
+	    ErrorLog "logs/<COMPUTER_NAME>-error.log"
+	    CustomLog "logs/<COMPUTER_NAME>-access.log" common
+	    ServerAlias <COMPUTER_NAME>
 
-	RewriteEngine on
-	RewriteRule ^/$ /hpi [PT]
+	    RewriteEngine on
+	    RewriteRule ^/$ /hpi [PT]
 	
-	<Directory />
+	    <Directory />
 		Options All
 		Order Deny,Allow
 		Allow from all
-	</Directory>
+	    </Directory>
 
-	ProxyRequests off
+	    ProxyRequests off
 
-	<Proxy *>
+	    <Proxy *>
 		Order Deny,Allow
 		Allow from all
-	</Proxy>
+	    </Proxy>
 
-	<Location />
+	    <Location />
 		Order Deny,Allow
 		Allow from all
-	</Location>
+	    </Location>
 
-    #Proxy all requests to Alfresco Tomcat
+        #Proxy all requests to Alfresco Tomcat
 
-    ProxyPass / ajp://localhost:8009/
+        ProxyPass / ajp://localhost:8009/
 
 </VirtualHost>
 
