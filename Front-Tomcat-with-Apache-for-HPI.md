@@ -13,8 +13,7 @@ To begin:
             Administrator's Email: <YOUR_TSG_EMAIL>
             On Port 80 for all users should be checked
 
-3. Setup Type
--Select Typical
+3. Select Typical for Type
 
 4. Destination Folder
 -  C:\Apache2.2\
