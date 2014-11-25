@@ -1,7 +1,8 @@
-**Front Tomcat with Apache for HPI**
+Use the Instructions below to front HPI installed on a webserver such as Tomcat with Apache.  This page assumes you're on the TSG network.  For a client environment, appropriate server values should be used.
 
-To begin:
+## Windows
 
+### Install Apache 
 1. Download and Install Apache Web Server
 -Follow this link to find the latest installer of version 2.2.* http://archive.apache.org/dist/httpd/binaries/win32/
 
@@ -9,23 +10,23 @@ To begin:
 
   Run the installer
 
-2. Verify the Server Information 
+1. Verify the Server Information 
     
             Network Domain: tsg.office
             Server Name: <COMPUTER_NAME>.tsg.office
             Administrator's Email: <YOUR_TSG_EMAIL>
             On Port 80 for all users should be checked
 
-3. Select Typical for Type
+1. Select Typical for Type
 
-4. Destination Folder
+1. Destination Folder
 
            C:\Apache2.2\
 
-5. Click Install
-6. Click Finish
+1. Click Install
+1. Click Finish
 
-**Connect Apache Web Server to Alfresco Tomcat**
+### Connect Apache Web Server to Alfresco Tomcat
 
 1. Modify httpd.conf (C:\Apache2.2\conf\httpd.conf) to load the Virtual Hosts configuration file, and the Proxy, ProxyAJP, and Rewrite modules.
 
@@ -85,8 +86,8 @@ To begin:
 
         #Proxy all requests to Alfresco Tomcat
 
-        ProxyPass / ajp://localhost:8009/
+        ProxyPass / ajp://myserver:8009/
 
 </VirtualHost>
 
-4. Test by hitting http://localhost
+4. Test by hitting http://myserver
