@@ -28,12 +28,12 @@ Use the Instructions below to front HPI installed on a webserver such as Tomcat 
 ## Connect Apache Web Server to Alfresco Tomcat
 Note, remember to replace `${apache.home}` in all steps below with the Apache installation home folder from your installation.
 
-1. Modify httpd.conf (${apache.home}\conf\httpd.conf) to load the Virtual Hosts configuration file, and the Proxy, ProxyAJP, and Rewrite modules.
+1. Modify httpd.conf (${apache.home}\conf\httpd.conf) to load the Virtual Hosts configuration file, and the Proxy, ProxyAJP, and Rewrite modules.  **Uncomment** the following lines:
 
-           Uncomment the line: Include conf/extra/httpd-vshosts.conf
-           Uncomment the line: LoadModule proxy_module modules/mod_proxy.so
-           Uncomment the line: LoadModule proxy_ajp_module modules/mod_proxy_ajp.so
-           Uncomment the line: LoadModule rewrite_module modules/mod_rewrite.so
+           Include conf/extra/httpd-vshosts.conf
+           LoadModule proxy_module modules/mod_proxy.so
+           LoadModule proxy_ajp_module modules/mod_proxy_ajp.so
+           LoadModule rewrite_module modules/mod_rewrite.so
 
 2. Modify the httpd-vhosts.conf file (${apache.home}\conf\extra\httpd-vhosts.conf)
 -Remove the sample virtual hosts from the file by deleting the following lines:
