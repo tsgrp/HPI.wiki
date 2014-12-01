@@ -5,7 +5,7 @@ Use the Instructions below to front HPI installed on a webserver such as Tomcat 
 1. Download and Install Apache Web Server
 -Follow this link to find the latest installer of version 2.2.* http://archive.apache.org/dist/httpd/binaries/win32/
 
-  Select the  httpd-2.2.*-win32-x86-openssl-*.msi  -win32-x86-openssl-.msi version
+  Select the  httpd-2.2.\*-win32-x86-openssl-\*.msi version
 
   Run the installer
 
@@ -84,10 +84,10 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 		Allow from all
 	    </Location>
 
-        #Proxy all requests to Alfresco Tomcat
+            #Proxy all requests to Alfresco Tomcat
 
-        ProxyPass / ajp://myserver:8009/
+            ProxyPass / ajp://myserver:8009/
 
-</VirtualHost>
+        </VirtualHost>
 
 4. Test by hitting http://myserver
