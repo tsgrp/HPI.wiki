@@ -5,7 +5,7 @@ Use the Instructions below to front HPI installed on a webserver such as Tomcat 
 1. Download and Install Apache Web Server
 -Follow this link to find the latest installer of version 2.2.* http://archive.apache.org/dist/httpd/binaries/win32/
 
-  Select the -win32-x86-openssl-.msi version
+  Select the  httpd-2.2.*-win32-x86-openssl-*.msi  -win32-x86-openssl-.msi version
 
   Run the installer
 
