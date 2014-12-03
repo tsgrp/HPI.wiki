@@ -22,6 +22,8 @@ The following web browsers are supported:
 
 Adobe Reader or Acrobat is also required to view PDFs.
 
+
+
 The following sections discuss requirements for each of the major HPI application categories:
 
 ## HPI for Alfresco
