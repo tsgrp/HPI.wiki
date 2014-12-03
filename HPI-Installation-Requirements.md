@@ -14,10 +14,13 @@ The server setup required to run HPI vary based on client needs as well as the t
 - OpenContent requires 256MB of PermGen space in the heap.  See the [OpenContent Memory Requirements](https://github.com/tsgrp/OpenContent/wiki/Installation-guide#memory-requirements).
 
 **Client Requirements**
+
 The following web browsers are supported:
 - Internet Explorer 8 and above.  IE10+ desired.
 - Chrome (any recent version)
 - Firefox (any recent version)
+
+Adobe Reader or Acrobat is also required to view PDFs.
 
 The following sections discuss requirements for each of the major HPI application categories:
 
