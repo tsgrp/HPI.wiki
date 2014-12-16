@@ -52,7 +52,7 @@ These are the default settings:
 
 ##HPI Admin Configuration
 
-If you want to parse for cloud links, first enable that setting. Then, do the following for the supported services.
+If you want to parse for cloud links, first enable that setting in the Bulk Upload advanced config. Then, do the following for the supported services.
 
 ###Google Drive
 Copy and paste in the Client ID from your registered Google project. The Client ID can be found by going to the [app console](https://console.developers.google.com/project), selecting your project, and under 'APIs & auth', clicking on 'Credentials'. The Client ID should be on the right. 
