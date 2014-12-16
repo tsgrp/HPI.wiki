@@ -136,3 +136,5 @@ The following should be considered required reading for analysts and developers.
 [[HPI Spinners]]
 
 [[Google Docs Integration]]
+
+[[Email Cloud Service Link Ingestion]]
