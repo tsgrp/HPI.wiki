@@ -36,9 +36,9 @@ Dropbox doesn't require any type of authentication or registration at this point
 
 ##OpenContent Configuration
 
-In OpenContent, we define 'supported urls' and 'unsupported urls'. Each group lists url fragments that OC will look for when parsing email content to find cloud links. Supported urls are urls that HPI will parse and use to import content. Unsupported urls are url fragments from services we know we don't support. These will also be found when parsing the email, and will display a screen to the user saying that we found an unsupported service url.
+In OpenContent, we define 'supported urls' and 'unsupported urls'. Each group lists url fragments that OC will look for when parsing email content to find cloud links. Supported urls are urls that HPI will parse and use to import content. Unsupported urls are url fragments from services we know we don't support. These will also be found when parsing the email, and we will display a screen to the user saying that we found an unsupported service url.
 
-These lists are created in core-bean-config.xml and core-defaults.properties. Each service (both supported and unsupported) gets its own bean in core-bean-config.xml and the list of url fragments to look for are in a comma-delimited list in core-defaults.properties. Any changes to the defaults you want to make should be done in your project-bean-config.xml and project-placeholders.properties.
+These lists are created in core-bean-config.xml and cloud-service-defaults.properties. Each service (both supported and unsupported) gets its own bean in core-bean-config.xml and the list of url fragments to look for are in a comma-delimited list in core-defaults.properties. Any changes to the defaults you want to make should be done in your project-bean-config.xml and project-placeholders.properties.
 
 These are the default settings:
 
@@ -49,6 +49,11 @@ These are the default settings:
 
 **Unsupported:**
 * Oxygen Cloud - <span>ww</span>w.oxygencloud.com 
+* Box - box.com 
+* Amazon - amazon.com/clouddrive
+* Citrix ShareFile - sharefile.com
+* iCloud - icloud.com
+* Globalscape - globalscape.com
 
 ##HPI Admin Configuration
 
@@ -66,8 +71,8 @@ Because HPI doesn't need Dropbox's API, no project was registered, and thus no H
 ##Adding a Cloud Service
 To add a cloud service there are a few places that will need to be updated:
 
-* In OpenContent, the service will need to be configured in core-bean-config.xml and core-defaults.properties.
-* If a Client ID of some kind is needed, the Bulk Upload Custom Config will need to be updated.
+* In OpenContent, the service will need to be configured in core-bean-config.xml and cloud-service-defaults.properties.
+* If a Client ID of some kind is needed, the Bulk Upload Custom Config will need to be updated to provide that configuration.
 * In cloudlinkauthentication.js, a view will need to be added for the service's authentication. This view needs to have an authorize function that puts an authObject on self.options with the info the service needs to make requests to its API. It should then trigger the 'authenticationRouter:next' event on app, sending this.options.routeIndex + 1 as a parameter. Look at the other services for examples.
 * In cloudlinkutils.js, add an object for the new service. It will need a parseLink function that returns a string/object that represents the path/id of the document or folder that the service's API can use to get the document/folder. It will also need a getDocuments function that takes in the string/object returned by parseLink and the authentication object created in cloudlinkauthentication and triggers bulkupload:filesUploaded event on app with OCOs. 
 * Update this doc on how to configure the new service.
