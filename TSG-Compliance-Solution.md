@@ -1,4 +1,46 @@
 The TSG Compliance Solution is comprised of a number of TSG products: HPI, OpenContent, Active Wizard, OpenAnnotate and OpenOverlay.
 
 ## Business Scenario
-The compliance solution is geared towards applications with the following TODO...
+The compliance solution is geared towards applications with the following very high level requirements:
+
+* Documents are tightly controlled, both in security and versioning
+* A Change Request process is required to make document modifications
+
+### Document Versioning and Security
+In the TSG Compliance solution, security and versioning are tightly controlled.  At a high level:
+
+#### Document Status and Versions
+* All documents start out as 0.1 and have a status of `Draft`.  All subsequent revisions are the next minor version.  Checking in the document  as a major version or the same version is disallowed.
+* When the document is routed for review, it is promoted to an `In Review`.
+* When the document is routed for approval, it is promoted to an `Pending Approval` status.
+* When the document is approved, it is promoted to the `Approved` status and promoted to the next major version (ex: 1.0).  Approved documents are given an effective date
+* On the effective date, the `1.0, Approved` document is promoted to `Effective`.
+* When the 1.0, Effective document is modified, the subsequent version is `1.1, Draft`.
+* When 1.x successfully completes the approval route, it becomes `2.0, Approved`.
+* Upon 2.0's effective date, 2.0 is promoted to the `Effective` status. 1.0 is promoted to the `Superseded` status.
+* `2.0, Effective` can be promoted to the `Obsolete` status if it becomes obsolete at some point in the future.
+
+#### Document Status and Security
+* `Draft`, `In Review`, and `Pending Approval` documents are only viewable and editable by certain group(s) of users.
+* `Approved` and `Effective` documents are:
+  * viewable by all users in the system
+  * editable by certain group(s) of users
+* `Superseded` and `Obsolete` documents are:
+  * viewable by certain group(s) of users
+  * not editable by any users
+
+### TSG Compliance Solution - ECM Platform Differences
+The TSG Compliance Solution achieves the above requirements differently based on the abilities of each ECM platform.
+
+#### Documentum
+* The `CURRENT` version label is tied to the latest 0.x version.  After 1.0 is created, the `CURRENT` version label is only ever applied on major versions.
+* The `LATEST` version label is always applied to the highest version number
+* ACLs are applied appropriately to versions as the document status changes.  For example, the `1.0, Effective, CURRENT` version has a different ACL vs. the `1.1, Draft, LATEST` version.
+* Search defaults to only searching on `CURRENT` versions.  A slider in HPI allows document editors to search across all versions.  Most users do not have the ability to see non-CURRENT versions, which is why the search defaults to `CURRENT`.
+
+#### Alfresco
+* Security is applied via aspects.  For example, when a document is made `Effective`, it gets the `tsg:effective` aspect.  This aspect sets the status and security appropriately.
+* Alfresco **does not** allow different security to be applied to different versions of an object.  Because of this:
+  * When `1.0, Effective` is checked in, a new object is created in Alfresco for the `1.1, Draft`.  This means that the 1.0 and 1.1 versions are actually separate object nodes in Alfresco.  A `tsg:supersedes` association is created to maintain the relationship between the nodes.
+  * There's no such thing as searching on `CURRENT` versions.  Every search is against the "current" documents.  This also means that the `LATEST` version label is not needed.
+* Because of the security limitation above, all searches are across all "versions" of a controlled document.  For example, searching for Document Number 'TSG-101' will return the `1.0, Effective` document as well as the `1.1, Draft` document, which are separate nodes in the repository.
