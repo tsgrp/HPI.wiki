@@ -42,7 +42,7 @@ The TSG Compliance Solution achieves the above requirements differently based on
 * Security is applied via aspects.  For example, when a document is made `Effective`, it gets the `tsg:effective` aspect.  This aspect sets the status and security appropriately.
 * Alfresco **does not** allow different security to be applied to different versions of an object.  Because of this:
   * when `1.0, Effective` is checked in, a new object is created in Alfresco for the `1.1, Draft`.  This means that the 1.0 and 1.1 versions are actually separate object nodes in Alfresco.  A `tsg:supersedes` association is created to maintain the relationship between the nodes.
-  * when the 1.x version is promoted to `2.0, Effective`, the 1.0 version has the `tsg:effective` aspect removed and the `tsg:superseded` aspect is applied.
+  * when the 1.x version is promoted to `2.0, Effective`, the 1.0 version has the `tsg:effective` aspect removed and the `tsg:superseded` aspect is applied.  This causes the document to become `1.0, Superseded`.
 * Because of the security limitation above:
   * all searches are across all "versions" of a controlled document.  For example, searching for Document Number 'TSG-101' will return the `1.0, Effective` document as well as the `1.1, Draft` document, which are separate nodes in the repository.
   * there is no need for the `LATEST` version label.
