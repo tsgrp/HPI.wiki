@@ -60,6 +60,8 @@ Welcome to the hpi wiki!
 
 [[Picklists]]
 
+[[TSG Compliance Solution]]
+
 ## Developer Resources
 
 [[3rd Party Plugins and FrameWorks]] 
