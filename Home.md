@@ -104,6 +104,8 @@ The following should be considered required reading for analysts and developers.
 
 [[Resetting the page as a result of action complete]]
 
+[[Conditions]]
+
 ## Customizations
 
 [[HPI 2.1 Extension Examples]]
