@@ -150,4 +150,4 @@ Picklist - Static (Admin defined adhoc) |  | No | No | No
 Picklist - OpenContent (also static lists in OC) | 2.1 | Yes (via DQL) | Yes (via Lucene) | Yes (via SQL)
 Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)
 Picklist - Data Dictionary | 2.1 | No | Yes | No
-MSG Email Processing Upon Import - [see here] (https://github.com/tsgrp/hpi/wiki/Drag-and-Drop-Outlook-MSG-Files) | 2.1 | Yes | No | N/A
+MSG Email Processing Upon Import - [see here] (https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | No | N/A
