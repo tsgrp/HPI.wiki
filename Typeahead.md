@@ -10,7 +10,7 @@ Typeahead.js is an overlay of Twitter [typeahead.js](https://twitter.github.io/t
     this.typeahead = new HPITypeahead({
        	options: this.formTypes,
         displayKey: 'pageSetName',
-	searchOn: 'pageSetName'
+        searchOn: 'pageSetName'
     });
 
     this.listenTo(this.typeahead, 'change:selected', function(option){
