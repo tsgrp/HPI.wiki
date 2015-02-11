@@ -15,8 +15,6 @@ Welcome to the hpi wiki!
 
 [[HPI Issue and Enhancement Management]]
 
-[[Enabling Cross-Origin Resource Sharing (CORS)]]
-
 ## TSG Development Practices
 [README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
 
@@ -57,6 +55,8 @@ Welcome to the hpi wiki!
 [[Steps For Tomcat Setup]]
 
 [[Running HPI on an Apache HTTP Server]]
+
+[[Enabling Cross-Origin Resource Sharing (CORS)]]
 
 [[Front Tomcat with Apache for HPI]]
 
