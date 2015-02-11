@@ -1,0 +1,3 @@
+If OpenContent is installed to a different Tomcat than HPI, then you must be aware of [http://en.wikipedia.org/wiki/Cross-origin_resource_sharing](CORS).  Essentially, what this means is that the browser must think that HPI and OpenContent are on the same server and port.
+
+Typically, the way around CORS is to [front HPI with a web server like Apache](https://github.com/tsgrp/hpi/wiki/Front-Tomcat-with-Apache-for-HPI).
