@@ -144,3 +144,5 @@ The following should be considered required reading for analysts and developers.
 [[Google Docs Integration]]
 
 [[Email Cloud Service Link Ingestion]]
+
+[[Email Cloud Service Upload]]
