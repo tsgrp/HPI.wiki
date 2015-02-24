@@ -64,6 +64,8 @@ Welcome to the hpi wiki!
 
 [[TSG Compliance Solution]]
 
+[[Limiting User's Trac Access]]
+
 ## Developer Resources
 
 [[3rd Party Plugins and FrameWorks]] 
