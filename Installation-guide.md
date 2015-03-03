@@ -26,6 +26,8 @@ To install OpenAnnotate, simply deploy the updated OpenAnnotate.war file to your
 
 Please note that HPI and OpenAnnotate are not on the same release schedule.  If you would like, check to see if a more recent version of OpenAnnotate has been released on our downloads page.  
 
+For more information about installing OpenAnnotate, see: https://github.com/tsgrp/OpenAnnotate/wiki/Installation-Guide
+
 ### HPI
 Before installing HPI, you must update configurations based on your environment.  Open the hpi.war file using a Zip viewer such as 7-zip and edit the assets/require.js file.  Alternatively, you can explode the war file, edit the file, and then re-create the war file.
 
