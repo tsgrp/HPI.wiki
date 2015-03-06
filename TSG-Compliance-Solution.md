@@ -21,7 +21,7 @@ In the TSG Compliance solution, security and versioning are tightly controlled. 
 * `2.0, Effective` can be promoted to the `Obsolete` status if it becomes obsolete at some point in the future.
 
 #### Document Status and Security
-Note - clients can setup repository security for controlled documents in any way necessary to support business requirements.
+Note - clients can setup repository security for controlled documents in any way necessary to support business requirements.  The items below represent typical security scenarios from our clients.
 
 * `Draft`, `In Review`, and `Pending Approval` documents are only viewable and editable by certain group(s) of users.  In most implementations, documents are not editable in the Pending Approval state.
 * `Approved` and `Effective` documents are:
