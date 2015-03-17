@@ -25,7 +25,7 @@ The following sections discuss requirements for each of the major HPI applicatio
 ## HPI for Alfresco
 
 **Additional Application Components**
-- Alfresco 4.0.2.9 and above
+- Alfresco 4.1.1.3 and above
 - OpenAnnotate (WAR) - required if using OpenAnnotate for document annotations
 - Active Wizard admin (WAR) - required if using Active Wizard for forms and workflow
 
