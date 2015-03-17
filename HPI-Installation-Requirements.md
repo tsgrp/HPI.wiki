@@ -20,10 +20,6 @@ The following web browsers are supported:
 - Chrome (any recent version)
 - Firefox (any recent version)
 
-Adobe Reader or Acrobat is also required to view PDFs.
-
-
-
 The following sections discuss requirements for each of the major HPI application categories:
 
 ## HPI for Alfresco
