@@ -16,7 +16,7 @@ The server setup required to run HPI vary based on client needs as well as the t
 **Client Requirements**
 
 The following web browsers are supported:
-- Internet Explorer 8 and above.  IE10+ desired.
+- Internet Explorer 9 and above.  IE10+ desired.  IE8 can be supported for clients if desired, but requires modifications.
 - Chrome (any recent version)
 - Firefox (any recent version)
 
