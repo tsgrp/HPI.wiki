@@ -88,7 +88,7 @@ See the HPI install instructions above, keeping in mind the following notes:
 After installing OpenContent and HPI, follow these steps to get started using HPI:
 
 1. Login to Alfresco Share as an administrator.  Create a group called 'hpi_administrators' and add at least one user.
-1. The hpi.acp located in the setup folder of the HPI download for alfresco contains the necessary folders and configs to get up and running with HPI.  Follow these instructions to install the ACP:
+1. The hpi.acp located in the setup folder of the HPI download for alfresco contains the necessary folders and configs to get up and running with HPI.  Follow these instructions to install the ACP for Alfresco 4.x:
   1. Login to the /alfresco webapp as an admin user.
   1. Navigate to 'Company Home' and click the 'More Actions' arrow in the top right.
   1. Choose 'import'
@@ -100,6 +100,7 @@ After installing OpenContent and HPI, follow these steps to get started using HP
     /configs
     /user
   ```
+1. In Alfresco 5.x, the ACP importer is no longer available through the /alfresco webapp. Install the ACP using https://addons.alfresco.com/addons/importexport-acpzip-share or with your preferred method.
 1. Navigate to `http://{alfresco-server}:{alfresco-port}/hpi` and log into HPI as an hpi_administrator
 1. Follow the Trac Setup instructions above
 
