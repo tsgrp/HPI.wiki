@@ -49,16 +49,14 @@ Demo Type | Group | Users
  | HPI Administrators (can create content) | see above
  | No Group (Consumers) | any non HPI Insurance user or wizard administrator, including: jconsumer, btee, mscott, dschrute, jhalpert, pbeesley, etc.
 
-#### Demo Notes
-TODO...
-
 ### Release2
+
 #### Users
 Demo Type | Group | Users
 --- | --- | ---
 **HPI Admin** | HPI Administrators | gsteimer, ballen, jhof
 **Active Wizard / Compliance Solution** | Wizard Administrators | gsteimer, ballen
- | Wizard Contributors & Doc Editors | abeecher, ballen, cobrien, dgrumieaux, dhartman, dschrute, gsteimer, jhalpert, jrubins, mbowen, mjackson
+ | Wizard Contributors & Doc Editors | abeecher, ballen, cobrien, dgrumieaux, dhartman, dschrute, gsteimer, jhalpert, mjackson
  | No Group (Consumers) | jconsumer
 **Insurance** | HPI Insurance (can create content) | ballen, dgrumieaux, dgiordano, gsteimer, jhof
  | No Group (Consumers) | any non HPI Insurance user
