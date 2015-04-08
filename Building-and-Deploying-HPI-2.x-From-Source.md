@@ -20,7 +20,7 @@ and follow the DIY installation instructions. (NOTE: the git command will instal
 Run the following commands:
 * ```npm install -g grunt-cli```
 * NOTE: if you have multiple versions of HPI on your machine, you may want to run ```npm install grunt-cli``` to avoid anything clashing with your global npm loaded libraries.
-* Verify that you can run the commmand: ```grunt``` (it should just spit out an error about a missing grunt file)
+* Verify that you can run the commmand: ```grunt -version``` (it should just spit out the version number)
 
 #### Project Builds
 Navigate to your HPI project (dir with Gruntfile.js) and run the following command:
