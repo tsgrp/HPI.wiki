@@ -5,6 +5,8 @@ Welcome to the hpi wiki!
 
 [[Installation Guide]]
 
+[[Building And Deploying HPI 2.x From Source]]
+
 [[Configuring A New Instance]]
 
 [[HPI Administration Guide]]
@@ -40,8 +42,6 @@ Welcome to the hpi wiki!
 [[Edge Servers]]
 
 ## Basics
-[[Building And Deploying HPI 2.x]]
-
 [[Configuring Auto-Renditioning and Transformations for HPI]]
 
 [[HPI and the Repository Connection]]
