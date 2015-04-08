@@ -102,7 +102,7 @@ After installing OpenContent and HPI, follow these steps to get started using HP
   ```
 1. In Alfresco 5.x, the ACP importer is no longer available through the /alfresco webapp. Install the ACP using https://addons.alfresco.com/addons/importexport-acpzip-share or with your preferred method.
 1. Navigate to `http://{alfresco-server}:{alfresco-port}/hpi` and log into HPI as an hpi_administrator
-1. Follow the Trac Setup instructions above
+1. Follow the HPI Configuration instructions above and visit the [[HPI Administration Guide]].
 
 ## Transformation Engine Setup
 HPI works best when documents are auto-renditioned to PDF upon creation or versioning.  See [[Configuring Auto-Renditioning and Transformations for HPI]] for more information on setting up auto-renditioning.
