@@ -4,9 +4,9 @@ When configured properly, OpenContent will automatically generate PDF renditions
 1 - Make sure Alfresco is shut down. In ALFRESCO_HOME/tomcat/shared/classes/alfresco-global.properties, enable both OpenOffice and JOD Converter and set them on different ports. Enabling OpenOffice catches some of the transformations the JOD Converter has problems with.
 ```
 ooo.enabled=true
-ooo.port=8101
+ooo.port=8100
 jodconverter.enabled=true
-jodconverter.portNumbers=8100
+jodconverter.portNumbers=8101
 ```
 2 - Also add the following to alfresco-global.properties:
 ```
@@ -46,12 +46,16 @@ content.transformer.complex.JodConverter.PdfBox.extensions.ppsx.txt.supported=tr
 ```
 
 ## Alfresco (External Transformation Server)
-TODO - Detail this out more. At a high level:
+Once you've installed the external transformation server, there are no additional configuration steps in HPI or OpenContent.  Simply update your `alfresco-global.properties` to use the external transformation server:
 
-1. 
+```Properties
+transformserver.username=user-here
+transformserver.password=pwd-here
+transformserver.url=http://mytransserver:8080/transformation-server
+```
 
 ## Documentum
-TODO - Detail this out more.  At a high level:
+No updates to HPI or OpenContent are necessary.  
 
 1. Install DTS or ADTS
 1. Configure ADTS to automatically rendition your document types to PDF
