@@ -58,4 +58,4 @@ transformserver.url=http://mytransserver:8080/transformation-server
 No updates to HPI or OpenContent are necessary.  
 
 1. Install DTS or ADTS
-1. Configure ADTS to automatically rendition your document types to PDF
+1. Configure (A)DTS to automatically rendition your document types to PDF
