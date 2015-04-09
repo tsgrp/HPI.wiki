@@ -46,7 +46,7 @@ content.transformer.complex.JodConverter.PdfBox.extensions.ppsx.txt.supported=tr
 ```
 
 ## Alfresco (External Transformation Server)
-Once you've installed the external transformation server, there are no additional configuration steps in HPI or OpenContent.  Simply update your `alfresco-global.properties` to use the external transformation server:
+Once you've installed the external transformation server, there are no additional configuration steps in HPI or OpenContent.  Simply install the transformation AMP to your alfresco repository and update your `alfresco-global.properties` to use the external transformation server:
 
 ```Properties
 transformserver.username=user-here
