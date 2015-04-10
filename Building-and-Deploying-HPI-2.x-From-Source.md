@@ -1,4 +1,4 @@
-In order to run HPI 2.1, the following need to be installed on your system:
+In order to run HPI 2.1+, the following need to be installed on your system:
 
 * nodist - Manages various releases of Node.js - [https://github.com/marcelklehr/nodist](https://github.com/marcelklehr/nodist)
 * Node.js - Application Server Platform - [http://nodejs.org/](http://nodejs.org/)
