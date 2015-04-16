@@ -42,12 +42,11 @@ Talk to the HPI Product Manager if you need passwords for the users below.
 Demo Type | Group | Users
 --- | --- | ---
 **HPI Admin** | HPI Administrators | ballen, gsteimer, eryan, jhof, tparzgnat
-**Active Wizard / Compliance Solution** | Wizard Administrators | ballen, gsteimer, eryan, tparzgnat, wizarduser1
- | Wizard Contributors & Doc Editors | bloblaw, jbourne, bgriffin, jhalpert, pbeesly, mscott, dschrute, wizarduser1, wizarduser2, wizardconsumer1, gsteimer, eryan, ballen, jhof, tparzgnat, wizarduser1, wizarduser2
- | No Group (Consumers) | Any non wizard contributor or doc editor, including: jconsumer, btee, mstein, gamin
-**Insurance** | HPI Insurance (can create content) | eadjuster, jsupervisor
- | HPI Administrators (can create content) | see above
- | No Group (Consumers) | any non HPI Insurance user or wizard administrator, including: jconsumer, btee, mscott, dschrute, jhalpert, pbeesley, etc.
+**Active Wizard / Compliance Solution** | Wizard Administrators | ballen, gsteimer, eryan, tparzgnat
+ | Wizard Contributors & Doc Editors | ballen, dschrute, eryan, gsteimer, jhalpert, jhof, tparzgnat
+ | No Group (Consumers) | Any non wizard contributor or doc editor, including: jconsumer, etc.
+**Insurance** | HPI Insurance (can create content) | ballen, eadjuster, gsteimer, jsupervisor, jhof
+ | No Group (Consumers) | any non HPI Insurance user or wizard administrator, including: eryan, jconsumer, tparzgnat, etc.
 
 ### Release2
 
