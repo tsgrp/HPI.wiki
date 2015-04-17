@@ -12,7 +12,7 @@ The integration uses the OOTB Share Google Docs editor to provide the user an in
 ## Setup
 In order to use the Google Docs HPI integration, you must first install the Share AMP. The Share AMP is located at the following SVN location:
 
-[http://svn.tsgrp.com/repos/AlfrescoModules/trunk/tsg/googledocs-share-amp](http://svn.tsgrp.com/repos/AlfrescoModules/trunk/tsg/googledocs-share-amp)
+[http://svn.tsgrp.com/repos/hpi/trunk/setup/alfresco/google-docs/share-amp](http://svn.tsgrp.com/repos/hpi/trunk/setup/alfresco/google-docs/share-amp)
 
 The Share AMP works by overriding OOTB files in the Alfresco Google Docs Share AMP. It overrides a few templates, most notably to disable checking in a document as a major version, and it includes a custom JS file to direct REST calls to OpenContent instead of making calls to Alfresco OOTB Google Docs WebScripts.
 
