@@ -1,5 +1,7 @@
 Follow the steps on this page to setup Scanning paper documents into HPI.  Note that at this time, HPI only supports the **plugin** version of ICS, which will only work on Chrome and FireFox.  IE support will be added at a later time, upon client request.
 
+Note - As of April 2015, Chrome and Firefox no longer support NPAPI plugins.  This means that Dynamsoft ImageCapture Suite will not longer work until we implement the HTML5 version.  The last version of Chrome that worked was Chrome 41.
+
 ## Install Scanner Drivers
 You must have a TWAIN-compliant scanner plugged into your machine with the proper drivers installed in order to scan documents. 
 
