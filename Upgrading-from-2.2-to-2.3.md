@@ -1,5 +1,3 @@
-**NOTE** - HPI 2.3 has not been released.  This page is a work in progress
-
 ## HPI Config Updates
 When migrating an existing HPI application from 2.2 to 2.3, it is recommended to backup your existing `/hpi/configs` folder, delete the configs and re-configure HPI.  While it may be possible to update existing configs, it's most likely faster to reconfigure HPI.
 
