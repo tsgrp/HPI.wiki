@@ -14,16 +14,15 @@ Feature | Version | Documentum | Alfresco | Lucene/Solr
 Tableview | 2.1 | Yes | Yes | Yes
 Gridview | 2.1 | Yes, but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
 Listview | 2.1 | but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
-Faceted Search | 2.1 |No - need to integrate with xPlore for facets | Yes | No, need to integrate with Lucene for facets
-Cascading Attributes | 2.1 | Yes | No | Yes (2.2)
-Quick Search | 2.1 | Yes (searches full text, object_name and title) | Yes (uses Alfresco's 'allproperties'<sup>2</sup>) | Yes (searches full text, object name and title)
+Search Facets | 2.1 |No - need to integrate with xPlore for facets | Yes | No, need to integrate with Lucene for facets
+Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2)
+Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes | Yes (searches full text, object name and title)
 User Saved Search | 2.1 | Yes | Yes | No
 Search on all versions | 2.1 | Yes | No<sup>1</sup> | N/A
 Limit Search Results | 2.2 | Yes | Yes | Yes (2.3)
 
 Notes:
-- <sup>1</sup> Although we have not implemented search on all versions in Alfresco, this is not an issue for the Compliance Solution module in the Active Wizard.  This is because every major version is a new node in the repository.  In other words, versions 1.0 & 2.0 Superseded can be searched with no issues for users that have access to them even though v3.0 is Effective.  This is because all three versions are separate nodes in the repository.
-- <sup>2</sup> Alfresco's allproperties construct includes full text.
+- <sup>1</sup> Although we have not implemented search on all versions in Alfresco, this is not an issue for the Compliance Solution module in the Active Wizard.  This is because every major version is a new node in the repository.  See [[TSG Compliance Solution]] for more information.
 
 ### HPI Stage (sometimes called the HPI Desktop)
 Notes:
@@ -39,6 +38,10 @@ Query-based Relationships | 2.2 | Yes | Yes
 Relation-based Relationships | 2.1 | Yes | Yes
 Show Annotated PDF | 2.1 | Yes | Yes
 View All Documents / Recent Documents | 2.2 | Yes | Yes
+Doc Viewer - Viewer.js | 2.3 | Yes | Yes
+Doc Viewer - Video.js | 2.3 | Yes | Yes
+Doc Viewer - Image Viewer | 2.3 | Yes | Yes
+Doc Viewer - HTML Viewer | 2.3 | Yes | Yes
 
 ### OpenContent Actions
 
