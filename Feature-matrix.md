@@ -68,7 +68,6 @@ Change Collection Visibility | 2.1 | Yes | Yes | No
 Checkin | 2.1 | Yes | Yes | N/A
 Checkout | 2.1 | Yes | Yes | N/A
 Close Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
-Combine PDF <sup>5</sup> | 2.1 | Yes | Not Tested | Not Tested
 Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A
 Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
@@ -79,25 +78,29 @@ Create Related Form <sup>1</sup> | 2.1 | No | Worked only in HPI 2.0.  Has not b
 Create Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Delegate Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
-Delete Document | 2.1 | Yes | Yes | No
-Delete Documents | 2.1 | Yes | Yes | No
+Delete Document(s) | 2.1 | Yes | Yes | No
 Delete Notification | 2.1 | Yes | Yes | No
 Document Notes | 2.1 | Yes | Not Tested | No
 Download As Zip | 2.1 | Yes | Yes | Yes
 Download Document | 2.1 | Yes | Yes | Yes
 Export Folder | 2.2 | Yes | Not Tested | No
-Export Form Data | 2.3 | Yes | Not Tested | No
+Export Form Data | 2.3 | Yes | Yes | No
 Export Search Results | 2.1 | Yes | Yes | Yes
 Edit Doc with Google Docs | 2.3 | No | Yes | No
 Folder Notes | 2.1 | Yes | Yes (2.2) | No
 Get Lock Owner | 2.1 | Yes | Yes | N/A
 Manage Relationships | 2.3 | Yes | Not Tested | N/A
+Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No
+Mail Merge Doc | 2.3 | Not Tested | Yes | N/A
 Obsolete Document | 2.3 | No | Yes | No
 OpenContent URL | 2.1 | Yes (limited functionality for only r_object_id) | No | No
 Periodic Review | 2.3 | No | Yes | No
-Power Promote <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
-Power Promote (From Collection) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
-Reassign Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Promote / Demote Doc (Bulk) | 2.3 | Yes | Not Tested | N/A
+Power Promote Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Power Promote Form (From Collection) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Redact Document (Permanent) | 2.3 | Yes | Yes | N/A
+Redact Document (Role Based) | 2.3 | Yes | Yes | N/A
 Remove From Collection | 2.1 | Yes | Yes | No
 Remove Relationship | 2.0 | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
 Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
@@ -114,17 +117,18 @@ Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Start Workflow <sup>3</sup> | 2.1 | No | No | No
 Upload New Version<sup>4</sup> | 2.1 | Yes | Not Tested | N/A
 View All Documents | 2.2 | Yes | Not Tested | N/A
+View Document Audit | 2.3 (beta) | Yes | Yes (ocAudit Application only) | N/A
 View/Edit Properties | 2.1 | Yes | Yes | Yes (view) No (edit)
 View Versions | 2.1 | Yes | Yes | N/A
+View Wizard Audit Events <sup>1</sup> | 2.2 | Yes | Yes | N/A
 View Wizard Workflow Status <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 
 Notes:
-- <sup>1</sup> These tasks are Active Wizard specific.  Lucene/Solr support of AW would be a major effort.
-end up renaming wizard specific actions to have an 'AW' prefix.
+- <sup>1</sup> These tasks are Active Wizard or TSG Compliance Solution specific.  Lucene/Solr support of AW would be a major effort.  Hadoop support is planned for 2.4.
 - <sup>2</sup> The Add Documents action was removed in HPI 2.3.  Use the Bulk Upload action instead.
 - <sup>3</sup> These are experimental actions that are not fully developed.
 - <sup>4</sup> Action is deprecated and will be removed.
-- <sup>5</sup> The Combine PDF action is being replaced by the Advanced Combine to PDF action.  Currently the advanced action created for HPI 2.2 cannot be used as a bulk action from search results or collections.  Once we can run the advanced version from search results and collections, the 2.1 Combine PDF action will be retired.  The advanced version has a much nicer interface where the user can choose document order, select to add/remove docuemnts.  It also adds bookmarks to the combined PDF.
+- <sup>5</sup> The Advanced Combine to PDF action replaces the Combine PDF action in HPI 2.3.
 - <sup>6</sup> OpenCapture currently is only supported on the Plugin version of Dynamsoft Image Capture Suite (ICS).  This means that OpenCapture will only work on Chrome and Firefox.  Internet Explorer support will only be available if we [implement the ActiveX version](https://github.com/tsgrp/hpi/issues/397) of ICS.
 
 ### HPI Dashboard
