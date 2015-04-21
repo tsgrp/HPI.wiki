@@ -142,13 +142,13 @@ Recent Objects | 2.2 | Yes | Yes | Not Tested
 ### HPI Indexer
 The HPI indexer has only been implemented on Alfresco, so this section will be pretty simple for now.
 
-Also - The Indexer admin needs some work to be integrated into the HPI 2.2 admin.
+Also - The Indexer needs some work to be integrated into HPI 2.2+.
 
 Feature | Version | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | --- | ---
 HPI Indexer | 2.1 | No | Yes* | No
 
-*The scenario is fairly specific currently and will need additional development before it's truly out of the box
+*The scenario is fairly specific currently and will need additional development before it's truly out of the box.  It also only works on HPI 2.1.
 
 ### Other HPI Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr
