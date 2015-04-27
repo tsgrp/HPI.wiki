@@ -13,7 +13,7 @@ In order to use this functionality there must be objects that exisit in the repo
    1. Go to the HPI Admin and select the "Object Type" tab
    2. Add the Object Type **hpiTemplate**
    3. Add the **hpiTemplate** Object Type to a form that is used for a [Bulk Upload Action](https://github.com/tsgrp/hpi/wiki/Bulk-Upload) (be sure to add the attribute **hpiTargetType** and make it a reqired attribute)
-   4. Execute the Bulk Upload action with the desired tempmlates
+   4. Execute the Bulk Upload action with the desired templates
        * Set the Object Type to **hpiTemplate**
        * Set the **hpiTargetType** attribute on each template being uploaded. (This must be the **OC Name** of an Object Type configured in HPI)
 
