@@ -29,6 +29,7 @@ Enable this configuration option to choose specific document types to allow user
 The Bulk Upload action also provides additional functionality out-of-the-box. The features currently implemented are as follows:
 
 * Scanning - **must be enabled in the admin**
+* Create Document from Template - **must be enabled in the admin**
 * Generating a cover page / drop-off scanning - **must be enabled in the admin**
 * Parsing MSG files for attachments (and recursively parsing attached MSG files)
 
@@ -39,6 +40,10 @@ The Bulk Upload scanning functionality allows a user to scan multiple documents 
 #### Configuration Options
 
 **License Key:** The licence key from Dynasoft - this must be configured properly for the functionality to work as expected.
+
+### Create Document from Template
+
+The Bulk Upload create document from template functionality allows a user to upload a new document by using content that already exists in the repository.
 
 ### Cover Page / Drop-off Scanning
 
