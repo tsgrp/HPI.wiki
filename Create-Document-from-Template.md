@@ -1,15 +1,15 @@
 Create document from template is a feature that allows a user to create new documents from existing content in their repository. This is a feature that can be configured in the [Bulk Upload Action](https://github.com/tsgrp/hpi/wiki/Bulk-Upload).
 
 
-## General Configurateion
+## General Configuration
 
 Enable this feature in the [Bulk Upload Action Configuration](https://github.com/tsgrp/hpi/wiki/Bulk-Upload#general-configuration). 
 
-## Repository Requirments
+## Repository Requirements
 
-In order to use this functionality there must be objects that exisit in the repository that have the Object Type: **hpiTemplate**. These objects must have a the attribute: **hpiTargetType** and it's value must be the **OC Name** of an Object Type configured in HPI.
+In order to use this functionality there must be documents in the repository that have the Object Type: `hpiTemplate`. These objects must have a the attribute: `hpiTargetType` and it's value must be the **OC Name** of an Object Type configured in HPI.
 
-#### How to Upload an **hpiTemplate**
+## Creating and Managing HPI Templates
    1. Go to the HPI Admin and select the "Object Type" tab
    2. Add the Object Type **hpiTemplate**
    3. Add the **hpiTemplate** Object Type to a form that is used for a [Bulk Upload Action](https://github.com/tsgrp/hpi/wiki/Bulk-Upload) (be sure to add the attribute **hpiTargetType** and make it a reqired attribute)
