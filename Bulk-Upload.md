@@ -39,11 +39,11 @@ The Bulk Upload scanning functionality allows a user to scan multiple documents 
 
 #### Configuration Options
 
-**License Key:** The licence key from Dynasoft - this must be configured properly for the functionality to work as expected.
+**License Key:** The licence key from Dynamsoft - this must be configured properly for the functionality to work as expected.
 
 ### Create Document from Template
 
-The Bulk Upload create document from template functionality allows a user to upload a new document by using content that already exists in the repository.
+The Bulk Upload create document from template functionality allows a user to upload a new document by using content that already exists in the repository.  See [[Create Document from Template]] for more information.
 
 ### Cover Page / Drop-off Scanning
 
