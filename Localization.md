@@ -7,7 +7,7 @@ The three primary methods of localization in HPI are as follows:
 - Module localization: when you want a module to show or behave differently via configuration, but can't/don't want to add the option to the HPI Admin.
 
 ### Admin localization
-Very common customizations should go in here where clients may want to update the values themselves. Admin updates have a heavier overhead of work that go into implementing them, however.
+Very common customizations should go in here where clients may want to update the values themselves. Admin updates have a heavier overhead of work that go into implementing them, however. See <https://github.com/tsgrp/hpi/wiki/HPI-Administration-Guide> to see what values can already be configured via the HPI Admin.
 
 ### L10N localization
 L10N allows us to configure text for different languages, as well as provide clients with customized text across the application. L10N uses string "keys" throughout the application to decide what string to output to the screen. By default, HPI uses the "assets/localizations/locales/en.json" file to define the output strings. For a client customization, you can override this file in your project.
