@@ -1,59 +1,40 @@
-Now that we're under way with more of the client customizations type stuff, it's time to think about how we're going to handle one client wanting 'Upload' and the next wanting 'Add Document'.
+HPI supports a number of ways to localize text, whether it be for a client need, a language need, or a code customization need. This article will cover explaining what the different methods are, and when to use them.
 
-There are few options available.
-* Override a View and reset the template to a copy of the original where you changed the text you needed to change.
-    * Worst Option
-* Make the things you need ko observables, use the text data-bind and just sett the observables to what you need in your extended View.
-    * Also a bad option. Observables are expensive.
-* Use the built in functionality of Handlebar templating.
-    * IMO the best option.
+The three primary methods of localization in HPI are as follows:
 
-Take this mark up welcome.html:
+- Admin localization: when you want a module to show or behave differently via configuration by changing settings in the Admin.
+- L10N localization: when you want to show something different on the screen for a different language, or when you want to customize just text.
+- Module localization: when you want a module to show or behave differently via configuration, but can't/don't want to add the option to the HPI Admin.
 
-    <div>Welcome to HPI</div>
- 
-Used in welcome.js
+### Admin localization
+Very common customizations should go in here where clients may want to update the values themselves. Admin updates have a heavier overhead of work that go into implementing them, however.
 
-    Module.WelcomeView = Backbone.View.extend({
-        template: welcome.js
-    }};
- 
-We don't use it everywhere so you might not be aware of the serialize function. Any view can implement it and return a model to be compiled against the template:
- 
-welcome.html:
+### L10N localization
+L10N allows us to configure text for different languages, as well as provide clients with customized text across the application. L10N uses string "keys" throughout the application to decide what string to output to the screen. By default, HPI uses the "assets/localizations/locales/en.json" file to define the output strings. For a client customization, you can override this file in your project.
 
-    <div>{{welcomeHeader}}</div>
- 
-welcome.js
+The string values can be accessed in two ways. In our HTML partials, we can use a Handlebars helper:
 
-    Module.WelcomeView = Backbone.View.extend({
-        template: welcome.js,
-        serialize: function(){
-            return {
-                welcomeHeader: "Welcome To HPI"
-            };
-        }
-    }};
- 
-That's great! No all you have to do is override the serialize function. Taking it even further:
-welcome.html:
+    {{localize "myModuleName.theSectionOfMyModule.theKey"}}
 
-    <div>{{welcomeHeader}}</div>
-    <p>{{welcomeText}}</p>
- 
-welcome.js
+which will then, when rendered on the screen, will get the value referred to in the "en.json" file.
 
-    Module.localization = {
-         welcomeHeader: "Welcome To HPI",
-         welcomeText: "Lorem Ipsum foo bar"
+In Javascript code, we can use the "localize" function, placed on the window, like this:
+
+    var myString = window.localize("myModuleName.theSectionOfMyModule.theKey");
+
+to achieve the same results.
+
+### Module localization
+HPI allows us to configure values on a per project basis. These values may also be more complex than just a string - they can be JSON objects.
+
+To configure a module localization for a project, go to your project's config-project.js and add lines like the following to the "config" object:
+
+    'modules/mymodules/custommodule': {
+        customStringOne: "Here is one string",
+        customStringTwo: "Here is another string"
     }
-    Module.WelcomeView = Backbone.View.extend({
-        template: welcome.js,
-        serialize: function(){
-            return Module.localization;
-        }
-    }};
- 
-Now in my welcome-custom.js if i just want to change the header but not the text:
 
-    Module.localization.welcomeHeader = "Welcome to MAX"
+Once the config-project.js is updated, import the "module" module in the custommodule define block, and in Javascript, you can access the configured values like so:
+
+    var customizations = module.config();
+    // customizations == { customStringOne: "Here is one string", customStringTwo: "Here is another string" }
