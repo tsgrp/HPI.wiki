@@ -29,12 +29,15 @@ HPI allows us to configure values on a per project basis. These values may also 
 
 To configure a module localization for a project, go to your project's config-project.js and add lines like the following to the "config" object:
 
-    'modules/mymodules/custommodule': {
-        customStringOne: "Here is one string",
-        customStringTwo: "Here is another string"
+    'modules/stage/stageinfo': {
+        linkText: "Form Info"
     }
 
-Once the config-project.js is updated, import the "module" module in the custommodule define block, and in Javascript, you can access the configured values like so:
+Once the config-project.js is updated, import the "module" module in the stageinfo.js define block:
 
-    var customizations = module.config();
-    // customizations == { customStringOne: "Here is one string", customStringTwo: "Here is another string" }
+    define(["app","knockout","knockback","module"], ...
+
+then in Javascript, you can access the configured values like so:
+
+    var linkText = module.config().linkText || "Folder Info";
+    // linkText is equal to the configured "linkText" value, or if not configured, defaults to "Folder Info".
