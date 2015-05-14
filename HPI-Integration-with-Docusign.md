@@ -45,8 +45,8 @@ In order for the Retrieve job to run in Alfresco, the following bean must be pre
 		</bean>
 	</property>
 	<property name="scheduler" ref="schedulerFactory" />
-	<!-- Run every day at 12am server time -->
-	<property name="cronExpression" value="0 0 * * * ?"/>
+	<!-- Run every hour -->
+	<property name="cronExpression" value="0 * * * *"/>
 </bean>	
 ```
 
