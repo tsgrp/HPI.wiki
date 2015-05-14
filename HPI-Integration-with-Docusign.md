@@ -2,6 +2,7 @@ Please note that as of May 2015, the Send to DocuSign action should work for any
 
 ## Setup a DocuSign Account
 1. If needed, create a DEV sandbox with DocuSign here: https://www.docusign.com/developer-center
+  * TSG note - we will want to have a separate sandbox for each of our environments.  This way, documents sent from edge2 aren't consumed by release2 (or any other environment)
 1. Once you are in, setup your DocuSign account and go to Admin -> Account -> API and Keys
 1. Click Add Integrator Key button to add an integrator key
 1. Override the applicable applicable docusign properties (see below) in a `project-placeholders.properties` or `override-placeholders.properties` file in OC for your project.  See the `hpi-edge-alf` project for an example.
