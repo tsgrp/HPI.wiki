@@ -15,7 +15,7 @@ Please note that as of May 2015, the Send to DocuSign action should work for any
 ## Docusign Properties
 
 * `docusign.username` - DocuSign user name (which should be the same as the user's email address)
-* `docusign.password` - DocuSign user password, encrypted with the TSGEncrypter (add link to OC wiki)
+* `docusign.password` - DocuSign user password, [encrypted with the TSGEncrypter] (https://github.com/tsgrp/OpenContent/wiki/Encrypting-a-Password#obtaining-a-tsg-encrypted-password).
 * `docusign.integratorKey` - see setup step above
 * `docusign.login.url` - the login URL is defaulted to the DocuSign dev sandbox URL in `universal-defaults.properties`.  You will want to override this for production environments
 * `docusign.hpi.dataPath` - The folder where DocuSign data objects should be stored.  Defaults to `/hpi/docuSignData`
