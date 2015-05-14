@@ -51,4 +51,4 @@ In order for the Retrieve job to run in Alfresco, the following bean must be pre
 ```
 
 ## TSG DocuSign Sandboxes
-See the following file on TSGDEMOWEB2 for information on the different DocuSign environments: `D:\docusign-info.txt`
+See the following file on TSGDEMOWEB2 for information on the different DocuSign sandbox environments: `D:\docusign-info.txt`
