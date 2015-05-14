@@ -25,26 +25,26 @@ Please note that as of May 2015, the Send to DocuSign action should work for any
 In order for the Retrieve job to run in Alfresco, the following bean must be present in your project's `module-context.xml`:
 
 ```xml
-	<!-- Retrieve Content from Docusign Job -->
-	<bean id="retrieve-docusign-content-job" class="org.alfresco.util.CronTriggerBean">
-	    <property name="jobDetail">
+<!-- Retrieve Content from Docusign Job -->
+<bean id="retrieve-docusign-content-job" class="org.alfresco.util.CronTriggerBean">
+	<property name="jobDetail">
 		<bean id="com.tsgrp.opencontent.alfresco.job.retrieveDocusignContentJob" class="org.springframework.scheduling.quartz.JobDetailBean">
-		    <property name="jobClass" value="com.tsgrp.opencontent.alfresco.job.RetrieveDocusignContentJob" />
-		    <property name="jobDataAsMap">
-			<map>
-				<entry key="serviceRegistry" value-ref="ServiceRegistry" />
-				<entry key="version" value="minor" />
-				<entry key="adminUsername" value="${docusign.admin.username}" />
-				<entry key="adminPassword" value="${docusign.admin.password}" />
-				<entry key="integratorKey" value="${docusign.admin.integratorKey}" />
-				<entry key="docusignLoginURL" value="${docusign.login.url}" />
-				<entry key="dataPath" value="${docusign.hpi.dataPath}" />
-			</map>
+			<property name="jobClass" value="com.tsgrp.opencontent.alfresco.job.RetrieveDocusignContentJob" />
+			<property name="jobDataAsMap">
+				<map>
+					<entry key="serviceRegistry" value-ref="ServiceRegistry" />
+					<entry key="version" value="minor" />
+					<entry key="adminUsername" value="${docusign.admin.username}" />
+					<entry key="adminPassword" value="${docusign.admin.password}" />
+					<entry key="integratorKey" value="${docusign.admin.integratorKey}" />
+					<entry key="docusignLoginURL" value="${docusign.login.url}" />
+					<entry key="dataPath" value="${docusign.hpi.dataPath}" />
+				</map>
 			</property>
 		</bean>
-	    </property>
-	    <property name="scheduler" ref="schedulerFactory" />
-	    <!-- Run every day at 12am server time -->
-	    <property name="cronExpression" value="0 0 * * * ?"/>
-	</bean>
+	</property>
+	<property name="scheduler" ref="schedulerFactory" />
+	<!-- Run every day at 12am server time -->
+	<property name="cronExpression" value="0 0 * * * ?"/>
+</bean>	
 ```
