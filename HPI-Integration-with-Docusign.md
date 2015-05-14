@@ -25,7 +25,7 @@ Please note that as of May 2015, the Send to DocuSign action should work for any
 In order for the Retrieve job to run in Alfresco, the following bean must be present in your project's `module-context.xml`:
 
 ```xml
-<!-- Retrieve Content from Docusign Job -->
+	<!-- Retrieve Content from Docusign Job -->
 	<bean id="retrieve-docusign-content-job" class="org.alfresco.util.CronTriggerBean">
 	    <property name="jobDetail">
 		<bean id="com.tsgrp.opencontent.alfresco.job.retrieveDocusignContentJob" class="org.springframework.scheduling.quartz.JobDetailBean">
