@@ -49,3 +49,6 @@ In order for the Retrieve job to run in Alfresco, the following bean must be pre
 	<property name="cronExpression" value="0 0 * * * ?"/>
 </bean>	
 ```
+
+## TSG DocuSign Sandboxes
+See the following file on TSGDEMOWEB2 for information on the different DocuSign environments: `D:\docusign-info.txt`
