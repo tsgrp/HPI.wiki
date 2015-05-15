@@ -11,7 +11,8 @@ Please note that as of May 2015, the Send to DocuSign action should work for any
 1. Alfresco Only - Setup module-context.xml to configure the job (See below)
 1. Add a folder to the repository to store docusign data
   * Defaults to `/hpi/docuSignData`
-  * Permissions - HPI Administrators - full control, All users - write access
+  * Alfresco Permissions - HPI Administrators - Coordinator, EVERYONE - Contributor
+  * Eventual Dctm ACL should give HPI Administrators and admingroup DELETE access and dm_world WRITE access.
 
 ## Docusign Properties
 
