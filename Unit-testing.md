@@ -1,5 +1,5 @@
 # Overview
-Unit testing in HPI is done with the [Jamine](http://jasmine.github.io/) testing framework. Please visit their site and review the docs on how the API works. It's very simple.
+Unit testing in HPI is done with the [Jasmine](http://jasmine.github.io/) testing framework. Please visit their site and review the docs on how the API works. It's very simple.
 
 Karma is the test runner. Specifically grunt-karma the grunt plugin for Karma.
 
