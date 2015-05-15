@@ -25,6 +25,7 @@ Please note that as of May 2015, the Send to DocuSign action should work for any
 ## Module-Context Updates
 In order for the Retrieve job to run in Alfresco, the following bean must be present in your project's `module-context.xml`:
 
+NOTE - THIS BEAN IS WRONG - NEED TO UPDATE
 ```xml
 <!-- Retrieve Content from Docusign Job -->
 <bean id="retrieve-docusign-content-job" class="org.alfresco.util.CronTriggerBean">
