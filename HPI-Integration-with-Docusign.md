@@ -1,18 +1,27 @@
 Please note that as of May 2015, the Send to DocuSign action should work for any ECM back end.  However, we have only built an **Alfresco** job to retrieve completed documents from DocuSign and ingest them back in to the repository.
 
-## Setup a DocuSign Account, OpenContent and the Repository
+## Setup a DocuSign Account
 1. If needed, create a DEV sandbox with DocuSign here: https://www.docusign.com/developer-center
   * TSG note - we will want to have a separate sandbox for each of our environments.  This way, documents sent from edge2 aren't consumed by release2 (or any other environment)
 1. Once you are in, setup your DocuSign account and go to Admin -> Account -> API and Keys
 1. Click Add Integrator Key button to add an integrator key
+
+## Setup OpenContent 
 1. Override the applicable applicable docusign properties (see below) in a `project-placeholders.properties` or `override-placeholders.properties` file in OC for your project.  See the `hpi-edge-alf` project for an example.
 1. Alfresco only - Place a copy of the `universal-defaults`, `project-placeholders` and `override-placeholders` (if necessary) properties files in `{project or overlay}\classes\alfresco\module\com.tsgrp.opencontent`
   * This is needed so that the Alfresco Job can access the properties as well since the job is on a separate Spring Context.  Note that this may be resolved in future versions of OC.
 1. Alfresco Only - Setup module-context.xml to configure the job (See below)
-1. Add a folder to the repository to store docusign data
+
+## Setup the Repository
+
+### Alfresco
+1. Add a folder to the repository to store DocuSign data
   * Defaults to `/hpi/docuSignData`
   * Alfresco Permissions - HPI Administrators - Coordinator, EVERYONE - Contributor
   * Eventual Dctm ACL should give HPI Administrators and admingroup DELETE access and dm_world WRITE access.
+
+### Documentum
+TBD - Documentum support for pulling in completed DocuSign items is not yet available.
 
 ## Docusign Properties
 
