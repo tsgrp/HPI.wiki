@@ -1,12 +1,12 @@
 Please note that as of May 2015, the Send to DocuSign action should work for any ECM back end.  However, we have only built an **Alfresco** job to retrieve completed documents from DocuSign and ingest them back in to the repository.
 
-## Setup a DocuSign Account
+## Setup a DocuSign Account, OpenContent and the Repository
 1. If needed, create a DEV sandbox with DocuSign here: https://www.docusign.com/developer-center
   * TSG note - we will want to have a separate sandbox for each of our environments.  This way, documents sent from edge2 aren't consumed by release2 (or any other environment)
 1. Once you are in, setup your DocuSign account and go to Admin -> Account -> API and Keys
 1. Click Add Integrator Key button to add an integrator key
 1. Override the applicable applicable docusign properties (see below) in a `project-placeholders.properties` or `override-placeholders.properties` file in OC for your project.  See the `hpi-edge-alf` project for an example.
-1. Alfresco only - Place a copy of the `project-placeholders` and/or `override-placeholders` properties files in `{project or overlay}\classes\alfresco\module\com.tsgrp.opencontent`
+1. Alfresco only - Place a copy of the `universal-defaults`, `project-placeholders` and `override-placeholders` (if necessary) properties files in `{project or overlay}\classes\alfresco\module\com.tsgrp.opencontent`
   * This is needed so that the Alfresco Job can access the properties as well since the job is on a separate Spring Context.  Note that this may be resolved in future versions of OC.
 1. Alfresco Only - Setup module-context.xml to configure the job (See below)
 1. Add a folder to the repository to store docusign data
@@ -24,32 +24,51 @@ Please note that as of May 2015, the Send to DocuSign action should work for any
 * `docusign.completed.version.policy` - When a document is completed in docusign, it is versioned in the repository.  This property controls whether the version is a major or minor version.  Note that for TSG Controlled Documents, versioning is not possible.  If a controlled document is sent out for DocuSign, the PDF rendition is replaced in the repository when DocuSign completes it's process.  The object is *not* versioned in the repository.
 
 ## Module-Context Updates
-In order for the Retrieve job to run in Alfresco, the following bean must be present in your project's `module-context.xml`:
+In order for the Retrieve job to run in Alfresco, make the following updates to your project's `module-context.xml`:
 
-NOTE - THIS BEAN IS WRONG - NEED TO UPDATE
+### Read in OC property files
+Ensure the following bean reads in `universal-defaults` and `project-placeholders`.  For example:
+```xml
+<bean class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
+	<property name="order" value="1" />
+	<property name="locations">
+		<list>
+			<value>classpath:wizard-alfresco-defaults.properties</value>
+			<value>classpath:universal-defaults.properties</value>
+			<value>classpath:project-placeholders.properties</value>
+		</list>
+	</property>
+	<!-- Allow other PropertyPlaceholderConfigurer to run as well -->
+	<property name="ignoreUnresolvablePlaceholders" value="true" />
+</bean>
+
+```
+
+### Ensure that the DocuSign retrieve job is configured
+
 ```xml
 <!-- Retrieve Content from Docusign Job -->
-	<bean id="hpi-docusign-retrieve-job" class="org.alfresco.util.CronTriggerBean">
-	    <property name="jobDetail">
-			<bean id="com.tsgrp.opencontent.alfresco.job.retrieveDocusignContentJob" class="org.springframework.scheduling.quartz.JobDetailBean">
-				<property name="jobClass" value="com.tsgrp.opencontent.alfresco.job.RetrieveDocusignContentJob" />
-				<property name="jobDataAsMap">
-					<map>
-						<entry key="serviceRegistry" value-ref="ServiceRegistry" />
-						<entry key="version" value="${docusign.completed.version.policy}" />
-						<entry key="docuSignUsername" value="${docusign.username}" />
-						<entry key="docuSignPassword" value="${docusign.password}" />
-						<entry key="integratorKey" value="${docusign.integratorKey}" />
-						<entry key="docuSignLoginURL" value="${docusign.login.url}" />
-						<entry key="dataPath" value="${docusign.hpi.dataPath}" />
-					</map>
-				</property>
-			</bean>
-	    </property>
-	    <property name="scheduler" ref="schedulerFactory" />
-	    <!-- Run every hour -->
-	    <property name="cronExpression" value="0 0 * * * ?"/>
-	</bean>
+<bean id="hpi-docusign-retrieve-job" class="org.alfresco.util.CronTriggerBean">
+	<property name="jobDetail">
+		<bean id="com.tsgrp.opencontent.alfresco.job.retrieveDocusignContentJob" class="org.springframework.scheduling.quartz.JobDetailBean">
+			<property name="jobClass" value="com.tsgrp.opencontent.alfresco.job.RetrieveDocusignContentJob" />
+			<property name="jobDataAsMap">
+				<map>
+					<entry key="serviceRegistry" value-ref="ServiceRegistry" />
+					<entry key="version" value="${docusign.completed.version.policy}" />
+					<entry key="docuSignUsername" value="${docusign.username}" />
+					<entry key="docuSignPassword" value="${docusign.password}" />
+					<entry key="integratorKey" value="${docusign.integratorKey}" />
+					<entry key="docuSignLoginURL" value="${docusign.login.url}" />
+					<entry key="dataPath" value="${docusign.hpi.dataPath}" />
+				</map>
+			</property>
+		</bean>
+	</property>
+	<property name="scheduler" ref="schedulerFactory" />
+	<!-- Run every hour -->
+	<property name="cronExpression" value="0 0 * * * ?"/>
+</bean>
 ```
 
 ## TSG DocuSign Sandboxes
