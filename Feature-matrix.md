@@ -38,7 +38,7 @@ Query-based Relationships | 2.2 | Yes | Yes
 Relation-based Relationships | 2.1 | Yes | Yes
 Show Annotated PDF | 2.1 | Yes | Yes
 View All Documents / Recent Documents | 2.2 | Yes | Yes
-Doc Viewer - Viewer.js | 2.3 | Yes | Yes
+Doc Viewer - PDF.js | 2.3 | Yes | Yes
 Doc Viewer - Video.js | 2.3 | Yes | Yes
 Doc Viewer - Image Viewer | 2.3 | Yes | Yes
 Doc Viewer - HTML Viewer | 2.3 | Yes | Yes
