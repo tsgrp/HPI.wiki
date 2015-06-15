@@ -66,3 +66,27 @@ The Bulk Upload action provides support for parsing MSG files - for more informa
 #### Configuration Options
 
 **Email Relation Type:** In order for parsed attachments to be properly associated with the parent email repository object, the email relation type **_must_** be specified. Choose the appropriate relation type selection depending on whether the repository is Alfreso (`hpi:emailed`) or Documentum (`hpi_emailed`).
+
+### Ingest from Gmail
+
+The Bulk Upload action provides support for pulling in emails/threads and their attachments directly from a user's gmail inbox. **This assumes the user's repo email is their gmail account email**.
+
+#### Enabling Gmail API
+1. Go to [https://console.developers.google.com/](https://console.developers.google.com/)
+2.	Click the ‘Create Project’ button
+3.	Give it whatever name you want and click the ‘Create’ button
+4.	Once it has been created, you should be taken to the Project Overview page. In the lefthand column, click on APIs & auth, and then Consent screen
+5.	Fill out Product name. This will be shown to the user when they authenticate when importing docs from their gmail. You can fill out the other sections if you want, but it is not necessary.
+6.	In the lefthand column under APIs & auth, click on APIs
+7.	Under Google Apps APIs, click on Gmail API
+8.	Click ‘Enable API’
+9.	Once the API is enabled, in the lefthand column under APIs & auth, click on Credentials
+10.	Click the ‘Create new Client ID’ button. Make sure Web application is selected
+12.	In the Authorized JavaScript origins section, put in the url for that is hosting HPI. For example, if HPI was accessed by http://www.mysite.com/hpi, you would use http://www.mysite.com
+13.	Click Create Client ID
+14.	Copy the Client ID
+15. In the bulk upload config, paste the Client ID from 14 into the 'Gmail Client Id' textbox
+
+#### Configuration Options
+**Gmail Client Id:** The client id from registering the application with Google. See above for instructions
+
