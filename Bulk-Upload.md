@@ -20,18 +20,20 @@ Enable this configuration option to hide the file extensions on the `objectName`
 
 **NOTE:** This does not control whether or not file extensions are added / removed from the `objectName` of documents when they are created in the repository. That is handled by a Spring configuration property for the `AddDocumentActionExecuter`.
 
-#### Limiting Types
-
-Enable this configuration option to choose specific document types to allow users to select when setting the object type for the uploaded documents.
-
 ## Additional Functionality
 
 The Bulk Upload action also provides additional functionality out-of-the-box. The features currently implemented are as follows:
 
+* Set doc as new version of existing document - **must be enabled in the admin**
 * Scanning - **must be enabled in the admin**
 * Create Document from Template - **must be enabled in the admin**
 * Generating a cover page / drop-off scanning - **must be enabled in the admin**
 * Parsing MSG files for attachments (and recursively parsing attached MSG files)
+* Gmail Inbox ingestion - **must be enabled in the admin**
+
+### Set as new version
+
+Enable this configuration to allow users to set an uploaded doc as a new minor version of an existing document in the folder instead of creating a new document in the folder.
 
 ### Scanning
 
