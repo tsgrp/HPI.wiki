@@ -155,8 +155,6 @@ workspace://SpacesStore/40170716-2152-453e-8b22-b2b33151b834
 
 ## HPI Admin Set-up 
 
-_**Please note that cascading picklists have not been tested in Alfresco.**_
-
 1. If it hasn't been created yet, you will need to create your picklist config by clicking 'Create Config'. The name isn't important.
 
 2. In the dropdown, choose 'OpenContent'. You should now see a dropdown appear with the name of the keys in your 'ProjectPicklists' bean you created. 
