@@ -120,13 +120,38 @@ For example, if a user has created a datalist named 'Business Departments', the 
 <entry key="businessDepartments" value="datalist|Business Departments"/>
 ```
 
-NOTE: if using a cascading value assist datalist, useing the above syntax will populate the picklist with thenlevel 1 values and labels. If you want to use the other columns of the data list use a lucene query to get the desired result.
+When using a cascading value assist datalist, useing the above syntax will populate the picklist with thenlevel 1 values and labels. If you want to use the other columns of the data list use a lucene query to get the desired result.
 
 For example, if a user has a 3 level cascading value assist data list and the user wants to get the 3rd level values the map entry would look like this: 
 
 ```
 <entry key="businessDepartments" value="lucene|cva:3LevelValue|TYPE:cva\:3LevelValueAssistanceListItem AND @cva\:2LevelValue:&quot;$level_2_value$&quot; AND @cva\:1LevelValue:&quot;$level_1_value$&quot;"/>
 ```
+
+If there are multipule datalists in the repository in order to ensure the picklist is pulling from the correct datalist, add the following line to the end of the query:
+
+```
+AND PARENT:"{datalistObjectId}"
+```
+
+Replace the {datalistObjectId} with the objectId of the datalist. The steps to get this objectId are listed below:
+
+1. Log into Share, and navigate to the following location in the Repository: 
+
+```
+Repository/Sites/{mySiteName}/dataLists
+```
+
+1. Locate the picklist you are looking for (note: they are all just folders) by looking at the title next to the name (The names are all uuid's).
+
+1. Hover over the desired picklist and click View Details.
+
+1. On the right side of the page under locate the link under "Copy this link to share the current page" The objectId starts with "workspace://SpacesStore/" and goes to the end. Here is a sample objectId:
+
+```
+workspace://SpacesStore/40170716-2152-453e-8b22-b2b33151b834
+```
+
 
 ## HPI Admin Set-up 
 
