@@ -96,7 +96,21 @@ Check out [Lucene Alfresco syntax page](http://wiki.alfresco.com/wiki/Search#Sim
 
 **Datalists**
 
-Picklists with a datalist source may be configured, if the Alfresco and Share repositories have had the TSG Datalist AMPs installed. This configuration option is useful because this allows business users to maintain picklist values without IT involvement. To configure datalists once the AMPs are installed, use the following syntax:
+Picklists with a datalist source may be configured, if the Alfresco and Share repositories have had the TSG Datalist AMPs installed. This configuration option is useful because this allows business users to maintain picklist values without IT involvement. 
+
+***Create a Datalist***
+
+1. Once the TSG Datalist AMPs have been installed navigate to Share. Navigate to a site and open up the "Data Lists" tab. (This might need to be configured using the site settings tool located in the upper right corner)
+
+1. In the upper left hand corner click the "New List" button. 
+
+1. Select one of the Value Assistance lists and give it a "title" then click save.
+
+1. Add as many items as you would like.
+
+***Setting up the bean entry***
+
+After a datalist has been added in Alfresco or Share, use the following syntax to use the values as a picklist:
 
 `datalist|datalistName`
 
@@ -105,7 +119,16 @@ For example, if a user has created a datalist named 'Business Departments', the 
 ```
 <entry key="businessDepartments" value="datalist|Business Departments"/>
 ```
-## HPI Admin Set-up for Cascading
+
+NOTE: if using a cascading value assist datalist, useing the above syntax will populate the picklist with thenlevel 1 values and labels. If you want to use the other columns of the data list use a lucene query to get the desired result.
+
+For example, if a user has a 3 level cascading value assist data list and the user wants to get the 3rd level values the map entry would look like this: 
+
+```
+<entry key="businessDepartments" value="lucene|cva:3LevelValue|TYPE:cva\:3LevelValueAssistanceListItem AND @cva\:2LevelValue:&quot;$level_2_value$&quot; AND @cva\:1LevelValue:&quot;$level_1_value$&quot;"/>
+```
+
+## HPI Admin Set-up 
 
 _**Please note that cascading picklists have not been tested in Alfresco.**_
 
@@ -119,11 +142,17 @@ _**Please note that cascading picklists have not been tested in Alfresco.**_
 
 5. When finished configuring your picklists, click 'Save Config' to save the changes.
 
-6. In the Object Type Config, click the 'Edit Attributes' button. Change the 'Control Type' of the desired attribute to a picklist-enabled control (dropdown, autocomplete, etc). You will see a dropdown of possible picklists and the question 'Is cascading?'. Select 'true' for this question and another dropdown will show up. 
+## Setting up Cascading Picklists on a Form
 
-7. That dropdown will have a list of all the attributes for that object. Select which one your picklist will rely on.
+1. In From Config, select a from and click/add the Object Type you would like to work on.
 
-7. Save the OTC. Now, when that attribute shows up, the picklist will be used to populate the dropdown.
+1. Select/add the attribute you would like to make cascading. Change the control type to a type that supports picklists (eg. DropDown, AutoComplete, ReadioButton, etc...).
+
+1. Select the options dropdown and select the desired picklist and then check the cascading check box.
+
+1. Use the provided drop down to select the desired attributes that this specific attribute depends on.
+
+1. Save the Form. Now, when that attribute shows up, the picklist will be used to populate the dropdown and the field will only be editable if all the attributes that the field depends on have values.
 
 
 ## Static picklists
