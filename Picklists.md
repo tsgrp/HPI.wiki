@@ -100,7 +100,7 @@ Picklists with a datalist source may be configured, if the Alfresco and Share re
 
 ***Create a Datalist***
 
-1. Once the TSG Datalist AMPs have been installed navigate to Share. Navigate to a site and open up the "Data Lists" tab. (This might need to be configured using the site settings tool located in the upper right corner)
+1. Once the TSG Datalist AMPs have been installed (can be the regular value-assistance or cascading-value-assistance amps) navigate to Share. Navigate to a site and open up the "Data Lists" tab. (This might need to be configured using the site settings tool located in the upper right corner)
 
 1. In the upper left hand corner click the "New List" button. 
 
