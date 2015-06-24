@@ -27,7 +27,7 @@ Relation-based Relationships |
 Show Annotated PDF | 
 View All Documents / Recent Documents | viewAllDocumentsSpec.js
 Doc Viewer - PDF.js | docviewerSpec.js
-Doc Viewer - Video.js | docviewerSpec.js
+Doc Viewer - Video.js | docviewerSpec.js, videoViewerSpec.js
 Doc Viewer - Image Viewer | docviewerSpec.js
 Doc Viewer - HTML Viewer | docviewerSpec.js
 
@@ -129,3 +129,5 @@ Picklists - Data Dictionary |
 Picklists - JSON |
 Import MSG | bulkUploadSpec.js
  
+
+Last Updated as of HPI 2.3 features and HPI Rev 12576
