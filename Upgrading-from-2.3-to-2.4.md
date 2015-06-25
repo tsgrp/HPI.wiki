@@ -1,0 +1,2 @@
+## HPI Config Updates
+When migrating an existing HPI application from 2.3 to 2.4, it is recommended to backup your existing `/hpi/configs` folder, and then update your existing configs.  Specifically, a number of attribute selectors in the admin changed from simple values to label/value pairs.  Attributes should be verified and re-selected throughout the various configs.
