@@ -37,12 +37,12 @@ Feature | Test Script
 Acquire Wizard Workflow Task | 
 Acquire Workflow Task | N/A - removed in HPI 2.3
 Add Documents | N/A - removed in HPI 2.3
-Add Relationship | 2.0 | N/A - remove in HPI 2.3
-Add to Collection | 2.1 | *Basic Action*
+Add Relationship | N/A - remove in HPI 2.3
+Add to Collection | *Basic Action*
 Add to Collection (Doc Viewer) | *Basic Action*
-Annotate | 2.1 | *Basic Action*
-Bulk Properties | 2.1 | bulkPropertiesSpec.js
-Bulk Import | 2.2 | bulkUploadSpec.js
+Annotate | *Basic Action*
+Bulk Properties | bulkPropertiesSpec.js
+Bulk Import | bulkUploadSpec.js
 Bulk Import - OpenCapture Integration | bulkUploadSpec.js
 Bulk Import - Drop Off Scanning (Cover Page Generation) | bulkUploadSpec.js
 Bulk Import - Cloud Links Ingestion for Dropbox | bulkUploadSpec.js
@@ -89,7 +89,7 @@ Power Promote Form (From Collection) | *Basic Action*
 Reassign Wizard Workflow Task | reassignWizardWorkflowTaskSpec.js 
 Redact Document (Permanent) | *Basic Action*
 Redact Document (Role Based) | *Basic Action*
-Remove From Collection | 2.1 | *Basic Action*
+Remove From Collection | *Basic Action*
 Remove Relationship | N/A - feature not yet implemented in HPI 2.1+
 Resume (Edit) Form | *Basic Action*
 Run Impact Assessment | N/A - feature not yet implemented in HPI 2.1+ 
