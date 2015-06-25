@@ -34,10 +34,8 @@ Doc Viewer - HTML Viewer | docviewerSpec.js
 ### OpenContent Actions
 Feature | Test Script
 --- | ---
-Acquire Wizard Workflow Task | 
-Acquire Workflow Task | N/A - removed in HPI 2.3
-Add Documents | N/A - removed in HPI 2.3
-Add Relationship | N/A - remove in HPI 2.3
+Acquire Wizard Workflow Task | N/A - removed in HPI 2.4
+Acquire Workflow Task | *Basic Action*
 Add to Collection | *Basic Action*
 Add to Collection (Doc Viewer) | *Basic Action*
 Annotate | *Basic Action*
@@ -67,7 +65,6 @@ Create Wizard Form (From Workflow Docs) | createWizardFormSpec.js
 Delegate Workflow Task | delegateWorkflowTaskSpec.js
 Delegate Wizard Workflow Task | delegateWizardWorkflowTaskSpec.js
 Delete Document(s) | deleteDocumentSpec.js
-Delete Notification | N/A - removed in HPI 2.3
 Document Notes | documentNotesSpec.js
 Download As Zip | downloadAsZipSpec.js
 Download Document | downloadDocumentSpec.js
@@ -76,12 +73,10 @@ Export Form Data | exportFormSpec.js
 Export Search Results | *Basic Action*
 Edit Doc with Google Docs | 
 Folder Notes | folderNotesSpec.js
-Get Lock Owner | N/A - removed in HPI 2.3
 Manage Relationships | 
 Manage Workflow Doc Relationships | 
 Mail Merge Doc | mailMergeFieldsSpec.js
 Obsolete Document | obsoleteDocumentSpec.js
-OpenContent URL | **Remove? - was never an action - using MockActionExecuter**
 Periodic Review | performPeriodicReviewSpec.js
 Promote / Demote Doc (Bulk) | promoteOrDemoteSpec.js
 Power Promote Form | *Basic Action*
