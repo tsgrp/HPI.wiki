@@ -99,7 +99,7 @@ Send Notification - Document |
 Send Notification - Folder | 
 Set Effective Dates | setEffectiveDateSpec.js
 Set Effective Dates (From Collection) | setEffectiveDateSpec.js
-Set Rendition | setRenditionSpec.js **TODO - add to feature matrix**
+Set Rendition | setRenditionSpec.js
 Start Wizard Approval Workflow | *Basic Action*
 Start Wizard Review Workflow | 
 Start Workflow | startWorkflowSpec.js
