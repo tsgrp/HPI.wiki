@@ -123,6 +123,8 @@ Recent Objects | recentObjectsSpec.js
 N/A - this module has not been fully integrated into HPI 2.2+ trunk
 
 ### Other HPI Features
+Feature | Test Script
+--- | ---
 Picklists - Static  | N/A - placeholder for HPI 2.4
 Picklists - OpenContent |
 Picklists - Web Service | N/A - Not available in HPI 2.2+
