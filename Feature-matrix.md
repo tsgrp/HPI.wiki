@@ -47,10 +47,7 @@ Doc Viewer - HTML Viewer | 2.3 | Yes | Yes
 
 Feature | Version | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | --- | ---
-Acquire Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Acquire Workflow Task | 2.3 | Yes | Yes | No
-Add Documents <sup>2</sup>| 2.1 | Yes | Yes | No
-Add Relationship | 2.0 | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
 Add to Collection | 2.1 | Yes | Yes | No
 Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No
 Annotate | 2.1 | Yes | Yes | No
@@ -79,7 +76,6 @@ Create Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Delegate Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Delete Document(s) | 2.1 | Yes | Yes | No
-Delete Notification | 2.1 | Yes | Yes | No
 Document Notes | 2.1 | Yes | Not Tested | No
 Download As Zip | 2.1 | Yes | Yes | Yes
 Download Document | 2.1 | Yes | Yes | Yes
@@ -88,12 +84,10 @@ Export Form Data | 2.3 | Yes | Yes | No
 Export Search Results | 2.1 | Yes | Yes | Yes
 Edit Doc with Google Docs | 2.3 | No | Yes | No
 Folder Notes | 2.1 | Yes | Yes (2.2) | No
-Get Lock Owner | 2.1 | Yes | Yes | N/A
 Manage Relationships | 2.3 | Yes | Not Tested | N/A
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A
 Obsolete Document | 2.3 | No | Yes | No
-OpenContent URL | 2.1 | Yes (limited functionality for only r_object_id) | No | No
 Periodic Review | 2.3 | No | Yes | No
 Promote / Demote Doc (Bulk) | 2.3 | Yes | Not Tested | N/A
 Power Promote Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
@@ -126,7 +120,7 @@ View Wizard Workflow Status <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 
 Notes:
 - <sup>1</sup> These tasks are Active Wizard or TSG Compliance Solution specific.  Lucene/Solr support of AW would be a major effort.  Hadoop support is planned for 2.4.
-- <sup>2</sup> The Add Documents action was removed in HPI 2.3.  Use the Bulk Upload action instead.
+- <sup>2</sup> Bulk Upload action replaces the old Add Documents action.
 - <sup>3</sup> These are experimental actions that are not fully developed.
 - <sup>4</sup> Action is deprecated and will be removed.
 - <sup>5</sup> The Advanced Combine to PDF action replaces the Combine PDF action in HPI 2.3.
@@ -160,3 +154,12 @@ Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to 
 Picklist - Data Dictionary | 2.1 | No | Yes | No
 Picklist - JSON | 2.3 | Yes | Yes | Yes
 MSG Email Processing Upon Import - [see here] (https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A
+
+### Removed Actions and Features
+
+Feature | Version Added | Version Removed | Description
+--- | --- | --- | ---
+Get Lock Owner | 2.1 | 2.3 | Removed in favor of direct Ajax calls to OC
+Add Documents <sup>2</sup>| 2.1 | 2.3 | Use Bulk Import Instead
+Acquire Wizard Workflow Task | 2.1 | 2.4 | Replaced by generic Acquire action
+
