@@ -111,6 +111,7 @@ Send Notification - Document | 2.1 | Yes | Yes | No
 Send Notification - Folder | 2.2 | Yes | Yes | N/A
 Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Set Effective Dates (From Collection) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Set Rendition | 2.3 | Yes | Yes | N/A
 Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No
 Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
