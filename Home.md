@@ -1,6 +1,6 @@
 Welcome to the hpi wiki!
 
-## Official Documentation
+## Product Documentation
 [[HPI High Level Design]]
 
 [[HPI Installation Requirements]]
