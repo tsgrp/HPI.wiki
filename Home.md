@@ -1,13 +1,11 @@
 Welcome to the hpi wiki!
 
 ## Official Documentation
+[[HPI High Level Design]]
+
 [[HPI Installation Requirements]]
 
 [[Installation Guide]]
-
-[[Building And Deploying HPI 2.x From Source]]
-
-[[Configuring A New Instance]]
 
 [[HPI Administration Guide]]
 
@@ -15,7 +13,13 @@ Welcome to the hpi wiki!
 
 [[Feature Matrix]]
 
+[[Feature Test Script Trace]]
+
 [[HPI Issue and Enhancement Management]]
+
+[[Building And Deploying HPI 2.x From Source]]
+
+[[Configuring A New Instance]]
 
 ## TSG Development Practices
 [README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
