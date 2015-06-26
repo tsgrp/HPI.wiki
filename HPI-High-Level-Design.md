@@ -3,7 +3,7 @@ TSG's High Performance Interface (HPI) is a user-facing application that connect
 
 ## Technology and Architecture
 
-(diagram here)
+![HPI High Level Design](https://raw.githubusercontent.com/tsgrp/hpi/master/wiki-images/hpi-hl-arch.jpg)
 
 ### Client Tier
 HPI is a JavaScript application based on Bootstrap.js and jQuery that runs in a web browser.  Front end styling is relies on Twitter Bootstrap.  The [Active Wizard](https://github.com/tsgrp/ActiveWizard) exists as a module within HPI. 
