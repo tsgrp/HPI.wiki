@@ -79,8 +79,8 @@ Mail Merge Doc | mailMergeFieldsSpec.js
 Obsolete Document | obsoleteDocumentSpec.js
 Periodic Review | performPeriodicReviewSpec.js
 Promote / Demote Doc (Bulk) | promoteOrDemoteSpec.js
-Power Promote Form | *Basic Action*
-Power Promote Form (From Collection) | *Basic Action*
+Power Promote | powerPromoteSpec.js
+Power Promote (From Collection) | powerPromoteSpec.js
 Reassign Wizard Workflow Task | reassignWizardWorkflowTaskSpec.js 
 Redact Document (Permanent) | *Basic Action*
 Redact Document (Role Based) | *Basic Action*
