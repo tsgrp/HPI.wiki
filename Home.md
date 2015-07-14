@@ -15,6 +15,8 @@ Welcome to the hpi wiki!
 
 [[Feature Test Script Trace]]
 
+[[HPI Quality Document Matrix]]
+
 [[HPI Issue and Enhancement Management]]
 
 [[Building And Deploying HPI 2.x From Source]]
