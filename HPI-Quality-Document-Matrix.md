@@ -1,6 +1,6 @@
 # HPI Quality Document Matrix
 
-Since HPI has moved towards electronic documentation (GitHub) and electronic testing, use the below matrix to map the SDLC documentation to where the information is located on GitHub:
+Since HPI has moved towards online documentation (GitHub) and electronic testing, use the below listing to map the Software Development Lifecycle Documentation to where the information is located on GitHub:
 
 **Project Plan**
 * New Features: https://github.com/tsgrp/hpi/wiki/Feature-matrix  
