@@ -68,6 +68,7 @@ Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A
 Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Complete Task <sup>3</sup> | 2.1 | No | No | No
+Create Doc from Template | 2.4 | Not Tested | Yes | N/A
 Create Folder | 2.1 | Yes | Yes | No
 Create Folder (No Context) | 2.1 | Yes | Yes | No
 Create Related Form <sup>1</sup> | 2.1 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No
@@ -89,6 +90,7 @@ Mail Merge Doc | 2.3 | Not Tested | Yes | N/A
 Obsolete Document | 2.3 | No | Yes | No
 Periodic Review | 2.3 | No | Yes | No
 Promote / Demote Doc (Bulk) | 2.3 | Yes | Not Tested | N/A
+Property Integrity Check | 2.4 | Yes | Yes | N/A
 Power Promote Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Power Promote Form (From Collection) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
@@ -102,6 +104,7 @@ Send Email | 2.1 | Yes | Yes (2.2) | No
 Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A
 Send Notification - Document | 2.1 | Yes | Yes | No
 Send Notification - Folder | 2.2 | Yes | Yes | N/A
+Send to Docusign | 2.4 | Yes (return not yet implemented) | Yes | N/A
 Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Set Effective Dates (From Collection) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Set Rendition | 2.3 | Yes | Yes | N/A
@@ -132,6 +135,9 @@ Saved Search (Admin) | 2.1 | Yes | Yes | Yes
 Indexer Inbox | 2.1 | No | Yes | N/A
 Active Wizard Inbox | 2.1 | Yes | No | N/A
 Recent Objects | 2.2 | Yes | Yes | Not Tested
+
+### HPI Folder Browser
+A trac-based HPI folder browser was added in HPI 2.4.  Folder browser only will work on a Documentum or Alfresco back-end.
 
 ### HPI Indexer
 The HPI indexer has only been implemented on Alfresco, so this section will be pretty simple for now.
