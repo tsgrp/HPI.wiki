@@ -57,6 +57,7 @@ Combine PDF (Advanced) | advancedCombineToPdfSpec.js
 Complete Wizard Approval Route | completeWizardApprovalRouteSpec.js
 Complete Wizard Review Route | *Basic Action*
 Complete Task | completeTaskSpec.js
+Create Doc from Template | createDocFromTemplateSpec.js
 Create Folder | createFolderSpec.js 
 Create Folder (No Context) | createFolderSpec.js
 Create Related Form  | N/A - feature not yet implemented in HPI 2.1+
@@ -79,6 +80,7 @@ Mail Merge Doc | mailMergeFieldsSpec.js
 Obsolete Document | obsoleteDocumentSpec.js
 Periodic Review | performPeriodicReviewSpec.js
 Promote / Demote Doc (Bulk) | promoteOrDemoteSpec.js
+Property Integrity Check | propertyIntegrityCheckSpec.js
 Power Promote | powerPromoteSpec.js
 Power Promote (From Collection) | powerPromoteSpec.js
 Reassign Wizard Workflow Task | reassignWizardWorkflowTaskSpec.js 
@@ -92,6 +94,7 @@ Send Email | sendEmailSpec.js
 Send Email chained with Folder Note | sendEmailSpec.js
 Send Notification - Document | 
 Send Notification - Folder | 
+Send to Docusign | sendToDocusignSpec.js
 Set Effective Dates | setEffectiveDateSpec.js
 Set Effective Dates (From Collection) | setEffectiveDateSpec.js
 Set Rendition | setRenditionSpec.js
@@ -113,6 +116,11 @@ Saved Search | savedSearchDashletSpec.js
 Indexer Inbox | N/A - not implemented in HPI 2.2+
 Active Wizard Inbox | 
 Recent Objects | recentObjectsSpec.js
+
+### HPI Folder Browser
+Feature | Test Script
+--- | ---
+Folder Browser | folderBrowserSpec.js
 
 ### HPI Indexer
 N/A - this module has not been fully integrated into HPI 2.2+ trunk
