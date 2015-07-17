@@ -179,7 +179,15 @@ workspace://SpacesStore/40170716-2152-453e-8b22-b2b33151b834
 
 
 ## Static picklists
-Static picklists are not currently supported to configure from the frontend, but OC's picklist parsing can interpret static picklists successfully. So you can currently configure static picklists in the same location as the other picklists (in project-bean-config.xml, see above documentation for more info) Note that the current static picklist implementation is not a long term solution. Current implementation supports a mixture of values and labels. Simply separate values and labels with a ",", and separate separate picklist entries (made up of just a value, or of a value and a label) with a ";". If you want your picklist label or value to contain a "," or a ";", escape a character with "\\," or "\\;". 
+Static picklists can be configured in either HPI or OpenContent.  
+
+### HPI Static Picklists
+In the HPI Admin's Picklist Config section, adminstrators can configure "Simple" picklists.  A simple picklist is a list of labels and values.  Each picklist can be ordered at will by the HPI administrator and can have a default value.
+
+Note - HPI Static picklists should **not** be used for picklists that have many (20+) rows or that can cascade from other picklists. 
+
+### OpenContent Static Picklists
+OC's picklist parsing can interpret static picklists successfully. So you can currently configure static picklists in the same location as the other picklists (in project-bean-config.xml, see above documentation for more info).  Current implementation supports a mixture of values and labels. Simply separate values and labels with a ",", and separate separate picklist entries (made up of just a value, or of a value and a label) with a ";". If you want your picklist label or value to contain a "," or a ";", escape a character with "\\," or "\\;". 
 
 Note: It is assumed that the string before the comma is the label and the string following the comma is the value. ("Item_Label,Item_Value;Item_Label_2,Item_Value_2")
 
