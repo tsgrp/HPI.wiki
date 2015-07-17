@@ -1,4 +1,6 @@
-This page details how to set up picklists for both Documentum and Alfresco. Unless otherwise noted, everything that follows applies to both Documentum and Alfresco. NOTE: To set up static picklists, head to the bottom of this page.
+This page details how to set up picklists for both Documentum and Alfresco. Unless otherwise noted, everything that follows applies to both Documentum and Alfresco. 
+
+NOTE: To set up static picklists, head to the bottom of this page.
 
 
 ## ProjectPicklists Bean Set-up
