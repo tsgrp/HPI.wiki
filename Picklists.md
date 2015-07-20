@@ -127,7 +127,13 @@ When using a cascading value assist datalist, using the above syntax will popula
 For example, if a user has a 3 level cascading value assist data list and the user wants to get the 3rd level values the map entry would look like this: 
 
 ```
-<entry key="businessDepartments" value="lucene|cva:3LevelValue|TYPE:cva\:3LevelValueAssistanceListItem AND @cva\:2LevelValue:&quot;$level_2_value$&quot; AND @cva\:1LevelValue:&quot;$level_1_value$&quot;"/>
+<entry key="businessDepartments" value="lucene|cva:3LevelValue|TYPE:cva\:3LevelValueAssistanceListItem AND @cva\:2LevelValue:&quot;$attr_2_value$&quot; AND @cva\:1LevelValue:&quot;$attr_1_value$&quot;"/>
+```
+
+In the above query, the $ prefixed tokens should refer to the `OC Name` of the attribute you're cascading from.  For example, if you have a cascading data list for Region and Site, the region filter portion of the query may look like:
+
+```
+AND @cva\:1LevelValue:&quot;$tsg_region&quot;
 ```
 
 If there are mutliple datalists in the repository in order to ensure the picklist is pulling from the correct datalist, add the following line to the end of the query:
