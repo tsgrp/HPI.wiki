@@ -98,7 +98,7 @@ Check out [Lucene Alfresco syntax page](http://wiki.alfresco.com/wiki/Search#Sim
 
 **Datalists**
 
-Picklists with a datalist source may be configured, if the Alfresco and Share repositories have had the TSG Datalist AMPs installed. This configuration option is useful because this allows business users to maintain picklist values without IT involvement. 
+Picklists with a datalist source may be configured, if the Alfresco and Share repositories have had the TSG Cascading Value Assistance Alfresco and Share AMPs installed. This configuration option is useful because this allows business users to maintain picklist values without IT involvement. 
 
 ***Create a Datalist***
 
