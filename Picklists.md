@@ -175,7 +175,7 @@ workspace://SpacesStore/40170716-2152-453e-8b22-b2b33151b834
 
 ## Setting up Cascading Picklists on a Form
 
-1. In From Config, select a from and click/add the Object Type you would like to work on.
+1. In Form Config, select a form and click/add the Object Type you would like to work on.
 
 1. Select/add the attribute you would like to make cascading. Change the control type to a type that supports picklists (eg. DropDown, AutoComplete, ReadioButton, etc...).
 
