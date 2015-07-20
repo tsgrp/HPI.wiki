@@ -122,7 +122,7 @@ For example, if a user has created a datalist named 'Business Departments', the 
 <entry key="businessDepartments" value="datalist|Business Departments"/>
 ```
 
-When using a cascading value assist datalist, useing the above syntax will populate the picklist with thenlevel 1 values and labels. If you want to use the other columns of the data list use a lucene query to get the desired result.
+When using a cascading value assist datalist, using the above syntax will populate the picklist with the level 1 values and labels. If you want to use the other columns of the data list use a lucene query to get the desired result.
 
 For example, if a user has a 3 level cascading value assist data list and the user wants to get the 3rd level values the map entry would look like this: 
 
@@ -130,10 +130,10 @@ For example, if a user has a 3 level cascading value assist data list and the us
 <entry key="businessDepartments" value="lucene|cva:3LevelValue|TYPE:cva\:3LevelValueAssistanceListItem AND @cva\:2LevelValue:&quot;$level_2_value$&quot; AND @cva\:1LevelValue:&quot;$level_1_value$&quot;"/>
 ```
 
-If there are multipule datalists in the repository in order to ensure the picklist is pulling from the correct datalist, add the following line to the end of the query:
+If there are mutliple datalists in the repository in order to ensure the picklist is pulling from the correct datalist, add the following line to the end of the query:
 
 ```
-AND PARENT:"{datalistObjectId}"
+AND PARENT:&quot;{datalistObjectId}&quot;
 ```
 
 Replace the {datalistObjectId} with the objectId of the datalist. The steps to get this objectId are listed below:
