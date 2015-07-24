@@ -65,3 +65,14 @@ The following sections discuss requirements for each of the major HPI applicatio
   - OpenMigrate - depending on a configurable document size threshold, some documents may be temporarily written to disk during the migration. 
 - OpenMigrate should have at least 1-2GB of RAM depending on the migration size
 - The application server running HPI/OpenContent should have at least 2GB of RAM.
+
+## Apache Configuration Updates for Alfresco
+HPI has some routes that are formatted like the following:
+```
+/hpi/{hpi-module}/{object-id}
+```
+In the above case, the object ID is URL encoded.  This means that using Alfresco as a back-end, causes forward slashes in the object ID to be URL encoded to `%2F`.  By default, Apache does not serve any URLs with a URL encoded forward (or back) slash.  To work around the issue, add the following configuration to the `httpd-vhosts.conf` file for the host(s) HPI is running on:
+
+```
+AllowEncodedSlashes On
+```
