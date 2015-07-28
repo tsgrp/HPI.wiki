@@ -1,4 +1,4 @@
-There are a number of different types of picklists available in HPI.  If you're looking for instructions on how to configure existing picklists in HPI, [click here](#configuring-picklists-in-hpi)
+There are a number of different types of picklists available in HPI.  If you're looking for instructions on how to configure existing picklists in HPI, [click here](#configuring-picklists-in-hpi).
 
 ## Simple Picklist
 In the HPI Admin's Picklist Config section, adminstrators can configure "Simple" picklists.  A simple picklist is a list of labels and values managed directly in the HPI admin.  Each picklist can be ordered at will by the HPI administrator and can have a default value.
@@ -170,7 +170,7 @@ DataDictionary picklists get their values from the underlying data model.  Curre
 Once your picklist is created, a select box allows you to choose the Picklist Load Type:
 
 - **Normal** - When the view is rendered, the picklist's values will be queries.  While this ensures the most up-to-date information, very large picklists or many picklists on a single view can cause the application to slow down.
-- **Async** - Picklist values are not queried until the user enters three characters OR the dropdown arrow is clicked (see below for more information about the dropdown arrow).  Values are filtered on the server side, so your picklist query needs to account for this.  Async picklists are recommended for very large picklists or cases where you have a lot of picklists on a view at once.
+- **Async** - Picklist values are not queried until the user enters three characters OR the dropdown arrow is clicked (see below for more information about the dropdown arrow).  Values are filtered on the server side, so your picklist query needs to account for this.  Async picklists are recommended for very large picklists or cases where you have a lot of picklists on a view at once.  See below for more information about asych picklists.
 - **Cache at Login** - Picklist values will be cached at login and will remain in browser memory until the user logs out.  This means that cascading picklists cannot be cached.  Large picklists should not use this setting.
 
 ### Configuring a Picklist on a Form
@@ -181,6 +181,15 @@ Once your picklist is created, a select box allows you to choose the Picklist Lo
 ### Configuring a Cascading Picklist
 1. In the options dropdown, click the 'cascading' option.  A 'Depends On' dropdown will display the type's attributes.  Choose the attribute(s) that this field should cascade from.
 1. When a user attempts to fill out a form with a cascading picklist, the 'cascaded to' field will only be editable if all the attributes that the field depends on have values.
+
+### Async Picklists
+Since the user is forced to type characters into the Autocomplete box before the query is fired, we want to filter the results on the server side based on the value typed in.  A special token called `TBD` is passed when an Async picklist fires.  This token should be used in the query, similar to a cascading query.  For example:
+
+```xml
+<entry key="vendors" value="select vendor_name from dm_dbo.vendors where vendor_name like '$TBD$%'"/>
+``` 
+
+In the above query, we are filtering vendors with the name that *starts with* whatever the user has typed.  We can easily change this to a *contains* search by updating the query to: `... vendor name like '%$TBD$%'`.
 
 ### Growable Picklists
 A growable picklist should be used when you want to allow the user to enter values that are not already in the picklist.  Growable picklists are only available for the 'Autocomplete' control type in HPI.  Simply check the 'Growable' checkbox in the Options dropdown to allow users to enter arbitrary values.
