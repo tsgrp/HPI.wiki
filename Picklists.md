@@ -82,7 +82,7 @@ Basic set-up for all entries should be in the following format:
 
 In the above setup there are four parts:
 
-1. The language to use for searching - currently **only lucene queries** are supported. **see below about datalist picklists**
+1. The language to use for searching - currently only lucene queries are supported.
 1. The label and value columns to use. The value column is optional.
 1. The actual query to execute.
 1. The attribute to sort the returned results by (optional).
@@ -121,7 +121,12 @@ After a datalist has been added in Alfresco or Share, use the following syntax t
 
 `datalist|datalistName|labelColumn,valueColumn|cascadingQuery`
 
-In the above syntax, the label/value columns and the cascading query parameters are all optional.
+The above value has four parts:
+
+1. `datalist` - tells OC that this picklist is driving from a datalist
+1. The name of the datalist
+1. The label and value columns to use. This section is optional.  If omitted, OC will return the label and value from the first level of the datalist.
+1. Cascading query to use for multi-level datalists.  This section is optional, see below for details.
 
 For non-cascading datalist picklists, OC will automatically look for the label and value columns and return them sorted by the label column.  For example, say we have a datalist named 'Business Departments', the picklist entry config is as simple as:
 
