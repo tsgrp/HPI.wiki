@@ -183,13 +183,13 @@ Once your picklist is created, a select box allows you to choose the Picklist Lo
 1. When a user attempts to fill out a form with a cascading picklist, the 'cascaded to' field will only be editable if all the attributes that the field depends on have values.
 
 ### Async Picklists
-Since the user is forced to type characters into the Autocomplete box before the query is fired, we want to filter the results on the server side based on the value typed in.  A special token called `TBD` is passed when an Async picklist fires.  This token should be used in the query, similar to a cascading query.  For example:
+Since the user is forced to type characters into the Autocomplete box before the query is fired, we want to filter the results on the server side based on the value typed in.  A special token called `query` is passed when an Async picklist fires.  This token should be used in the query, similar to a cascading query.  For example:
 
 ```xml
-<entry key="vendors" value="select vendor_name from dm_dbo.vendors where vendor_name like '$TBD$%'"/>
+<entry key="vendors" value="select vendor_name from dm_dbo.vendors where vendor_name like '$query$%'"/>
 ``` 
 
-In the above query, we are filtering vendors with the name that *starts with* whatever the user has typed.  We can easily change this to a *contains* search by updating the query to: `... vendor name like '%$TBD$%'`.
+In the above query, we are filtering vendors with the name that *starts with* whatever the user has typed.  We can easily change this to a *contains* search by updating the query to: `... vendor name like '%$query$%'`.
 
 ### Growable Picklists
 A growable picklist should be used when you want to allow the user to enter values that are not already in the picklist.  Growable picklists are only available for the 'Autocomplete' control type in HPI.  Simply check the 'Growable' checkbox in the Options dropdown to allow users to enter arbitrary values.
