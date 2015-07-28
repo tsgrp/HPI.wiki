@@ -147,11 +147,14 @@ In the above query, the $ prefixed tokens should refer to the `OC Name` of the a
 
 
 ## WebService Picklist
-TBD...
+WebService picklists get their values by calling an external URL.  For example, this could be an Alfresco webscript.
+
+*Additional Info TBD...*
 
 ## DataDictionary Picklist
-TBD...
+DataDictionary picklists get their values from the underlying data model.  Currently this is only supported for Alfresco repositories.
 
+*Additional Info TBD...*
 
 ## Configuring Picklists in HPI 
 
