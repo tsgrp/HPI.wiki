@@ -152,9 +152,9 @@ WebService picklists get their values by calling an external URL.  For example, 
 *Additional Info TBD...*
 
 ## DataDictionary Picklist
-DataDictionary picklists get their values from the underlying data model.  Currently this is only supported for Alfresco repositories.
+**NOTE** - DataDictionary picklists are reserved for future use.  See https://github.com/tsgrp/hpi/issues/752.
 
-*Additional Info TBD...*
+DataDictionary picklists will get their values from the underlying data model.  
 
 ## Configuring Picklists in HPI 
 
