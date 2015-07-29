@@ -46,19 +46,6 @@ Welcome to the hpi wiki!
 
 [[Limiting User's Trac Access]]
 
-### HPI Actions and Conditions  - TODO - eval each of these, move to dev section?
-[[Intro To Actions]]
-
-[[Add configuration to your actions]]
-
-[[HPI 2.1 Action Conventions]]
-
-[[Adding Custom Action Configs]]
-
-[[Overriding an Action]]
-
-[[Resetting the page as a result of action complete]]  -- TODO - what to do here?
-
 ### HPI Features
 
 [[Picklists]]
@@ -157,3 +144,16 @@ The following should be considered required reading for analysts and developers.
 ### Customizations
 
 [[HPI 2.1 Extension Examples]]
+
+### Developing HPI Actions and Conditions
+[[Intro To Actions]]
+
+[[Add configuration to your actions]]
+
+[[HPI 2.1 Action Conventions]]
+
+[[Adding Custom Action Configs]]
+
+[[Overriding an Action]]
+
+[[Resetting the page as a result of action complete]]
