@@ -1,0 +1,3 @@
+If OpenContent is installed to a different Tomcat than HPI, then you must be aware of the [https://en.wikipedia.org/wiki/Same-origin_policy](Same-origin policy).  Essentially, what this means is that the browser must think that HPI and OpenContent are on the same server and port.
+
+Typically, the way around the Same-origin policy is to [front HPI with a web server like Apache](https://github.com/tsgrp/hpi/wiki/Front-Tomcat-with-Apache-for-HPI).
