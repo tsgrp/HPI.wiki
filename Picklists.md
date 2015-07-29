@@ -1,4 +1,4 @@
-There are a number of different types of picklists available in HPI.  If you're looking for instructions on how to configure existing picklists in HPI, [click here](#configuring-picklists-in-hpi).
+If you're looking for instructions on how to configure existing picklists in HPI, [click here](#configuring-picklists-in-hpi).  If you'd like to configure new picklists in HPI, the following sections overview the different types of picklists available in HPI.  
 
 ## Simple Picklist
 In the HPI Admin's Picklist Config section, adminstrators can configure "Simple" picklists.  A simple picklist is a list of labels and values managed directly in the HPI admin.  Each picklist can be ordered at will by the HPI administrator and can have a default value.
