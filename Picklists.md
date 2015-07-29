@@ -158,7 +158,7 @@ WebService picklists get their values by making a GET request to a URL.  For exa
 }
 ```
 
-Note that as with all other network communication, HPI must abide by the [Same-origin policy](https://en.wikipedia.org/wiki/Same-origin_policy).  This means that the webservice must look like it's on the same server and port as HPI.  Since OpenContent already has this requirement, one option is to implement the WebService in OpenContent.  Another option is to proxy the request via Apache.  See the [HPI Installation Guide](https://github.com/tsgrp/hpi/wiki/Installation-guide#same-origin-policy) for additional information.
+Note that as with all other network communication, this web service must abide by the [Same-origin policy](https://en.wikipedia.org/wiki/Same-origin_policy).  This means that the webservice must look like it's on the same server and port as HPI.  Since OpenContent already has this requirement, one option is to implement the WebService in OpenContent.  Another option is to proxy the request via Apache.  See the [HPI Installation Guide](https://github.com/tsgrp/hpi/wiki/Installation-guide#same-origin-policy) for additional information.
 
 ## DataDictionary Picklist
 **NOTE** - DataDictionary picklists are reserved for future use.  See https://github.com/tsgrp/hpi/issues/752.
