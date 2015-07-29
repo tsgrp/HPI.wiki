@@ -68,15 +68,11 @@ Welcome to the hpi wiki!
 
 [[Processing Outlook MSG Files]]
 
-[[Chained Actions]]
-
 [[Export Folder]]
 
 [[Bulk Upload]]
 
 [[Download Document / Export Native Content]]
-
-[[HPI Spinners]]
 
 [[Google Docs Integration]]
 
@@ -138,6 +134,12 @@ The following should be considered required reading for analysts and developers.
 [[Styling Your HPI Modules]]
 
 [[Styling HPI for Clients]]
+
+### HPI Features - Developer Documentation
+
+[[Chained Actions]]
+
+[[HPI Spinners]]
 
 ### Customizations
 
