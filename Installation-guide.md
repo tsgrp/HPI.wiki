@@ -40,7 +40,15 @@ Before installing HPI, you must update configurations based on your environment.
     - list the repository that HPI will connect to.  Note that in the OpenSource HPI download, only one repository is supported. 
 
 ### Same Origin Policy
-Note that HPI must be exposed on the same port as OpenContent.  In other words, if the user access HPI using  `http://myserver:8080/hpi`, then HPI must make Ajax requests to OpenContent at: `http://myserver:8080/OpenContent`.  This is due to the [Same Origin Policy] (http://en.wikipedia.org/wiki/Same_origin_policy).  The easiest way to set this up is to install HPI and OpenContent to the same application server.  However, you could also deploy to different application servers but proxy all HPI and OpenContent requests through a web server such as Apache.
+Note that HPI must be exposed on the same port as OpenContent.  In other words, if the user access HPI using  `http://myserver:8080/hpi`, then HPI must make Ajax requests to OpenContent at: `http://myserver:8080/OpenContent`.  This is due to the [Same Origin Policy] (http://en.wikipedia.org/wiki/Same_origin_policy).  The easiest way to set this up is to install HPI and OpenContent to the same application server.  However, you could also deploy to different application servers but proxy all HPI and OpenContent requests through a web server such as Apache.  For example:
+
+* Install HPI on `http://myserver1:8080/hpi`
+* Install OpenContent on `http://myserver2:9090/OpenContent`
+* Setup Apache to route:
+  * `http://myserver3/hpi` routes to `http://myserver1:8080/hpi` 
+  * `http://myserver3/OpenContent` routes to `http://myserver2:9090/OpenContent`
+
+In the above example, HPI would be configured to access OpenContent at `http://myserver3/OpenContent`.  Now, to the browser all communication is on the same protocol, server, and port so the Same Origin Policy is upheld.
 
 ### Repository Setup
 The following DARs must be installed to the repository that OpenContent will be connecting to.  Note that you must use Composer 7.1 or above to perform the install.  Either the eclipse or headless versions of Composer can be used.  Install the DAR files in the order listed below:
