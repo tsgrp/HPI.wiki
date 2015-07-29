@@ -94,25 +94,23 @@ Welcome to the hpi wiki!
 [[GitHub Information]]
 
 [[TSG HTML Standards]]
---read me before writing html
+-- Read me before writing html
 
 [[Best Practices]]
---Just a dump of some random notes
+-- Just a dump of some random notes
 
 [[Linting]]
 -- Information on how to lint your code, generate reports, etc.
 
 [[Editorials]]
---Some opinionated thoughts
+-- Some opinionated thoughts
 
 [[Backbone, Views, ViewModels, and Rendering]]
 
 [[Displaying Alerts, Errors, Confirmations]]
 
-[[Steps For Tomcat Setup]]  -- TODO - update name
-
 [[3rd Party Plugins and FrameWorks]] 
--Review before re-inventing the wheel or adding new frameworks
+-- Review before re-inventing the wheel or adding new frameworks
 
 [[Unit Testing]]
 
