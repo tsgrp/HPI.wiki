@@ -8,5 +8,4 @@
  - Any user's not in the groups given READ/WRITE access should not be able to view the specified trac.
 
 ### Alfresco
-
-To be added.
+Use Alfresco share to configure the needed permissions on the various configuration files under `/hpi/config/*`
