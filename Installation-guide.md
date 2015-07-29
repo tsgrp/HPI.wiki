@@ -39,6 +39,7 @@ Before installing HPI, you must update configurations based on your environment.
   - Under security / docbases:
     - list the repository that HPI will connect to.  Note that in the OpenSource HPI download, only one repository is supported. 
 
+### Same Origin Policy
 Note that HPI must be exposed on the same port as OpenContent.  In other words, if the user access HPI using  `http://myserver:8080/hpi`, then HPI must make Ajax requests to OpenContent at: `http://myserver:8080/OpenContent`.  This is due to the [Same Origin Policy] (http://en.wikipedia.org/wiki/Same_origin_policy).  The easiest way to set this up is to install HPI and OpenContent to the same application server.  However, you could also deploy to different application servers but proxy all HPI and OpenContent requests through a web server such as Apache.
 
 ### Repository Setup
