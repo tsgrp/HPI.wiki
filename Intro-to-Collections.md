@@ -1,5 +1,3 @@
-# Collection Basics
-
 Put simply, a collection is an object that contains associations to none, one, or many nodes in the repository.  Collections allow users to group unrelated objects into identifiable sets.
 
 Collections are created in HPI through the "Add To Collection" action.  In either Search or Collections view, select one or more items and select this action.  Once the modal appears, you can either choose to add to an existing collection or to create a new collection.  If creating a new collection, you must select whether this collection will be public or private.  As simple as it sounds, private indicates that your collection cannot be viewed by any other users in the repository, and public indicates it can be found by all users.
