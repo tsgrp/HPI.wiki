@@ -145,9 +145,8 @@ For example, say we change the above datalist to be a cascading list from a 'reg
 
 In the above query, the $ prefixed tokens should refer to the `OC Name` of the attribute you're cascading from.
 
-
 ## WebService Picklist
-WebService picklists get their values by calling an external URL.  For example, this could be an Alfresco webscript.  The web service should return a JSON string containing the picklist items. HPI will interpret the keys as the item label, and the value as the item value.  An example JSON could be:
+WebService picklists get their values by making a GET request to a URL.  For example, this could be an Alfresco webscript, and OpenContent endpoint, or anything else.  The web service should return a JSON string containing the picklist items. HPI will interpret the keys as the item labels, and the value as the item values.  An example JSON could be:
 
 **Example WebService Response for a Regions Picklist**
 ```json
