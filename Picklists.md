@@ -147,9 +147,19 @@ In the above query, the $ prefixed tokens should refer to the `OC Name` of the a
 
 
 ## WebService Picklist
-WebService picklists get their values by calling an external URL.  For example, this could be an Alfresco webscript.
+WebService picklists get their values by calling an external URL.  For example, this could be an Alfresco webscript.  The web service should return a JSON string containing the picklist items. HPI will interpret the keys as the item label, and the value as the item value.  An example JSON could be:
 
-*Additional Info TBD...*
+**Example WebService Response for a Regions Picklist**
+```json
+{
+  "North":"N",
+  "South":"S",
+  "East":"E",
+  "West":"W"
+}
+```
+
+Note that as with all other network communication, HPI must abide by the [Same-origin policy](https://en.wikipedia.org/wiki/Same-origin_policy).  This means that the webservice must look like it's on the same server and port as HPI.  Since OpenContent already has this requirement, one option is to implement the WebService in OpenContent.  Another option is to proxy the request via Apache.  See the [HPI Installation Guide](https://github.com/tsgrp/hpi/wiki/Installation-guide#same-origin-policy) for additional information.
 
 ## DataDictionary Picklist
 **NOTE** - DataDictionary picklists are reserved for future use.  See https://github.com/tsgrp/hpi/issues/752.
