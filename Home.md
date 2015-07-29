@@ -40,9 +40,9 @@ Welcome to the hpi wiki!
 
 [[Running HPI on an Apache HTTP Server]]
 
-[[Front Tomcat with Apache for HPI]]
+[[Handling the Same Origin Policy]]
 
-[[Enabling Cross-Origin Resource Sharing (CORS)]] -- TODO - rename or remove?
+[[Front Tomcat with Apache for HPI]]
 
 [[Limiting User's Trac Access]]
 
