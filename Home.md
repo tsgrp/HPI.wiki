@@ -114,6 +114,10 @@ Welcome to the hpi wiki!
 
 [[Date Formatting]]
 
+[[Chained Actions]]
+
+[[HPI Spinners]]
+
 [[Localization]]
 
 ### Design Patterns
@@ -134,12 +138,6 @@ The following should be considered required reading for analysts and developers.
 [[Styling Your HPI Modules]]
 
 [[Styling HPI for Clients]]
-
-### HPI Features - Developer Documentation
-
-[[Chained Actions]]
-
-[[HPI Spinners]]
 
 ### Customizations
 
