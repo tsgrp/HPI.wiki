@@ -192,7 +192,7 @@ Since the user is forced to type characters into the Autocomplete box before the
 In the above query, we are filtering vendors with the name that *starts with* whatever the user has typed.  We can easily change this to a *contains* search by updating the query to: `... vendor name like '%$query$%'`.
 
 #### Dropdown Arrow
-By default, Async picklists do not have a dropdown arrow on the Autocomplete field that allows the user to load all values.  HPI defaults this way since typically an async picklist has a lot of values (10,000+).  In this case, there is never a time where you want the user to load all values in a dropdown since it would be a) slow, and b) not all that helpful.
+By default, the Autocomplete field that loads an async picklist will not have a dropdown arrow that allows the user to load all values.  HPI defaults this way since typically an async picklist has a lot of values (10,000+).  In this case, there is never a time where you want the user to load all values in a dropdown since it would be a) slow, and b) not all that helpful.
 
 However, there are some cases where you would want the dropdown arrow.  One example would be a form in HPI that has many medium-size queries.  Rather than having all of them fire on page load, or cached in memory upon login, it may be better to make these async picklists.  In this case, it's not harmful or user-unfriendly to load all values.  To enable this, check the 'Allow Dropdown' checkbox in the Options section.  Note that this checkbox only affects the control if it is an Autocomplete.
 
