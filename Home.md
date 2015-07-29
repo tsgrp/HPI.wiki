@@ -23,85 +23,30 @@ Welcome to the hpi wiki!
 
 [[Configuring A New Instance]]
 
-## TSG Development Practices
-[README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
+[[TSG Compliance Solution]]
 
-[[GitHub Information]]
 
-[[TSG HTML Standards]]
---read me before writing html
-
-[[Best Practices]]
---Just a dump of some random notes
-
-[[Linting]]
--- Information on how to lint your code, generate reports, etc.
-
-[[Editorials]]
---Some opinionated thoughts
-
-## Continuous Integration
+### Continuous Integration
 [[Continuous Integration]]
 
 [[Demo Servers]]
 
 [[Edge Servers]]
 
-## Basics
-[[Configuring Auto-Renditioning and Transformations for HPI]]
-
+### Advanced Configuration
 [[HPI and the Repository Connection]]
 
-[[Backbone, Views, ViewModels, and Rendering]]
-
-[[Displaying Alerts, Errors, Confirmations]]
-
-[[Date Formatting]]
-
-[[Steps For Tomcat Setup]]
+[[Configuring Auto-Renditioning and Transformations for HPI]]
 
 [[Running HPI on an Apache HTTP Server]]
 
-[[Enabling Cross-Origin Resource Sharing (CORS)]]
-
 [[Front Tomcat with Apache for HPI]]
 
-[[Picklists]]
-
-[[TSG Compliance Solution]]
+[[Enabling Cross-Origin Resource Sharing (CORS)]] -- TODO - rename or remove?
 
 [[Limiting User's Trac Access]]
 
-## Developer Resources
-
-[[3rd Party Plugins and FrameWorks]] 
--Review before re-inventing the wheel or adding new frameworks
-
-[[Unit Testing]]
-
-[[Creating Dashlets]]
-
-## Design Patterns
-The following should be considered required reading for analysts and developers. 
-
-[[Pattern Intro]]
-
-[[Adding Custom Action Configs]]
-
-[[Creating a New Module]] - Modules include (Admin, Search, Dashboard, Stage)
-
-## Style
-
-[[Stylus and General CSS Guidelines]]
-
-[[Stylus in HPI]]
-
-[[Styling Your HPI Modules]]
-
-[[Styling HPI for Clients]]
-
-## Actions
-
+### HPI Actions and Conditions  - TODO - eval each of these, move to dev section?
 [[Intro To Actions]]
 
 [[Add configuration to your actions]]
@@ -112,17 +57,14 @@ The following should be considered required reading for analysts and developers.
 
 [[Overriding an Action]]
 
-[[Resetting the page as a result of action complete]]
+[[Resetting the page as a result of action complete]]  -- TODO - what to do here?
+
+### HPI Features
+
+[[Picklists]]
 
 [[Conditions]]
 
-## Customizations
-
-[[HPI 2.1 Extension Examples]]
-
-[[Localization]]
-
-## HPI Features
 [[Intro to Collections]]
 
 [[Related Objects]]
@@ -156,3 +98,62 @@ The following should be considered required reading for analysts and developers.
 [[Email Cloud Service Upload]]
 
 [[HPI Integration with DocuSign]]
+
+
+## HPI Developer Documentation
+
+[README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
+
+[[GitHub Information]]
+
+[[TSG HTML Standards]]
+--read me before writing html
+
+[[Best Practices]]
+--Just a dump of some random notes
+
+[[Linting]]
+-- Information on how to lint your code, generate reports, etc.
+
+[[Editorials]]
+--Some opinionated thoughts
+
+[[Backbone, Views, ViewModels, and Rendering]]
+
+[[Displaying Alerts, Errors, Confirmations]]
+
+[[Steps For Tomcat Setup]]  -- TODO - update name
+
+[[3rd Party Plugins and FrameWorks]] 
+-Review before re-inventing the wheel or adding new frameworks
+
+[[Unit Testing]]
+
+[[Creating Dashlets]]
+
+[[Date Formatting]]
+
+[[Localization]]
+
+### Design Patterns
+The following should be considered required reading for analysts and developers. 
+
+[[Pattern Intro]]
+
+[[Adding Custom Action Configs]]
+
+[[Creating a New Module]] - Modules include (Admin, Search, Dashboard, Stage)
+
+### Style
+
+[[Stylus and General CSS Guidelines]]
+
+[[Stylus in HPI]]
+
+[[Styling Your HPI Modules]]
+
+[[Styling HPI for Clients]]
+
+### Customizations
+
+[[HPI 2.1 Extension Examples]]
