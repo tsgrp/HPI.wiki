@@ -4,7 +4,7 @@ For information on running unit tests, see [this page](https://github.com/tsgrp/
 
 Unit tests test a very small section (a ‘unit’) of code. It is the most granular type of test that can be written. They are intended to test basic logic (if/else), and to make sure things occur in a code block that you would expect (a method is called, a variable’s value is updated, etc).
     
-**Original Code:**
+**App Code:**
 
     var blah = 0;
     myFunc = new function(blahValue){
@@ -75,7 +75,7 @@ Phantom error is a TSG-coined term that refers to unit tests that fail ‘random
 
 * Timing issues - an ajax call is made/mocked out and a waitsFor/run block isn’t used
 
-**Original Code**
+**App Code**
 
     var myCollection = new Backbone.Collection();
     var myNum = 0;
@@ -109,7 +109,7 @@ Phantom error is a TSG-coined term that refers to unit tests that fail ‘random
 * Expect statement in andCallFake methods
 * View listener sticking around - you trigger an event and a view that is hanging around in the background listens to and executes code that causes an error
 
-**Original Code**
+**App Code**
 
     myView = new Backbone.View.extend({
         initialize: function(options){
