@@ -8,6 +8,14 @@ Relation-based related objects should be used when you want to display related c
 
 Since HPI creates a relationship between the email (parent) and the attached documents (children), a relation-based Related Objects module makes sense.
 
+There are three types of relation-based Related Objects:
+
+* Parent - show the parent(s) of a relationship, where the current document or folder is the child. Using the email example, this relationship would show the emails that a document was attached to.
+
+* Child - show the child(ren) of a relationship where the current document or folder is the parent. Using the email example, when viewing an email, it would show the documents attached to the email.
+
+* Sibling - show other objects that share a parent with the current document or folder. Using the email example, if looking an a document that was attached to an email (or emails), it would show any other documents attached to the same email (or emails).
+
 ### Query Based
 Query-based related objects should be used when no repository relationship is available, but you can construct a simple query to find related objects.  For example, say we have in our OTC:
 
