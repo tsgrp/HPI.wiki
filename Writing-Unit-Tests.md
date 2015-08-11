@@ -1,3 +1,5 @@
+For information on running unit tests, see [this page](https://github.com/tsgrp/hpi/wiki/Running-Unit-Tests)
+
 ## What is a Unit Test?
 
 Unit tests test a very small section (a ‘unit’) of code. It is the most granular type of test that can be written. They are intended to test basic logic (if/else), and to make sure things occur in a code block that you would expect (a method is called, a variable’s value is updated, etc).
@@ -164,7 +166,7 @@ To avoid phantom errors and to make sure your tests run smoothly, follow these g
     * Are they cleaning up subviews and views after each test?
     * Are all mock variables coming from a function or _.extend?
     * When making asynchronous calls, are waitsFor/run blocks being used?
-    * Are any global variables being set? Are they being returned to the state they were in before the test?
+    * Are any global variables being set or changed? Are they being returned to the state they were in before the test?
     * Are expect statements in the right place?
 1. Is all new functionality being tested?
     * Are all new functions being tested?
