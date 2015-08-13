@@ -1,4 +1,4 @@
-In 2006 Cross-Site Scripting (XSS) vulnerabilities and other web-based vulnerabilities, overtook Buffer Overflows as the most popular targets for attackers.  Any large webapp, such as HPI, could be a target for an attacker if it contains such vulnerablities.  Luckily, all of the web-based vulnerabilities are preventable as long as we're careful of a few things in our code.
+In 2006 Cross-Site Scripting (XSS) vulnerabilities and other web-based vulnerabilities, overtook Buffer Overflows as the most popular targets for attackers.  Any large webapp, such as HPI, could be a target for an attacker if it contains such vulnerabilities.  Luckily, all of the web-based vulnerabilities are preventable as long as we're careful of a few things in our code.
 
 
 ###Cross-Site Scripting (XSS) 
@@ -10,4 +10,4 @@ Luckily many of the libraries we use are well-aware of and prepared for these vu
 
 
 ### Coming soon CRLF Injection vulnerabilities:
-how you can keep your cookies save from attackers... 
+And the best ways keep your cookies save from attackers... 
