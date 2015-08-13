@@ -122,6 +122,8 @@ Welcome to the hpi wiki!
 
 [[Localization]]
 
+[[Preventing Security Vulnerablities]]
+
 ### Design Patterns
 The following should be considered required reading for analysts and developers. 
 
