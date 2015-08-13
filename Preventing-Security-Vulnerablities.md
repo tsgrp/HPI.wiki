@@ -10,6 +10,8 @@ Luckily many of the libraries we use are well-aware of and prepared for these vu
 
  If at possible avoid using $.html() or JavaScript's .innerHtml() methods in combination with user input, or text that is pulled from the DOM.  If avoidance isn't possible use Handlebar's nice, Handlebars.Utils.escapeExpression() method on any potentially user controlled variables, before passing them to $.html() / .innerHtml().
 
+We also need to be waring of these same issues when writing content into any DOM element's "src", "href" or "background" attribute, even if its not from an $.html call.  Any tag which causes a redirect or a resource to load could be a risk, so even div's "style" attributes would potentially be vulnerable. 
+
 
 ### Coming soon CRLF Injection vulnerabilities:
 And the best ways keep your cookies safe from attackers... 
