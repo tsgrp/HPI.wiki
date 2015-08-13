@@ -6,7 +6,9 @@ Client-side scripting languages generally include same-origin policies, which al
 
 The main way a XSS vulnerability is introduced, is if we take user input, and without validation, insert that same input into the DOM in some way. Check out this JSFiddle for an example of XSS vulnerable code: http://jsfiddle.net/1z2nq9nd/
 
-Luckily many of the libraries we use are well-aware of and prepared for these vulnerabilities.  Handlebars, as its main job is drop content into the DOM, does plenty of its own validation and cleaning the values being serialized as does jQuery when using the $.text() method.  If at possible avoid using $.html() or JavaScript's .innerHtml() methods in combination with user input, or text that is pulled from the DOM.  If avoidance isn't possible use Handlebar's nice, Handlebars.Utils.escapeExpression() method on any potentially user controlled variables, before passing them to $.html() / .innerHtml().
+Luckily many of the libraries we use are well-aware of and prepared for these vulnerabilities.  Handlebars, as its main job is drop content into the DOM, does plenty of its own validation and cleaning the values being serialized as does jQuery when using the $.text() method.  So for the most part, keeping our secure is already taken care of, but there are some cases we have to watch out for.
+
+ If at possible avoid using $.html() or JavaScript's .innerHtml() methods in combination with user input, or text that is pulled from the DOM.  If avoidance isn't possible use Handlebar's nice, Handlebars.Utils.escapeExpression() method on any potentially user controlled variables, before passing them to $.html() / .innerHtml().
 
 
 ### Coming soon CRLF Injection vulnerabilities:
