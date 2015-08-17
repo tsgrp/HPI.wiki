@@ -1,4 +1,4 @@
-# Install Workshare Compare
+## Install Workshare Compare
 1. Download and install CompareService-(version).exe
 1. During installing, you will be prompted to set an HTTP and TCP port. 
     * If choosing the default (8080) continue to the next section.
@@ -14,10 +14,10 @@
         * `<add key="http_port" value="8080" />`. Update `8080` to the http port chosen in the installation wizard.
         * `<add key="tcp_port" value="8090" />`. Update `8090` to the tcp port chosen in the installation wizard.
 
-# Setup OpenContent
+## Setup OpenContent
 1. Override the applicable applicable Workshare Compare properties (see below) in a `project-placeholders.properties` or `override-placeholders.properties` file in OC for your project.  See the `hpi-edge-alf` project for an example.
 
-# Workshare Compare Properties
+## Workshare Compare Properties
 * `oc.workshare.wsdl` - The URL of the Workshare Compare service. The base is the `httpGetUrl `from the previous section with `?wsd` appended to the end. Ex. `"http://server:8781/Comparer?wsd"`
 * `oc.workshare.domain` - The domain of the machine/server the Workshare Compare server is installed on.
 * `oc.workshare.user`- Username to login to the machine/server the Workshare Compare server is installed on.
@@ -25,5 +25,5 @@
 * `oc.workshare.setfile` - Path the the "set file" (ex. WorkshareStandard.set) on the machine/server the Workshare Compare server is installed on **or** local machine. By default, this file is included in the classpath and can be set to `WorkshareStandard.set`
 * `oc.workshare.password.encrypted` - Set whether the workshare password has been [encrypted with the TSGEncrypter] (https://github.com/tsgrp/OpenContent/wiki/Encrypting-a-Password#obtaining-a-tsg-encrypted-password). This only needs to be set if the password is encrypted.
 
-# Configure HPI
+## Configure HPI
 1. In HPI Admin, update the View Versions document action to set "Compare Versions?" to yes
