@@ -13,7 +13,7 @@
 * `oc.workshare.domain` - The domain of the machine/server the Workshare Compare server is installed on.
 * `oc.workshare.user`- Username to login to the machine/server the Workshare Compare server is installed on.
 * `oc.workshare.password` - Password to login to the machine/server the Workshare Compare server is installed on.
-* `oc.workshare.setfile` - Path the the "set file" (ex. Standard.set) on the machine/server the Workshare Compare server is installed on **or** local machine.
+* `oc.workshare.setfile` - Path the the "set file" (ex. WorkshareStandard.set) on the machine/server the Workshare Compare server is installed on **or** local machine. By default, this file is included in the classpath and can be set to `WorkshareStandard.set`
 * `oc.workshare.password.encrypted` - Set whether the workshare password has been [encrypted with the TSGEncrypter] (https://github.com/tsgrp/OpenContent/wiki/Encrypting-a-Password#obtaining-a-tsg-encrypted-password). This only needs to be set if the password is encrypted.
 
 # Configure HPI
