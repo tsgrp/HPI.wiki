@@ -16,7 +16,6 @@ Set the following property:
 *  Next, run the following script:
 
 `     var nodes = search.luceneSearch('TYPE:aw\\:controlledDocument AND NOT TYPE:aw\\:qualityDocument');`
- 
      `for each(var node in nodes) {`
          `logger.log(node.name + ' (' + node.typeShort + '): ' + node.nodeRef);`
            	     `node.specializeType('aw:qualityDocument');`
