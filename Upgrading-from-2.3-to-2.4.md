@@ -6,7 +6,7 @@ To update without old content, update OC and HPI, and clear cached items in your
 
 **Maintain existing content (Alfresco)**
 To maintain existing content, first you will need to modify a property in alfresco.defaults.properties. Set the following property: 
-     _alfresco.controlledDocuments.upgradeFromControlledToQuality=true_ 
+        _alfresco.controlledDocuments.upgradeFromControlledToQuality=true_ 
 and then redeploy your code. Verify in the tomcat's alfresco.defaults.properties. that this property is set to true (If it is not, the script will corrupt all of your controlled doc content). Once verified, start the tomcat and navigate to the javascript console in share. Before moving forward, confirm that all Controlled Documents are unlocked. If any are found that are checked out, please check-in before moving forward. Next, run the following script:
 
      var nodes = search.luceneSearch('TYPE:aw\\:controlledDocument AND NOT TYPE:aw\\:qualityDocument');
