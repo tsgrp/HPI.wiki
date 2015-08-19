@@ -8,7 +8,7 @@ When migrating an existing HPI application from 2.3 to 2.4, it is recommended to
 * If you don't care to maintain existing content, delete all content from share, otherwise continue with the next section.
 
 **Maintain existing content (Wizard Alfresco)**
-To maintain existing content, first you will need to modify a property in alfresco.defaults.properties. 
+* To maintain existing content, first you will need to modify a property in alfresco.defaults.properties. 
 Set the following property: 
 
 `_alfresco.controlledDocuments.upgradeFromControlledToQuality=true_ `
