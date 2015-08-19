@@ -15,9 +15,9 @@ Set the following property:
 *  If any are found that are checked out, please check-in before moving forward.
 *  Next, run the following script:
 
-    var nodes = search.luceneSearch('TYPE:aw\\:controlledDocument AND NOT TYPE:aw\\:qualityDocument');
+     var nodes = search.luceneSearch('TYPE:aw\\:controlledDocument AND NOT TYPE:aw\\:qualityDocument');
  
-    for each(var node in nodes) {
+     for each(var node in nodes) {
         logger.log(node.name + ' (' + node.typeShort + '): ' + node.nodeRef);
            	node.specializeType('aw:qualityDocument');
            	if(node.hasAspect('tsg:draft')){
@@ -49,7 +49,7 @@ Set the following property:
                           	node.addAspect('tsg:qualityObsolete');
            	    }
            	
-    }
+     }
 
 
 * Once finished with the script, make sure to change the property back to false:
