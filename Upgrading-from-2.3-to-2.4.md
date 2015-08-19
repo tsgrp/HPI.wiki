@@ -15,40 +15,40 @@ Set the following property:
 *  If any are found that are checked out, please check-in before moving forward.
 *  Next, run the following script:
 
-`     var nodes = search.luceneSearch('TYPE:aw\\:controlledDocument AND NOT TYPE:aw\\:qualityDocument');`
-     `for each(var node in nodes) {`
-         `logger.log(node.name + ' (' + node.typeShort + '): ' + node.nodeRef);`
-           	     `node.specializeType('aw:qualityDocument');`
-           	     `if(node.hasAspect('tsg:draft')){`
-                               	`node.removeAspect('tsg:draft');`
-                          	`node.addAspect('tsg:qualityDraft');`
-           	`}`
-           	`if(node.hasAspect('tsg:pendingApproval')){`
-                          	`node.removeAspect('tsg:pendingApproval');`
-                          	`node.addAspect('tsg:qualityPendingApproval');`
-           	`}`
-           	`if(node.hasAspect('tsg:inReview')){`
-                          	`node.removeAspect('tsg:inReview');`
-                          	`node.addAspect('tsg:qualityInReview');`
-           	`}`
-           	`if(node.hasAspect('tsg:approved')){`
-                          	`node.removeAspect('tsg:approved');`
-                          	`node.addAspect('tsg:qualityApproved');`
-           	`}`
-           	`if(node.hasAspect('tsg:effective')){`
-                          	`node.removeAspect('tsg:effective');`
-                          	`node.addAspect('tsg:qualityEffective');`
-           	`}`
-           	`if(node.hasAspect('tsg:superseded')){`
+`     var nodes = search.luceneSearch('TYPE:aw\\:controlledDocument AND NOT TYPE:aw\\:qualityDocument');
+     for each(var node in nodes) {
+         logger.log(node.name + ' (' + node.typeShort + '): ' + node.nodeRef);
+           	     node.specializeType('aw:qualityDocument');
+           	     if(node.hasAspect('tsg:draft')){
+                               	`node.removeAspect('tsg:draft');
+                          	`node.addAspect('tsg:qualityDraft');
+           	}
+           	if(node.hasAspect('tsg:pendingApproval')){
+                          	`node.removeAspect('tsg:pendingApproval');
+                          	`node.addAspect('tsg:qualityPendingApproval');
+           	}
+           	if(node.hasAspect('tsg:inReview')){
+                          	`node.removeAspect('tsg:inReview');
+                          	`node.addAspect('tsg:qualityInReview');
+           	}
+           	if(node.hasAspect('tsg:approved')){`
+                          	`node.removeAspect('tsg:approved');
+                          	`node.addAspect('tsg:qualityApproved');
+           	}
+           	if(node.hasAspect('tsg:effective')){
+                          	`node.removeAspect('tsg:effective');
+                          	`node.addAspect('tsg:qualityEffective');
+           	}
+           	if(node.hasAspect('tsg:superseded')){`
                           	`node.removeAspect('tsg:superseded');`
                           	`node.addAspect('tsg:qualitySuperseded');`
-           	`}`
-           	`if(node.hasAspect('tsg:obsolete')){`
-                          	`node.removeAspect('tsg:obsolete');`
-                          	`node.addAspect('tsg:qualityObsolete');`
-           	`}`
+           	}
+           	if(node.hasAspect('tsg:obsolete')){
+                          	`node.removeAspect('tsg:obsolete');
+                          	`node.addAspect('tsg:qualityObsolete');
+           	}
            	
-     `}`
+     }`
 
 
 * Once finished with the script, make sure to change the property back to false:
