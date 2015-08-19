@@ -14,7 +14,7 @@ Set the following property:
 *  Once verified, start the tomcat and navigate to the javascript console in share. Before moving forward, confirm that all Controlled Documents are unlocked.
 *  If any are found that are checked out, please check-in before moving forward.
 *  Next, run the following script:
-
+```
      var nodes = search.luceneSearch('TYPE:aw\\:controlledDocument AND NOT TYPE:aw\\:qualityDocument');
  
      for each(var node in nodes) {
@@ -51,7 +51,7 @@ Set the following property:
            	
      }
 
-
+```
 * Once finished with the script, make sure to change the property back to false:
 `_alfresco.controlledDocuments.upgradeFromControlledToQuality=false_ `
 
