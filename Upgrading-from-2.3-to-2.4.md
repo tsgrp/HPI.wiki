@@ -20,32 +20,32 @@ Set the following property:
          logger.log(node.name + ' (' + node.typeShort + '): ' + node.nodeRef);
            	     node.specializeType('aw:qualityDocument');
            	     if(node.hasAspect('tsg:draft')){
-                               	`node.removeAspect('tsg:draft');
-                          	`node.addAspect('tsg:qualityDraft');
+                               	node.removeAspect('tsg:draft');
+                          	node.addAspect('tsg:qualityDraft');
            	}
            	if(node.hasAspect('tsg:pendingApproval')){
-                          	`node.removeAspect('tsg:pendingApproval');
-                          	`node.addAspect('tsg:qualityPendingApproval');
+                          	node.removeAspect('tsg:pendingApproval');
+                          	node.addAspect('tsg:qualityPendingApproval');
            	}
            	if(node.hasAspect('tsg:inReview')){
-                          	`node.removeAspect('tsg:inReview');
-                          	`node.addAspect('tsg:qualityInReview');
+                          	node.removeAspect('tsg:inReview');
+                          	node.addAspect('tsg:qualityInReview');
            	}
            	if(node.hasAspect('tsg:approved')){`
-                          	`node.removeAspect('tsg:approved');
-                          	`node.addAspect('tsg:qualityApproved');
+                          	node.removeAspect('tsg:approved');
+                          	node.addAspect('tsg:qualityApproved');
            	}
            	if(node.hasAspect('tsg:effective')){
-                          	`node.removeAspect('tsg:effective');
-                          	`node.addAspect('tsg:qualityEffective');
+                          	node.removeAspect('tsg:effective');
+                          	node.addAspect('tsg:qualityEffective');
            	}
            	if(node.hasAspect('tsg:superseded')){`
-                          	`node.removeAspect('tsg:superseded');`
-                          	`node.addAspect('tsg:qualitySuperseded');`
+                          	node.removeAspect('tsg:superseded');`
+                          	node.addAspect('tsg:qualitySuperseded');`
            	}
            	if(node.hasAspect('tsg:obsolete')){
-                          	`node.removeAspect('tsg:obsolete');
-                          	`node.addAspect('tsg:qualityObsolete');
+                          	node.removeAspect('tsg:obsolete');
+                          	node.addAspect('tsg:qualityObsolete');
            	}
            	
      }
