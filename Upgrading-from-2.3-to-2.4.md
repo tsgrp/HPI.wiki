@@ -31,7 +31,7 @@ Set the following property:
                           	node.removeAspect('tsg:inReview');
                           	node.addAspect('tsg:qualityInReview');
            	}
-           	if(node.hasAspect('tsg:approved')){`
+           	if(node.hasAspect('tsg:approved')){
                           	node.removeAspect('tsg:approved');
                           	node.addAspect('tsg:qualityApproved');
            	}
@@ -39,7 +39,7 @@ Set the following property:
                           	node.removeAspect('tsg:effective');
                           	node.addAspect('tsg:qualityEffective');
            	}
-           	if(node.hasAspect('tsg:superseded')){`
+           	if(node.hasAspect('tsg:superseded')){
                           	node.removeAspect('tsg:superseded');`
                           	node.addAspect('tsg:qualitySuperseded');`
            	}
