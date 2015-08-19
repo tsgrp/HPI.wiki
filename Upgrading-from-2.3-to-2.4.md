@@ -40,8 +40,8 @@ Set the following property:
                           	node.addAspect('tsg:qualityEffective');
            	}
            	if(node.hasAspect('tsg:superseded')){
-                          	node.removeAspect('tsg:superseded');`
-                          	node.addAspect('tsg:qualitySuperseded');`
+                          	node.removeAspect('tsg:superseded');
+                          	node.addAspect('tsg:qualitySuperseded');
            	}
            	if(node.hasAspect('tsg:obsolete')){
                           	node.removeAspect('tsg:obsolete');
