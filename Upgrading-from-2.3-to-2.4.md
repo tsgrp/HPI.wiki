@@ -1,20 +1,26 @@
 ## HPI Config Updates
 When migrating an existing HPI application from 2.3 to 2.4, it is recommended to backup your existing `/hpi/configs` folder, and then update your existing configs.  Specifically, a number of attribute selectors in the admin changed from simple values to label/value pairs.  Attributes should be verified and re-selected throughout the various configs.
 
-**Upgrade Content Model (Wizard Alfresco)**
+## Wizard Alfresco Updates
+
+Between 2.3 and 2.4, the "Controlled Document" object type became the "Quality Document" object type.
+
+**Upgrade Content Model**
 * To update without old content, update OC and HPI, and clear cached items in your deployed tomcat. 
+* Clear your cached Alfresco Solr-generated Model data in alf_data.
 * Deploy new code. 
 * Using Alfresco Share, update your configs by grabbing the latest from edge2.tsgrp.com/share. 
-* If you don't care to maintain existing content, delete all content from share, otherwise continue with the next section.
+* Unlock all existing locked Controlled Documents.
+* If you don't care to maintain existing content, delete all Controlled Document content from Share, otherwise continue with the next section.
 
-**Maintain existing content (Wizard Alfresco)**
+**Maintain existing content**
 * To maintain existing content, first you will need to modify a property in alfresco.defaults.properties. 
 Set the following property: 
 
-`_alfresco.controlledDocuments.upgradeFromControlledToQuality=true_ `
+`alfresco.controlledDocuments.upgradeFromControlledToQuality=true `
 
-* Redeploy updpated code. Verify in the tomcat's alfresco.defaults.properties. that this property is set to true (If it is not, the script will corrupt all of your controlled doc content).
-*  Once verified, start the tomcat and navigate to the javascript console in share. Before moving forward, confirm that all Controlled Documents are unlocked.
+* Redeploy updated code. Verify in the tomcat's alfresco.defaults.properties. that this property is set to true (If it is not, the script will corrupt all of your controlled doc content).
+*  Once verified, start Alfresco and navigate to the javascript console in share.
 *  If any are found that are checked out, please check-in before moving forward.
 *  Next, run the following script:
 ```
@@ -56,6 +62,6 @@ Set the following property:
 
 ```
 * Once finished with the script, make sure to change the property back to false:
-`_alfresco.controlledDocuments.upgradeFromControlledToQuality=false_ `
+`alfresco.controlledDocuments.upgradeFromControlledToQuality=false `
 
 * After this is done, redeploy the updated code.
