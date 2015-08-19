@@ -50,5 +50,6 @@ Redeploy updpated code. Verify in the tomcat's alfresco.defaults.properties. tha
 
 Once finished with the script, make sure to change the property back to false:
 `_alfresco.controlledDocuments.upgradeFromControlledToQuality=false_ `
+
 After this is done, redeploy the updated code.
 
