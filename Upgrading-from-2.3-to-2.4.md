@@ -5,11 +5,15 @@ When migrating an existing HPI application from 2.3 to 2.4, it is recommended to
 To update without old content, update OC and HPI, and clear cached items in your deployed tomcat. Deploy new code. Using Alfresco Share, update your configs by grabbing the latest from edge2.tsgrp.com/share. If you don't care to maintain existing content, delete all content from share, otherwise continue with the next section.
 
 **Maintain existing content (Wizard Alfresco)**
-To maintain existing content, first you will need to modify a property in alfresco.defaults.properties. Set the following property: 
+To maintain existing content, first you will need to modify a property in alfresco.defaults.properties. 
+Set the following property: 
 
 `_alfresco.controlledDocuments.upgradeFromControlledToQuality=true_ `
 
-Redeploy updpated code. Verify in the tomcat's alfresco.defaults.properties. that this property is set to true (If it is not, the script will corrupt all of your controlled doc content). Once verified, start the tomcat and navigate to the javascript console in share. Before moving forward, confirm that all Controlled Documents are unlocked. If any are found that are checked out, please check-in before moving forward. Next, run the following script:
+* Redeploy updpated code. Verify in the tomcat's alfresco.defaults.properties. that this property is set to true (If it is not, the script will corrupt all of your controlled doc content).
+*  Once verified, start the tomcat and navigate to the javascript console in share. Before moving forward, confirm that all Controlled Documents are unlocked.
+*  If any are found that are checked out, please check-in before moving forward.
+*  Next, run the following script:
 
      var nodes = search.luceneSearch('TYPE:aw\\:controlledDocument AND NOT TYPE:aw\\:qualityDocument');
  
@@ -48,8 +52,8 @@ Redeploy updpated code. Verify in the tomcat's alfresco.defaults.properties. tha
      }
 
 
-Once finished with the script, make sure to change the property back to false:
+* Once finished with the script, make sure to change the property back to false:
 `_alfresco.controlledDocuments.upgradeFromControlledToQuality=false_ `
 
-After this is done, redeploy the updated code.
+* After this is done, redeploy the updated code.
 
