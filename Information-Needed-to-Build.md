@@ -18,8 +18,7 @@ In order to build HPI and related projects for a new environment, the following 
 1. Docbase name that HPI will connect to.
 1. Repository superuser account information.  OpenContent uses this user during startup to read the repository Data Dictionary.  We will need:
   - username (ex: dmadmin)
-  - Password
-    - This password can be [encrypted with the TSGEncrypter](https://github.com/tsgrp/OpenContent/wiki/Encrypting-a-Password#obtaining-a-tsg-encrypted-password).
+  - Password.  This password can be [encrypted with the TSGEncrypter](https://github.com/tsgrp/OpenContent/wiki/Encrypting-a-Password#obtaining-a-tsg-encrypted-password).
 
 ### Active Wizard Deployments
 The following information is needed if you are building and deploying the Active Wizard form admin application:
