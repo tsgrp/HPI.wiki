@@ -25,6 +25,8 @@ Welcome to the hpi wiki!
 
 [[TSG Compliance Solution]]
 
+[[Information Needed to Build]]
+
 
 ### Continuous Integration
 [[Continuous Integration]]
