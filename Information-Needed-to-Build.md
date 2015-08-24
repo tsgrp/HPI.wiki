@@ -11,16 +11,15 @@ In order to build HPI and related projects for a new environment, the following 
   - If the server requres authentication or uses SSL, the following is also needed:
     - TLS Required?  (Yes or no)
     - Email user
-    - Email user's password.  Can be [encrypted with the TSGEncrypter](https://github.com/tsgrp/OpenContent/wiki/Encrypting-a-Password#obtaining-a-tsg-encrypted-password)
+    - Email user's password.  Can be [encrypted with the TSGEncrypter](https://github.com/tsgrp/OpenContent/wiki/Encrypting-a-Password#obtaining-a-tsg-encrypted-password).
 
 ### Documentum Specific Information Needed
-1. `dfc.properties` for your content server.
-1. Docbase name that HPI will use
+1. `dfc.properties` that should be used from DFC clients (in this case, OpenContent) against your Content Server.
+1. Docbase name that HPI will connect to.
 1. Repository superuser account information.  OpenContent uses this user during startup to read the repository Data Dictionary.  We will need:
   - username (ex: dmadmin)
   - Password
-    - This password [can be encrypted with the TSGEncrypter](https://github.com/tsgrp/OpenContent/wiki/Encrypting-a-Password#obtaining-a-tsg-encrypted-password).
-    - Note - include the tsgrp-1.5.2.jar to an email when requesting info from clients.
+    - This password can be [encrypted with the TSGEncrypter](https://github.com/tsgrp/OpenContent/wiki/Encrypting-a-Password#obtaining-a-tsg-encrypted-password).
 
 ### Active Wizard Deployments
 The following information is needed if you are building and deploying the Active Wizard form admin application:
