@@ -55,12 +55,12 @@ Demo Type | Group | Users
 ### Edge3
 Demo Type | Group | Users
 --- | --- | ---
-**HPI Admin** | HPI Administrators | ballen, aking, nwoodbine
-**Active Wizard / Compliance Solution** | Wizard Administrators | ballen, aking, nwoodbine
- | Wizard Contributors & Doc Editors | ballen, aking, nwoodbine, deditor
- | No Group (Consumers) | Any non wizard contributor or doc editor, including: jconsumer
-**Insurance** | HPI Insurance (can create content) | ballen
- | No Group (Consumers) | jconsumer
+**HPI Admin** | HPI Administrators | ballen, aking, nwoodbine, gsteimer
+**Active Wizard / Compliance Solution** | Wizard Administrators | ballen, aking, nwoodbine, gsteimer, wadmin
+ | Wizard Contributors & Doc Editors | ballen, aking, nwoodbine, gsteimer, wcontributor
+ | No Group (Consumers) | Any non wizard contributor or doc editor
+**Insurance** | HPI Insurance (can create content) | ballen, nwoodbine, aking, gsteimer
+ | No Group (Consumers) | Any non HPI Insurance user from above
 
 ## Notes
 
