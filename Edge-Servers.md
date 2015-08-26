@@ -52,6 +52,16 @@ Demo Type | Group | Users
 **Insurance** | HPI Insurance (can create content) | abeecher, gsteimer, jhof, mjackson, aunderwriter, eadjuster
  | No Group (Consumers) | any non HPI Insurance user
 
+### Edge3
+Demo Type | Group | Users
+--- | --- | ---
+**HPI Admin** | HPI Administrators | ballen, aking, nwoodbine
+**Active Wizard / Compliance Solution** | Wizard Administrators | ballen, aking, nwoodbine
+ | Wizard Contributors & Doc Editors | ballen, aking, nwoodbine, deditor
+ | No Group (Consumers) | Any non wizard contributor or doc editor, including: jconsumer
+**Insurance** | HPI Insurance (can create content) | ballen
+ | No Group (Consumers) | jconsumer
+
 ## Notes
 
 ### Edge1
