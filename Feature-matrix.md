@@ -142,6 +142,15 @@ Recent Objects | 2.2 | Yes | Yes | Not Tested
 ### HPI Folder Browser
 A trac-based HPI folder browser was added in HPI 2.4.  Folder browser only will work on a Documentum or Alfresco back-end.
 
+### HPI User Preferences
+A central location for managing user preferences
+
+Feature | Version | Documentum | Alfresco | Lucene/Solr
+--- | --- | --- | --- | ---
+Manage Saved Searches | 2.4 | Yes | Yes | N/A
+Clear Table View Column Preferences | 2.4 | Yes | Yes | Not Tested
+Clear Dashlet Order Preferences | 2.4 | Yes | Yes | N/A
+
 ### HPI Indexer
 The HPI indexer has only been implemented on Alfresco, so this section will be pretty simple for now.
 
