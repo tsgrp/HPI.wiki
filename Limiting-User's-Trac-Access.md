@@ -8,4 +8,12 @@
  - Any user's not in the groups given READ/WRITE access should not be able to view the specified trac.
 
 ### Alfresco
-Use Alfresco share to configure the needed permissions on the various configuration files under `/hpi/config/*`
+All configs are just text documents in Alfresco. To limit user access to a trac, you will just need to restrict the users that have read access on those documents (like you would any other document).
+
+1. Log into Share as an admin user and navigate to the /hpi/configs/TracConfig folder. You will see a file for each of your tracs.
+2. Click on the config you wish to restrict access to. On the right-hand side, click on Manage Permissions.
+3. Near the top on the right hand side, uncheck 'Inherit Permissions' if it is selected.
+4. Click on 'Add User/Group' and add the groups/users that should have access to this document.
+5. Make sure to give the HPI Administrators group write access to the config file so admins can edit the trac config through HPI Admin.
+6. Click the 'Save' button
+7. Repeat for other tracs/configs as needed. We recommend restricting your Stage and Search configs as well as your trac configs.
