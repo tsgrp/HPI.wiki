@@ -54,6 +54,7 @@ Bulk Properties | 2.1 | Yes | Yes | N/A
 Bulk Import <sup>2</sup>| 2.2 | Yes | Yes | N/A
 Bulk Import - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Not Tested | N/A
 Bulk Import - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A
+Bulk Import - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A
 Bulk Import - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A
 Bulk Import - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A
 Bulk Import - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A
@@ -75,6 +76,7 @@ Create Folder (No Context) | 2.1 | Yes | Yes | No
 Create Related Form <sup>1</sup> | 2.1 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No
 Create Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Delegate Workflow Task | 2.3 | Yes | Yes | No
 Delegate Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Delete Document(s) | 2.1 | Yes | Yes | No
 Document Notes | 2.1 | Yes | Not Tested | No
@@ -111,6 +113,7 @@ Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Set Effective Dates (From Collection) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Set Rendition | 2.3 | Yes | Yes | N/A
 Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No
+Split PDF | 2.4 | No (close - just needs relationships set up) | Yes | N/A
 Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Start Workflow <sup>3</sup> | 2.1 | No | No | No
@@ -120,6 +123,7 @@ View Document Audit | 2.3 (beta) | Yes | Yes (ocAudit Application only) | N/A
 View/Edit Properties | 2.1 | Yes | Yes | Yes (view) No (edit)
 View Locations | 2.4 | Yes | Yes | N/A
 View Versions | 2.1 | Yes | Yes | N/A
+View Versions - Compare Versions with Workshare Compare | 2.4 | Yes | Yes | N/A
 View Wizard Audit Events <sup>1</sup> | 2.2 | Yes | Yes | N/A
 View Wizard Workflow Status <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 
