@@ -46,6 +46,7 @@ Bulk Import - Drop Off Scanning (Cover Page Generation) | bulkUploadSpec.js
 Bulk Import - Cloud Links Ingestion for Dropbox | bulkUploadSpec.js
 Bulk Import - Cloud Links Ingestion for Google Drive | bulkUploadSpec.js
 Bulk Import - Cloud Links Ingestion for Microsoft OneDrive | bulkUploadSpec.js
+Bulk Import - Make Document New Version as Existing Doc | bulkUploadSpec.js
 Cancel Checkout | *Basic Action*
 Cancel Wizard Form | *Basic Action*
 Cancel Wizard Workflow | *Basic Action*
@@ -77,6 +78,7 @@ Folder Notes | folderNotesSpec.js
 Manage Relationships | 
 Manage Workflow Doc Relationships | 
 Mail Merge Doc | mailMergeFieldsSpec.js
+Move Document | moveDocumentSpec.js
 Obsolete Document | obsoleteDocumentSpec.js
 Periodic Review | performPeriodicReviewSpec.js
 Promote / Demote Doc (Bulk) | promoteOrDemoteSpec.js
@@ -105,6 +107,7 @@ Upload New Version |
 View All Documents | viewAllDocumentsSpec.js
 View Document Audit | viewAuditEventsSpec.js 
 View/Edit Properties | viewPropertiesSpec.js
+View Locations | viewLocationsSpec.js
 View Versions | viewVersionsSpec.js
 View Wizard Audit Events | *Basic Action*
 View Wizard Workflow Status | *Basic Action*
