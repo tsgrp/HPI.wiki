@@ -125,6 +125,13 @@ Feature | Test Script
 --- | ---
 Folder Browser | folderBrowserSpec.js
 
+### HPI User Preferences
+Feature | Test Script
+--- | ---
+Manage Saved Searches | userPreferencesSpec.js
+Clear Table View Column Preferences | userPreferencesSpec.js
+Clear Dashlet Order Preferences | userPreferencesSpec.js
+
 ### HPI Indexer
 N/A - this module has not been fully integrated into HPI 2.2+ trunk
 
