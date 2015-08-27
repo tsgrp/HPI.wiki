@@ -50,13 +50,14 @@ Acquire Workflow Task | 2.3 | Yes | Yes | No
 Add to Collection | 2.1 | Yes | Yes | No
 Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No
 Annotate | 2.1 | Yes | Yes | No
-Bulk Properties | 2.1 | Yes | Not Tested | N/A
+Bulk Properties | 2.1 | Yes | Yes | N/A
 Bulk Import <sup>2</sup>| 2.2 | Yes | Yes | N/A
 Bulk Import - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Not Tested | N/A
 Bulk Import - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A
 Bulk Import - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A
 Bulk Import - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A
 Bulk Import - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A
+Bulk Import - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A
 Cancel Checkout | 2.1 | Yes | Yes | No
 Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
@@ -87,6 +88,7 @@ Folder Notes | 2.1 | Yes | Yes (2.2) | No
 Manage Relationships | 2.3 | Yes | Not Tested | N/A
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A
+Move Document | 2.4 | Yes | Yes | N/A
 Obsolete Document | 2.3 | No | Yes | No
 Periodic Review | 2.3 | No | Yes | No
 Promote / Demote Doc (Bulk) | 2.3 | Yes | Not Tested | N/A
@@ -116,6 +118,7 @@ Upload New Version<sup>4</sup> | 2.1 | Yes | Not Tested | N/A
 View All Documents | 2.2 | Yes | Not Tested | N/A
 View Document Audit | 2.3 (beta) | Yes | Yes (ocAudit Application only) | N/A
 View/Edit Properties | 2.1 | Yes | Yes | Yes (view) No (edit)
+View Locations | 2.4 | Yes | Yes | N/A
 View Versions | 2.1 | Yes | Yes | N/A
 View Wizard Audit Events <sup>1</sup> | 2.2 | Yes | Yes | N/A
 View Wizard Workflow Status <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
