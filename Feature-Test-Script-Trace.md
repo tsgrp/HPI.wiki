@@ -41,12 +41,13 @@ Add to Collection (Doc Viewer) | *Basic Action*
 Annotate | *Basic Action*
 Bulk Properties | bulkPropertiesSpec.js
 Bulk Import | bulkUploadSpec.js
-Bulk Import - OpenCapture Integration | bulkUploadSpec.js
 Bulk Import - Drop Off Scanning (Cover Page Generation) | bulkUploadSpec.js
+Bulk Import - Email Ingestion from Gmail | bulkUploadSpec.js
 Bulk Import - Cloud Links Ingestion for Dropbox | bulkUploadSpec.js
 Bulk Import - Cloud Links Ingestion for Google Drive | bulkUploadSpec.js
 Bulk Import - Cloud Links Ingestion for Microsoft OneDrive | bulkUploadSpec.js
 Bulk Import - Make Document New Version as Existing Doc | bulkUploadSpec.js
+Bulk Import - OpenCapture Integration | bulkUploadSpec.js
 Cancel Checkout | *Basic Action*
 Cancel Wizard Form | *Basic Action*
 Cancel Wizard Workflow | *Basic Action*
@@ -100,6 +101,7 @@ Send to Docusign | sendToDocusignSpec.js
 Set Effective Dates | setEffectiveDateSpec.js
 Set Effective Dates (From Collection) | setEffectiveDateSpec.js
 Set Rendition | setRenditionSpec.js
+Split PDF | splitPdfSpec.js
 Start Wizard Approval Workflow | *Basic Action*
 Start Wizard Review Workflow | 
 Start Workflow | startWorkflowSpec.js
@@ -109,6 +111,7 @@ View Document Audit | viewAuditEventsSpec.js
 View/Edit Properties | viewPropertiesSpec.js
 View Locations | viewLocationsSpec.js
 View Versions | viewVersionsSpec.js
+View Versions - Compare Versions | *Basic Action*
 View Wizard Audit Events | *Basic Action*
 View Wizard Workflow Status | *Basic Action*
 
