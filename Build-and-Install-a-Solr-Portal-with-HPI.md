@@ -9,18 +9,32 @@ solr start -e schemaless
 
 ### Set up the OpenContent HPI Portal
 **Building and Deploying OpenContent**
-NOTE: in the following steps OCHOME refers to the location of the OpenContent folder (that holds all the source code) on your local machine.
-1. Download the OpenContent source code.
-1. Navigate to OCHOME/projects/tsg/solr
-1. Update the setenv-DEMOSOLR.bat to reflect the correct paths on your machine.
-1. Navigate to OCHOME/projects/tsg/solr/overlays/demosolr/classes and open the override-placeholders.properties.
-1. Update the paths to reflect the correct paths on your machine. 
- 1. If you didn't install your solr instance on the default port update the solrUrl to the URL where your solr is installed.
-1. Navigate back to OCHOME/projects/tsg/solr and open a command prompt.
-1. Run build-OC.bat
-1. As long as all your paths were set up correctly, this will deploy an OpenContent.war file in your tomcat's webapps folder.
+
+Follow these instructions to [build OpenContent](https://github.com/tsgrp/OpenContent/wiki/Building-OpenContent). Use the information below to find the correct project and setting up your environment files. 
+
+NOTE: Below OCHome will refer to where you downloaded OpenContent. 
+
+1. Project path ```OCHome/projects/tsg/solr```
+1. In your override-placeholders.properties (located at: OCHome/projects/tsg/solr/overlays/{yourComputerName}/classes), be sure to set the following values:
+```
+solr.solrUrl - This is the solr url that resulted from installing solr above.
+config.dictionaryFile - This is the path to your objectTypeConfig located at: HPIHome/demo-setup/solr/configs/ObjectTypeConfig/default
+config.requiredAttrsFile - This will be at the following path: OCHome/modules/tsg/2.hbase/classes/requiredAttrs.json
+restConfigService.rootpath - This is the path to your HPI Configs located at: HPIHome/demo-setup/solr/configs
+```
 
 **Building and Deploying HPI**
 
+1. Download the HPI soruce code. This location will be refered to as your HPIHome.
+1. Navigate to HPIHome/code/project/hpi-demo-solr and follow [these instructions](https://github.com/tsgrp/hpi/wiki/Building-and-Deploying-HPI-2.x-From-Source#environment-files) to set up your environment files.
+1. In your env folder create the following folder structure: ```\hpi-wrapper\hpi\src\main\webapp\WEB-INF\config```
+1. Copy the config.properties file over from the solrdemo environment folder (located in the same sub-folder path). Update the following two variables: ```ocURL and rootPath```
+1. Follow [these steps to deploy HPI](https://github.com/tsgrp/hpi/wiki/Building-and-Deploying-HPI-2.x-From-Source#deploying-hpi).
+
+
 ### Set up OpenMigrate Puma to Populate Solr
-TODO: explain
+
+1. Build OpenMigrate, follow the instructions [here](https://github.com/tsgrp/OpenMigrate/wiki/Building-OpenMigrate).
+1. Configure OpenMigrate to have a solr target.
+1. Set up a PUMA by following the instructions [here](https://github.com/tsgrp/OpenMigrate/wiki/Configuring-and-Running-an-OpenMigrate-PUMA).
+1. To execute a migration follow the steps [here](https://github.com/tsgrp/OpenMigrate/wiki/Executing-a-Migration).
