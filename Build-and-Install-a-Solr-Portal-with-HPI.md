@@ -22,6 +22,8 @@ config.dictionaryFile - This is the path to your objectTypeConfig located at: HP
 config.requiredAttrsFile - This will be at the following path: OCHome/modules/tsg/2.hbase/classes/requiredAttrs.json
 restConfigService.rootpath - This is the path to your HPI Configs located at: HPIHome/demo-setup/solr/configs
 ```
+You can use the override-placeholders.properties in the sampleSolr overlay as a reference.
+
 
 **Building and Deploying HPI**
 
