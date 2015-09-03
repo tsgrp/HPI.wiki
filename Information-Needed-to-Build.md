@@ -1,4 +1,4 @@
-In order to build HPI and related projects for a new environment, the following information is needed:
+In order to build HPI and related projects (OpenContent, AW Admin, OpenAnnotate) for a new environment, the following information is needed:
 
 ### HPI Deployments with OpenContent and OpenAnnotate
 1. Back end repository type and version.  Ex: Documentum D7.1 or Alfresco 5.0.1
