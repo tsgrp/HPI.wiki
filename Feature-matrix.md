@@ -13,7 +13,7 @@ Feature | Version | Documentum | Alfresco | Lucene/Solr
 Tableview | 2.1 | Yes | Yes | Yes
 Gridview | 2.1 | Yes, but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
 Listview | 2.1 | but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
-Search Facets | 2.1 |No - need to integrate with xPlore for facets | Yes | No, need to integrate with Lucene for facets
+Search Facets | 2.1 / 2.4 - 'Amazon Style' |No - need to integrate with xPlore for facets | Yes | No, need to integrate with Lucene for facets
 Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2)
 Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes | Yes (searches full text, object name and title)
 User Saved Search | 2.1 | Yes | Yes | No
