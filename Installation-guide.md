@@ -1,6 +1,8 @@
 # HPI Installation Guide
 This document explains how to install HPI.  This guide assumes that HPI has already been built for the target environment.  See the the [[Building and Deploying HPI 2.x From Source]] guide for more information on how to build HPI.  TSG typically performs this task for our clients.
 
+Before beginning installation, please verify the [[HPI Installation Requirements]].
+
 ## Documentum Installation
 
 ### OpenContent
