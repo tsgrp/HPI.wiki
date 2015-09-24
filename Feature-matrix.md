@@ -167,6 +167,13 @@ HPI Indexer | 2.1 | No | Yes* | No
 
 *The scenario is fairly specific currently and will need additional development before it's truly out of the box.  It also only works on HPI 2.1.
 
+### Active Wizard Module Features
+Note: currently, only features added in Sept 2015 and after are listed here.
+
+Feature | Version | Documentum | Alfresco
+--- | --- | --- | ---
+Form Micro States | 2.4 | Yes | Not Tested
+
 ### Other HPI Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | --- | ---
