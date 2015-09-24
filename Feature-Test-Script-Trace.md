@@ -110,7 +110,8 @@ View All Documents | viewAllDocumentsSpec.js
 View Document Audit | viewAuditEventsSpec.js 
 View/Edit Properties | viewPropertiesSpec.js
 View Locations | viewLocationsSpec.js
-View Versions | viewVersionsSpec.js
+View Renditions | viewRenditionsSpec.js
+View Versions | 
 View Versions - Compare Versions | *Basic Action*
 View Wizard Audit Events | *Basic Action*
 View Wizard Workflow Status | *Basic Action*
