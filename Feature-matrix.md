@@ -122,6 +122,7 @@ View All Documents | 2.2 | Yes | Not Tested | N/A
 View Document Audit | 2.3 (beta) | Yes | Yes (ocAudit Application only) | N/A
 View/Edit Properties | 2.1 | Yes | Yes | Yes (view) No (edit)
 View Locations | 2.4 | Yes | Yes | N/A
+View Renditions | 2.4 | Yes | Yes | N/A
 View Versions | 2.1 | Yes | Yes | N/A
 View Versions - Compare Versions with Workshare Compare | 2.4 | Yes | Yes | N/A
 View Wizard Audit Events <sup>1</sup> | 2.2 | Yes | Yes | N/A
