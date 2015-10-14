@@ -96,3 +96,49 @@ Note that HPI must be exposed on the same port as OpenContent.  In other words, 
   * `http://myserver3/OpenContent` routes to `http://myserver2:9090/OpenContent`
 
 In the above example, HPI would be configured to access OpenContent at `http://myserver3/OpenContent`.  Now, to the browser all communication is on the same protocol, server, and port so the Same Origin Policy is upheld.
+
+## UTF-8 Encoding
+
+By default, Apache Tomcat doesn't support UTF-8 characters for languages other than English. To enable support, the web.xml and server.xml files need to be modified in the deployed Tomcat:
+
+__web.xml__
+
+Un-comment the setCharacterEncodingFilter and its mapping in web.xml
+
+```xml
+  <!-- ================== Built In Filter Definitions ===================== -->
+
+
+  <!-- A filter that sets character encoding that is used to decode -->
+  <!-- parameters in a POST request -->
+    <filter>
+        <filter-name>setCharacterEncodingFilter</filter-name>
+        <filter-class>org.apache.catalina.filters.SetCharacterEncodingFilter</filter-class>
+        <init-param>
+            <param-name>encoding</param-name>
+            <param-value>UTF-8</param-value>
+        </init-param>
+    </filter>
+
+  <!-- ==================== Built In Filter Mappings ====================== -->
+
+  <!-- The mapping for the Set Character Encoding Filter -->
+    <filter-mapping>
+        <filter-name>setCharacterEncodingFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+```
+
+__server.xml__
+
+Enable UTF-8 support for GET requests by adding ```URIEncoding="UTF-8"``` to the Tomcat connector.
+
+```xml
+    <Connector port="8080" protocol="HTTP/1.1"
+               connectionTimeout="20000"
+               redirectPort="8443"
+               URIEncoding="UTF-8" />
+    <!-- A "Connector" using the shared thread pool-->
+```
+
+Restart Tomcat and all requests from HPI are now UTF-8 encoded.
