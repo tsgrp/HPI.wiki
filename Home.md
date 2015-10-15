@@ -74,6 +74,8 @@ Welcome to the hpi wiki!
 
 [[Bulk Upload]]
 
+[[Bulk Promote and Demote]]
+
 [[Download Document / Export Native Content]]
 
 [[Google Docs Integration]]
