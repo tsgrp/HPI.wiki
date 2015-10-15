@@ -101,7 +101,7 @@ In the above example, HPI would be configured to access OpenContent at `http://m
 
 By default, Apache Tomcat doesn't support UTF-8 characters for languages other than English. To enable support, the web.xml and server.xml files need to be modified in the deployed Tomcat:
 
-__web.xml__
+__${tomcat.home}/conf/web.xml__
 
 Un-comment the setCharacterEncodingFilter and its mapping in web.xml
 
@@ -129,7 +129,7 @@ Un-comment the setCharacterEncodingFilter and its mapping in web.xml
     </filter-mapping>
 ```
 
-__server.xml__
+__${tomcat.home}/conf/server.xml__
 
 Enable UTF-8 support for GET requests by adding ```URIEncoding="UTF-8"``` to the Tomcat connector.
 
