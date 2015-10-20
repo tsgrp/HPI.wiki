@@ -145,6 +145,25 @@ For example, say we change the above datalist to be a cascading list from a 'reg
 
 In the above query, the $ prefixed tokens should refer to the `OC Name` of the attribute you're cascading from.
 
+### Solr/HBase OC Picklists
+When running OC for HBase or a Solr Portal, you can configure picklists in a manner relatively similar to Alfresco.  The key difference being that, while in Alfresco we use the Lucene Query Language, when running in HBase or directly on Solr, we simply use Solr's base query syntax.  A few examples follow, but [Solr's own documentation](https://wiki.apache.org/solr/SolrQuerySyntax) is more thorough.
+
+Basic set-up for all entries should be in the following format:
+
+`query|sortAttr`
+
+In the above setup there are two parts:
+
+1. The actual query to execute.
+1. The attribute to sort the returned results by (optional).
+
+Here are two examples OC picklist using Solr:
+```xml
+		<entry key="uid" value="query|aw_pageSetName_s:&quot;Change Request&quot;|aw_uid_s" />
+                <entry key="hospiraFormName" value="distinctattribute|cm_name_s|$query$*|Change Request" />
+```
+The second uses a special 'distinct' query that returns all distinct values for a given attribute.
+
 ## WebService Picklist
 WebService picklists get their values by making a GET request to a URL.  For example, this could be an Alfresco webscript, and OpenContent endpoint, or anything else.  The web service should return a JSON string containing the picklist items. HPI will interpret the keys as the item labels, and the value as the item values.  An example JSON could be:
 
