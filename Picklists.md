@@ -205,6 +205,8 @@ By default, the Autocomplete field that loads an async picklist will not have a 
 
 However, there are some cases where you would want the dropdown arrow.  One example would be a form in HPI that has many medium-size queries.  Rather than having all of them fire on page load, or cached in memory upon login, it may be better to make these async picklists.  In this case, it's not harmful or user-unfriendly to load all values.  To enable this, check the 'Allow Dropdown' checkbox in the Options section.  Note that this checkbox only affects the control if it is an Autocomplete.
 
+It is also worth noting that for performance reasons, when 'Allow Dropdown' is enabled, we only load the async picklist the first time the dropdown arrow is clicked.
+
 ### Growable Picklists
 A growable picklist should be used when you want to allow the user to enter values that are not already in the picklist.  Growable picklists are only available for the 'Autocomplete' control type in HPI.  Simply check the 'Growable' checkbox in the Options dropdown to allow users to enter arbitrary values.
 
