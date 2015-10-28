@@ -42,8 +42,8 @@ Talk to the HPI Product Manager if you need passwords for the users below.
 Demo Type | Group | Users
 --- | --- | ---
 **HPI Admin** | HPI Administrators | ballen, gsteimer, eryan, jhof, tparzgnat
-**Active Wizard / Compliance Solution** | Wizard Administrators | ballen, gsteimer, eryan, tparzgnat
- | Wizard Contributors & Doc Editors | ballen, dschrute, eryan, gsteimer, jhalpert, jhof, tparzgnat
+**Active Wizard / Compliance Solution** | Wizard Administrators | ballen, gsteimer, eryan, tparzgnat, qdadmin1, qdadmin2
+ | Wizard Contributors & Doc Editors | ballen, dschrute, eryan, gsteimer, jhalpert, jhof, tparzgnat, qdadmin1, qdadmin2, qdauthor1, qdauthor2
  | No Group (Consumers) | Any non wizard contributor or doc editor, including: jconsumer, etc.
 **Insurance** | HPI Insurance (can create content) | ballen, eadjuster, gsteimer, jsupervisor, jhof
  | No Group (Consumers) | any non HPI Insurance user or wizard administrator, including: eryan, jconsumer, tparzgnat, etc.
