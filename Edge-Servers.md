@@ -7,7 +7,7 @@ TSG has the following edge servers:
 - Hadoop Edge - [http://edge3.tsgrp.com](http://edge3.tsgrp.com)
   - Built nightly from trunk (at 4AM, CST)
 
-These servers can be used to test the latest functionality in a real deployment environment.  If you'd like a tried and true, stable demo environment, use one of the [[Demo Servers]].
+These servers can be used to test the latest functionality in a real deployment environment, but should not be used for demos.  Use one of the [[Demo Servers]] instead.
 
 ## Configs
 If you would like to test functionality on the Edge servers, that's fine - but be sure to undo any changes you make to our reference tracs.  In general, if you're going to make a lot of changes, it may be better to just create a new trac and associated configs.  You can copy the reference configs to make it easier.  From time to time, non-reference trac configs will be removed so if you create one that you want available for a long period of time, be sure to let the HPI Product Manager know.
