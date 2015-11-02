@@ -1,11 +1,11 @@
 TSG has the following demo servers to use:
 
 - Documentum Release - [http://release1.tsgrp.com](http://release1.tsgrp.com)
-  - Built from the HPI 2.1 Tag
+  - Built from trunk, on the 1st and 15th of every month
 - Alfresco Release - [http://release2.tsgrp.com](http://release2.tsgrp.com)
-  - Built from the HPI 2.2 beta2 tag
-- Solr Release (Reserved, not yet functional) - [http://release3.tsgrp.com](http://release3.tsgrp.com)
-  - Built from the HPI 2.2 beta2 tag
+  - Built from trunk, on the 1st and 15th of every month
+- Hadoop Release (Reserved, not yet functional) - [http://release3.tsgrp.com](http://release3.tsgrp.com)
+  - Built from trunk, on the 1st and 15th of every month
 
 These servers should be used for most of our demos.  They are stable, reliable, and have been demoed many times.  If you are looking to do a demo of cutting edge features, consider using one of the [[Edge Servers]].  These servers are built nightly from the latest and greatest codebases.
 
