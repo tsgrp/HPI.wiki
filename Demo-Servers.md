@@ -54,9 +54,9 @@ Demo Type | Group | Users
 Demo Type | Group | Users
 --- | --- | ---
 **HPI Admin** | HPI Administrators | gsteimer, ballen, jhof, tparzgnat
-**Active Wizard / Compliance Solution** | Wizard Administrators | gsteimer, ballen, tparzgnat
- | Wizard Contributors & Doc Editors | abeecher, ballen, cobrien, dgrumieaux, dhartman, dschrute, gsteimer, jhalpert, mjackson
- | No Group (Consumers) | jconsumer
+**Active Wizard / Compliance Solution** | Wizard Administrators | gsteimer, ballen, tparzgnat, qdadmin1, qdadmin2
+ | Wizard Contributors & Doc Editors | abeecher, ballen, cobrien, dgrumieaux, dhartman, dschrute, gsteimer, jhalpert, mjackson, qdauthor1, qdauthor2
+ | No Group (Consumers) | jconsumer, qdconsumer1, qdconsumer2
 **Insurance** | HPI Insurance (can create content) | ballen, dhartman, dgiordano, gsteimer, jhof
  | No Group (Consumers) | any non HPI Insurance user
 **Engineering** | HPI Engineering (can create content) | ballen, gsteimer
