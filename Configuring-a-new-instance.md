@@ -21,6 +21,8 @@ Path | Permissions | Notes
 --- | --- | ---
 /hpi | Do not inherit permissions. EVERYONE - Consumer, hpi_administrators - Coordinator | 
 /hpi/configs | Inherit permissions. | 
+/hpi/data-merge-templates | Inherit Permissions | Only needed if using the Contract Management solution or HPI Data Merge functionality.
+/hpi/docuSignData | Do not inherit Permissions - EVERYONE - Contributor, hpi_administrators - Coordinator
 /hpi/Templates | Inherit permissions. | HPI 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
 /hpi/user | Do not inherit permissions.  EVERYONE - Contributor | 
 *Notes:*
