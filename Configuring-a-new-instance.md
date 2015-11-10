@@ -19,10 +19,10 @@ Using share, first create the hpi_administrators group and add some users to it.
 
 Path | Permissions | Notes
 --- | --- | ---
-/hpi | Do not inherit permissions. EVERYONE - Contributor | 
-/hpi/configs | Do not inherit permissions.  EVERYONE - Consumer. hpi_administrators - Coordinator | 
-/hpi/Templates | Do not inherit permissions.  EVERYONE - Consumer. hpi_administrators - Coordinator | HPI 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
-/hpi/user | Inherit permissions (This is default.) | 
+/hpi | Do not inherit permissions. EVERYONE - Consumer, hpi_administrators - Coordinator | 
+/hpi/configs | Inherit permissions. | 
+/hpi/Templates | Inherit permissions. | HPI 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
+/hpi/user | Do not inherit permissions.  EVERYONE - Contributor | 
 *Notes:*
 - This may change in the near future to be an automated WebScript
 - If you'd like, you can start off by installing the "Getting Started" ACP file.  See the official [installation guide](https://github.com/tsgrp/hpi/wiki/Installation-guide) for instructions.  The ACP is located in SVN under /trunk/setup/alfresco
