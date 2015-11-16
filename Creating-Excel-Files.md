@@ -10,7 +10,8 @@ ExcelUtil will create a new Excel document, consisting of a sheet with the passe
 * **columnTitles**: The titles at the top of each column, usually the name of the property that will be displayed in that column.
 * **objects**: A list of objects to be displayed for each row. Each object should be a map with property-names as keys and property-values as values. Each column will populate itself by adding a cell for each object, which contains the value of whichever property corresponds with the column. 
 * **titleToPropertyNameMap**: In the case that the columnTitles are not a key in the objects property map, a titleToPropertyMap must be specified. 
-	Example: If the objects have a property named "Last Modified", but in the spreadsheet, the "Last Modified" field should appear under a column titled "Date", a titleToPropertyMap would be necessary to map the "Date" title, to the "Last Modified" property. Optional.
+
+Example: If the objects have a property named "Last Modified", but in the spreadsheet, the "Last Modified" field should appear under a column titled "Date", a titleToPropertyMap would be necessary to map the "Date" title, to the "Last Modified" property. Optional.
 * **oldDateFormat**: The date format before that is expected on objects, before formatting is done. Optional.
 * **dateFormat**: The target date format for any columns defined as dates. Optional.
 * **dateColumns**: A list of columns whose's values should follow the date format. Optional.
