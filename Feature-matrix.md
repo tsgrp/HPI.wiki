@@ -7,6 +7,11 @@ This page details common HPI features and the level of support for Documentum, A
 
 ## HPI Feature Matrix
 
+### Form Controls
+Feature | Version | Documentum | Alfresco | Lucene/Solr
+--- | --- | --- | --- | ---
+Textbox | 2.1 | Yes | Yes | Yes
+
 ### HPI Search
 Feature | Version | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | --- | ---
@@ -79,7 +84,8 @@ Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | N
 Delegate Workflow Task | 2.3 | Yes | Yes | No
 Delegate Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Delete Document(s) | 2.1 | Yes | Yes | No
-Document Notes | 2.1 | Yes | Not Tested | No
+Document Notes | 2.1 | Yes | Yes (2.4) | No
+Document Notes Security | 2.4 | No | Yes | No
 Download As Zip | 2.1 | Yes | Yes | Yes
 Download Document | 2.1 | Yes | Yes | Yes
 Export Folder | 2.2 | Yes | Not Tested | No
@@ -177,6 +183,7 @@ Form Micro States | 2.4 | Yes | Not Tested
 ### Other HPI Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | --- | ---
+Custom Header Links | 2.4 | Yes | Yes | Yes
 Picklist - Static (Admin defined adhoc) |  | No | No | No
 Picklist - OpenContent (also static lists in OC) | 2.1 | Yes (via DQL) | Yes (via Lucene) | Yes (via SQL)
 Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)
