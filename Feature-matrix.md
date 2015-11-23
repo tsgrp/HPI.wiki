@@ -40,9 +40,11 @@ Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes |
 User Saved Search | 2.1 | Yes | Yes | No
 Search on all versions | 2.1 | Yes | No<sup>1</sup> | N/A
 Limit Search Results | 2.2 | Yes | Yes | Yes (2.3)
+Advanced Search<sup>2</sup> | 2.4 | Yes | Yes | Not Tested
 
 Notes:
-- <sup>1</sup> Although we have not implemented search on all versions in Alfresco, this is not an issue for the Compliance Solution module in the Active Wizard.  This is because every major version is a new node in the repository.  See [[TSG Compliance Solution]] for more information.
+- <sup>1</sup> Although we have not implemented searching on all document versions for Alfresco, this is not an issue for the Compliance Solution module in the Active Wizard.  This is because every major version is a new node in the repository.  See [[TSG Compliance Solution]] for more information.
+- <sup>2</sup>The Advanced Search module allows users to search on attributes and choose whether the values are AND'ed or OR'd.  
 
 ### HPI Stage (sometimes called the HPI Desktop)
 Notes:
@@ -73,13 +75,14 @@ Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No
 Annotate | 2.1 | Yes | Yes | No
 Bulk Properties | 2.1 | Yes | Yes | N/A
 Bulk Import <sup>2</sup>| 2.2 | Yes | Yes | N/A
-Bulk Import - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Not Tested | N/A
-Bulk Import - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A
-Bulk Import - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A
 Bulk Import - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A
 Bulk Import - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A
 Bulk Import - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A
+Bulk Import - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A
+Bulk Import - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A
+Bulk Import - Head's Up Indexing | 2.4 | Yes | Yes | N/A
 Bulk Import - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A
+Bulk Import - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Not Tested | N/A
 Cancel Checkout | 2.1 | Yes | Yes | No
 Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
@@ -100,7 +103,7 @@ Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | N
 Delegate Workflow Task | 2.3 | Yes | Yes | No
 Delegate Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Delete Document(s) | 2.1 | Yes | Yes | No
-Document Notes | 2.1 | Yes | Yes (2.4) | No
+Document Notes<sup>8</sup> | 2.1 | Yes | Yes (2.4) | No
 Document Notes Security | 2.4 | No | Yes | No
 Download As Zip | 2.1 | Yes | Yes | Yes
 Download Document | 2.1 | Yes | Yes | Yes
@@ -141,6 +144,7 @@ Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Start Workflow <sup>3</sup> | 2.1 | No | No | No
 Upload New Version<sup>4</sup> | 2.1 | Yes | Not Tested | N/A
+Unaquire Workflow Task<sup>7</sup> | 2.4 | Not Tested | Yes | N/A
 View All Documents | 2.2 | Yes | Not Tested | N/A
 View Document Audit | 2.3 (beta) | Yes | Yes (ocAudit Application only) | N/A
 View/Edit Properties | 2.1 | Yes | Yes | Yes (view) No (edit)
@@ -158,6 +162,8 @@ Notes:
 - <sup>4</sup> Action is deprecated and will be removed.
 - <sup>5</sup> The Advanced Combine to PDF action replaces the Combine PDF action in HPI 2.3.
 - <sup>6</sup> OpenCapture currently is only supported on the Plugin version of Dynamsoft Image Capture Suite (ICS).  This means that OpenCapture will only work on Chrome and Firefox.  Internet Explorer support will only be available if we [implement the ActiveX version](https://github.com/tsgrp/hpi/issues/397) of ICS.
+- <sup>7</sup> As of HPI 2.4, the unaquire task action only works for non-Active Wizard workflows.  AW task support will be added upon client request.
+- <sup>8</sup> As of HPI 2.4, Document Notes are now repeating.  In other words, a note can be attached to more than one document.
 
 ### HPI Dashboard
 Feature | Version | Documentum | Alfresco | Lucene/Solr
@@ -198,16 +204,29 @@ Feature | Version | Documentum | Alfresco
 Form Micro States | 2.4 | Yes | Not Tested
 
 ### Other HPI Features
-Feature | Version | Documentum | Alfresco | Lucene/Solr
---- | --- | --- | --- | ---
-Custom Header Links | 2.4 | Yes | Yes | Yes
-Picklist - Simple (Admin defined adhoc) | 2.4 | Yes | Yes | Yes
-Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | Yes (via SQL)
-Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)
-Picklist - Data Dictionary | 2.1 | No | Yes | No
-Picklist - JSON | 2.3 | Yes | Yes | Yes
-MSG Email Processing Upon Import - [see here] (https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A
-Tag Tracking Folders | 2.4 | No | Yes | N/A
+Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
+--- | --- | --- | --- | --- | ---
+Custom Header Links | 2.4 | Yes | Yes | Yes | Yes
+Group Admin | 2.4 | No | No | No | Yes
+Picklist - Simple (Admin defined adhoc) | 2.4 | Yes | Yes | Yes | Yes
+Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | Yes (via SQL) | ???
+Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)| Yes (need to write endpoint code)
+Picklist - Data Dictionary | 2.1 | No | Yes | No | No
+Picklist - JSON | 2.3 | Yes | Yes | Yes | Yes
+MSG Email Processing Upon Import - [see here] (https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | No
+Tag Tracking Folders | 2.4 | No | Yes | N/A | No
+
+### Localization
+Localization support was added in HPI 2.4.  Note that not all of HPI is localized.  We currently have only localized the portions of HPI that are used by our clients that require localization.  HPI admin is English only. The following languages have been added:
+
+Language | Version
+--- | ---
+English | 2.1
+French | 2.4
+
+Note - Localization is currently in progress for other languages.
+
+
 
 ### Removed Actions and Features
 
