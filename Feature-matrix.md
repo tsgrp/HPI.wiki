@@ -109,6 +109,7 @@ Export Form Data | 2.3 | Yes | Yes | No
 Export Search Results | 2.1 | Yes | Yes | Yes
 Edit Doc with Google Docs | 2.3 | No | Yes | No
 Folder Notes | 2.1 | Yes | Yes (2.2) | No
+Generate Contract | 2.4 | No | Yes | No
 Manage Relationships | 2.3 | Yes | Not Tested | N/A
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A
