@@ -200,12 +200,13 @@ Form Micro States | 2.4 | Yes | Not Tested
 Feature | Version | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | --- | ---
 Custom Header Links | 2.4 | Yes | Yes | Yes
-Picklist - Static (Admin defined adhoc) |  | No | No | No
-Picklist - OpenContent (also static lists in OC) | 2.1 | Yes (via DQL) | Yes (via Lucene) | Yes (via SQL)
+Picklist - Simple (Admin defined adhoc) | 2.4 | Yes | Yes | Yes
+Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | Yes (via SQL)
 Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)
 Picklist - Data Dictionary | 2.1 | No | Yes | No
 Picklist - JSON | 2.3 | Yes | Yes | Yes
 MSG Email Processing Upon Import - [see here] (https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A
+Tag Tracking Folders | 2.4 | No | Yes | N/A
 
 ### Removed Actions and Features
 
