@@ -11,6 +11,22 @@ This page details common HPI features and the level of support for Documentum, A
 Feature | Version | Documentum | Alfresco | Lucene/Solr
 --- | --- | --- | --- | ---
 Textbox | 2.1 | Yes | Yes | Yes
+Textarea | 2.3 | Yes | Yes | Yes
+Textarea List<sup>1</sup> | 2.3 | Yes | Not Tested | Not Tested
+Dropdown | 2.1 | Yes | Yes | Yes
+AutoComplete | 2.1 | Yes | Yes | Yes
+Checkbox | 2.1 | Yes | Yes | Yes
+Radio Button | 2.1 | Yes | Yes | Yes
+DateBox<sup>4</sup> | 2.1 | Yes | Yes | Yes
+DatetimeBox | 2.3 | Yes | Yes | Yes
+NONE<sup>2</sup> | 2.1 | Yes | Yes | Yes
+Computed<sup>3</sup> | 2.1 | Yes | Yes | N/A
+
+Notes:
+- <sup>1</sup> The Textarea List control is a repeating text area that also appends a timestamp to the end of each entry.  The textarea control can also be used for repeating attributes.
+- <sup>2</sup> Attributes receiving the NONE control will not display.  This is useful for fields that you would like to cascade from, but not actually show to the end user.
+- <sup>3</sup> The computed control is read only.  It's value is derived from an admin defined pattern based on other attributes.  For example, if a policy folder has two attributes called `policy_num` and `policy_year` the object name can be computed from these attributes and automatically set to the pattern `{policy_num} - {policy_year}`.
+- <sup>4</sup> Support for allowing a user to type in the date field was added in HPI 2.4.
 
 ### HPI Search
 Feature | Version | Documentum | Alfresco | Lucene/Solr
