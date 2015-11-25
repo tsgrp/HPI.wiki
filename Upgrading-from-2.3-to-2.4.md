@@ -1,6 +1,11 @@
 ## HPI Config Updates
 When migrating an existing HPI application from 2.3 to 2.4, it is recommended to backup your existing `/hpi/configs` folder, and then update your existing configs.  Specifically, a number of attribute selectors in the admin changed from simple values to label/value pairs.  Attributes should be verified and re-selected throughout the various configs.
 
+Also, dashlets now require a unique ID, specified in the dashlet admin.  Please be sure that all dashlets have a unique ID.  This ensures that the reorder dashlets feature added in 2.4 works properly.
+
+## HPI Model Updates
+In HPI 2.4, the note attachment attribute for the HPI Note type was changed from single to repeating.  This must be taken into account when upgrading a system that uses HPI folder or document notes to HPI 2.4+.  Making the attribute repeating allows us now to attach a Document Note to more than one document. 
+
 ## Wizard Alfresco Updates
 
 Between 2.3 and 2.4, the "Controlled Document" object type became the "Quality Document" object type.
