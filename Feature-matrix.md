@@ -26,6 +26,10 @@ Notes:
 - All fields can have Rules applied to them.  Rules are as follows:
   - Hidden (HPI 2.4) - When checked, the field will be on the form, but will not be visible to the user
   - Visibility Dependent (HPI 2.4) - Allows the administrator to define that the field will be visible only when another field of the form has a value of `true`.
+- Some fields have Options.  Example options include:
+  - Textbox - min/max characters, Regex pattern validation
+  - Autocomplete / Dropdown - Picklist, cascading settings
+  - Date boxes - allow user to type in date
 - <sup>1</sup> The computed control is read only.  It's value is derived from an admin defined pattern based on other attributes.  For example, if a policy folder has two attributes called `policy_num` and `policy_year` the object name can be computed from these attributes and automatically set to the pattern `{policy_num} - {policy_year}`.
 - <sup>2</sup> Support for allowing a user to type in the date field was added in HPI 2.4.
 - <sup>3</sup> The Textarea List control is a repeating text area that also appends an optional timestamp to the end of each entry.  Can only be applied to a repeating attribute.
