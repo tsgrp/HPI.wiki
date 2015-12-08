@@ -23,6 +23,9 @@ Environment | Trac Name
 **Edge2** | Controlled Docs
  | Wizard
  | Insurance
+**Edge3** | Controlled Docs
+ | Wizard
+ | Insurance
 
 
 ## Users
