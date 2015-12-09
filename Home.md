@@ -1,4 +1,8 @@
-Welcome to the hpi wiki! 2.3
+Welcome to the HPI wiki!
+
+This is the current and latest version of the Wiki for the latest and greatest version of HPI.
+
+When branching/tagging the wiki, please remove this statement and replace with the version and revision number(s) of HPI that this version of the wiki refers to.
 
 ## Product Documentation
 [[HPI High Level Design]]
