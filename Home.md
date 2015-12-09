@@ -1,5 +1,7 @@
 ### HPI 2.3 Wiki ###
 
+This Wiki documents the HPI v2.3 (Ancho) release
+
 ## Product Documentation
 [[HPI High Level Design]]
 
