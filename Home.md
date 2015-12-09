@@ -1,4 +1,4 @@
-Welcome to the hpi wiki!
+Welcome to the hpi wiki! 2.3
 
 ## Product Documentation
 [[HPI High Level Design]]
