@@ -1,7 +1,18 @@
 ## HPI Config Updates
-When migrating an existing HPI application from 2.3 to 2.4, it is recommended to backup your existing `/hpi/configs` folder, and then update your existing configs.  Specifically, a number of attribute selectors in the admin changed from simple values to label/value pairs.  Attributes should be verified and re-selected throughout the various configs.
+When migrating an existing HPI application from 2.3 to 2.4, it is recommended to backup your existing `/hpi/configs` folder, and then reconfigure HPI.  A number of significant changes to the back end structure of configs that make updating config JSON files in place a difficult proposition.  The following strategy is recommended:
 
-Also, dashlets now require a unique ID, specified in the dashlet admin.  Please be sure that all dashlets have a unique ID.  This ensures that the reorder dashlets feature added in 2.4 works properly.
+1. Install HPI 2.4 in a QA or Test environment
+1. Configure HPI based on your existing production environment
+1. Upgrade the production environment to HPI 2.4
+1. Port the configurations from QA/Test to Production.
+
+Notes: 
+
+- Dashlets now require a unique ID, specified in the dashlet admin.  Please be sure that all dashlets have a unique ID.  This ensures that the reorder dashlets feature added in 2.4 works properly.
+- In many attribute selectors, the HPI admin now shows the attribute label vs. the OC name.
+- Search sections have been renamed:
+  - Advanced Search is now 'Attribute Search'
+  - A new Advanced Search allows administrators to configure an advanced attribute search screen that allows additional functionality
 
 ## HPI Model Updates
 In HPI 2.4, the note attachment attribute for the HPI Note type was changed from single to repeating.  This must be taken into account when upgrading a system that uses HPI folder or document notes to HPI 2.4+.  Making the attribute repeating allows us now to attach a Document Note to more than one document. 
