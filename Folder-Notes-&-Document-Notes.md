@@ -20,17 +20,19 @@ To configure Folder Notes, navigate to the admin panel > Stage Config > Folder A
 
 To configure Document Notes, navigate to the admin panel > Stage Config > DocViewer, and find the Document Notes action in the list of available actions.
 
-The following additional properties are available for configuration:
+Notes on some of the available configurations are below.
 
-1. Note Object Type
-2. Note Relationship (required)
+### Form to Display
+This is the form that will display to the user when editing or adding a note.  It's recommended to have a 'createHPINote' form configured that you can use throughout the application (it's not trac-dependent).  The object type on the form should be `HPI Note`. Typically, we configure the following properties on the form:
 
-#### Note Object Type
+*  Note Type (optional) - sometimes configured as a picklist
+* note_content (required) - usually a hidden textarea
+* note_detail (required) - usually a hidden textarea
 
+### Note Object Type
 The default note object type is "hpi_note". To configure otherwise, replace this value with the appropriate object type. 
 
-#### Note Relationship (required)
-
+### Note Relationship (required)
 Update the Note Relationship option to indicate if you are on Documentum or Alfresco as follows:
 
 Documentum: **hpi_folder_note (dctm)**
