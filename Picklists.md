@@ -140,7 +140,7 @@ For example, say we change the above datalist to be a cascading list from a 'reg
 
 ```xml
 <entry key="regions" value="datalist|Business Departments"/>
-<entry key="businessDepartments" value="datalist|Business Departments|cva:2Levellabel,cva:2LevelValue|TYPE:cva\:2LevelValueAssistanceListItem AND @cva\:1LevelValue:&quot;$myApp_region$&quot;"/>
+<entry key="businessDepartments" value="datalist|Business Departments|cva:2LevelLabel,cva:2LevelValue|TYPE:cva\:2LevelValueAssistanceListItem AND @cva\:1LevelValue:&quot;$myApp_region$&quot;"/>
 ```
 
 In the above query, the $ prefixed tokens should refer to the `OC Name` of the attribute you're cascading from.
