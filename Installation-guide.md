@@ -86,6 +86,39 @@ After installing OpenContent and HPI, follow these steps to get started using HP
 ## Transformation Engine Setup
 HPI works best when documents are auto-renditioned to PDF upon creation or versioning.  See [[Configuring Auto-Renditioning and Transformations for HPI]] for more information on setting up auto-renditioning.
 
+## Solr Installation
+
+### OpenContent
+Please refer to the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for information on how to install OpenContent.
+
+### OpenAnnotate (Optional)
+For more information about installing OpenAnnotate, see: https://github.com/tsgrp/OpenAnnotate/wiki/Installation-Guide
+
+### HPI
+HPI can be deployed as a WAR file to a Java Application Server, or can be deployed to a web server such as Apache.  Since most clients deploy as a WAR file, this approach will be discussed here.  For information on how to deploy HPI to a web server, see: https://github.com/tsgrp/hpi/wiki/Running-HPI-on-an-Apache-HTTP-Server.
+
+1. Inside the project folder open the app folder.
+1. Verify the following configurations in `config/config-project.js`:
+  - Under app:
+    - openAnnotateURL - set to the full URL of OpenAnnotate if you are deploying OA.
+    - root - set to the root HPI url path.  Defaults to '/', but can be set to '/hpi' for example.
+  - Under security / docbases:
+    - list any repository that HPI will connect to.  This is irrelevant for Solr deployments but a required parameter nonetheless.
+
+### Solr Setup
+Please refer to the the <a href="https://github.com/tsgrp/OpenContent/wiki/Solr">Solr installation guide</a> for information on how to install Solr.
+
+### HPI Configuration
+In order for HPI to process any custom types properly, you must configure these types in the HPI Admin.  For more information see about [[Configuring a new instance]] of HPI and the [[HPI Administration Guide]].
+
+In general, you will have to:
+
+1. Create an Application Config
+1. In the admin, edit the Object Type Config (OTC), and add any folder and document types to the default OTC that you would like to view in HPI
+1. Create at least one trac with an appropriate search and stage config.
+1. Optionally, add additional tracs to segment types based on business functions.
+1. Configure dashlets, picklists, etc.
+
 ## Same Origin Policy
 Note that HPI must be exposed on the same port as OpenContent.  In other words, if the user access HPI using  `http://myserver:8080/hpi`, then HPI must make Ajax requests to OpenContent at: `http://myserver:8080/OpenContent`.  This is due to the [Same Origin Policy] (http://en.wikipedia.org/wiki/Same_origin_policy).  The easiest way to set this up is to install HPI and OpenContent to the same application server.  However, you could also deploy to different application servers but proxy all HPI and OpenContent requests through a web server such as Apache.  For example:
 
