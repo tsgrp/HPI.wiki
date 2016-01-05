@@ -29,6 +29,11 @@ Path | Permissions | Notes
 - This may change in the near future to be an automated WebScript
 - If you'd like, you can start off by installing the "Getting Started" ACP file.  See the official [installation guide](https://github.com/tsgrp/hpi/wiki/Installation-guide) for instructions.  The ACP is located in SVN under /trunk/setup/alfresco
 
+
+**Solr**
+
+Make sure your tomcat server is shut down. You must import existing configurations from `{hpiTrunk}/demo-setup/solr/configs` by copying all folders and files within this file path to `{tomcatHome}/configs` directory. When <a href="https://github.com/tsgrp/OpenContent/wiki/Building-OpenContent">building OpenContent</a> make sure you define where to locate these configurations.
+
 ## Setup Transformation Engine
 See [[Configuring Auto-Renditioning and Transformations for HPI]]
 
