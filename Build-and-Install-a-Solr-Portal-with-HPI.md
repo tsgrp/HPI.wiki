@@ -18,6 +18,7 @@ NOTE: Below OCHome will refer to where you downloaded OpenContent.
 1. In your override-placeholders.properties (located at: OCHome/projects/tsg/solr/overlays/{yourComputerName}/classes), be sure to set the following values:
 ```
 solr.solrUrl - This is the solr url that resulted from installing solr above.
+solr.basePath - This is the data folder within solr home, where items of a collection are placed after a migration.
 config.dictionaryFile - This is the path to your objectTypeConfig located at: HPIHome/demo-setup/solr/configs/ObjectTypeConfig/default
 config.requiredAttrsFile - This will be at the following path: OCHome/modules/tsg/2.hbase/classes/requiredAttrs.json
 restConfigService.rootpath - This is the path to your HPI Configs located at: HPIHome/demo-setup/solr/configs
