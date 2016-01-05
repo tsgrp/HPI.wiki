@@ -28,7 +28,7 @@ You can use the override-placeholders.properties in the sampleSolr overlay as a 
 
 **Building and Deploying HPI**
 
-1. Download the HPI soruce code. This location will be refered to as your HPIHome.
+1. Download the HPI source code. This location will be referred to as your HPIHome.
 1. Navigate to HPIHome/code/project/hpi-demo-solr and follow [these instructions](https://github.com/tsgrp/hpi/wiki/Building-and-Deploying-HPI-2.x-From-Source#environment-files) to set up your environment files.
 1. In your env folder create the following folder structure: ```\hpi-wrapper\hpi\src\main\webapp\WEB-INF\config```
 1. Copy the config.properties file over from the solrdemo environment folder (located in the same sub-folder path). Update the following two variables: ```ocURL and rootPath```
@@ -38,6 +38,6 @@ You can use the override-placeholders.properties in the sampleSolr overlay as a 
 ### Set up OpenMigrate Puma to Populate Solr
 
 1. Build OpenMigrate, follow the instructions [here](https://github.com/tsgrp/OpenMigrate/wiki/Building-OpenMigrate).
-1. Configure OpenMigrate to have a solr target.
+1. Configure OpenMigrate to have a solr target by following the instructions [here](https://github.com/tsgrp/OpenMigrate/wiki/Configuring-OpenMigrate)
 1. Set up a PUMA by following the instructions [here](https://github.com/tsgrp/OpenMigrate/wiki/Configuring-and-Running-an-OpenMigrate-PUMA).
 1. To execute a migration follow the steps [here](https://github.com/tsgrp/OpenMigrate/wiki/Executing-a-Migration).
