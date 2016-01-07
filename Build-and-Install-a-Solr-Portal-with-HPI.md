@@ -7,6 +7,9 @@
   ```
 1. Solr will start running on it's defalut port (8983). To check if it's running open a browser and navigate to http://localhost:8983/solr.
 
+For more details on building solr 5 refer to [this page](https://github.com/tsgrp/OpenContent/wiki/Solr-5-Installation).
+For details on building solr as a webapp using an instance of tomcat refer to [this page](https://github.com/tsgrp/OpenContent/wiki/Solr-Installation-with-Tomcat).
+
 ### Set up the OpenContent HPI Portal
 **Building and Deploying OpenContent**
 
@@ -20,7 +23,7 @@ NOTE: Below OCHome will refer to where you downloaded OpenContent.
 solr.solrUrl - This is the solr url that resulted from installing solr above.
 solr.basePath - This is the data folder within solr home, where items of a collection are placed after a migration.
 config.dictionaryFile - This is the path to your objectTypeConfig located at: HPIHome/demo-setup/solr/configs/ObjectTypeConfig/default
-config.requiredAttrsFile - This will be at the following path: OCHome/modules/tsg/2.hbase/classes/requiredAttrs.json
+config.requiredAttrsFile - This will be at the following path: OCHome/modules/tsg/2.solr/classes/requiredAttrs.json
 restConfigService.rootpath - This is the path to your HPI Configs located at: HPIHome/demo-setup/solr/configs
 ```
 You can use the override-placeholders.properties in the sampleSolr overlay as a reference.
@@ -33,6 +36,8 @@ You can use the override-placeholders.properties in the sampleSolr overlay as a 
 1. In your env folder create the following folder structure: ```\hpi-wrapper\hpi\src\main\webapp\WEB-INF\config```
 1. Copy the config.properties file over from the solrdemo environment folder (located in the same sub-folder path). Update the following two variables: ```ocURL and rootPath```
 1. Follow [these steps to deploy HPI](https://github.com/tsgrp/hpi/wiki/Building-and-Deploying-HPI-2.x-From-Source#deploying-hpi).
+
+You can refer to the sampleSolr env folder as a reference.
 
 
 ### Set up OpenMigrate Puma to Populate Solr
