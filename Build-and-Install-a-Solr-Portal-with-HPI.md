@@ -42,6 +42,6 @@ You can use the override-placeholders.properties in the sampleSolr overlay as a 
 ### Set up OpenMigrate Puma to Populate Solr
 
 1. Build OpenMigrate, follow the instructions [here](https://github.com/tsgrp/OpenMigrate/wiki/Building-OpenMigrate).
-1. Configure OpenMigrate to have a solr target by following the instructions [here](https://github.com/tsgrp/OpenMigrate/wiki/Configuring-OpenMigrate)
+1. Configure OpenMigrate to have a solr target by following the instructions [here].(https://github.com/tsgrp/OpenMigrate/wiki/Configuring-OpenMigrate)
 1. Set up a PUMA by following the instructions [here](https://github.com/tsgrp/OpenMigrate/wiki/Configuring-and-Running-an-OpenMigrate-PUMA).
 1. To execute a migration follow the steps [here](https://github.com/tsgrp/OpenMigrate/wiki/Executing-a-Migration).
