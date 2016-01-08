@@ -20,7 +20,7 @@ Follow these instructions to [build OpenContent](https://github.com/tsgrp/OpenCo
 NOTE: Below OCHome will refer to where you downloaded OpenContent. 
 
 1. Project path ```OCHome/projects/tsg/hpiSolr```
-1. In your override-placeholders.properties (located at: OCHome/projects/tsg/solr/overlays/{yourComputerName}/classes), be sure to set the following values:
+1. In your override-placeholders.properties (located at: OCHome/projects/tsg/hpiSolr/overlays/{yourComputerName}/classes), be sure to set the following values:
 ```
 solr.solrUrl - This is the solr url that resulted from installing solr above.
 solr.basePath - This is the data folder within solr home, where items of a collection are placed after a migration: `{solrHome}/solr-home/data`
