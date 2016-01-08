@@ -1,4 +1,7 @@
 ### Set up Solr Server
+For more details on building solr 5 refer to [this page](https://github.com/tsgrp/OpenContent/wiki/Solr-5-Installation).
+For details on building solr as a webapp using an instance of tomcat refer to [this page](https://github.com/tsgrp/OpenContent/wiki/Solr-Installation-with-Tomcat).
+
 1. Download Appache Solr from http://lucene.apache.org/solr/downloads.html. 
 1. Unzip the file and navigate to the bin directory.
 1. Open a command prompt and run the following command:
@@ -7,8 +10,7 @@
   ```
 1. Solr will start running on it's defalut port (8983). To check if it's running open a browser and navigate to http://localhost:8983/solr.
 
-For more details on building solr 5 refer to [this page](https://github.com/tsgrp/OpenContent/wiki/Solr-5-Installation).
-For details on building solr as a webapp using an instance of tomcat refer to [this page](https://github.com/tsgrp/OpenContent/wiki/Solr-Installation-with-Tomcat).
+
 
 ### Set up the OpenContent HPI Portal
 **Building and Deploying OpenContent**
@@ -27,19 +29,15 @@ config.requiredAttrsFile - This will be at the following path: {tomcatHome}/conf
 restConfigService.rootpath - This is the path to your HPI Configs located at: {tomcatHome}/configs
 ```
 You can use the override-placeholders.properties in the sampleSolr overlay as a reference.
-*Note: These folders and file configurations will be set up during the [solr 5 installation](https://github.com/tsgrp/OpenContent/wiki/Solr-5-Installation).*
 
 
 **Building and Deploying HPI**
 
 1. Download the HPI source code. This location will be referred to as your HPIHome.
-1. Navigate to HPIHome/code/project/hpi-demo-solr and follow [these instructions](https://github.com/tsgrp/hpi/wiki/Building-and-Deploying-HPI-2.x-From-Source#environment-files) to set up your environment files.
-1. In your env folder create the following folder structure: ```\hpi-wrapper\hpi\src\main\webapp\WEB-INF\config```
-1. Copy the config.properties file over from the solrdemo environment folder (located in the same sub-folder path). Update the following two variables: ```ocURL and rootPath```
+1. Navigate to HPIHome/code/project/solr and follow [these instructions](https://github.com/tsgrp/hpi/wiki/Building-and-Deploying-HPI-2.x-From-Source#environment-files) to set up your environment files.
+1. Copy and paste the `sampleSolr` folder and rename it to your computer name.
+1. Update the environment variables to your own. Make sure to rename the `sampleSolr.json` file to use your computer name. Make sure to update the `config.properties` file inside the `hpi-wrapper` folder structure.
 1. Follow [these steps to deploy HPI](https://github.com/tsgrp/hpi/wiki/Building-and-Deploying-HPI-2.x-From-Source#deploying-hpi).
-
-You can refer to the sampleSolr env folder as a reference.
-
 
 ### Set up OpenMigrate Puma to Populate Solr
 
