@@ -20,7 +20,7 @@ In HPI 2.2, the hpi_emailed relationship type changed slightly.  In the 2.2 code
 - Write up a quick Java main to query the objects and make the updates.
 - Make the updates via DQL.  In the past, we've used an excel spreadsheet to dump the data and generate the queries quickly.
 
-Note - double check your relation object values before executing these steps.  If you deployed as part of a TSG project, there's a chance you may not need to do anything.
+Note, double check your relation object values before executing these steps.  If you deployed as part of a TSG project, there's a chance you may not need to do anything.
 
 ### Max Search Results Feature
 If you plan on using the max search results feature in any of your tracs, follow the `server.ini` instructions on the installation guide in the [repository setup] (https://github.com/tsgrp/hpi/wiki/Installation-guide#repository-setup) section
