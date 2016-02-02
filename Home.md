@@ -31,6 +31,7 @@ When branching/tagging the wiki, please remove this statement and replace with t
 
 [[Information Needed to Build]]
 
+[[HPI Quick Search Guide]]
 
 ### Continuous Integration
 [[Continuous Integration]]
