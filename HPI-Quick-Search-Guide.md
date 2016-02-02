@@ -7,7 +7,7 @@ In general, HPI's quick search field is used to search document's full text as w
 Notes
 
 - Write this with non-technical terms (anyone looking at this should be able to read it, even if they don't know Java, Lucene syntax, etc.)
-- Include what the search actually looks for
+- Include what the search actually looks for (For alfresco - this would be full text and text properties)
 - Include detail on how OC processes the search.  For example - are wildcards automatically added?  What about double quotes?
 - Include some examples on common search scenarios
   - One word vs. multi-word searches
