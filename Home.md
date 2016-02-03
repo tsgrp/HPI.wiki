@@ -133,6 +133,8 @@ When branching/tagging the wiki, please remove this statement and replace with t
 
 [[Preventing Security Vulnerablities]]
 
+[[Development Troubleshooting and Tips]]
+
 ### Design Patterns
 The following should be considered required reading for analysts and developers. 
 
