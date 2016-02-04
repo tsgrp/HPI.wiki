@@ -131,6 +131,8 @@ When branching/tagging the wiki, please remove this statement and replace with t
 
 [[Localization]]
 
+[[Custom Routers]]
+
 [[Preventing Security Vulnerablities]]
 
 [[Development Troubleshooting and Tips]]
