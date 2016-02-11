@@ -16,7 +16,7 @@ You can go to http://www.hotdocs.com/products/hotdocs-developer to download the 
 1. Once your variables are set up and the form is saved, go back to the developer tool.
 1. Right click on your template and choose component manager.
 1. Select Component File Manager on the left.
-1. In the HotDocs Server tab make sure "Enable template for use with HotDocs Server" is checked and click OK.
+1. In the HotDocs Server tab make sure `Enable template for use with HotDocs Server` is checked and click OK.
 1. Right click on your template and choose Upload, then Save Locally
 1. Click on Save Locally and this will generate a `hdpgk` file, which will be uploaded to the repository later.
 
