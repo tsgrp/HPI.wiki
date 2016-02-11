@@ -5,6 +5,7 @@ HotDocs can be set up as an on-premise server or the cloud services can be used.
 
 ## How do I set it up?
 ### 1. Get a HotDocs developer account
+Sign up for a HotDocs developer account - you'll need a subscriber key and signing key for this to work.
 
 ### 2. Download HotDocs developer tools and create a template
 You can go to http://www.hotdocs.com/products/hotdocs-developer to download the HotDocs delevoper tool. This will install the developer tool that will manage the templates as well as a Microsoft Word add-on that allows you to work with HotDocs templates in Word. Once that is all installed:
