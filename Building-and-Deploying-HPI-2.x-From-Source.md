@@ -39,7 +39,7 @@ Scenario | HPI Project | OC Project
 --- | --- | ---
 HPI against Documentum. (Default repository is `hpi_dev_71` | dctm or wizard-dctm | hpiDctm or wizardDctm
 HPI against local Alfresco | alfresco or wizard-alfresco | hpiAlfresco or wizardAlfresco
-HPI against HBase | hpi-demo-hbase | hbase or wizardHbase
+HPI against HBase | hpi-demo-hbase | wizardHbase
 
 ### Organizing a New HPI Project
 
