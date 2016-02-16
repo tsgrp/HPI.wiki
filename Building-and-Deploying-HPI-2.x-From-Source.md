@@ -32,7 +32,16 @@ This will install the required node-modules for HPI.
 
 ## Development and Deployment
 
-### Organizing an HPI Project
+### Common build configurations
+For internal TSG development, the following projects are setup to use:
+
+Scenario | HPI Project | OC Project
+--- | --- | ---
+HPI against Documentum. (Default repository is `hpi_dev_71` | dctm or wizard-dctm | hpiDctm or wizardDctm
+HPI against local Alfresco | alfresco or wizard-alfresco | hpiAlfresco or wizardAlfresco
+HPI against HBase | hpi-demo-hbase | hbase or wizardHbase
+
+### Organizing a New HPI Project
 
 #### Project Folder
 Creating a project folder is simple:
