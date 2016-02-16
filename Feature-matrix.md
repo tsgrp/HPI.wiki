@@ -29,7 +29,7 @@ Notes:
 - Some fields have Options.  Example options include:
   - Textbox - min/max characters, Regex pattern validation
   - Autocomplete / Dropdown - Picklist, cascading settings
-  - Date boxes - allow user to type in date
+  - Date boxes - allow user to type in date.  As of HPI 2.4, calendar can be limited to past or future
 - <sup>1</sup> The computed control is read only.  It's value is derived from an admin defined pattern based on other attributes.  For example, if a policy folder has two attributes called `policy_num` and `policy_year` the object name can be computed from these attributes and automatically set to the pattern `{policy_num} - {policy_year}`.
 - <sup>2</sup> Support for allowing a user to type in the date field was added in HPI 2.4.
 - <sup>3</sup> The Textarea List control is a repeating text area that also appends an optional timestamp to the end of each entry.  Can only be applied to a repeating attribute.
@@ -41,7 +41,7 @@ Feature | Version | Documentum | Alfresco | Lucene/Solr
 Tableview | 2.1 | Yes | Yes | Yes
 Gridview | 2.1 | Yes, but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
 Listview | 2.1 | but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
-Search Facets | 2.1 / 2.4 - 'Amazon Style' |No - need to integrate with xPlore for facets | Yes | No, need to integrate with Lucene for facets
+Search Facets | 2.1 / 2.4 - 'Amazon Style' | Yes (2.5) | Yes | Yes (2.5)
 Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2)
 Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes | Yes (searches full text, object name and title)
 User Saved Search | 2.1 | Yes | Yes | No
@@ -71,6 +71,10 @@ Doc Viewer - PDF.js | 2.3 | Yes | Yes
 Doc Viewer - Video.js | 2.3 | Yes | Yes
 Doc Viewer - Image Viewer | 2.3 | Yes | Yes
 Doc Viewer - HTML Viewer | 2.3 | Yes | Yes
+View Doc from Link<sup>1</sup> | 2.5 | Yes | Yes
+
+Notes:
+- <sup>1</sup> HPI has always had the ability to view documents using a stage link, but this feature was added to stream a document back directly outside of the HPI stage.
 
 ### OpenContent Actions
 
@@ -98,11 +102,13 @@ Checkin | 2.1 | Yes | Yes | N/A
 Checkout | 2.1 | Yes | Yes | N/A
 Close Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A
+Combine PDF - save to repo | 2.5 | Yes | Yes | N/A
 Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Complete Task <sup>3</sup> | 2.1 | No | No | No
 Create Doc from Template | 2.4 | Not Tested | Yes | N/A
 Create Folder | 2.1 | Yes | Yes | No
+Create Folder (Bulk from Spreadsheet) | 2.4 | Not Tested | Yes | N/A
 Create Folder (No Context) | 2.1 | Yes | Yes | No
 Create Related Form <sup>1</sup> | 2.1 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No
 Create Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
@@ -144,7 +150,8 @@ Send Notification - Folder | 2.2 | Yes | Yes | N/A
 Send to Docusign | 2.4 | Yes (return not yet implemented) | Yes | N/A
 Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Set Effective Dates (From Collection) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
-Set Rendition | 2.3 | Yes | Yes | N/A
+Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A
+Set Rendition (Request re-render) | 2.5 | No | Yes | N/A
 Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No
 Split PDF | 2.4 | No (close - just needs relationships set up) | Yes | N/A
 Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
