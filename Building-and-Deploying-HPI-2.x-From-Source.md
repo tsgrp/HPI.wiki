@@ -32,8 +32,8 @@ This will install the required node-modules for HPI.
 
 ## Development and Deployment
 
-### Common build configurations
-For internal TSG development, the following projects are setup to use:
+### Common Development Build Projects
+For internal TSG development, the following projects are typically used:
 
 Scenario | HPI Project | OC Project
 --- | --- | ---
