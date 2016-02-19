@@ -3,7 +3,7 @@ Welcome to the HPI wiki!
 This is the current and latest version of the Wiki for the latest and greatest version of HPI.
 
 ## Product Documentation
-[[HPI High Level Design]]
+[HPI High Level Design](https://github.com/tsgrp/hpi/wiki/HPI-High-Level-Design/c1bcff105b272dba277e95ab959f183d9f315903)
 
 [[HPI Installation Requirements]]
 
