@@ -1,5 +1,3 @@
-Test update - 2.4 only?
-
 ## Introduction
 TSG's High Performance Interface (HPI) is a user-facing application that connects to an Enterprise Content Management (ECM) repository.  HPI communicates with [OpenContent](https://github.com/tsgrp/OpenContent) to execute all repository code.  In this way, HPI does not know of the ECM implementation and can be run against multiple back-end repositories.
 
