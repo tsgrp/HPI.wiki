@@ -27,3 +27,26 @@ Create this file: `shared/classes/opencontent-override-placeholders.properties' 
 Create this file: ```ALFRESCO_HOME/tomcat/shared/classes/alfresco/extension/module/com.tsgrp.opencontent/opencontent-override-placeholders.properties```
 
 The directory matters here as we load OpenContent as a submodule of Alfresco and we want to treat the configuration files the same way.
+
+To enable external properties, include `opencontent-override-placeholders.properties` like below in your PropertyPlaceholderConfigurer bean in your project's module-context.xml.
+
+```bash
+    <bean class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
+        <property name="order" value="1" />
+        <property name="locations">
+            <list>
+                <value>classpath:@propBase@wizard-alfresco-defaults.properties</value>
+                <value>classpath:@propBase@universal-defaults.properties</value>
+                <value>classpath:@propBase@project-placeholders.properties</value>
+                <value>classpath:@propBase@override-placeholders.properties</value>
+                <!--  OC overrides  -->
+                <value>classpath:@externalPropBase@opencontent-override-placeholders.properties</value>
+            </list>
+        </property>
+        <!-- if one of the default files isn't found, don't freak out... keep calm and carry on -->
+        <property name="ignoreResourceNotFound" value="true" />
+        <!-- Allow other PropertyPlaceholderConfigurer to run as well -->
+        <property name="ignoreUnresolvablePlaceholders" value="true" />
+    </bean>
+```
+
