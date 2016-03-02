@@ -54,6 +54,8 @@ transformserver.password=pwd-here
 transformserver.url=http://mytransserver:8080/transformation-server
 ```
 
+As with the internal transformer section above, any type that should be auto-transformed should have the `tsg:renditioned` aspect set as mandatory.
+
 ## Documentum
 No updates to HPI or OpenContent are necessary.  
 
