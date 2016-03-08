@@ -67,7 +67,7 @@ See the HPI install instructions above, keeping in mind the following notes:
 After installing OpenContent and HPI, follow these steps to get started using HPI:
 
 1. Create the /hpi folder and associated subfolders.  This can be done in one of two ways - run a setup script to create blank folders, or import an ACP from another system.
-1. If you're starting from scratch, run the HPI setup script by opening a browser window and going to the URL below.  Enter admin credentials to execute the script:
+1. If you're starting from scratch, or if your ACP only contains HPI configs and not the entire folder structure, run the HPI setup script by opening a browser window and going to the URL below.  Enter admin credentials to execute the script:
   * Alfresco 5.x: `http://${alf-tomcat-server}:${alf-tomcat-port}/alfresco/s/hpi/setup`
   * Alfresco 4.x: `http://${alf-tomcat-server}:${alf-tomcat-port}/alfresco/service/hpi/setup`
 1. If you have an hpi.acp, follow these instructions to install the ACP for Alfresco 4.x:
@@ -77,7 +77,7 @@ After installing OpenContent and HPI, follow these steps to get started using HP
   1. Choose the hpi.acp from the setup folder you downloaded above and click 'OK'
   1. This will add the files in the to the following folder structure:
 1. In Alfresco 5.x, the ACP importer is no longer available through the /alfresco webapp. Install the ACP using https://addons.alfresco.com/addons/importexport-acpzip-share or with your preferred method.
-1. If you imported an ACP, run the HPI setup script as described above.  This will create the `hpi_administrators` group.
+1. If you imported an ACP containing the full folder structure, run the HPI setup script as described above.  This will create the `hpi_administrators` group.
 1. Login to Alfresco Share as an administrator.  Add at least one user to the `hpi_administrators` group.
 1. Navigate to `http://{alfresco-server}:{alfresco-port}/hpi` and log into HPI as an hpi_administrator
 1. Follow the HPI Configuration instructions above and visit the [[HPI Administration Guide]].
