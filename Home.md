@@ -1,6 +1,6 @@
 Welcome to the HPI wiki!
 
-This is the current and latest version of the Wiki for the latest and greatest version of HPI.
+This is the current and latest version of the Wiki for the latest and greatest version of HPI (2.5).
 
 ## Product Documentation
 [[HPI High Level Design]]
