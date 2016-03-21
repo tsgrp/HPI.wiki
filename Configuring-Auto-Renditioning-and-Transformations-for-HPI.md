@@ -5,10 +5,11 @@ When configured properly, OpenContent will automatically generate PDF renditions
 ```
 ooo.enabled=true
 ooo.port=8100
+#Optional - turn on Jod converter
 jodconverter.enabled=true
 jodconverter.portNumbers=8101
 ```
-2 - Also add the following to alfresco-global.properties:
+2 - If you are using the Jod converter, add the following to alfresco-global.properties:
 ```
 ### HPI - Configure auto renditioning for Office mimetypes
 content.transformer.complex.JodConverter.PdfBox.extensions.xlsm.txt.supported=true
