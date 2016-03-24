@@ -10,8 +10,7 @@ All items should be either labeled as `issue` or `enhancement` as appropriate.  
 Use other labels as appropriate.  If you think a new label is needed, talk to the HPI Product Manager.  
 
 **Other Notes**
-- The `High Priority` label should be used sparingly.  In general, High Priority issues should be assigned and should be actively worked on.
-- Do not label an item both `Documentum` and `Alfresco` because the issue affects both platforms.  These tags should only be used when an item only affects Documentum _or_ Alfresco.  If we started tagging items that affected both with these labels, 95% of the issues would be tagged with both, making filtering impossible.
+- The `High Priority` label is used to denote an issue that will prevent us from pushing code to our Release environments.  - Do not label an item both `Documentum` and `Alfresco` because the issue affects both platforms.  These tags should only be used when an item only affects Documentum _or_ Alfresco.  If we started tagging items that affected both with these labels, 95% of the issues would be tagged with both, making filtering impossible.
 - The `Active Wizard` tag should be used for items that are related to Active Wizard functionality, but are really part of HPI.  For example, issues with any of the Active Wizard actions in HPI would be tagged as `Active Wizard`.
 
 ## Item Priority
