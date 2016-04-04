@@ -200,6 +200,7 @@ Once your picklist is created, a select box allows you to choose the Picklist Lo
 - **Normal** - When the view is rendered, the picklist's values will be queries.  While this ensures the most up-to-date information, very large picklists or many picklists on a single view can cause the application to slow down.
 - **Async** - Picklist values are not queried until the user enters three characters OR the dropdown arrow is clicked (see below for more information about the dropdown arrow).  Values are filtered on the server side, so your picklist query needs to account for this.  Async picklists are recommended for very large picklists or cases where you have a lot of picklists on a view at once.  See below for more information about asych picklists.
 - **Cache at Login** - Picklist values will be cached at login and will remain in browser memory until the user logs out.  This means that cascading picklists cannot be cached.  Large picklists should not use this setting.
+  - Note: see https://github.com/tsgrp/HPI/issues/1057
 
 ### Configuring a Picklist on a Form
 1. In Form Config, select a form and click/add the Object Type you would like to work on.
