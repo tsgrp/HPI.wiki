@@ -1,6 +1,6 @@
 Users in the `hpi_administrators` group may update HPI configurations as described below.
 
-## HPI 2.3
+## HPI Administration
 Login to HPI as an HPI Administrator.  Navigate to the admin and visit the following sections:
 
 ### Application Config
