@@ -13,7 +13,7 @@ This has been seen when javascript code gets stuck in an infinite loop. Breakpoi
  **Further Questions?** Ask Bradley W.
 
 # Full Page Reload when running Unit Tests?
-** Solution:** 
+**Solution:** 
 
 
 console.profile('cause of reload');
