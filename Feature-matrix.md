@@ -222,6 +222,8 @@ Note: currently, only features added in Sept 2015 and after are listed here.
 Feature | Version | Documentum | Alfresco
 --- | --- | --- | ---
 Form Micro States | 2.4 | Yes | Not Tested
+Launch Form From Folder | 2.5 | Not Tested | Yes
+Attach Document from Folder | 2.5 | Not Tested | Yes
 
 ### Other General HPI Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
