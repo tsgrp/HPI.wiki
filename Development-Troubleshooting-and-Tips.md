@@ -25,11 +25,12 @@ window.addEventListener('beforeunload', function() {
 });
 
 If the reload you're looking for happens, you should be taken to the "Sources" view of Chrome Devtools with the app paused at the debugger line.
-1. 2.  Navigate to "Profiles" tab and choose the "Charts" view.
-1. 3.  Command+F and search for "location".
-1. 4.  Use the up and down arrows in the search box to jump to the last occuring matches for that phrase.
-1. 5.  Hit enter in the search field to jump to the match.
-1. 6.  Look back through the call stack for code you recognise.
+
+2.  Navigate to "Profiles" tab and choose the "Charts" view.
+3.  Command+F and search for "location".
+4.  Use the up and down arrows in the search box to jump to the last occuring matches for that phrase.
+5.  Hit enter in the search field to jump to the match.
+6.  Look back through the call stack for code you recognise.
 
  **Found when**: Unit tests are failing.
  
