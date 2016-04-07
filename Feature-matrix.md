@@ -66,7 +66,8 @@ Folder Tags | 2.1 | Yes | Yes (2.2)
 Query-based Relationships | 2.2 | Yes | Yes
 Relation-based Relationships | 2.1 | Yes | Yes
 Show Annotated PDF | 2.1 | Yes | Yes
-View All Documents / Recent Documents | 2.2 | Yes | Yes
+View All Documents | 2.2 | Yes | Yes
+View All Documents - Date Filtering | 2.5 | Yes | Yes
 Doc Viewer - PDF.js | 2.3 | Yes | Yes
 Doc Viewer - Video.js | 2.3 | Yes | Yes
 Doc Viewer - Image Viewer | 2.3 | Yes | Yes
@@ -202,6 +203,7 @@ Feature | Version | Documentum | Alfresco | Lucene/Solr
 Manage Saved Searches | 2.4 | Yes | Yes | N/A
 Clear Table View Column Preferences | 2.4 | Yes | Yes | Not Tested
 Clear Dashlet Order Preferences | 2.4 | Yes | Yes | N/A
+Execute Saved Search and Return Excel Results | 2.5 | Not Tested | Yes | Not Tested
 
 ### HPI Indexer
 The HPI indexer has only been implemented on Alfresco, so this section will be pretty simple for now.
@@ -225,6 +227,7 @@ Form Micro States | 2.4 | Yes | Not Tested
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
 Custom Header Links | 2.4 | Yes | Yes | Yes | Yes
+Custom Header Link Icons | 2.5 | Yes | Yes | Yes | Yes
 Group Admin | 2.4 | No | No | No | Yes
 Picklist - Simple (Admin defined adhoc) | 2.4 | Yes | Yes | Yes | Yes
 Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | Yes (via SQL) | ???
