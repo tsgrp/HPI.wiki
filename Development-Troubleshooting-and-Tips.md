@@ -35,3 +35,10 @@ If the reload you're looking for happens, you should be taken to the "Sources" v
  **Found when**: Unit tests are failing.
  
  **Further Questions?** Ask Bradley W.
+
+# Cannot create JDBC class of '' for connect URL 'null'?
+This has been seen starting up an Alfresco instance. This error usually means that the build.gradle file used to build this project defines a version different from the one you are using.
+
+ **Found when**: Kicking off Alfresco, during the core of Alfresco startup.
+ 
+ **Further Questions?** Ask Bradley W.
