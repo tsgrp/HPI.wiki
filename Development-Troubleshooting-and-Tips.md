@@ -15,7 +15,6 @@ This has been seen when javascript code gets stuck in an infinite loop. Breakpoi
 # Full Page Reload when running Unit Tests?
  Solution: 
 
-1. Add the following code to the bottom of mockjquery.js ,and run your unit tests in localhost:9876 with your debugger open.
 
 console.profile('cause of reload');
 
@@ -26,6 +25,7 @@ window.addEventListener('beforeunload', function() {
 
 If the reload you're looking for happens, you should be taken to the "Sources" view of Chrome Devtools with the app paused at the debugger line.
 
+1. Add the following code to the bottom of mockjquery.js ,and run your unit tests in localhost:9876 with your debugger open.
 2.  Navigate to "Profiles" tab and choose the "Charts" view.
 3.  Command+F and search for "location".
 4.  Use the up and down arrows in the search box to jump to the last occuring matches for that phrase.
