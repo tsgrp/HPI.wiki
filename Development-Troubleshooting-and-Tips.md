@@ -41,4 +41,4 @@ This has been seen starting up an Alfresco instance. This error usually means th
 
  **Found when**: Kicking off Alfresco, during the core of Alfresco startup.
  
- **Further Questions?** Ask Bradley W.
+ **Further Questions?** Ask Rene S.
