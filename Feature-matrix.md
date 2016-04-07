@@ -41,7 +41,7 @@ Feature | Version | Documentum | Alfresco | Lucene/Solr
 Tableview | 2.1 | Yes | Yes | Yes
 Gridview | 2.1 | Yes, but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
 Listview | 2.1 | but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
-Search Facets | 2.1 / 2.4 - 'Amazon Style' | Yes (2.5) | Yes | Yes (2.5)
+Search Facets | 2.1 | Yes (2.4) | Yes | Yes (2.4)
 Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2)
 Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes | Yes (searches full text, object name and title)
 User Saved Search | 2.1 | Yes | Yes | No
@@ -223,7 +223,7 @@ Feature | Version | Documentum | Alfresco
 --- | --- | --- | ---
 Form Micro States | 2.4 | Yes | Not Tested
 
-### Other HPI Features
+### Other General HPI Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
 Custom Header Links | 2.4 | Yes | Yes | Yes | Yes
@@ -234,6 +234,16 @@ Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | 
 Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)| Yes (need to write endpoint code)
 Picklist - Data Dictionary | 2.1 | No | Yes | No | No
 Picklist - JSON | 2.3 | Yes | Yes | Yes | Yes
+
+### Other Search Features
+Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
+--- | --- | --- | --- | --- | ---
+Client Side Faceting | 2.4 | Yes | Yes | Yes | Yes
+Custom Icon Display | 2.5 | Yes | Yes | Yes | Yes
+
+### Other Stage Features
+Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
+--- | --- | --- | --- | --- | ---
 MSG Email Processing Upon Import - [see here] (https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | No
 Tag Tracking Folders | 2.4 | No | Yes | N/A | No
 
@@ -246,8 +256,6 @@ English | 2.1
 French | 2.4
 
 Note - Localization is currently in progress for other languages.
-
-
 
 ### Removed Actions and Features
 
