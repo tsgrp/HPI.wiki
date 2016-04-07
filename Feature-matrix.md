@@ -126,6 +126,7 @@ Export Search Results | 2.1 | Yes | Yes | Yes
 Edit Doc with Google Docs | 2.3 | No | Yes | No
 Folder Notes | 2.1 | Yes | Yes (2.2) | No
 Generate Contract | 2.4 | No | Yes | No
+Get Document Link<sup>9</sup> | 2.5 | Yes | Yes | N/A
 Manage Relationships | 2.3 | Yes | Not Tested | N/A
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A
@@ -178,6 +179,9 @@ Notes:
 - <sup>6</sup> OpenCapture currently is only supported on the Plugin version of Dynamsoft Image Capture Suite (ICS).  This means that OpenCapture will only work on Chrome and Firefox.  Internet Explorer support will only be available if we [implement the ActiveX version](https://github.com/tsgrp/hpi/issues/397) of ICS.
 - <sup>7</sup> As of HPI 2.4, the unaquire task action only works for non-Active Wizard workflows.  AW task support will be added upon client request.
 - <sup>8</sup> As of HPI 2.4, Document Notes are now repeating.  In other words, a note can be attached to more than one document.
+- <sup>9</sup> Previous to the Get Document Link action, you could always copy and past the URL in the stage to return to a document.  However, with this action, HPI can generate a link that:
+  - Is tied to a specific version OR to a certain attribute value (Ex: the Effective Version)
+  - Is streamed directly to the user, rather than viewed in the stage.  As of 2.5, streaming is the only option.  Stage support could be added at a future time.
 
 ### HPI Dashboard
 Feature | Version | Documentum | Alfresco | Lucene/Solr
