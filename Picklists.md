@@ -81,7 +81,9 @@ Basic set-up for all entries should be in the following format:
 `lucene|labelColumn,valueColumn|query|sortAttr`
 
 Or, to create a label by concatenating multiple attributes: 
+
 `lucene|labelAttr0+' '+labelAttr1+' '+labelAttr2,valueColumn|query|sortAttr`
+
 where the quotes can include any string to concatenate between attributes.
 
 In the above setup there are four parts:
