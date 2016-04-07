@@ -80,6 +80,10 @@ Basic set-up for all entries should be in the following format:
 
 `lucene|labelColumn,valueColumn|query|sortAttr`
 
+Or, to create a label by concatenating multiple attributes: 
+`lucene|labelAttr0+' '+labelAttr1+' '+labelAttr2,valueColumn|query|sortAttr`
+where the quotes can include any string to concatenate between attributes.
+
 In the above setup there are four parts:
 
 1. The language to use for searching - currently only lucene queries are supported.
@@ -100,6 +104,8 @@ Here is an example OC picklist using lucene:
 			<entry key="wildCardCharPicklist" value="lucene|cm:name|TYPE:cm\:content AND @cm\:name:ban*"/>
 			<!-- selects cm:name (label and value) for all objects of type cm:content that contain the phrase 'banana' in their name and sorts the results by cm:modified. -->
 			<entry key="sortPicklist" value="lucene|cm:name,sys:node-uuid|TYPE:cm\:content AND @cm\:name:'banana'|cm:modified"/>
+			<!-- selects cm:firstName and cm:lastName as label and cm:userName as value for all objects of type cm:person sorted by cm:lastName -->
+			<entry key="concatenatedPicklist" value="lucene|cm:firstName+' '+cm:lastName,cm:userName|TYPE:cm\:person|cm:lastName"/>
 		</map>
 	</property>
 </bean>
