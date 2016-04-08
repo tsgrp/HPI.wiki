@@ -53,7 +53,7 @@ Notes:
 - <sup>1</sup> Although we have not implemented searching on all document versions for Alfresco, this is not an issue for the Compliance Solution module in the Active Wizard.  This is because every major version is a new node in the repository.  See [[TSG Compliance Solution]] for more information.
 - <sup>2</sup>The Advanced Search module allows users to search on attributes and choose whether the values are AND'ed or OR'd.  
 
-### HPI Stage (sometimes called the HPI Desktop)
+### HPI Stage
 Notes:
 
 - Items here are for features of the stage that are not OpenContent Actions.  See below for OC Action support.
