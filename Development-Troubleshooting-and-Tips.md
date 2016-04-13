@@ -42,3 +42,10 @@ This has been seen starting up an Alfresco instance. This error usually means th
  **Found when**: Kicking off Alfresco, during the core of Alfresco startup.
  
  **Further Questions?** Ask Rene S.
+
+# Unable to reach any page but login on a Documentum HPI project?
+This has been seen after starting up a Documentum project and hitting the HPI login page, failing to successfully log in with a validated user. No stack trace is available on the tomcat logs and no pertinent console errors show up.
+ **Found when**: Attempting to log into HPI when using a Documentum based project.
+ **Solutions**: * The app.root variable isn't being set properly in the HPI config.js file.
+ 
+ **Further Questions?** Ask Rene S.
