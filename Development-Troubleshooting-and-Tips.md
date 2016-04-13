@@ -45,6 +45,7 @@ This has been seen starting up an Alfresco instance. This error usually means th
 
 # Unable to reach any page but login on a Documentum HPI project?
 This has been seen after starting up a Documentum project and hitting the HPI login page, failing to successfully log in with a validated user. No stack trace is available on the tomcat logs and no pertinent console errors show up.
+
  **Found when**: Attempting to log into HPI when using a Documentum based project.
  
  **Solutions**:
