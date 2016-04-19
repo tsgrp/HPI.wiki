@@ -26,9 +26,7 @@ Path | Permissions | Notes
 /hpi/Templates | Inherit permissions. | HPI 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
 /hpi/user | Do not inherit permissions.  EVERYONE - Coordinator | 
 *Notes:*
-- This may change in the near future to be an automated WebScript
-- If you'd like, you can start off by installing the "Getting Started" ACP file.  See the official [installation guide](https://github.com/tsgrp/hpi/wiki/Installation-guide) for instructions.  The ACP is located in SVN under /trunk/setup/alfresco
-
+- The initial HPI folder structure can be automatically created via a webscript.  See the official [installation guide](https://github.com/tsgrp/hpi/wiki/Installation-guide#hpi-1) for instructions.
 
 **Solr**
 
