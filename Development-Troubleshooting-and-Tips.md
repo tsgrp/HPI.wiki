@@ -52,3 +52,12 @@ This has been seen after starting up a Documentum project and hitting the HPI lo
  * The app.root variable isn't being set properly in the HPI config.js file.
  
  **Further Questions?** Ask Rene S.
+
+# AlfrescoRuntimeException: aclchangesets return status:404
+This error occurs when Solr cannot successfully communicate with Alfresco because Solr cannot find the specified endpoint. This is usually due to Alfresco failing to startup for one reason or another (check earlier in the Alfresco logs to find the offending class, context file, config, etc) and not due to anything Solr related usually. It's a bit of a red herring!
+
+**Found when**: Starting up Alfresco
+
+**Solution**: Check the Alfresco log for the source of the error preventing Alfresco from starting properly.
+
+**Further Questions?** Ask Devin S. (Devin[0])
