@@ -3,7 +3,7 @@ Unit testing in HPI is done with the [Jasmine](http://jasmine.github.io/) testin
 
 Karma is the test runner. Specifically grunt-karma the grunt plugin for Karma.
 
-For more information on writing unit tests, see [this page](https://github.com/tsgrp/hpi/wiki/Unit-Tests)
+For more information on writing unit tests, see [this page](https://github.com/tsgrp/HPI/wiki/Writing-Unit-Tests)
 
 ## Running Tests
 ### Browser
