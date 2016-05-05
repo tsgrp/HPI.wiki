@@ -19,3 +19,5 @@
 1. Select the action.
 1. Enter the ClientId and the Redirect URL from the newly registered Application. (for the CancelCheckout action select "yes" on the slider asking whether or not to check OneDrive).
 1. Click Save Config.
+
+[[https://github.com/tsgrp/HPI/blob/master/wiki-images/onedrive-hpi.png]]
