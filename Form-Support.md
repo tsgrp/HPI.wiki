@@ -1,4 +1,4 @@
-Here's a handy template for injecting a Form Support view and abstracting avay all of the knockout.
+Here's a handy template for injecting a Form Support view and abstracting away all of the knockout.
 
 JS:
 ```javascript
