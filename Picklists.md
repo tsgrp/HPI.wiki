@@ -163,13 +163,19 @@ For example, to get users in the Wizard Contributors group, you could define an 
 <entry key="wizardContributors" value="usersInGroup|GROUP_wizard_contributors"/>
 ```
 
-As of this writing (May 2016), there's no control over the picklist label/value or sorting.  The label is always `FirstName LastName`, the value is always `userId` and the sorting is however `serviceRegistry.getAuthorityService().getContainedAuthorities()` returns users.
+As of this writing (May 2016), there's no control over the picklist label/value or sorting.  The defaults are:
+
+- Label = `FirstName LastName`
+- Value = `userId` 
+- Sorting = however `serviceRegistry.getAuthorityService().getContainedAuthorities()` returns users
+- Depth - users in the given group and any subgroup are returned
 
 In the future, we could expand the syntax of the picklist to allow the following configurations:
 
 1. What label column to use (or combination of columns - like `firstName + " " + lastName` as in lucene picklists)
 1. What value column to use
 1. What column to sort on
+1. Whether or not to get users in the immediate group only or include subgroups
 
 ### Solr/HBase OC Picklists
 When running OC for HBase or a Solr Portal, you can configure picklists in a manner relatively similar to Alfresco.  The key difference being that, while in Alfresco we use the Lucene Query Language, when running in HBase or directly on Solr, we simply use Solr's base query syntax.  A few examples follow, but [Solr's own documentation](https://wiki.apache.org/solr/SolrQuerySyntax) is more thorough.
