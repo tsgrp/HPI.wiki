@@ -150,8 +150,26 @@ For example, say we change the above datalist to be a cascading list from a 'reg
 <entry key="regions" value="datalist|Business Departments"/>
 <entry key="businessDepartments" value="datalist|Business Departments|cva:2LevelLabel,cva:2LevelValue|TYPE:cva\:2LevelValueAssistanceListItem AND @cva\:1LevelValue:&quot;$myApp_region$&quot;"/>
 ```
-
 In the above query, the $ prefixed tokens should refer to the `OC Name` of the attribute you're cascading from.
+
+#### Users in Group Picklists
+Alfresco does not provide an easy way to query for users in a group.  So, a `usersInGroup` picklist was created to provide this ability.  The syntax is simple:
+
+`usersInGroup|groupName`
+
+For example, to get users in the Wizard Contributors group, you could define an OC picklist like the following:
+
+```xml
+<entry key="wizardContributors" value="usersInGroup|GROUP_wizard_contributors"/>
+```
+
+As of this writing (May 2016), there's no control over the picklist label/value or sorting.  The label is always `FirstName LastName`, the value is always `userId` and the sorting is however `serviceRegistry.getAuthorityService().getContainedAuthorities()` returns users.
+
+In the future, we could expand the syntax of the picklist to allow the following configurations:
+
+1. What label column to use (or combination of columns - like `firstName + " " + lastName` as in lucene picklists)
+1. What value column to use
+1. What column to sort on
 
 ### Solr/HBase OC Picklists
 When running OC for HBase or a Solr Portal, you can configure picklists in a manner relatively similar to Alfresco.  The key difference being that, while in Alfresco we use the Lucene Query Language, when running in HBase or directly on Solr, we simply use Solr's base query syntax.  A few examples follow, but [Solr's own documentation](https://wiki.apache.org/solr/SolrQuerySyntax) is more thorough.
