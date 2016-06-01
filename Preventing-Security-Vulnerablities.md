@@ -8,7 +8,7 @@ The main way a XSS vulnerability is introduced, is if we take user input, and wi
 
 Luckily many of the libraries we use are well-aware of and prepared for these vulnerabilities.  Handlebars, as its main job is drop content into the DOM, does plenty of its own validation and cleaning the values being serialized as does jQuery when using the $.text() method.  So for the most part, keeping our secure is already taken care of, but there are some cases we have to watch out for.
 
- If at possible avoid using $.html() or JavaScript's .innerHtml() methods in combination with user input, or text that is pulled from the DOM.  If avoidance isn't possible use Handlebar's nice, Handlebars.Utils.escapeExpression() method on any potentially user controlled variables, before passing them to $.html() / .innerHtml().
+ If at possible avoid using $.html() or JavaScript's .innerHtml() methods in combination with user input, or text that is pulled from the DOM.  The above also applies to using Handlebar's Helpers functions to insert more dynamic html into the template. If avoidance isn't possible use Handlebar's nice, Handlebars.Utils.escapeExpression() method on any potentially user controlled variables, before passing them to $.html() / .innerHtml() / A Handlebar's Helper.
 
 We also need to be waring of these same issues when writing content into any DOM element's "src", "href" or "background" attribute, even if its not from an $.html call.  Any tag which causes a redirect or a resource to load could be a risk, so even div's "style" attributes would potentially be vulnerable. 
 
