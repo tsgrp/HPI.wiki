@@ -10,7 +10,37 @@ Luckily many of the libraries we use are well-aware of and prepared for these vu
 
  If at possible avoid using $.html() or JavaScript's .innerHtml() methods in combination with user input, or text that is pulled from the DOM.  The above also applies to using Handlebar's Helpers functions to insert more dynamic html into the template. If avoidance isn't possible use Handlebar's nice, Handlebars.Utils.escapeExpression() method on any potentially user controlled variables, before passing them to $.html() / .innerHtml() / A Handlebar's Helper.
 
-We also need to be waring of these same issues when writing content into any DOM element's "src", "href" or "background" attribute, even if its not from an $.html call.  Any tag which causes a redirect or a resource to load could be a risk, so even div's "style" attributes would potentially be vulnerable. 
+We also need to be wary of these same issues when writing content into any DOM element's "src", "href" or "background" attribute, even if its not from an $.html call.  Any tag which causes a redirect or a resource to load could be a risk, so even div's "style" attributes would potentially be vulnerable. 
+
+While many of our libraries guard us from most XSS vulnerabilities, here's a longer list of things be extra careful when using:
+
+    Write raw HTML, e.g.:
+        document.write(…)
+        document.writeln(…)
+        document.body.innerHtml=…
+    Directly modifying the DOM (including DHTML events), e.g.:
+        document.forms[0].action=… (and various other collections)
+        document.attachEvent(…)
+        document.create…(…)
+        document.execCommand(…)
+        document.body. … (accessing the DOM through the body object)
+        window.attachEvent(…)
+    Replacing the document URL, e.g.:
+        document.location=… (and assigning to location’s href, host and hostname)
+        document.location.hostname=…
+        document.location.replace(…)
+        document.location.assign(…)
+        document.URL=…
+        window.navigate(…)
+    Opening/modifying a window, e.g.:
+        document.open(…)
+        window.open(…)
+        window.location.href=… (and assigning to location’s href, host and hostname)
+    Directly executing script, e.g.:
+        eval(…)
+        window.execScript(…)
+        window.setInterval(…)
+        window.setTimeout(…)
 
 
 ### Coming soon CRLF Injection vulnerabilities:
