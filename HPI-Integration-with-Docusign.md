@@ -80,5 +80,14 @@ Ensure the following bean reads in `universal-defaults` and `project-placeholder
 </bean>
 ```
 
+### Run job immediately
+Since the job is typically configured to run every hour, it's sometimes necessary to force the job to run for testing.  First, see this page for instructions on how to execute jobs in alfresco: https://github.com/tsgrp/ActiveWizard/wiki/How-to-Trigger-Jobs
+
+The docusign job is located in a slightly different area.  Navigate to: MBeans tab -> Alfresco -> Schedule -> DEFAULT -> MonitoredChronTrigger
+
+The job will be listed below this section.  By default, it's called `hpi-docusign-retrieve-job`
+
+
+
 ## TSG DocuSign Sandboxes
 See the following file on TSGDEMOWEB2 for information on the different DocuSign sandbox environments: `D:\docusign-info.txt`
