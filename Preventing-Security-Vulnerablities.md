@@ -14,33 +14,33 @@ We also need to be wary of these same issues when writing content into any DOM e
 
 While many of our libraries guard us from most XSS vulnerabilities, here's a longer list of things be extra careful when using:
 
-* +Write raw HTML, e.g.:
-*    -document.write(…)
-*    -document.writeln(…)
-*    -document.body.innerHtml=…
-* +Directly modifying the DOM (including DHTML events), e.g.:
-*    -document.forms[0].action=… (and various other collections)
-*    -document.attachEvent(…)
-*    -document.create…(…)
-*    -document.execCommand(…)
-*    -document.body. … (accessing the DOM through the body object)
-*    -window.attachEvent(…)
-* +Replacing the document URL, e.g.:
-*    -document.location=… (and assigning to location’s href, host and hostname)
-*    -document.location.hostname=…
-*    -document.location.replace(…)
-*    -document.location.assign(…)
-*    -document.URL=…
-*    window.navigate(…)
-* +Opening/modifying a window, e.g.:
-*    -document.open(…)
-*    -window.open(…)
-*    -window.location.href=… (and assigning to location’s href, host and hostname)
-* +Directly executing script, e.g.:
-*    -eval(…)
-*    -window.execScript(…)
-*    -window.setInterval(…)
-*    -window.setTimeout(…)
+* Write raw HTML, e.g.:
+* *    document.write(…)
+* *    document.writeln(…)
+* *    document.body.innerHtml=…
+* Directly modifying the DOM (including DHTML events), e.g.:
+* *    document.forms[0].action=… (and various other collections)
+* *    document.attachEvent(…)
+* *    document.create…(…)
+* *    document.execCommand(…)
+* *    document.body. … (accessing the DOM through the body object)
+* *    window.attachEvent(…)
+* Replacing the document URL, e.g.:
+* *    document.location=… (and assigning to location’s href, host and hostname)
+* *    document.location.hostname=…
+* *    document.location.replace(…)
+* *    document.location.assign(…)
+* *    document.URL=…
+* *    window.navigate(…)
+* Opening/modifying a window, e.g.:
+* *    document.open(…)
+* *    window.open(…)
+* *    window.location.href=… (and assigning to location’s href, host and hostname)
+* Directly executing script, e.g.:
+* *    eval(…)
+* *    window.execScript(…)
+* *    window.setInterval(…)
+* *    window.setTimeout(…)
 
 
 * ### Coming soon CRLF Injection vulnerabilities:
