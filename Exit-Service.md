@@ -1,3 +1,5 @@
+![exit service](https://raw.githubusercontent.com/tsgrp/HPI/master/wiki-images/exit_service/exit_service_active_form.png)
+
 This HPI module supports multiple ```window.onbeforeunload``` events. Modzilla's documentation explains when this event gets fired: [beforeunload](https://developer.mozilla.org/en-US/docs/Web/Events/beforeunload). You'll want to register a function if your module needs to save or prevent the user from closing the browser.Below are two different configurations:
 
 1. UserPreferences
