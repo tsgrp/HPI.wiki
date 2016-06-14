@@ -139,6 +139,11 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Development Troubleshooting and Tips]]
 
+[[Form Support]]
+
+[[Exit Service]]
+
+
 ### Design Patterns
 The following should be considered required reading for analysts and developers. 
 
@@ -176,7 +181,3 @@ The following should be considered required reading for analysts and developers.
 [[Actions and in-use custom parameters]]
 
 [[Resetting the page as a result of action complete]]
-
-[[Form Support]]
-
-[[Exit Service]]
