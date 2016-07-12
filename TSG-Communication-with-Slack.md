@@ -19,11 +19,15 @@ TSG uses Slack to communicate within the organization.  If you're a part of TSG,
 - Change notification settings in Preferences -> Notification Settings
 - Personally (George), I don't like to see a ton of people/channels on the left hand side.  There's a setting where everything is hidden except starred people / channels and anything unread.  To set it like mine go to 'Advanced Options' in Preferences and then go to the Channel List setting.  I have mine set to `My unreads, along with everything I've starred`
 
-## Text Formatting
-- Bold - enclose text in `*`
-- Italics - enclose text in `_`
-- Format single line code snippets by enclosing the text in a backtick <code>`</code>
-- Format multiple line code snippets by starting with a starting triple backtick line <code>```</code> and ending with a triple backtick line.  Once you enter the triple backtick, [Enter] will go to a new line vs. sending the message
+## Text Formatting and Typing
+- Typing
+  - While typing use a `:` char to start an emoji.  Keep typing for hints.
+  - You can edit a message by hovering over it and using the menu on the right.  However, you can also use the `up` key to quickly start editing your last message.  This only works in the chat textarea when you have nothing typed yet.
+- Formatting
+  - Bold - enclose text in `*`
+  - Italics - enclose text in `_`
+  - Format single line code snippets by enclosing the text in a backtick <code>`</code>
+  - Format multiple line code snippets by starting with a starting triple backtick line <code>```</code> and ending with a triple backtick line.  Once you enter the triple backtick, [Enter] will go to a new line vs. sending the message
 
 ## Commands
 If you start a slack message with a `/` a bunch of commands will pop up.  Try them out!
