@@ -60,5 +60,5 @@ As of July 2016, the following apps are integrated with the TSG slack - try them
 - Trello Alerts
 - Twitter
 
-### Calls
+## Calls
 In a direct message or channel, use the telephone icon to start a voice call.  Hopefully screen sharing is coming to slack soon too!
