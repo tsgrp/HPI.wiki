@@ -23,8 +23,7 @@ TSG uses Slack to communicate within the organization.  If you're a part of TSG,
 - Bold - enclose text in `*`
 - Italics - enclose text in `_`
 - Format single line code snippets by enclosing the text in a backtick <code>`</code>
-- Format multiple line code snippets by starting with a triple backtick <code>```</code> and ending with a triple backtick.  Once you enter the triple backtick, [Enter] will go to a new line vs. sending the message
-
+- Format multiple line code snippets by starting with a starting triple backtick line <code>```</code> and ending with a triple backtick line.  Once you enter the triple backtick, [Enter] will go to a new line vs. sending the message
 
 ## Commands
 If you start a slack message with a `/` a bunch of commands will pop up.  Try them out!
