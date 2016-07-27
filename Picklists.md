@@ -27,6 +27,13 @@ Each map entry describes an OC picklist, using the following syntax:
 
 The key **must** be unique across all OC picklists (including other picklist types such as Simple Picklists).  The text entered for the picklist value will depend on the type of OC Picklist you're trying to create.
 
+For circumstances where you want picklists to come from two different data sources - such as a SQL Database and Alfresco - there is a Deferred Picklist implementation. When using the Deferred Picklist implementation, you create the Picklist beans for the other implementations as normal, but make the Picklist implementation have those beans mapped to a key. This key then *must* be prefixed to the actual picklist query, surrounded by the '#' symbol; if a picklist is not prefixed, errors will occur attempting to use it. An example is below:
+```
+<entry key="areas" value="#JDBC#SELECT name FROM areas;" />
+<entry key="regions" value="#ALF#lucene|tsg:documentNumber|TYPE:tsg\:document|tsg:documentNumber"/>
+```
+
+
 ### Static OC Picklists
 OC's picklist parsing can interpret static picklists successfully. Current implementation supports a mixture of values and labels. Simply separate values and labels with a ",", and separate separate picklist entries (made up of just a value, or of a value and a label) with a ";". If you want your picklist label or value to contain a "," or a ";", escape a character with "\\," or "\\;". 
 
