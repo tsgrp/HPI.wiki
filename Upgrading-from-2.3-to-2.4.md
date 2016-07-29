@@ -35,7 +35,7 @@ Set the following property:
 
 `alfresco.controlledDocuments.upgradeFromControlledToQuality=true `
 
-* Redeploy updated code. Verify in the tomcat's alfresco.defaults.properties. that this property is set to true (If it is not, the script will corrupt all of your controlled doc content).
+* Redeploy updated code. Verify in the tomcat's `alfresco-defaults.properties` that this property is set to true (If it is not, the script will corrupt all of your controlled doc content).
 *  Once verified, start Alfresco and navigate to the javascript console in share.
 *  If any are found that are checked out, please check-in before moving forward.
 *  Next, run the following script:
