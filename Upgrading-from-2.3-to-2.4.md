@@ -30,7 +30,7 @@ Between 2.3 and 2.4, the "Controlled Document" object type became the "Quality D
 * If you don't care to maintain existing content, delete all Controlled Document content from Share, otherwise continue with the next section.
 
 **Maintain existing content**
-* To maintain existing content, first you will need to modify a property in alfresco.defaults.properties. 
+* To maintain existing content, first you will need to modify a property in `alfresco-defaults.properties`. 
 Set the following property: 
 
 `alfresco.controlledDocuments.upgradeFromControlledToQuality=true `
