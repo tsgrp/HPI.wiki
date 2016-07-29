@@ -92,17 +92,17 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 	        Allow from all
 	    </Location>
 
-            #Proxy alfresco requests to Alfresco Tomcat
-            ProxyPass /alfresco ajp://myserver:8009/
+	    #Proxy alfresco requests to Alfresco Tomcat
+	    ProxyPass /alfresco ajp://myserver:8009/
 
-            #Proxy all requests for HPI
-            ProxyPass /hpi http://myserver:9090/hpi
+	    #Proxy all requests for HPI
+	    ProxyPass /hpi http://myserver:9090/hpi
         
-            #Proxy all requests for OA
-            ProxyPass /OpenAnnotate http://myserver:9090/OpenAnnotate
+	    #Proxy all requests for OA
+	    ProxyPass /OpenAnnotate http://myserver:9090/OpenAnnotate
 
-            #Proxy all requests for WizardAdmin
-            ProxyPass /WizardAdmin http://myserver:9090/WizardAdmin
+	    #Proxy all requests for WizardAdmin
+	    ProxyPass /WizardAdmin http://myserver:9090/WizardAdmin
 
         </VirtualHost>
 ```
