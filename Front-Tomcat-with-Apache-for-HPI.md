@@ -1,4 +1,6 @@
-Use the Instructions below to front HPI installed on a webserver such as Tomcat with Apache.  This page assumes you're on the TSG network.  For a client environment, appropriate server values should be used.  Instructions here assume that you're running HPI with the following setup:
+Use the Instructions below to front HPI installed on a webserver such as Tomcat with Apache.  This page assumes you're on the TSG network.  For a client environment, appropriate server values should be used.  
+
+This page also assumes that you're deploying HPI with the following setup:
 
 - Tomcat port 8080 - alfresco.war, share.war
 - Tomcat port 9090 - hpi.war, OpenAnnotate.war, WizardAdmin.war
