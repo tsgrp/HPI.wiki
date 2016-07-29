@@ -18,6 +18,11 @@ TSG uses Slack to communicate within the organization.  If you're a part of TSG,
 - Jump to a channel or person with `ctrl-k` or `ctrl-t`
 - Change notification settings in Preferences -> Notification Settings
 - Personally (George), I don't like to see a ton of people/channels on the left hand side.  There's a setting where everything is hidden except starred people / channels and anything unread.  To set it like mine go to 'Advanced Options' in Preferences and then go to the Channel List setting.  I have mine set to `My unreads, along with everything I've starred`
+  - To star or unstar a person or channel:
+    - Desktop: Go to the person or channel. Click the star icon next to the person or channel's name at the top
+    - Mobile: Go to the person or channel.  Click the down arrow to the right of the person or channel's name.  A star/unstar toggle will be in the top left.
+    - Either: use the `/star` command
+- Snooze notifications by clicking the bell icon in the top left.  You can also setup a Do No Disturb schedule here as well.
 
 ## Text Formatting and Typing
 - Typing
