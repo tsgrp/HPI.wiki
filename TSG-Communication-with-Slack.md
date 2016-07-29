@@ -27,7 +27,7 @@ TSG uses Slack to communicate within the organization.  If you're a part of TSG,
 ## Text Formatting and Typing
 - Typing
   - While typing use a `:` char to start an emoji.  Keep typing for hints.
-  - You can edit a message by hovering over it and using the menu on the right.  However, you can also use the `up` key to quickly start editing your last message.  This only works in the chat textarea when you have nothing typed yet.
+  - You can edit a message by hovering over it and using the menu on the right.  However, you can also use the `up` key to quickly start editing your last message.  This only works when your cursor is in the chat textarea and you have nothing typed yet.
 - Formatting
   - Bold - enclose text in `*`
   - Italics - enclose text in `_`
