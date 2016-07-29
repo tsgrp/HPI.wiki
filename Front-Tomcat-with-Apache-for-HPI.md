@@ -75,21 +75,21 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 	    RewriteRule ^/$ /hpi [PT]
 	
 	    <Directory />
-		Options All
-		Order Deny,Allow
-		Allow from all
+	        Options All
+	        Order Deny,Allow
+	        Allow from all
 	    </Directory>
 
 	    ProxyRequests off
 
 	    <Proxy *>
-		Order Deny,Allow
-		Allow from all
+	        Order Deny,Allow
+	        Allow from all
 	    </Proxy>
 
 	    <Location />
-		Order Deny,Allow
-		Allow from all
+	        Order Deny,Allow
+	        Allow from all
 	    </Location>
 
             #Proxy alfresco requests to Alfresco Tomcat
