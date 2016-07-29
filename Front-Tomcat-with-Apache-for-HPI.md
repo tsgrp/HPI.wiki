@@ -30,7 +30,7 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 
 1. Modify httpd.conf (${apache.home}\conf\httpd.conf) to load the Virtual Hosts configuration file, and the Proxy, ProxyAJP, and Rewrite modules.  **Uncomment** the following lines:
 
-           Include conf/extra/httpd-vshosts.conf
+           Include conf/extra/httpd-vhosts.conf
            LoadModule proxy_module modules/mod_proxy.so
            LoadModule proxy_ajp_module modules/mod_proxy_ajp.so
            LoadModule rewrite_module modules/mod_rewrite.so
