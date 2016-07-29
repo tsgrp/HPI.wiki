@@ -129,6 +129,8 @@ Note that HPI must be exposed on the same port as OpenContent.  In other words, 
 
 In the above example, HPI would be configured to access OpenContent at `http://myserver3/OpenContent`.  Now, to the browser all communication is on the same protocol, server, and port so the Same Origin Policy is upheld.
 
+For more information on how to setup the above with Apache, see [[Front Tomcat with Apache for HPI]].
+
 ## UTF-8 Encoding
 
 By default, Apache Tomcat doesn't support UTF-8 characters for languages other than English. To enable support, the web.xml and server.xml files need to be modified in the deployed Tomcat:
