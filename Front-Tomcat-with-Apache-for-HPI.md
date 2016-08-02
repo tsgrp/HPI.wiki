@@ -61,7 +61,7 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
             CustomLog "logs/dummy-host2.tsg.office-access.log" common
         </VirtualHost>
 ```
-3. Add a new virtual host that points to the Alfresco Tomcat AJP connector by adding the following lines, making updates to server names and paths as needed:
+3. Add a new virtual host that points to the Alfresco Tomcat and Tomcat running HPI/OA/WizardAdmin by adding the following lines, making updates to server names and paths as needed:
 
 ```xml
         <VirtualHost *:80>
@@ -70,9 +70,9 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 	    CustomLog "logs/<COMPUTER_NAME>-access.log" common
 	    ServerAlias <COMPUTER_NAME>
 
-            AllowEncodedSlashes On
+	    AllowEncodedSlashes On
 
-            #Optional - these two lines redirect the root URL (/) to /hpi.
+	    #Optional - these two lines redirect the root URL (/) to /hpi.
 	    RewriteEngine on
 	    RewriteRule ^/$ /hpi [PT]
 	
@@ -96,6 +96,8 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 
 	    #Proxy alfresco requests to Alfresco Tomcat
 	    ProxyPass /alfresco ajp://myserver:8009/
+	    # OR, use HTTP like this:
+	    # ProxyPass /alfresco http://myserver:8080/alfresco
 
 	    #Proxy all requests for HPI
 	    ProxyPass /hpi http://myserver:9090/hpi
