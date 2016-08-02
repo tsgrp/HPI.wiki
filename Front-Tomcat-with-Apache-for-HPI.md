@@ -45,7 +45,7 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 1. Add a new virtual host that points to the Alfresco Tomcat and Tomcat running HPI/OA/WizardAdmin by adding the following lines, making updates to server names and paths as needed:
 
 ```xml
-        <VirtualHost *:80>
+    <VirtualHost *:80>
 	    ServerName <COMPUTER_NAME>
 	    ErrorLog "logs/<COMPUTER_NAME>-error.log"
 	    CustomLog "logs/<COMPUTER_NAME>-access.log" common
@@ -89,7 +89,7 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 	    #Proxy all requests for WizardAdmin
 	    ProxyPass /WizardAdmin http://myserver:9090/WizardAdmin
 
-        </VirtualHost>
+    </VirtualHost>
 ```
 
 4. Test by hitting http://myserver and http://myserver/hpi
