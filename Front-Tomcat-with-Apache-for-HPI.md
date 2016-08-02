@@ -46,10 +46,10 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 
 ```xml
     <VirtualHost *:80>
-	    ServerName <COMPUTER_NAME>
-	    ErrorLog "logs/<COMPUTER_NAME>-error.log"
-	    CustomLog "logs/<COMPUTER_NAME>-access.log" common
-	    ServerAlias <COMPUTER_NAME>
+	    ServerName ${your-server-name}
+	    ErrorLog "logs/${your-server-name}-error.log"
+	    CustomLog "logs/${your-server-name}-access.log" common
+	    ServerAlias ${your-server-name}
 
 	    AllowEncodedSlashes On
 
@@ -76,23 +76,23 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 	    </Location>
 
 	    #Proxy alfresco requests to Alfresco Tomcat
-	    ProxyPass /alfresco ajp://myserver:8009/
+	    ProxyPass /alfresco ajp://${your-server-name}:8009/
 	    # OR, use HTTP like this:
-	    # ProxyPass /alfresco http://myserver:8080/alfresco
+	    # ProxyPass /alfresco http://${your-server-name}:8080/alfresco
 
 	    #Proxy all requests for HPI
-	    ProxyPass /hpi http://myserver:9090/hpi
+	    ProxyPass /hpi http://${your-server-name}:9090/hpi
         
 	    #Proxy all requests for OA
-	    ProxyPass /OpenAnnotate http://myserver:9090/OpenAnnotate
+	    ProxyPass /OpenAnnotate http://${your-server-name}:9090/OpenAnnotate
 
 	    #Proxy all requests for WizardAdmin
-	    ProxyPass /WizardAdmin http://myserver:9090/WizardAdmin
+	    ProxyPass /WizardAdmin http://${your-server-name}:9090/WizardAdmin
 
     </VirtualHost>
 ```
 
-4. Test by hitting http://myserver and http://myserver/hpi
+4. Test by hitting http://${your-server-name} and http://${your-server-name}/hpi
 
 ## Non-Alfresco setup
 If you are not using Alfresco as an ECM, the above settings are a little simpler.  For example, for Documentum or HBase, you would have one tomcat (say, port 8080) that hosts:
