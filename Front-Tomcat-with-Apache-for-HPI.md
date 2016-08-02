@@ -40,28 +40,9 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
            LoadModule proxy_ajp_module modules/mod_proxy_ajp.so
            LoadModule rewrite_module modules/mod_rewrite.so
 
-2. Modify the httpd-vhosts.conf file (${apache.home}\conf\extra\httpd-vhosts.conf)
--Remove the sample virtual hosts from the file by deleting the following lines:
+1. Modify the httpd-vhosts.conf file (${apache.home}\conf\extra\httpd-vhosts.conf).  Remove the sample virtual hosts from the file by deleting the `<VirtualHost *:80>` sections.
 
-```xml
-        <VirtualHost *:80>
-            ServerAdmin webmaster@dummy-host.tsg.office
-            DocumentRoot "${apache.home}/docs/dummy-host.tsg.office"
-            ServerName dummy-host.tsg.office
-            ServerAlias www.dummy-host.tsg.office
-            ErrorLog "logs/dummy-host.tsg.office-error.log"
-            CustomLog "logs/dummy-host.tsg.office-access.log" common
-        </VirtualHost>
-
-        <VirtualHost *:80>
-            ServerAdmin webmaster@dummy-host2.tsg.office
-            DocumentRoot "${apache.home}/docs/dummy-host2.tsg.office"
-            ServerName dummy-host2.tsg.office
-            ErrorLog "logs/dummy-host2.tsg.office-error.log"
-            CustomLog "logs/dummy-host2.tsg.office-access.log" common
-        </VirtualHost>
-```
-3. Add a new virtual host that points to the Alfresco Tomcat and Tomcat running HPI/OA/WizardAdmin by adding the following lines, making updates to server names and paths as needed:
+1. Add a new virtual host that points to the Alfresco Tomcat and Tomcat running HPI/OA/WizardAdmin by adding the following lines, making updates to server names and paths as needed:
 
 ```xml
         <VirtualHost *:80>
