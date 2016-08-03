@@ -5,30 +5,23 @@ This page also assumes that you're deploying HPI with the following setup:
 - Tomcat port 8080 - alfresco.war, share.war
 - Tomcat port 9090 - hpi.war, OpenAnnotate.war, WizardAdmin.war
 
-## Install Apache 
+## Install Apache
+### *Nix
+Obtain installation files from https://httpd.apache.org/download.cgi
+
 ### Windows
-1. Download and Install Apache Web Server
--Follow this link to find the latest installer of version 2.2.* http://archive.apache.org/dist/httpd/binaries/win32/
+Obtain binaries from https://www.apachelounge.com/download/ or any other [3rd party listed by Apache](https://httpd.apache.org/docs/current/platform/windows.html#down)
 
-  Select the  httpd-2.2.\*-win32-x86-openssl-\*.msi version
+Install Apache to `C:\Apache\Apache2.4` (change to your desired version as appropriate).  This is referred to as `${apache.home}` below.
 
-  Run the installer
+Note that if you download the msi installer you'll need to provide the following information:  
 
-1. Verify the Server Information 
-    
-            Network Domain: tsg.office
-            Server Name: <COMPUTER_NAME>.tsg.office
-            Administrator's Email: <YOUR_TSG_EMAIL>
-            On Port 80 for all users should be checked
-
-1. Select Typical for Type
-
-1. Destination Folder
-
-           C:\Apache2.2\ (this should be used for ${apache.home} below)
-
-1. Click Install
-1. Click Finish
+```    
+Network Domain: tsg.office
+Server Name: <COMPUTER_NAME>.tsg.office
+Administrator's Email: <YOUR_TSG_EMAIL>
+On Port 80 for all users should be checked
+```
 
 ## Connect Apache Web Server to Alfresco Tomcat
 Note, remember to replace `${apache.home}` in all steps below with the Apache installation home folder from your installation.
