@@ -36,18 +36,20 @@ Notes:
 - <sup>4</sup> The Proximity Date field allows users to search on dates in proximity to today's date.  For example: dates within 2 weeks, or in the next 6 months.  This control is called ProximityDate*Search* to indicate this control type is only useful for search forms.
 
 ### HPI Search
-Feature | Version | Documentum | Alfresco | Lucene/Solr
---- | --- | --- | --- | ---
-Tableview | 2.1 | Yes | Yes | Yes
-Gridview | 2.1 | Yes, but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
-Listview | 2.1 | but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails
-Search Facets | 2.1 | Yes (2.4) | Yes | Yes (2.4)
-Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2)
-Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes | Yes (searches full text, object name and title)
-User Saved Search | 2.1 | Yes | Yes | No
-Search on all versions | 2.1 | Yes | No<sup>1</sup> | N/A
-Limit Search Results | 2.2 | Yes | Yes | Yes (2.3)
-Advanced Search<sup>2</sup> | 2.4 | Yes | Yes | Not Tested
+Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
+--- | --- | --- | --- | --- | ---
+Tableview | 2.1 | Yes | Yes | Yes | Yes
+Gridview | 2.1 | Yes, but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails | Yes, but no thumbnails
+Listview | 2.1 | but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails | Yes, but no thumbnails
+Search Facets | 2.1 | Yes (2.4) | Yes | Yes (2.4) | Yes (2.5)
+Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2) | Yes?
+Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes | Yes (searches full text, object name and title) | Yes
+User Saved Search | 2.1 | Yes | Yes | Yes (2.5) | Yes
+Public Saved Search | 2.5 | Yes | Yes | Yes (2.5) | Yes
+Search on all versions | 2.1 | Yes | No<sup>1</sup> | N/A | Yes?
+Limit Search Results | 2.2 | Yes | Yes | Yes (2.3) | Yes?
+Advanced Search<sup>2</sup> | 2.4 | Yes | Yes | Not Tested | Not Tested
+Composite Type Searching | 2.5 | Not Tested | Yes | Not Tested | Not Tested
 
 Notes:
 - <sup>1</sup> Although we have not implemented searching on all document versions for Alfresco, this is not an issue for the Compliance Solution module in the Active Wizard.  This is because every major version is a new node in the repository.  See [[TSG Compliance Solution]] for more information.
