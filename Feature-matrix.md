@@ -81,7 +81,7 @@ Notes:
 ### OpenContent Actions
 
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
---- | --- | --- | --- | ---
+--- | --- | --- | --- | --- | ---
 Acquire Workflow Task | 2.3 | Yes | Yes | No | Yes?
 Add to Collection | 2.1 | Yes | Yes | No | Yes
 Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No | Yes
