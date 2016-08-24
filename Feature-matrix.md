@@ -185,12 +185,12 @@ Notes:
   - Is streamed directly to the user, rather than viewed in the stage.  As of 2.5, streaming is the only option.  Stage support could be added at a future time.
 
 ### HPI Dashboard
-Feature | Version | Documentum | Alfresco | Lucene/Solr
---- | --- | --- | --- | ---
-Saved Search (Admin) | 2.1 | Yes | Yes | Yes
-Indexer Inbox | 2.1 | No | Yes | N/A
-Active Wizard Inbox | 2.1 | Yes | No | N/A
-Recent Objects | 2.2 | Yes | Yes | Not Tested
+Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
+--- | --- | --- | --- | --- | ---
+Saved Search (Admin) | 2.1 | Yes | Yes | Yes | Yes
+Inbox | 2.1 | Not Tested | Yes | N/A | Not Tested
+Active Wizard Inbox | 2.1 | Yes | No | N/A | Yes
+Recent Objects | 2.2 | Yes | Yes | Not Tested | Yes
 
 ### HPI Folder Browser
 A trac-based HPI folder browser was added in HPI 2.4.  Folder browser only will work on a Documentum or Alfresco back-end.
@@ -198,21 +198,21 @@ A trac-based HPI folder browser was added in HPI 2.4.  Folder browser only will 
 ### HPI User Preferences
 A central location for managing user preferences
 
-Feature | Version | Documentum | Alfresco | Lucene/Solr
---- | --- | --- | --- | ---
-Manage Saved Searches | 2.4 | Yes | Yes | N/A
-Clear Table View Column Preferences | 2.4 | Yes | Yes | Not Tested
-Clear Dashlet Order Preferences | 2.4 | Yes | Yes | N/A
-Execute Saved Search and Return Excel Results | 2.5 | Not Tested | Yes | Not Tested
+Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
+--- | --- | --- | --- | --- | ---
+Manage Saved Searches | 2.4 | Yes | Yes | N/A | Yes?
+Clear Table View Column Preferences | 2.4 | Yes | Yes | Not Tested | Yes?
+Clear Dashlet Order Preferences | 2.4 | Yes | Yes | N/A | Yes?
+Execute Saved Search and Return Excel Results | 2.5 | Not Tested | Yes | Not Tested | Not Tested
 
 ### HPI Indexer
 The HPI indexer has only been implemented on Alfresco, so this section will be pretty simple for now.
 
 Also - The Indexer needs some work to be integrated into HPI 2.2+.
 
-Feature | Version | Documentum | Alfresco | Lucene/Solr
---- | --- | --- | --- | ---
-HPI Indexer | 2.1 | No | Yes* | No
+Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
+--- | --- | --- | --- | --- | ---
+HPI Indexer | 2.1 | No | Yes* | No | No
 
 *The scenario is fairly specific currently and will need additional development before it's truly out of the box.  It also only works on HPI 2.1.
 
@@ -256,7 +256,7 @@ Notes:
 ### Other Stage Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
-MSG Email Processing Upon Import - [see here] (https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | No
+MSG Email Processing Upon Import - [see here] (https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | Yes?
 Tag Tracking Folders | 2.4 | No | Yes | N/A | No
 
 ### Other Non-Active Wizard Activiti Workflow Features
@@ -264,7 +264,7 @@ Feature | Version | Documentum | Alfresco | HBase
 --- | --- | --- | --- | ---
 Process non-active wizard tasks in HPI for any Activiti template | 2.5 | Not Tested | Yes | Not Tested
 Send task emails | 2.5 | Not Tested | Yes | Not Tested
-Send process finished or aborted email | 2.5 | Not Tested | Yes | Not Tested
+Send workflow finished or aborted email | 2.5 | Not Tested | Yes | Not Tested
 
 ### Localization
 Localization support was added in HPI 2.4.  Note that not all of HPI is localized.  We currently have only localized the portions of HPI that are used by our clients that require localization.  HPI admin is English only. The following languages have been added:
