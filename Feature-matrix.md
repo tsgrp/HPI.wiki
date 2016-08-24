@@ -87,6 +87,7 @@ Acquire Workflow Task | 2.3 | Yes | Yes | No
 Add to Collection | 2.1 | Yes | Yes | No
 Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No
 Annotate | 2.1 | Yes | Yes | No
+Bulk Delete Attribute | 2.5 | Not Tested | Yes | N/A
 Bulk Properties | 2.1 | Yes | Yes | N/A
 Bulk Import <sup>2</sup>| 2.2 | Yes | Yes | N/A
 Bulk Import - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A
@@ -102,7 +103,9 @@ Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Change Collection Visibility | 2.1 | Yes | Yes | No
 Checkin | 2.1 | Yes | Yes | N/A
+Checkin From OneDrive | 2.5 | Not Tested | Yes | N/A
 Checkout | 2.1 | Yes | Yes | N/A
+Checkout to OneDrive | 2.5 | Not Tested | Yes (see issue [#1125](https://github.com/tsgrp/HPI/issues/1125)) | N/A
 Close Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
 Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A
 Combine PDF - save to repo | 2.5 | Yes | Yes | N/A
@@ -221,11 +224,13 @@ HPI Indexer | 2.1 | No | Yes* | No
 ### Active Wizard Module Features
 Note: currently, only features added in Sept 2015 and after are listed here.
 
-Feature | Version | Documentum | Alfresco
---- | --- | --- | ---
-Form Micro States | 2.4 | Yes | Not Tested
-Launch Form From Folder | 2.5 | Not Tested | Yes
-Attach Document from Folder | 2.5 | Not Tested | Yes
+Feature | Version | Documentum | Alfresco | Hbase
+--- | --- | --- | --- | ---
+Form Micro States | 2.4 | Yes | Yes | Not Tested
+Launch Form From Folder | 2.5 | Not Tested | Yes | Not Tested
+Attach Document from Folder | 2.5 | Not Tested | Yes | Not Tested
+Task Reminder Emails | 2.5 | Not Tested | Yes | Not Tested
+To Be Read Workflow | 2.5 | Not Tested | Yes | Not Tested
 
 ### Other General HPI Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
@@ -233,23 +238,38 @@ Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 Custom Header Links | 2.4 | Yes | Yes | Yes | Yes
 Custom Header Link Icons | 2.5 | Yes | Yes | Yes | Yes
 Group Admin | 2.4 | No | No | No | Yes
+HotDocs Integration | 2.4 | Not Tested | Yes | N/A | Not Tested
 Picklist - Simple (Admin defined adhoc) | 2.4 | Yes | Yes | Yes | Yes
 Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | Yes (via SQL) | ???
 Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)| Yes (need to write endpoint code)
 Picklist - Data Dictionary | 2.1 | No | Yes | No | No
 Picklist - JSON | 2.3 | Yes | Yes | Yes | Yes
+Tour (Search) | 2.5 | Yes | Yes | Yes | Yes
+Tour (Stage) | 2.5 | Yes | Yes | Yes | Yes
+Trac Security | 2.5 | Not Tested | Yes | N/A | Not Tested
 
 ### Other Search Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
 Client Side Faceting | 2.4 | Yes | Yes | Yes | Yes
 Custom Icon Display | 2.5 | Yes | Yes | Yes | Yes
+Query Restrictions<sup>1</sup> | 2.5 | NO | Yes | No | No
+
+Notes:
+- <sup>1</sup> - Query restrictions allow the administrator to add additional criteria to the search based on the trac, type being searched on, and the user's group.  For example, if the user is in group_a, tack on criteria to make sure only documents with attribute `site` set to 'Chicago'.  Currently, only Alfresco/FTS is supported.
 
 ### Other Stage Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
 MSG Email Processing Upon Import - [see here] (https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | No
 Tag Tracking Folders | 2.4 | No | Yes | N/A | No
+
+### Other Non-Active Wizard Activiti Workflow Features
+Feature | Version | Documentum | Alfresco | HBase
+--- | --- | --- | --- | ---
+Process non-active wizard tasks in HPI for any Activiti template | 2.5 | Not Tested | Yes | Not Tested
+Send task emails | 2.5 | Not Tested | Yes | Not Tested
+Send process finished or aborted email | 2.5 | Not Tested | Yes | Not Tested
 
 ### Localization
 Localization support was added in HPI 2.4.  Note that not all of HPI is localized.  We currently have only localized the portions of HPI that are used by our clients that require localization.  HPI admin is English only. The following languages have been added:
