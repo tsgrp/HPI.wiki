@@ -43,11 +43,11 @@ Gridview | 2.1 | Yes, but currently has issues paginating and thumbnails will no
 Listview | 2.1 | but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails | Yes, but no thumbnails
 Search Facets | 2.1 | Yes (2.4) | Yes | Yes (2.4) | Yes (2.5)
 Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2) | Yes?
-Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes | Yes (searches full text, object name and title) | Yes
+Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes | Yes | Yes
 User Saved Search | 2.1 | Yes | Yes | Yes (2.5) | Yes
 Public Saved Search | 2.5 | Yes | Yes | Yes (2.5) | Yes
-Search on all versions | 2.1 | Yes | No<sup>1</sup> | N/A | Yes?
-Limit Search Results | 2.2 | Yes | Yes | Yes (2.3) | Yes?
+Search on all versions | 2.1 | Yes | No<sup>1</sup> | N/A | Yes
+Limit Search Results | 2.2 | Yes | Yes | Yes (2.3) | Yes
 Advanced Search<sup>2</sup> | 2.4 | Yes | Yes | Not Tested | Not Tested
 Composite Type Searching | 2.5 | Not Tested | Yes | Not Tested | Not Tested
 
@@ -94,7 +94,7 @@ Bulk Import - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A | N
 Bulk Import - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A | Not Tested
 Bulk Import - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A | No
 Bulk Import - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A | Not Tested
-Bulk Import - Heads Up Indexing | 2.4 | Yes | Yes | N/A | Yes?
+Bulk Import - Heads Up Indexing | 2.4 | Yes (only PDFs) <sup>10</sup>| Yes | N/A | Yes (only PDFs) <sup>10</sup>
 Bulk Import - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A | Not Tested
 Bulk Import - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Not Tested | N/A | Not Tested
 Cancel Checkout | 2.1 | Yes | Yes | No | Yes
@@ -155,7 +155,7 @@ Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Not Tested
 Set Rendition (Request re-render) | 2.5 | No | Yes | N/A | Not Tested
 Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No | Not Tested
-Split PDF | 2.4 | No (close - just needs relationships set up) | Yes | N/A | Not Tested
+Split PDF | 2.4 | No (close - just needs relationships set up) | Yes | N/A | No (config issue?)
 Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Workflow | 2.1 | Not Tested | Yes | N/A | Not Tested
@@ -183,6 +183,7 @@ Notes:
 - <sup>9</sup> Previous to the Get Document Link action, you could always copy and past the URL in the stage to return to a document.  However, with this action, HPI can generate a link that:
   - Is tied to a specific version OR to a certain attribute value (Ex: the Effective Version)
   - Is streamed directly to the user, rather than viewed in the stage.  As of 2.5, streaming is the only option.  Stage support could be added at a future time.
+- <sup>10</sup> Only documents that are PDFs or Images will work for 'Heads Up Indexing'. This is because of the asynchronous nature of transforming documents and a chance that the document won't have been rendered to a PDF before OpenAnnotate asks for it.
 
 ### HPI Dashboard
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
