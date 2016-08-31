@@ -43,6 +43,15 @@ This has been seen starting up an Alfresco instance. This error usually means th
  
  **Further Questions?** Ask Rene S.
 
+# Grunt hogging your CPU?
+**Workaround**: in your gruntfile.js add the following option to your watch task: 'options: { interval: 5007 }'.
+
+**Note**: this can cause grunt watch to work inconsistently and you might need to restart grunt manually after each code change, but it should stop it from hogging your CPU.
+
+**Found From**: https://github.com/gruntjs/grunt-contrib-watch/issues/35
+
+**Further Questions?** Ask Andy L
+
 # Unable to reach any page but login on a Documentum HPI project?
 This has been seen after starting up a Documentum project and hitting the HPI login page, failing to successfully log in with a validated user. No stack trace is available on the tomcat logs and no pertinent console errors show up.
 
