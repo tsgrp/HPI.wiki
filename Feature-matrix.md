@@ -185,6 +185,7 @@ Notes:
   - Is streamed directly to the user, rather than viewed in the stage.  As of 2.5, streaming is the only option.  Stage support could be added at a future time.
 - <sup>10</sup> Only documents that are PDFs or Images will work for 'Heads Up Indexing'. This is because of the asynchronous nature of transforming documents and a chance that the document won't have been rendered to a PDF before OpenAnnotate asks for it.
 - <sup>11</sup> Microsoft updated their API, so this feature is currently broken for all backends.
+
 ### HPI Dashboard
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
 --- | --- | --- | --- | --- | ---
