@@ -42,7 +42,7 @@ Tableview | 2.1 | Yes | Yes | Yes | Yes
 Gridview | 2.1 | Yes, but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails | Yes, but no thumbnails
 Listview | 2.1 | but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails | Yes, but no thumbnails
 Search Facets | 2.1 | Yes (2.4) | Yes | Yes (2.4) | Yes (2.5)
-Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2) | Yes?
+Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2) | Not Tested
 Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes | Yes | Yes
 User Saved Search | 2.1 | Yes | Yes | Yes (2.5) | Yes
 Public Saved Search | 2.5 | Yes | Yes | Yes (2.5) | Yes
@@ -82,12 +82,12 @@ Notes:
 
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
-Acquire Workflow Task | 2.3 | Yes | Yes | No | Yes?
+Acquire Workflow Task | 2.3 | Yes | Yes | No | Not Tested
 Add to Collection | 2.1 | Yes | Yes | No | Yes
 Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No | Yes
 Annotate | 2.1 | Yes | Yes | No | Yes
 Bulk Delete Attribute | 2.5 | Not Tested | Yes | N/A | Not Tested
-Bulk Properties | 2.1 | Yes | Yes | N/A | Yes?
+Bulk Properties | 2.1 | Yes | Yes | N/A | Not Tested
 Bulk Import <sup>2</sup>| 2.2 | Yes | Yes | N/A | Yes
 Bulk Import - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A | Not Tested
 Bulk Import - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A | Not Tested
@@ -109,9 +109,9 @@ Close Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A | Yes
 Combine PDF - save to repo | 2.5 | Yes | Yes | N/A | Yes
 Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No
+Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Task | 2.5 | Not Tested | Yes | N/A | Not Tested
-Create Doc from Template | 2.4 | Yes | Yes | N/A | Yes? 
+Create Doc from Template | 2.4 | Yes | Yes | N/A | Not Tested 
 Create Folder | 2.1 | Yes | Yes | No | Yes
 Create Folder (Bulk from Spreadsheet) | 2.4 | Not Tested | Yes | N/A | Not Tested
 Create Folder (No Context) | 2.1 | Yes | Yes | No | Yes
@@ -121,29 +121,29 @@ Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | N
 Delegate Workflow Task | 2.3 | Not Tested | Yes | N/A | Not Tested
 Delegate Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Delete Document(s) | 2.1 | Yes | Yes | No | Yes
-Document Notes<sup>8</sup> | 2.1 | Yes | Yes (2.4) | No | Yes?
-Document Notes Security | 2.4 | No | Yes | No | Yes?
-Download As Zip | 2.1 | Yes | Yes | Yes | Yes?
-Download Document | 2.1 | Yes | Yes | Yes | Yes?
-Export Folder | 2.2 | Yes | Not Tested | No | Not Tested
+Document Notes<sup>8</sup> | 2.1 | Yes | Yes (2.4) | No | Yes
+Document Notes Security | 2.4 | No | Yes | No | No
+Download As Zip | 2.1 | Yes | Yes | Yes | Yes
+Download Document | 2.1 | Yes | Yes | Yes | Yes
+Export Folder | 2.2 | Yes | Not Tested | No | Yes
 Export Form Data | 2.3 | Yes | Yes | No | Not Tested
 Export Search Results | 2.1 | Yes | Yes | Yes | Yes
 Edit Doc with Google Docs | 2.3 | No | Yes | No | No
 Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes
 Generate Contract | 2.4 | No | Yes | No | No
-Get Document Link<sup>9</sup> | 2.5 | Yes | Yes | N/A | Yes?
+Get Document Link<sup>9</sup> | 2.5 | Yes | Yes | N/A | Yes
 Manage Relationships | 2.3 | Yes | Not Tested | N/A | Not Tested
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested
 Move Document | 2.4 | Yes | Yes | N/A | Not Tested
-Obsolete Document | 2.3 | No | Yes | No | Yes?
-Periodic Review | 2.3 | No | Yes | No | Yes?
+Obsolete Document | 2.3 | No | Yes | No | Not Tested
+Periodic Review | 2.3 | No | Yes | No | Not Tested
 Promote / Demote Doc (Bulk) | 2.3 | Yes | Not Tested | N/A | Not Tested
 Property Integrity Check | 2.4 | Yes | Yes | N/A | Yes
 Power Promote Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Redact Document (Permanent) | 2.3 | Yes | Yes | N/A | Yes
-Redact Document (Role Based) | 2.3 | Yes | Yes | N/A | Yes?
+Redact Document (Role Based) | 2.3 | Yes | Yes | N/A | Not Tested
 Remove From Collection | 2.1 | Yes | Yes | No | Yes
 Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Run Impact Assessment <sup>1</sup> | 2.0 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
@@ -162,11 +162,11 @@ Start Workflow | 2.1 | Not Tested | Yes | N/A | Not Tested
 Upload New Version<sup>4</sup> | 2.1 | Yes | Not Tested | N/A | Not Tested
 Unaquire Workflow Task<sup>7</sup> | 2.4 | Not Tested | Yes | N/A | Not Tested
 View All Documents | 2.2 | Yes | Not Tested | N/A | Yes
-View Document Audit | 2.3 (beta) | Yes | Yes (ocAudit Application only) | N/A | Yes?
+View Document Audit | 2.3 (beta) | Yes | Yes (ocAudit Application only) | N/A | Yes
 View/Edit Properties | 2.1 | Yes | Yes | Yes (view) No (edit) | Yes
-View Locations | 2.4 | Yes | Yes | N/A | Yes?
-View Renditions | 2.4 | Yes | Yes | N/A | Yes?
-View Versions | 2.1 | Yes | Yes | N/A | Yes?
+View Locations | 2.4 | Yes | Yes | N/A | Yes
+View Renditions | 2.4 | Yes | Yes | N/A | Yes
+View Versions | 2.1 | Yes | Yes | N/A | Yes
 View Versions - Compare Versions with Workshare Compare | 2.4 | Yes | Yes | N/A | Yes
 View Wizard Audit Events <sup>1</sup> | 2.2 | Yes | Yes | N/A | Yes
 View Wizard Workflow Status <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
@@ -201,9 +201,9 @@ A central location for managing user preferences
 
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
 --- | --- | --- | --- | --- | ---
-Manage Saved Searches | 2.4 | Yes | Yes | N/A | Yes?
-Clear Table View Column Preferences | 2.4 | Yes | Yes | Not Tested | Yes?
-Clear Dashlet Order Preferences | 2.4 | Yes | Yes | N/A | Yes?
+Manage Saved Searches | 2.4 | Yes | Yes | N/A | Yes
+Clear Table View Column Preferences | 2.4 | Yes | Yes | Not Tested | Yes
+Clear Dashlet Order Preferences | 2.4 | Yes | Yes | N/A | Yes
 Execute Saved Search and Return Excel Results | 2.5 | Not Tested | Yes | Not Tested | Not Tested
 
 ### HPI Indexer
@@ -257,7 +257,7 @@ Notes:
 ### Other Stage Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
-MSG Email Processing Upon Import - [see here] (https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | Yes?
+MSG Email Processing Upon Import - [see here] (https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | Not Tested
 Tag Tracking Folders | 2.4 | No | Yes | N/A | No
 
 ### Other Non-Active Wizard Activiti Workflow Features
