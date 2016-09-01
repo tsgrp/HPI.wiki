@@ -102,9 +102,9 @@ Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Change Collection Visibility | 2.1 | Yes | Yes | No | Yes
 Checkin | 2.1 | Yes | Yes | N/A | Yes
-Checkin From OneDrive | 2.5 | Not Tested | Yes | N/A | Not Tested
+Checkin From OneDrive <sup>11</sup> | 2.5 | Not Tested | Yes | N/A | Not Tested
 Checkout | 2.1 | Yes | Yes | N/A | Not Tested
-Checkout to OneDrive | 2.5 | Not Tested | Yes (see issue [#1125](https://github.com/tsgrp/HPI/issues/1125)) | N/A | Not Tested
+Checkout to OneDrive <sup>11</sup> | 2.5 | Not Tested | Yes (see issue [#1125](https://github.com/tsgrp/HPI/issues/1125)) | N/A | Not Tested
 Close Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A | Yes
 Combine PDF - save to repo | 2.5 | Yes | Yes | N/A | Yes
@@ -152,14 +152,14 @@ Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A | Yes
 Send Notification - Document | 2.1 | Yes | Yes | No | Yes
 Send to Docusign | 2.4 | Yes (return not yet implemented) | Yes | N/A | Not Tested (return not yet implemented)
 Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Not Tested
+Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Yes
 Set Rendition (Request re-render) | 2.5 | No | Yes | N/A | Not Tested
 Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No | Not Tested
 Split PDF | 2.4 | No (close - just needs relationships set up) | Yes | N/A | No (config issue?)
 Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Workflow | 2.1 | Not Tested | Yes | N/A | Not Tested
-Upload New Version<sup>4</sup> | 2.1 | Yes | Not Tested | N/A | Not Tested
+Upload New Version<sup>4</sup> | 2.1 | Yes | Not Tested | N/A | Yes
 Unaquire Workflow Task<sup>7</sup> | 2.4 | Not Tested | Yes | N/A | Not Tested
 View All Documents | 2.2 | Yes | Not Tested | N/A | Yes
 View Document Audit | 2.3 (beta) | Yes | Yes (ocAudit Application only) | N/A | Yes
@@ -184,7 +184,7 @@ Notes:
   - Is tied to a specific version OR to a certain attribute value (Ex: the Effective Version)
   - Is streamed directly to the user, rather than viewed in the stage.  As of 2.5, streaming is the only option.  Stage support could be added at a future time.
 - <sup>10</sup> Only documents that are PDFs or Images will work for 'Heads Up Indexing'. This is because of the asynchronous nature of transforming documents and a chance that the document won't have been rendered to a PDF before OpenAnnotate asks for it.
-
+- <sup>11</sup> Microsoft updated their API, so this feature is currently broken for all backends.
 ### HPI Dashboard
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
 --- | --- | --- | --- | --- | ---
