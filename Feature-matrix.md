@@ -135,7 +135,7 @@ Get Document Link<sup>9</sup> | 2.5 | Yes | Yes | N/A | Yes
 Manage Relationships | 2.3 | Yes | Not Tested | N/A | Not Tested
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested
-Move Document | 2.4 | Yes | Yes | N/A | Not Tested
+Move Document | 2.4 | Yes | Yes | N/A | No
 Obsolete Document | 2.3 | No | Yes | No | Not Tested
 Periodic Review | 2.3 | No | Yes | No | Not Tested
 Promote / Demote Doc (Bulk) | 2.3 | Yes | Not Tested | N/A | Not Tested
