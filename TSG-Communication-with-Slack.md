@@ -13,6 +13,9 @@ TSG uses Slack to communicate within the organization.  If you're a part of TSG,
 - #solr
 - #hbase
 
+### Other recommended Channels
+- #devtips
+
 ## Slack Tips
 
 - Jump to a channel or person with `ctrl-k` or `ctrl-t`
