@@ -13,7 +13,7 @@ TSG uses Slack to communicate within the organization.  If you're a part of TSG,
 - #solr
 - #hbase
 
-### Other recommended Channels
+### Other Recommended Channels
 - #devtips
 - #ux-guidance
 - #tsg-karma
