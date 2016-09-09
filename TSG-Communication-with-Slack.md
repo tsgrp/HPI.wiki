@@ -46,8 +46,8 @@ If you start a slack message with a `/` a bunch of commands will pop up.  Try th
 One super-helpful command is the `/remind` command.  It allows you to create reminders within slack.  Slackbot will popup and send you a message and notification when the reminder is due.  It's pretty powerful.  Some examples:
 
 - `/remind me to attend project standup in 15 minutes`
-- `/remind me to do something at 1pm`
 - `/remind me to attend code review in 2 hours`
+- `/remind me to do something at 1pm`
 - `/remind me to do something else on on Thursday at 9am`
 - `/remind me to send project status every Friday at 11am`
 - `/remind @someone to get that file to me at 4pm today`
