@@ -16,6 +16,7 @@ TSG uses Slack to communicate within the organization.  If you're a part of TSG,
 ### Other recommended Channels
 - #devtips
 - #ux-guidance
+- #tsg-karma
 
 ## Slack Tips
 
