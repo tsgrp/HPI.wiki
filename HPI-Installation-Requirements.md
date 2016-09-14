@@ -66,6 +66,10 @@ The following sections discuss requirements for each of the major HPI applicatio
 - OpenMigrate should have at least 1-2GB of RAM depending on the migration size
 - The application server running HPI/OpenContent should have at least 2GB of RAM.
 
+## HPI for Hadoop/HBase
+**Additional Application Components**
+- Apache Solr 5.x - typically installed to the same application server as OpenContent, but can be separate/clustered for large environments
+
 ## Apache Configuration Updates for Alfresco
 HPI has some routes that are formatted like the following:
 ```
