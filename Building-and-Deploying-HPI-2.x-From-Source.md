@@ -92,25 +92,26 @@ You specify the env you want to use with the `--env` option. If a project was pr
 
 
 You can look at another env for formatting examples, but it should be JSON with the following keys:
-* context: The location you want your proxy (node.js) or serviceURLRoot (apache/tomcat) to make calls to. Defaults to `/OpenContent`, but need to change to `/alfresco` if running on Alfresco.
-* port: [node.js only:] The port your node.js proxy should point to. Defaults to `8080`.
-* tomcatHome: [Optional - Tomcat only] The Tomcat home location to deploy the built `hpi.war` file to.
-* restServiceContext: The REST endpoint to use in constructing the serviceUrlRoot. Defaults to `context + '/rest'`.
+* context: The location you want your proxy (node.js) or serviceURLRoot (apache/tomcat) to make calls to. Defaults to `/OpenContent`. Alfresco builds need to set to `/alfresco`.
+* restServiceContext: The REST endpoint to use in constructing the serviceUrlRoot. Defaults to `/rest`.
+* port: [node.js only:] port your node.js service proxy (OpenContent) should point to. Defaults to `8080`.
+* host: [node.js only] hostname your node.js service proxy sends OC calls to
+* tomcatHome: [Tomcat only] The Tomcat home location to deploy the built `hpi.war` file to during the build.
 * configOverrides : This object will be overlayed on top of the requirejs config last. Useful for certain scenarios where the app needs properties that change by env (OpenAnnotate url for instance).
 
-Here's an example of an env file (works with tomcat builds):
+Here's an example of an env file for a Documentum project (works for both node.js and tomcat builds):
 
 ```json
 {
-	"port": 8080,
-	"context" : "/OpenContent",
-    "restServiceContext": "/rest",
-	"host" : "localhost",
-	"tomcatHome" : "C:/apache/apache-tomcat-6.0.37",
+        "context" : "/OpenContent", //not necessary unless you are on alfresco, but showing for illustrative purposes
+        "restServiceContext": "/rest", //not necessary unless you are on alfresco, but showing for illustrative purposes
+	"host" : "localhost", //only necessary for projects being run on node.js
+        "port": 8080, //only necessary for projects being run on node.js
+	"tomcatHome" : "C:/apache/apache-tomcat-6.0.37", //only necessary if running tomcat build
 	"configOverride" : {
 		"config" : {
 			"app" : {
-				"root" : "/hpi/"
+				"root" : "/hpi/" //only necessary if you are calling the war something different than hpi.war. Typically this will also be set to "/" for a node.js build which will run hpi at the root of localhost:9000
 			}
 		}
 	}
