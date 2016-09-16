@@ -101,12 +101,12 @@ You can look at another env for formatting examples, but it should be JSON with 
 
 Here's an example of an env file for a Documentum project (works for both node.js and tomcat builds):
 
-```json
+```
 {
-        "context" : "/OpenContent", //not necessary unless you are on alfresco, but showing for illustrative purposes
-        "restServiceContext": "/rest", //not necessary unless you are on alfresco, but showing for illustrative purposes
+	"context" : "/OpenContent", //not necessary unless you are on alfresco, but showing for illustrative purposes
+	"restServiceContext": "/rest", //not necessary unless you are on alfresco, but showing for illustrative purposes
 	"host" : "localhost", //only necessary for projects being run on node.js
-        "port": 8080, //only necessary for projects being run on node.js
+	"port": 8080, //only necessary for projects being run on node.js
 	"tomcatHome" : "C:/apache/apache-tomcat-6.0.37", //only necessary if running tomcat build
 	"configOverride" : {
 		"config" : {
