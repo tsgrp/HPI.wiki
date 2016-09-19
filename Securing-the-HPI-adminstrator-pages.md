@@ -6,12 +6,12 @@ HPI has the capability to the secure the admin URL with username and password cr
 
 ### Denied Groups
 
-This feature will only work for Documentum or Alfresco based HPI instances. 
+This feature will only work for Documentum, Alfresco or Hadoop based HPI instances. 
 
 Any repository groups defined under this list will be denied access to the administrator pages.
 
 ### Allowed Groups
 
-This feature will only work for Documentum or Alfresco based HPI instances. 
+This feature will only work for Documentum, Alfresco or Hadoop based HPI instances. 
 
 Any repository groups defined under this list will be able to access to the administrator pages. _Note, that if no repository groups are defined in this list, the administrator pages will not be accessible to any user._ 
