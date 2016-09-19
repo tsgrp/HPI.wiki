@@ -1,4 +1,4 @@
-The HPI administrator pages access can be secured in the ApplicationConfig, under the 'Application Security' section. Below is an explanation of a few tools available to secure the HPI admin and their implications against Dctm, Alfresco, Hadoop and Solr instances of HPI.
+Below is an explanation of a few tools available to secure the HPI admin and their implications against Dctm, Alfresco, Hadoop and Solr instances of HPI.
 
 ## Default Admin Security
 By default, Application Config in the HPI admin allows you to configure which group or groups have access to the admin section of HPI.  
