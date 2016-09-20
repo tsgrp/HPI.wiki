@@ -12,7 +12,7 @@ Any repository groups defined under this list will be denied access to the admin
 Any repository groups defined under this list will be able to access to the administrator pages. To add more allowed groups into the admin pages, simply drag and drop groups from the denied list to the allowed list. _Note, that if no repository groups are defined in this list, no users will see the Admin button in the HPI header._ 
 
 ## Additional Security - Secure the Admin URL
-In some cases, the default group-based security is not sufficient for the application needs.  For example, Solr as an HPI back end does not support groups or users.  In most cases, this is not sufficient since any user could just guess the `/admin` URL and access the HPI admin.
+In some cases, the default group-based security is not sufficient for the application needs.  For example, Solr as an HPI back end does not support groups or users.  In most cases, this is not sufficient since any user could just guess the admin URL and access the HPI admin.
 
 To alleviate this issue, HPI has the capability to secure the admin pages with a URL with username and password credentials by toggling the "Secure Admin URL" slider in Application Config to "True". Anytime an unverified user attempts to access HPI's admin pages, he/she will be prompted for the admin authentication credentials. These credentials are defaulted in OpenContent, but can be overwritten for any HPI project by following these steps:
 
