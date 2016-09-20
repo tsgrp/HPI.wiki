@@ -1,17 +1,15 @@
 Below is an explanation of a few tools available to secure the HPI admin and their implications against Dctm, Alfresco, Hadoop and Solr instances of HPI.
 
-## Default Admin Security
+## Group-Based Admin Security
 By default, Application Config in the HPI admin allows you to configure which group or groups have access to the admin section of HPI.  
 
-### Denied Groups
+This feature will only work for Documentum, Alfresco or Hadoop based HPI instances.  
 
-This feature will only work for Documentum, Alfresco or Hadoop based HPI instances.  Any repository groups defined under this list will be denied access to the administrator pages.
+### Denied Groups
+Any repository groups defined under this list will be denied access to the administrator pages.
 
 ### Allowed Groups
-
-This feature will only work for Documentum, Alfresco or Hadoop based HPI instances. 
-
-Any repository groups defined under this list will be able to access to the administrator pages. To add more allowed groups into the admin pages, simply drag and drop groups from the denied list to the allowed list. _Note, that if no repository groups are defined in this list, the administrator pages will not be accessible to any user._ 
+Any repository groups defined under this list will be able to access to the administrator pages. To add more allowed groups into the admin pages, simply drag and drop groups from the denied list to the allowed list. _Note, that if no repository groups are defined in this list, no users will see the Admin button in the HPI header._ 
 
 ## Additional Security - Secure the Admin URL
 In some cases, the default group-based security is not sufficient for the application needs.  For example, Solr as an HPI back end does not support groups or users.  In most cases, this is not sufficient since any user could just guess the `/admin` URL and access the HPI admin.
