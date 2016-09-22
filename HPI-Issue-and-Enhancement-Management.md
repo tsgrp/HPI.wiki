@@ -22,6 +22,26 @@ HPI ${versionNumber} | Items that should be implemented in the given release.  O
 HPI 2.x | Items that are are not top priority, but should be implemented at some point  in the future.  More than likely, these are items that would be difficult to implement as part of a project.
 Upon Client Request | Items that will be added when requested as part of a client project.
 
+## Working on an Item
+When working on an item, be sure to follow these guidelines:
+
+- Always be sure to assign yourself when starting the issue.  That way, we'll be sure not to have two people working on the same issue at the same time
+- If you get pulled on to something else _before_ finishing the issue:
+  - Document how far you got on the issue as a comment in GitHub
+  - Unassign yourself from the issue
+- Once you fix the issue, you must do the following before committing to trunk:
+  - Ensure all applicable unit tests are created
+  - Get a Code Review (CR) by an HPI/OC Tech Arch or Analyst
+- Commit the issue to trunk
+  - In your commit log, be sure to mention:
+    - The issue URL
+    - Short description of the fix
+    - Who was the code reviewer (for example: `CR: Joe`)
+- Close the issue in GitHub.  Add a comment that mentions:
+  - The HPI and / or OC revision numbers of the commit
+  - Who did the CR
+- After closing the issue, leave yourself assigned.  This way, if the issue crops up again, we know who last worked on it
+
 ## Adding an Item
 When adding an item, be sure to supply the following:
 
