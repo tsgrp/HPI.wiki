@@ -126,6 +126,8 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Running Unit Tests]]
 
+[[Writing System Tests]]
+
 [[Creating Dashlets]]
 
 [[Date Formatting]]
