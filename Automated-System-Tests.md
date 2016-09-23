@@ -33,3 +33,20 @@ Insurance Solution Test Case Includes
 ### Test Schedule
 - Modern Browsers: Tests run every Monday at 7pm against edge1 and edge2
 - IE9: Tests run every Tuesday at 7pm against edge1 and edge2
+
+## Writing System Tests
+Ranorex uses an xPath like query language (Called RanoreXPath) to target elements on the page.  Some examples:
+
+TODO - finish this
+
+
+```xpath
+.//div[#'addtocollection']
+```
+
+
+Example Path | Description
+--- | ---
+
+### Tips
+TODO - write this section from existing notes
