@@ -29,3 +29,7 @@ Insurance Solution Test Case Includes
   - Add Email with Attachments (Bulk Import)
   - Create Doc from Template
   - View Document
+
+### Test Schedule
+- Modern Browsers: Tests run every Monday at 7pm against edge1 and edge2
+- IE9: Tests run every Tuesday at 7pm against edge1 and edge2
