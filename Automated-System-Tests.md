@@ -156,10 +156,12 @@ This code change tells Ranorex to validate that the path of the element does not
 
 Note - this only works if you're checking to see if the element doesn't exist in the DOM.  If the element does exist, but isn't visible, this option won't work because the `.Path` will return a valid path.  If this is your case, you want to test Visibility of the element, not whether or not it exists.
 
-### Testing Visibility
+### Testing Element Visibility
 Testing to see if an element is visible or not is straightforward, but in somewhat of an odd spot.  Test this by adding this step:
 
 - Action: Validate
 - Option: AttributeEqual
 - MatchName: Visible
 - Match Value: True or False
+
+For this option to work, the element must exist on the page.  If you want to test to see if the element exists or not, see the section above.
