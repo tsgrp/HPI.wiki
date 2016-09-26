@@ -118,11 +118,31 @@ If the loading backdrop isn't available, the only other recourse is to put in a 
 Putting in a delay is sometimes unavoidable.  For example, it may be necessary to wait for Solr Eventual Consistency when using an Alfresco repository.
 
 ### Mouse Clicks
-To click a button, you should just be able to add a step that says "Mouse Left Click on the center of element XYZ".  However, I have seen issues with this, _especially_ with IE9.  I'm not sure why, but intermittently it will think it was clicking the button during the test, but it actually wasn't.  To fix the issue, I simply add a "Move" step before.  For example:
+To click a button, you should just be able to add a step that says "Mouse Left Click on the center of element XYZ".  However, I have seen issues with this, _especially_ with IE9.  I'm not sure why, but intermittently it will think it was clicking the button during the test, but it actually doesn't.  To fix the issue, I simply add a "Move" step before.  For example:
 
 1. Move the mouse to the center of element XYZ
 1. Mouse Left click on the center of element XYZ
 
 This seems to fix up the issues in IE9.  Going forward, especially if we drop support for IE9 and remove IE9 from the automated system tests, we should revisit needing the move step.
 
-TODO - finish here
+### Testing that an Element Does Not Exist
+Testing to see if an element exists or doesn't exist is straightforward in Ranorex.  Simply select the Validate action, and choose the Exists or NotExists option and then attach an item to the step.  However, the problem is that the default timeouts take over when looking for the element to "not exist".  So, instead of just checking that the element doesn't exist on the page, it will wait the full timeout value (typically 1 minute).  So, even though you _know_ that the element isn't going to ever exist, the test will just pause there for a minute before moving on.
+
+There is a way to fix this, however - User Code.  Follow the steps below to test that something doesn't exist on the page:
+
+1. Create your step normally:
+  - Action: Validate
+  - Option: NotExists
+  - Attach your Repository Item
+1. Right click the step and choose `Convert to User Code`
+1. Double click the User Code step to open the code.  See the example below for how to change the code.
+
+In this example, we are testing to make sure the admin button does not exist.  The user code generated will be something like this:
+
+```c#
+        public void Validate_AdminButton()
+        {
+            Report.Log(ReportLevel.Info, "Validation", "Validating NotExists on item 'WebDocumentHPI.HeaderElements.AdminButton'.", repo.WebDocumentHPI.HeaderElements.AdminButtonInfo);
+            Validate.NotExists(repo.WebDocumentHPI.HeaderElements.AdminButtonInfo);
+        }
+```
