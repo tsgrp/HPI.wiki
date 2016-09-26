@@ -66,16 +66,16 @@ http://www.ranorex.com/blog/ranorexpath-tips-and-tricks/
 - Think of the section in the `[...]` as a where clause.  Almost all paths will use this.
   - Select on ids like this: `[#'myElementId']` or `[@id='myElementId']`
   - Select on any other attribute like this: `[@class='hidden']`
-  - Use `~` for contains (it's actually regex).  Say you have: `<div class='button primary'>`.  To select this div, you could not use `=` if you only want to select on `primary`.  So the path would be `.//div[@class~'primary']`
-  - you can use an's and
-
-```xpath
-.//div[#'addtocollection']
-```
+  - Use `~` for contains (it's actually regex).
 
 
 Example Path | Description
 --- | ---
+`.//div[#'attributeSearch'] | Find the div on the page with the given ID
+`.//div[@class='myClass'] | find the div on the page where the class attribute is set to the given value.  Note that there can be more than one.  The first is selected.
+`.//div[#'actionButtons']//button[@innertext='Click Here']` | Inspect the children of the actionButtons div. Look for a child button with the given inner text.  Note that `@text` inspects the text attribute, whereas `@innertext` looks at any text contained in the element.
+`.//div[@class~'primary']` | Select the div on the page that contains the given class
+`.//button[@class~'btn' and @innertext='Submit']` | select the button on the path that contains the class `btn` and the given inner text
 
 ### Variables
 
