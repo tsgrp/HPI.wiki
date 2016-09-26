@@ -134,15 +134,32 @@ There is a way to fix this, however - User Code.  Follow the steps below to test
   - Action: Validate
   - Option: NotExists
   - Attach your Repository Item
-1. Right click the step and choose `Convert to User Code`
-1. Double click the User Code step to open the code.  See the example below for how to change the code.
+1. Right click the step and choose `Convert to User Code`.
+1. Double click the User Code step to open the code (Ranorex uses C#).  See the example below for how to change the code.
 
 In this example, we are testing to make sure the admin button does not exist.  The user code generated will be something like this:
 
 ```c#
-        public void Validate_AdminButton()
-        {
-            Report.Log(ReportLevel.Info, "Validation", "Validating NotExists on item 'WebDocumentHPI.HeaderElements.AdminButton'.", repo.WebDocumentHPI.HeaderElements.AdminButtonInfo);
-            Validate.NotExists(repo.WebDocumentHPI.HeaderElements.AdminButtonInfo);
-        }
+public void Validate_AdminButton()
+{
+    Report.Log(ReportLevel.Info, "Validation", "Validating NotExists on item 'WebDocumentHPI.HeaderElements.AdminButton'.", repo.WebDocumentHPI.HeaderElements.AdminButtonInfo);
+    Validate.NotExists(repo.WebDocumentHPI.HeaderElements.AdminButtonInfo);
+}
 ```
+
+Change the validation line to this:
+```c#
+    Validate.NotExists(repo.WebDocumentHPI.HeaderElements.AdminButtonInfo.Path, 2000);
+```
+
+This code change tells Ranorex to validate that the path of the element does not exist and to time out after 2 seconds.
+
+Note - this only works if you're checking to see if the element doesn't exist in the DOM.  If the element does exist, but isn't visible, this option won't work because the `.Path` will return a valid path.  If this is your case, you want to test Visibility of the element, not whether or not it exists.
+
+### Testing Visibility
+Testing to see if an element is visible or not is straightforward, but in somewhat of an odd spot.  Test this by adding this step:
+
+- Action: Validate
+- Option: AttributeEqual
+- MatchName: Visible
+- Match Value: True or False
