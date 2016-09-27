@@ -112,20 +112,6 @@ Here's the approach I take to adding an element to the repository:
 1. Make sure the element is visible in your test browser.  Right click your newly created item and choose `Highlight Element`.  If Ranorex can find the item, it will draw a red box around it.  If it cannot find the item, something is wrong with your xPath.
 1. Assuming Ranorex can find the element, right click the element again and choose `Update Screenshot`.  This step isn't really necessary for the tests to work, but helps as the repository gets really large.  The screenshot is nice to have a visual clue as to what the item is, vs. needing to interpret the xPath.
 
-### Variables
-Variables allow you to run test cases more than once using a different set of variables.  Consider this simple variables set:
-
-Domain | Browser
---- | ---
-edge1.tsgrp.com | IE
-edge2.tsgrp.com | IE
-edge1.tsgrp.com | Chrome
-edge2.tsgrp.com | Chrome
-
-The above setup would instruct the test to run four times - edge1 and edge2 with IE, and then edge1 and edge2 with Chrome.  
-
-Most of the time, your test cases will want to use all rows in the variable set.  However, you can specify a range of rows for the Test Case to use.  For example, perhaps there's a test case where the functionality only works on edge2.  In this case, you'd set up the test case to only use rows 2 and 4.
-
 ### How to Write Tests
 Although Ranorex has a 'record' feature, I (GGS) have found that the output of these recordings is not usable for HPI system tests.  The output is messy, it generates a ton of non-reusable repository items with giant paths that seem fragile to me.  The tests will almost certainly not work across browsers or edge1 and edge2.
 
@@ -151,6 +137,20 @@ I have found this to be the best way to write tests:
 1. Once you finish all of the recording modules in your test case, navigate to the Test Suite.  Highlight the test case  and select `Run Selected Test Case`.
   - This will test all of the recording modules together.  You _must_ do this to make sure that your recording modules flow together.
   - _Note_: Playing a test in here uses the actual variable values.  This means that the tests will run more than once if you have more than one variable row selected for the test case.  See the Tips section below for more information.
+
+### Variables
+Variables allow you to run test cases more than once using a different set of variables.  Consider this simple variables set:
+
+Domain | Browser
+--- | ---
+edge1.tsgrp.com | IE
+edge2.tsgrp.com | IE
+edge1.tsgrp.com | Chrome
+edge2.tsgrp.com | Chrome
+
+The above setup would instruct the test to run four times - edge1 and edge2 with IE, and then edge1 and edge2 with Chrome.  
+
+Most of the time, your test cases will want to use all rows in the variable set.  However, you can specify a range of rows for the Test Case to use.  For example, perhaps there's a test case where the functionality only works on edge2.  In this case, you'd set up the test case to only use rows 2 and 4.
 
 ## Running Tests
 There are three primary ways to run tests.  
