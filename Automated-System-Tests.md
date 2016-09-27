@@ -53,32 +53,9 @@ Recording modules can be reused across test cases, so be sure to break down smal
 
 The first two modules can be reused across many different test cases. 
 
-### How to Write Tests
-Although Ranorex has a 'record' feature, I (GGS) have found that the output of these recordings is not usable for HPI system tests.  The output is messy, it generates a ton of non-reusable repository items with giant paths that seem fragile to me.  The tests will almost certainly not work across browsers or edge1 and edge2.
-
-I have found this to be the best way to write tests:
-
-1. Figure out what you want to test.
-1. Have a browser up in the correct position for the test.
-  - Ex: you may need to be logged in to HPI on a certain screen based on where the test is starting from
-  - It doesn't matter which browser you have open, but it does matter what environment.  Click the `Variables...` link in the top right when viewing a recording module.  Set the `hpiDomain` to the environment you want to write your tests off of.
-1. Use the `Add New Action` to add a test step.  This could be a mouse action, a validation step, etc.
-  - Don't add too many actions!  I'd say to stop somewhere between 5-10 actions before testing.
-1. Test the steps you just added
-  - Click on the first step you added 
-  - Hold down `shift` and click the last step you added. All of the added steps should be highlighted
-  - Right click and select `Play Selected Item(s)`
-1. Ranorex will save your test, compile the test suite and run the selected steps and generate an output report.
-  - If there are any failures, update your test steps and try again
-  - If the report comes back clean and green move on to write the next 5-10 steps
-1. Once you're finished with the entire recording module, reset your browser to be where the beginning of the test recording expects and click the `Play` button at the top.  This will test all of the steps in the recording module and produce an output report.
-  - _Note_: Playing a test from within the recording module uses the default values for variables.  See the Tips section below for more information.
-1. Move on to the next recording module in your test case.  Repeat the above steps.
-1. Once you finish all of the recording modules in your test case, navigate to the Test Suite.  Highlight the test case  and select `Run Selected Test Case`.
-  - This will test all of the recording modules together.  You _must_ do this to make sure that your recording modules flow together.
-  - _Note_: Playing a test in here uses the actual variable values.  This means that the tests will run more than once if you have more than one variable row selected for the test case.  See the Tips section below for more information.
-
 ### Selecting Page Elements - RanoreXPath
+Elements are stored in an Item Repository.  The repository can be organized by folder.  I've tried to keep this somewhat organized, please follow the existing conventions.
+
 Ranorex uses an xPath like query language called RanoreXPath to target elements on the page.  Some documentation:
 
 http://www.ranorex.com/support/user-guide-20/ranorexpath.html
@@ -93,7 +70,6 @@ http://www.ranorex.com/blog/ranorexpath-tips-and-tricks/
   - Select on any other attribute like this: `[@class='hidden']`
   - Use `~` for contains (it's actually regex).
 
-
 Example Path | Description
 --- | ---
 `.//div[#'attributeSearch'] | Find the div on the page with the given ID
@@ -101,6 +77,18 @@ Example Path | Description
 `.//div[#'actionButtons']//button[@innertext='Click Here']` | Inspect the children of the actionButtons div. Look for a child button with the given inner text.  Note that `@text` inspects the text attribute, whereas `@innertext` looks at any text contained in the element.
 `.//div[@class~'primary']` | Select the div on the page that contains the given class
 `.//button[@class~'btn' and @innertext='Submit']` | select the button on the page that contains the class `btn` and the given inner text
+
+#### Adding Elements to the Repository
+Here's the approach I take to adding an element to the repository:
+
+1. Use chrome's web developer tools to inspect the element I want to add
+1. Look at the element.  If it has an `id`, that is the preferred way to target the element.  However, I may need to target it based on a class value, another attribute, or as a last resort, inner text.
+  - Try to scope elements as much as possible.  For example, if you're trying to target a button, it's probably best to scope it from within the container.  For example - what if two containers are open and there's two buttons with the same id on the page?  This is probably a rare case, but who knows.  In other words: something like this: `.//button[#'submitButton']` should be written like this: `.//div[#'editPropertiesContainer']//button[#'submitButton']`
+1. Right click the folder in the repository where you want to place the item.  Choose `Add New Item -> Item`
+1. Name the item with the existing conventions laid out
+1. Write the xPath based on your analysis above.  Save.
+1. Make sure the element is visible in your test browser.  Right click your newly created item and choose `Highlight Element`.  If Ranorex can find the item, it will draw a red box around it.  If it cannot find the item, something is wrong with your xPath.
+1. Assuming Ranorex can find the element, right click the element again and choose `Update Screenshot`.  This step isn't really necessary for the tests to work, but helps as the repository gets really large.  The screenshot is nice to have a visual clue as to what the item is, vs. needing to interpret the xPath.
 
 ### Variables
 Variables allow you to run test cases more than once using a different set of variables.  Consider this simple variables set:
@@ -115,6 +103,32 @@ edge2.tsgrp.com | Chrome
 The above setup would instruct the test to run four times - edge1 and edge2 with IE, and then edge1 and edge2 with Chrome.  
 
 Most of the time, your test cases will want to use all rows in the variable set.  However, you can specify a range of rows for the Test Case to use.  For example, perhaps there's a test case where the functionality only works on edge2.  In this case, you'd set up the test case to only use rows 2 and 4.
+
+### How to Write Tests
+Although Ranorex has a 'record' feature, I (GGS) have found that the output of these recordings is not usable for HPI system tests.  The output is messy, it generates a ton of non-reusable repository items with giant paths that seem fragile to me.  The tests will almost certainly not work across browsers or edge1 and edge2.
+
+I have found this to be the best way to write tests:
+
+1. Figure out what you want to test.
+1. Have a browser up in the correct position for the test.
+  - Ex: you may need to be logged in to HPI on a certain screen based on where the test is starting from
+  - It doesn't matter which browser you have open, but it does matter what environment.  Click the `Variables...` link in the top right when viewing a recording module.  Set the `hpiDomain` to the environment you want to write your tests off of.
+1. Use the `Add New Action` to add a test step.  This could be a mouse action, a validation step, etc.
+  - Look for any needed elements in the Repository first.  If the element does not exist, create the element _before_ adding the test step.
+  - Don't add too many actions!  I'd say to stop somewhere between 5-10 actions before testing.
+1. Test the steps you just added
+  - Click on the first step you added 
+  - Hold down `shift` and click the last step you added. All of the added steps should be highlighted
+  - Right click and select `Play Selected Item(s)`
+1. Ranorex will save your test, compile the test suite and run the selected steps and generate an output report.
+  - If there are any failures, update your test steps and try again
+  - If the report comes back clean and green move on to write the next 5-10 steps
+1. Once you're finished with the entire recording module, reset your browser to be where the beginning of the test recording expects and click the `Play` button at the top.  This will test all of the steps in the recording module and produce an output report.
+  - _Note_: Playing a test from within the recording module uses the default values for variables.  See the Tips section below for more information.
+1. Move on to the next recording module in your test case.  Repeat the above steps.
+1. Once you finish all of the recording modules in your test case, navigate to the Test Suite.  Highlight the test case  and select `Run Selected Test Case`.
+  - This will test all of the recording modules together.  You _must_ do this to make sure that your recording modules flow together.
+  - _Note_: Playing a test in here uses the actual variable values.  This means that the tests will run more than once if you have more than one variable row selected for the test case.  See the Tips section below for more information.
 
 ## Running Tests
 TODO - Write this
