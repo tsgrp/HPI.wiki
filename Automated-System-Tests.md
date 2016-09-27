@@ -44,14 +44,14 @@ Write unit tests using Ranorex Studio.  Note - as of Oct 2016, only one person c
     - Sub Test Cases (not currently used in HPI tests)
     - Recording Modules
 
-Recording modules can be reused across test cases, so be sure to break down smaller modules so they can be reused.  As a convention if a module is testing something, prefix it with `Test`.  For example, see the following example modules:
+Recording modules can be reused across test cases, so be sure to break down smaller modules so they can be reused.  As a convention if a module is testing something, prefix it with `Test`.  For example, see the following example test case modules:
 
 1. LoginAsConsumer
 1. NavigateToSearch
 1. TestAttributeSearch
 1. Logout
 
-The first two modules can be reused across many different test cases. 
+The modules not prefixed with `Test` should be reused across many different test cases. 
 
 ### Selecting Page Elements - RanoreXPath
 Elements are stored in an Item Repository.  The repository can be organized by folder.  I've tried to keep this somewhat organized, please follow the existing conventions.
