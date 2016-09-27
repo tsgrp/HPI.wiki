@@ -89,8 +89,8 @@ Try not to abuse this, but it is possible to look for an element at a given inde
 
 Important note - in some places in HPI (especially the slick grid table view), the element index can change.  For example:
 
-1. Say you have search results coming back in table view and docs A, B, and C come back in order.
-1. On the slick grid, right click the first item and choose view properties.  Cancel.
+1. Say you have search results in table view and docs A, B, and C come back in order.
+1. On the slick grid, right click the first item to bring up the right click menu.
 1. Select the element at index[2].  You may be expecting doc B, but doc C is actually selected.  This is because the above step reorders the child elements after the action is performed to B, C, A.
 
 #### Adding Elements to the Repository
