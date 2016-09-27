@@ -36,6 +36,11 @@ Insurance Solution Test Case Includes
 
 ## Writing System Tests
 
+### Important Note
+**Important** - if you are writing tests on one of our AST environments that's hooked up to Jenkins, you *cannot leave the vm up in windows Remote Desktop*.  If you do this, the tests will fail when trying to run via Jenkins.
+
+See the Running Unit Tests via Jenkins section below for instructions.
+
 ### Ranorex Studio
 Write unit tests using Ranorex Studio.  Note - as of Oct 2016, only one person can have this application open at a time.  Each test project is broken up into these parts:
 
@@ -148,7 +153,46 @@ I have found this to be the best way to write tests:
   - _Note_: Playing a test in here uses the actual variable values.  This means that the tests will run more than once if you have more than one variable row selected for the test case.  See the Tips section below for more information.
 
 ## Running Tests
-TODO - Write this
+There are three primary ways to run tests.  
+
+### Running from a recording module
+Run tests from a recording module by clicking the play button at the top.  Alternatively, you can select the steps you want to run, and right click to play only those steps.
+
+Running tests in this manner will ignore your variable setup.  The test will only run once with the variable defaults.  Click the `Variables...` link in the top right to see or set the defaults.
+
+### Running a from the Test Suite
+If you navigate to the test suite, run the entire test suite by clicking the Run button at the top.  Run a specific test case by right clicking it.
+
+Running test in this manner will use the variable setup.  This means that if you have more than one row, the selected tests will run multiple times - one for each row selected.
+
+### Running tests from Jenkins
+Jenkins is setup to run the entire test suite based on the schedule mentioned at the top of this page.  However, we also have Jenkins jobs that run only a specific test case.  This is important to do when writing a new test case or module.  It's a good idea to test it via jenkins to fix any issues that crop up.  Often times, the tests will run great via the steps above, but fail via Jenkins.
+
+- Jenkins environment for Modern Browser Tests: `http://tsgdevast1:8080/`
+- Jenkins environment for IE9 Tests: http://tsgdevast2:8080/
+
+#### Proper Setup for Jenkins Runs
+Ranorex relies on a physical screen to execute the tests.  Therefore, if you simply close your Remote Desktop that contains the AST environment Jenkins will have no way to actually run the tests.  Luckily console sessions left up in VMware work properly.
+
+**Important note: After logging in to tsgdevast1 or tsgdevast2 via remote desktop, you must open the console in VMware.  Otherwise Jenkins runs will fail**.  Here are the steps you need to execute
+
+1. Ensure you have VMware vSphere Client installed
+1. Login to the vSphere
+  - For tsgdevast1 use host `tsgvs9.tsg.office`
+  - For tsgdevast2 use host `tsgvs8.tsg.office`
+  - See Tony or George for the username / password
+  - When the popup appears, click `Ignore`.
+1. Click on the Virtual Machines tab.  Double click the virtual machine (either *ast1 or *ast2)
+1. Click the console tab and login to the machine
+  - Note: to send a `ctrl-alt-delete` in vSphere, you actually want to use `ctrl-alt-insert`.
+1.  Once you're logged in, make sure the environment is ready for Jenkins tests:
+  - Ranorex Studio should be closed
+  - All browsers should be closed
+  - The Jenkins server must be running in a console.  Tests will not run properly if Jenkins is running as a service.
+1. Close vSphere client (just exit the whole app) _while the console is up_.  The console must be up and unlocked.
+  - Note, the IE9 vm is Windows 7.  Once your mouse is controlling the vm, you must hold down `ctrl+alt` to leave the vm console.  Your mouse will return to controlling your machine.
+
+Note - when setting up these environments, you must ensure that the machine will not lock after a certain amount of time.  Otherwise, the Ranorex tests will fail if the screen is locked.
 
 ## Tips and Tricks
 Here are some good tips that we've run across while working with Ranorex.  Keep this section up to date with anything new we learn.
