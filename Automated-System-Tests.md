@@ -194,6 +194,17 @@ Ranorex relies on a physical screen to execute the tests.  Therefore, if you sim
 
 Note - when setting up these environments, you must ensure that the machine will not lock after a certain amount of time.  Otherwise, the Ranorex tests will fail if the screen is locked.
 
+
+## Building the Project
+Jenkins executes an exe to run the test suite in a headless mode.  Therefore, when you are finished adding or modifying tests, you must update the exe file so that Jenkins is running the latest tests.
+
+To update the EXE:
+
+1. Save all your work.  Make sure all tests pass using test runs as outlined above.
+1. In the tools menu, choose the `Build HPI2.xSystemTests` option (TODO - verify this link name)
+1. Once the build is finished, verify the following file was updated:
+  - `D:\TSG\HPI\...`HPI2.xSystemTests.exe` (TODO - verify path)
+
 ## Tips and Tricks
 Here are some good tips that we've run across while working with Ranorex.  Keep this section up to date with anything new we learn.
 
