@@ -65,16 +65,11 @@ http://www.ranorex.com/blog/ranorexpath-tips-and-tricks/
 - If you start the xPath with a `/`, you're saying to start at the root element.  Generally you don't want to do this
 - If you start the xPath with `.//`, you're saying to look anywhere on the page.  That's generally what you want.
 - If you want to search anywhere below a given element, use `//`.  For example: `.//form//span` says to look for a `<form>` tag on the page, then look for `<span>` anywhere underneath at any level.
-- Try not to abuse this, but it is possible to look for an element at a given index.  For example, let's say you have a div with id `rowContainer`, then you have a bunch of child divs with class `row`.
-  - Select the first row: `.//div[#'rowContainer']/div[first()='True']`
-  - Select the second row: `.//div[#'rowContainer']/div[2]`
-  - Select the third row: `.//div[#'rowContainer']/div[3]`
-  - Select the last row: `.//div[#'rowContainer']/div[last()='True']`
-  - Select the second to last row: `.//div[#'rowContainer']/div[-2]`
 - Think of the section in the `[...]` as a where clause.  Almost all paths will use this.
   - Select on ids like this: `[#'myElementId']` or `[@id='myElementId']`
   - Select on any other attribute like this: `[@class='hidden']`
   - Use `~` for contains (it's actually regex).
+  - Use `>` for starts with.
 
 Example Path | Description
 --- | ---
@@ -83,6 +78,14 @@ Example Path | Description
 `.//div[#'actionButtons']//button[@innertext='Click Here']` | Inspect the children of the actionButtons div. Look for a child button with the given inner text.  Note that `@text` inspects the text attribute, whereas `@innertext` looks at any text contained in the element.
 `.//div[@class~'primary']` | Select the div on the page that contains the given class
 `.//button[@class~'btn' and @innertext='Submit']` | select the button on the page that contains the class `btn` and the given inner text
+
+Try not to abuse this, but it is possible to look for an element at a given index.  For example, let's say you have a div with id `rowContainer`, then you have a bunch of child divs with class `row`.
+
+- Select the first row: `.//div[#'rowContainer']/div[first()='True']`
+- Select the second row: `.//div[#'rowContainer']/div[2]`
+- Select the third row: `.//div[#'rowContainer']/div[3]`
+- Select the last row: `.//div[#'rowContainer']/div[last()='True']`
+- Select the second to last row: `.//div[#'rowContainer']/div[-2]`
 
 #### Adding Elements to the Repository
 Here's the approach I take to adding an element to the repository:
