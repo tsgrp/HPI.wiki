@@ -28,7 +28,7 @@ These phrases SHOULD NOT bring back the example document above when entered dire
 
 ## Solr / HBase
 
-Notes
+Notes for the above sections
 
 - Write this with non-technical terms (anyone looking at this should be able to read it, even if they don't know Java, Lucene syntax, etc.)
 - Include what the search actually looks for (For alfresco - this would be full text and text properties)
