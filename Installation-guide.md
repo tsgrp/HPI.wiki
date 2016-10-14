@@ -33,6 +33,23 @@ By default, HPI does not direct OpenContent to limit search results.  If you pla
 1. Set the following value: `return_top_results_row_based=false`
 1. Restart the docbase and content server
 
+#### Folder Security
+If possible, set up the repository to use Folder Security. This can be accomplished in DA with the following steps:
+
+1. Login to DA as an administrator (ex: dmadmin)
+1. Navigate to Administration -> Basic Configuration -> Content Servers
+1. Right click on the content server and choose properties
+1. Under 'Authorization Settings' change the 'Inherit Permission Set From' value to 'Folder'
+1. Click OK to save.
+
+Note, if this setting is changed, the docbase must be restarted prior to using Active Wizard.
+
+If User or Type security is required, then run the following query on the docbase _after_ configuring HPI:
+
+```sql
+UPDATE dm_sysobject (all) objects SET acl_domain = (SELECT owner_name FROM dm_acl WHERE object_name = 'hpi_admin_acl') SET acl_name = 'hpi_admin_acl' WHERE FOLDER('/hpi/configs', DESCEND);
+```
+
 ### HPI Configuration
 In order for HPI to process any custom types properly, you must configure these types in the HPI Admin.  For more information see the [[HPI Administration Guide]].
 
