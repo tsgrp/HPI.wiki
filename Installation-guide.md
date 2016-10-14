@@ -42,7 +42,7 @@ If possible, set up the repository to use Folder Security. This can be accomplis
 1. Under 'Authorization Settings' change the 'Inherit Permission Set From' value to 'Folder'
 1. Click OK to save.
 
-Note, if this setting is changed, the docbase must be restarted prior to using Active Wizard.
+Note, if this setting is changed, the docbase must be restarted prior to using HPI.
 
 If User or Type security is required, then run the following query on the docbase _after_ configuring HPI:
 
