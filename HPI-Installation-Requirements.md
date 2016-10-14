@@ -75,8 +75,17 @@ HPI has some routes that are formatted like the following:
 ```
 /hpi/{hpi-module}/{object-id}
 ```
-In the above case, the object ID is URL encoded.  This means that using Alfresco as a back-end, causes forward slashes in the object ID to be URL encoded to `%2F`.  By default, Apache does not serve any URLs with a URL encoded forward (or back) slash.  To work around the issue, add the following configuration to the `httpd-vhosts.conf` file for the host(s) HPI is running on:
+In the above case, the object ID is URL encoded.  This means that using Alfresco as a back-end, causes forward slashes in the object ID to be URL encoded to `%2F`.  By default, neither Tomcat nor Apache serve any URLs with a URL encoded forward (or back) slash.  
+
+To work around the issue on the Alfresco Tomcat itself, add the following configuration to the to your Java Opts / CATALINA_OPTS.  To update the java options, go to {TOMCAT_HOME}/bin and run tomcat7w.exe //ES//{TOMCAT_SERVICE_NAME}
+
+```
+-Dorg.apache.tomcat.util.buf.UDecoder.ALLOW_ENCODED_SLASH=true
+```
+
+To work around the issue on Apache, add the following configuration to the `httpd-vhosts.conf` file for the host(s) HPI is running on:
 
 ```
 AllowEncodedSlashes On
 ```
+
