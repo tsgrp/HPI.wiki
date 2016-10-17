@@ -7,4 +7,8 @@ The User Management tab should be configured in the project-bean-config.xml. It 
 `` <bean id="User" class="com.tsgrp.opencontent.hbase.user.HBaseUserImpl" ></bean> ``
 For a more in depth look Kenmore2 overlay folder has a working example.
 
+# Configuring forgot password and register user
+Both the forgot password feature and the register user feature are disabled by default.To enable either of these features, you have to alter variables in the config-project.js file. In this file there are two variables called forgotPassword and registerUser. Setting a variable to true will enable the feature. Here is an example of both features being disabled.
+``    forgotPassword: false,
+      registerUser : false``
  
