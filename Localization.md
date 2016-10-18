@@ -10,15 +10,17 @@ The three primary methods of localization in HPI are as follows:
 Very common customizations should go in here where clients may want to update the values themselves. Admin updates have a heavier overhead of work that go into implementing them, however. See <https://github.com/tsgrp/hpi/wiki/HPI-Administration-Guide> to see what values can already be configured via the HPI Admin.
 
 ### L10N localization
-L10N allows us to configure text for different languages, as well as provide clients with customized text across the application. L10N uses string "keys" throughout the application to decide what string to output to the screen. By default, HPI uses the browser to determine what <language>.json file to define the output strings. For a client customization, you can override these files in your project. These files are located in assets\localizations\locales.
+L10N allows us to configure text for different languages, as well as provide clients with customized text across the application. L10N uses string "keys" throughout the application to decide what string to output to the screen. By default, HPI uses the browser to determine what `<language>.json` file to define the output strings. For a client customization, you can override these files in your project. These files are located in `assets\localizations\locales`.
 
-Once HPI determines the browser's language, a cookie is created containing the language. This cookie is removed when logging out of HPI. Currently, all labels used in configurations are automatically localized in HPI. This means that whatever is included in the label boxes within the Object Type Config will be passed through to your <language>.json file as a key to see if it exists, and if it does, it will use the localized value. If a key is not found, the key itself will be used in the display.
+Once HPI determines the browser's language, a cookie is created containing the language. This cookie is removed when logging out of HPI. Currently, all labels used in configurations are automatically localized in HPI. This means that whatever is included in the label boxes within the Object Type Config will be passed through to your `<language>.json` file as a key to see if it exists, and if it does, it will use the localized value. If a key is not found, the key itself will be used in the display.
 
-EG. - we need the attribute "Employee Address" localized to French for a search form. In the Object Type Config, the box for the label of the attribute reads "Employee Address", which will wholesale be passed into fr.json as a key by the localization service. To get this attribute localized we would need to add the following to the fr.json file:
+EG. - we need the attribute "Employee Address" localized to French for a search form. In the Object Type Config, the box for the label of the attribute reads "Employee Address", which will wholesale be passed into `fr.json` as a key by the localization service. To get this attribute localized we would need to add the following to the `fr.json` file:
 
-    "Employee Address": "Adresse des Employés"
+```json
+    "Employee Address": "Adresse des Employés",
+```
 
-This will need to be repeated for any label in the Object Type Config we would expect to be localized.
+This will need to be repeated for any label in the Object Type Config we would expect to be localized.  Remember that localization files must contain valid JSON syntax.
 
     Full Localization Support
     * English
@@ -33,11 +35,13 @@ The string values can be accessed in two ways. In our HTML partials, we can use 
 
     {{localize "myModuleName.theSectionOfMyModule.theKey"}}
 
-which will then, when rendered on the screen, will get the value referred to in the "en.json" file.
+when rendered on the screen, the value displayed will come from the current language file.  If the key is not found, the key itself will be displayed.
 
 In Javascript code, we can use the "localize" function, placed on the window, like this:
 
+```javascript
     var myString = window.localize("myModuleName.theSectionOfMyModule.theKey");
+```
 
 to achieve the same results.
 
@@ -46,15 +50,21 @@ HPI allows us to configure values on a per project basis. These values may also 
 
 To configure a module localization for a project, go to your project's config-project.js and add lines like the following to the "config" object:
 
+```javascript
     'modules/stage/stageinfo': {
         linkText: "Form Info"
     }
+```
 
 Once the config-project.js is updated, import the "module" module in the stageinfo.js define block:
 
+```javascript
     define(["app","knockout","knockback","module"], ...
+```
 
 then in Javascript, you can access the configured values like so:
 
+```javascript
     var linkText = module.config().linkText || "Folder Info";
     // linkText is equal to the configured "linkText" value, or if not configured, defaults to "Folder Info".
+```
