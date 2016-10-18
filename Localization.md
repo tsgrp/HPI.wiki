@@ -10,7 +10,18 @@ The three primary methods of localization in HPI are as follows:
 Very common customizations should go in here where clients may want to update the values themselves. Admin updates have a heavier overhead of work that go into implementing them, however. See <https://github.com/tsgrp/hpi/wiki/HPI-Administration-Guide> to see what values can already be configured via the HPI Admin.
 
 ### L10N localization
-L10N allows us to configure text for different languages, as well as provide clients with customized text across the application. L10N uses string "keys" throughout the application to decide what string to output to the screen. By default, HPI uses the "assets/localizations/locales/en.json" file to define the output strings. For a client customization, you can override this file in your project.
+L10N allows us to configure text for different languages, as well as provide clients with customized text across the application. L10N uses string "keys" throughout the application to decide what string to output to the screen. By default, HPI uses the browser to determine what <language>.json file to define the output strings. For a client customization, you can override these files in your project. These files are located in assets\localizations\locales.
+
+Once HPI determines the browser's language, a cookie is created containing the language. This cookie is removed when logging out of HPI. Currently, all labels used in configurations are automatically localized in HPI
+
+    Full Localization Support
+    * English
+    * French
+
+    Partial Localization Support
+    * German
+    * Spanish
+    * Japanese
 
 The string values can be accessed in two ways. In our HTML partials, we can use a Handlebars helper:
 
