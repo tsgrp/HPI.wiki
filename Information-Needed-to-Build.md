@@ -5,7 +5,7 @@ In order to build HPI and related projects (OpenContent, AW Admin, OpenAnnotate)
 1. Java Version on the Application Server.  OpenContent requires Java 1.6 or above.
 1. Full URL (including port if not 80) where HPI, OpenContent, and OpenAnnotate will be installed
   - It is possible to install these applications to different servers, but for a POC environment we recommend just using one application server for simplicity.
-1. SMTP Information - optional.  Only needed if HPI will be used to send emails.
+1. SMTP Information - optional.  Only needed if HPI will send emails.  For example - the Send Email action or workflows that send task and other workflow notification emails.
   - SMTP Server
   - SMTP Port
   - If the server requres authentication or uses SSL, the following is also needed:
