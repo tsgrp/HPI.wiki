@@ -52,7 +52,7 @@ To configure a module localization for a project, go to your project's config-pr
 
 ```javascript
     'modules/stage/stageinfo': {
-        linkText: "Form Info"
+        linkText: "stageInfo.formInfo"
     }
 ```
 
@@ -65,6 +65,6 @@ Once the config-project.js is updated, import the "module" module in the stagein
 then in Javascript, you can access the configured values like so:
 
 ```javascript
-    var linkText = module.config().linkText || "Folder Info";
+    var linkText = window.localize(module.config().linkText) || window.localize("stageInfo.folderInfo");
     // linkText is equal to the configured "linkText" value, or if not configured, defaults to "Folder Info".
 ```
