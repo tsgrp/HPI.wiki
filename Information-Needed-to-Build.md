@@ -1,7 +1,7 @@
 In order to build HPI and related projects (OpenContent, AW Admin, OpenAnnotate) for a new environment, the following information is needed:
 
 ### HPI Deployments with OpenContent and OpenAnnotate
-1. Back end repository type and version.  Ex: Documentum D7.1 or Alfresco 5.0.1
+1. Back end repository type and version.  Ex: Documentum D7.1 or Alfresco 5.1.1
 1. Java Version on the Application Server.  OpenContent requires Java 1.6 or above.
 1. Full URL (including port if not 80) where HPI, OpenContent, and OpenAnnotate will be installed
   - It is possible to install these applications to different servers, but for a POC environment we recommend just using one application server for simplicity.
