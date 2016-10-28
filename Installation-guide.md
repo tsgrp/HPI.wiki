@@ -50,6 +50,9 @@ If User or Type security is required, then run the following query on the docbas
 UPDATE dm_sysobject (all) objects SET acl_domain = (SELECT owner_name FROM dm_acl WHERE object_name = 'hpi_admin_acl') SET acl_name = 'hpi_admin_acl' WHERE FOLDER('/hpi/configs', DESCEND);
 ```
 
+#### Search Results Limiting
+Steve - UPDATE HERE
+
 ### HPI Configuration
 In order for HPI to process any custom types properly, you must configure these types in the HPI Admin.  For more information see the [[HPI Administration Guide]].
 
