@@ -51,7 +51,7 @@ UPDATE dm_sysobject (all) objects SET acl_domain = (SELECT owner_name FROM dm_ac
 ```
 
 #### Search Results Limiting
-Steve - UPDATE HERE
+By default HPI will limit any search results coming back to a 1000 documents. To change this, a Admin must go to the Search Config tab, select the trac they wish to change, and alter the 'Limit Search Results to` field. For Documentum or Alfresco users, please take a look at this page: [Limit Search Results](https://github.com/tsgrp/HPI/wiki/Limit-Search-Results) 
 
 ### HPI Configuration
 In order for HPI to process any custom types properly, you must configure these types in the HPI Admin.  For more information see the [[HPI Administration Guide]].
