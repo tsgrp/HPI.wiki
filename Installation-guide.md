@@ -27,7 +27,7 @@ The HPI DAR must be installed to the repository that OpenContent will be connect
 
 After the hpi.dar is installed, ensure that there is at least one user in the `hpi_administrators` group.  Login to HPI with a user in this group to get started configuring HPI for your environment.
 
-By default, HPI does not direct OpenContent to limit search results.  If you plan on using the limit search results feature in the HPI admin, you must execute the following steps on the target content server:
+By default, HPI does direct OpenContent to limit search results to 1000.This may cause undefined behavior if the steps below are not followed :
 
 1. On the content server, edit the `${DOCUMENTUM}/dba/config/${repository.name}/server.ini` file
 1. Set the following value: `return_top_results_row_based=false`
