@@ -8,6 +8,10 @@ When migrating an existing HPI application from 2.4 to 2.5, it is recommended to
 1. Upgrade the production environment to HPI 2.5
 1. Port the configurations from QA/Test to Production.
 
+### Configuration Notes
+
+- *Folder Notes* - The note object type name was previously set to `hpi_note`.  This was changed to `HPI Note` (the OC name) with HPI rev #####.
+
 ## Alfresco Model Updates
 
 ### HPI Email Message
