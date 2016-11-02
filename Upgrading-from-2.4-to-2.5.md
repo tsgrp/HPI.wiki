@@ -10,7 +10,7 @@ When migrating an existing HPI application from 2.4 to 2.5, it is recommended to
 
 ### Configuration Notes
 
-- *Folder Notes* - The note object type name was previously set to `hpi_note`.  This was changed to `HPI Note` (the OC name) with HPI rev #####.
+- *Folder Notes* - The note object type name was previously set to `hpi_note`.  This was changed to `HPI Note` (the OC name) with HPI rev 16403.
 
 ## Alfresco Model Updates
 
