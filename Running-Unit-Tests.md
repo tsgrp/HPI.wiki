@@ -21,9 +21,9 @@ One benefit to this approach is that the above command is how our Continuous Int
 ###Running Specific Tests
 As the unit test count grows higher (over 1500 plus as of Nov 2015!), running all of the unit tests is becoming slower. A command line option has been added to allow running a subset of the unit tests. All unit tests should still be run before committing code, but this option makes developing an individual module quicker to debug and rebuild. An example usage of the option is shown below:
 ```
-grunt karma:jenkins --project=your-project --env=your-env --specFilepathRegex=/dashboard.*Spec\.js/
+grunt clean build uglify:assets karma:jenkins --project=hpi-demo-dctm --env=your-env --specFilepathRegex=/ocquery*Spec.js/
 ```
-The above command runs unit tests for any unit tests whose filepath matches the /dashboard.*Spec\.js/ regex.
+The above command runs unit tests for any unit tests whose filepath matches the /ocquery.*Spec\.js/ regex.
 
 If no --specFilepathRegex is specified, all unit tests are run.
 
