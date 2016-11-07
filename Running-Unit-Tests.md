@@ -25,6 +25,14 @@ grunt clean build uglify:assets karma:jenkins --project=hpi-demo-dctm --env=your
 ```
 The above command runs unit tests for any unit tests whose filepath matches the /ocquery.*Spec\.js/ regex.
 
+For an expedited test, run:
+
+```
+grunt clean build:debug karma:jenkins --project=hpi-demo-dctm --specFilepathRegex=/ocquery.*Spec\.js/
+```
+
+Note the difference here is we omitted `uglify:assets` and changed `build` to `build:debug`. This will process the assets files un-minified, drastically speeding up testing iterations.
+
 If no --specFilepathRegex is specified, all unit tests are run.
 
 ##Debugging Tests
