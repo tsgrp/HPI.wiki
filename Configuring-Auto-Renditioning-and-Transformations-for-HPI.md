@@ -1,16 +1,17 @@
 When configured properly, OpenContent will automatically generate PDF renditions needed to preview files in the Stage. See below for how to configure auto-renditioning.
 
 ## Alfresco (Internal JOD / OO Transformation Server)
-1 - Make sure Alfresco is shut down. In ALFRESCO_HOME/tomcat/shared/classes/alfresco-global.properties, enable OpenOffice and optionally the JOD Converter and set them on different ports.
+1 - Make sure Alfresco is shut down. In ALFRESCO_HOME/tomcat/shared/classes/alfresco-global.properties, disable OpenOffice and enable the JOD Converter and set them on different ports.  Different ports isn't a requirement, but if you decide you want to have OOO instead of JOD, it makes switching easier.  Alfresco recommends that only one of these is enabled at a time.
 
 ```
-ooo.enabled=true
+ooo.enabled=false
 ooo.port=8100
-#Optional - turn on Jod converter
+#Turn on Jod converter
 jodconverter.enabled=true
 jodconverter.portNumbers=8101
 ```
 2 - If you are using the Jod converter, add the following to alfresco-global.properties:
+
 ```
 ### HPI - Configure auto renditioning for Office mimetypes
 content.transformer.complex.JodConverter.PdfBox.extensions.xlsm.txt.supported=true
@@ -34,7 +35,6 @@ content.transformer.complex.JodConverter.PdfBox.extensions.dotm.txt.supported=tr
 content.transformer.complex.JodConverter.PdfBox.extensions.doc.txt.supported=true
 content.transformer.complex.JodConverter.PdfBox.extensions.ppsx.txt.supported=true
 ```
-
 3 - When creating your content model, any types that should be automatically renditioned to PDF for display in the stage must have the following mandatory aspect:
 ```xml
 <type name="my:type">
@@ -62,4 +62,4 @@ As with the internal transformer section above, any type that should be auto-tra
 No updates to HPI or OpenContent are necessary.  
 
 1. Install DTS or ADTS
-1. Configure (A)DTS to automatically rendition your document types to PDF
+1. Configure (A)DTS to automatically rendition your desired formats to PDF
