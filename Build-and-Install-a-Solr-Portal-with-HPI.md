@@ -30,8 +30,7 @@ restConfigService.rootpath - This is the path to your HPI Configs: {tomcatHome}/
 ```
 You can use the override-placeholders.properties in the sampleSolr overlay as a reference.
 
-**Default HPI Configs**
-+The default hpi configs and requiredAttrs.json can be found at <HPI_TRUNK>/demo-setup/solr/configs/
+NOTE: The default hpi configs and requiredAttrs.json can be found at <HPI_TRUNK>/demo-setup/solr/configs/
 
 **Building and Deploying HPI**
 
