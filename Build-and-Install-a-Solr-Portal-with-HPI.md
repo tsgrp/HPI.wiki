@@ -8,7 +8,7 @@ For details on building solr as a webapp using an instance of tomcat refer to [t
   ```
   solr start
   ```
-1. Solr will start running on it's defalut port (8983). To check if it's running open a browser and navigate to http://localhost:8983/solr.
+1. Solr will start running on it's default port (8983). To check if it's running open a browser and navigate to http://localhost:8983/solr.
 
 
 
@@ -26,10 +26,12 @@ solr.solrUrl - This is the solr url that resulted from installing solr above.
 solr.basePath - This is the data folder within solr home, where items of a collection are placed after a migration: `{solrHome}/solr-home/data`
 config.dictionaryFile - This is the path to your objectTypeConfig located at: {tomcatHome}/configs/ObjectTypeConfig/default
 config.requiredAttrsFile - This will be at the following path: {tomcatHome}/configs/requiredAttrs.json
-restConfigService.rootpath - This is the path to your HPI Configs located at: {tomcatHome}/configs
+restConfigService.rootpath - This is the path to your HPI Configs: {tomcatHome}/configs
 ```
 You can use the override-placeholders.properties in the sampleSolr overlay as a reference.
 
+**Default HPI Configs**
++The default hpi configs and requiredAttrs.json can be found at <HPI_TRUNK>/demo-setup/solr/configs/
 
 **Building and Deploying HPI**
 
