@@ -10,6 +10,18 @@ ooo.port=8100
 jodconverter.enabled=true
 jodconverter.portNumbers=8101
 ```
+
+Note that the JOD converter will ignore documents over 8MB.  To change this, you can update the following settings:
+
+```
+content.transformer.JodConverter.extensions.doc.pdf.maxSourceSizeKBytes=50000
+content.transformer.JodConverter.extensions.docx.pdf.maxSourceSizeKBytes=50000
+jodconverter.taskExecutionTimeout=1200000
+jodconverter.taskQueueTimeout=300000
+```
+
+Note that if you up the maxSourceSize parameters, you may also want to update the timeout values so that bigger documents have time to render.
+
 2 - If you are using the Jod converter, add the following to alfresco-global.properties:
 
 ```
