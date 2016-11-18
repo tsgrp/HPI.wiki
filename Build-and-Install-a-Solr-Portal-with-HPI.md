@@ -2,7 +2,7 @@
 For more details on building solr 5 refer to [this page](https://github.com/tsgrp/OpenContent/wiki/Solr-5-Installation).
 For details on building solr as a webapp using an instance of tomcat refer to [this page](https://github.com/tsgrp/OpenContent/wiki/Solr-Installation-with-Tomcat).
 
-1. Download Appache Solr from http://lucene.apache.org/solr/downloads.html. 
+1. Download Apache Solr from http://lucene.apache.org/solr/downloads.html. 
 1. Unzip the file and navigate to the bin directory.
 1. Open a command prompt and run the following command:
   ```
