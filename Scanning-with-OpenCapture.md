@@ -6,13 +6,8 @@ You must have a TWAIN-compliant scanner plugged into your machine with the prope
 
 For TSGers, talk to Tony about getting the portable Ambir bar scanner and software.
 
-## Install Dynamsoft Image Capture Suite
-- For TSGers, you can find DWT and license information in the setup/dynamsoft folder in SVN
-  - TSG has a NFR (Not for Resale) license.  **DO NOT GIVE OUT** this license key.
-- If you're evaluating HPI, go to https://www.dynamsoft.com/ to get a 30 day trial license.
-
-1. Run the DynamicWebTwainHTML5Edition.exe installation file.  There's nothing too tricky here - simple install.
-1. Once finished, ensure you have a "Dynamic Web Twain SDK 12.0" folder in your start menu (C:\Program Files (x86)\Dynamsoft).
+## Install Dynamic Web TWAIN
+Run the DynamicWebTwainHTML5Edition.exe installation file.  There's nothing too tricky here - simple install.
 
 Assuming HPI is already configured to use DWT, you should now be able to scan documents into HPI.  If DWT has not been setup, follow the steps below.
 
@@ -21,8 +16,16 @@ HPI must be setup with the product key for DWT.  Follow these steps:
 
 1. Edit the Bulk Import (HPI 2.2+) action
 1. In the Advanced Properties section, change the "Allow Documents from Scanner" slider to "Yes"
-1. Paste the license key from the 'Generate license key' section above into the textbox that pops up
+1. Paste the product key (see below) from Dynamsoft into the textbox that pops up
 1. Save the config
+
+## Dynamsoft License Information
+- For TSGers, you can find DWT and license/product key information in the setup/dynamsoft folder in SVN
+  - TSG has a NFR (Not for Resale) license.  **DO NOT GIVE OUT** this license key.
+- If you're evaluating HPI, go to https://www.dynamsoft.com/ to get a 30 day trial license.
+
+### Obtaining a Product Key
+The product key needed for DWT in the HPI admin can be [generated here](https://www.dynamsoft.com/Secure/WebTWAIN_ProductKeyGen.aspx).
 
 ## Common Errors
 1. Dynamic Web Twain is not installed
