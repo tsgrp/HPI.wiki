@@ -28,8 +28,11 @@ HPI must be setup with the product key for DWT.  Follow these steps:
 The product key needed for DWT in the HPI admin can be [generated here](https://www.dynamsoft.com/Secure/WebTWAIN_ProductKeyGen.aspx).
 
 ## Common Errors
-1. Dynamic Web Twain is not installed
-When navigating to the add Scanner Document feature, and the Dynamic Web Twain has not been installed then a Dynamsoft alert will appear and allow you to download the software. If the download link does not work, you need to manually install it using the steps above. If the message still appears after installation, please follow this link http://developer.dynamsoft.com/dwt/why-is-the-browser-prompting-me-to-install-the-scanning-service-repeatedly
+### Dynamic Web Twain is not installed
+If you attempt to use OpenCapture in HPI but have not yet installed the DWT HTML5 component, a Dynamsoft alert will appear and prompt you to download the software. If the download link does not work, you need to manually install it using the steps above. If the message still appears after installation, please follow this link http://developer.dynamsoft.com/dwt/why-is-the-browser-prompting-me-to-install-the-scanning-service-repeatedly
 
-1. Product Key is not installed or null
-This results from the product key not being configured correctly in the HPI admin. Navigate to the appropriate Stage config and reenter the code ensuring there are no spaces. If the problem persists verify the key is being read in correctly by navigating to the bulkupload action and verify that the key being entered through the HPI admin is the same key reaching the scanner initialization. If the key is correct, consider contacting Dynamsoft Support. 
+### Product Key is not Accepted
+If the product key is not correct, a DWT prompt will appear and the component will not load.  Navigate to the appropriate Bulk Import action config and enter the corrent code ensuring there are no spaces. If the problem persists:
+
+- Log out of HPI and clear your browser cache.
+- Debug HPI and verify the key is being read in correctly to the the scanner initialization. If the key is correct, consider contacting Dynamsoft Support. 
