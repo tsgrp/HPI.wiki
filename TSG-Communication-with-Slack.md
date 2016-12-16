@@ -27,7 +27,7 @@ TSG uses Slack to communicate within the organization.  If you're a part of TSG,
     - Desktop: Go to the person or channel. Click the star icon next to the name at the top
     - Mobile (Android - I assume iOS is similar): Go to the person or channel.  Click the down arrow to the right of the name.  A star/unstar toggle will be in the top right.
     - Either: use the `/star` command
-- Snooze notifications by clicking the bell icon in the top left.  You can also setup a Do No Disturb schedule here as well.
+- Snooze notifications by clicking the bell icon in the top left.  You can also setup a Do Not Disturb schedule here as well.
 
 ## Text Formatting and Typing
 - Typing
