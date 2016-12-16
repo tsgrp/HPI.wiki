@@ -28,6 +28,7 @@ TSG uses Slack to communicate within the organization.  If you're a part of TSG,
     - Mobile (Android - I assume iOS is similar): Go to the person or channel.  Click the down arrow to the right of the name.  A star/unstar toggle will be in the top right.
     - Either: use the `/star` command
 - Snooze notifications by clicking the bell icon in the top left.  You can also setup a Do Not Disturb schedule here as well.
+- Notifications can be configured on a per-channel basis if desired.  Just go to the channel and click the settings icon.  You can also mute channels here.  Keep in mind though, muting prevents all notifications from the channel and prevents the channel from appearing as unread unless you are mentioned.
 
 ## Text Formatting and Typing
 - Typing
