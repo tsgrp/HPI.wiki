@@ -17,7 +17,7 @@ HPI can be deployed as a WAR file to a Java Application Server, or can be deploy
 1. Open the assets/require.js file and search for the following string (include double quotes and colon at the end): `"config":`
 1. Verify the following configurations:
   - Under app:
-    - openAnnotateURL - set to the full URL of OpenAnnotate if you are deploying OA
+    - openAnnotateURL - set to the full URL of OpenAnnotate if you are deploying OA on a _different_ application server.  This setting is not needed if OA is on the same application server as HPI.
     - root - set to the root HPI url path.  Defaults to '/', but can be set to '/hpi' for example.
   - Under security / docbases:
     - list the repository that HPI will connect to.  This is relevant for Documentum deployments only.
