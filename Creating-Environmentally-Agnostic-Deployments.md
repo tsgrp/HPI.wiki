@@ -1,7 +1,7 @@
 # Creating an environmentally agnostic Deployments
 
 ## HPI
-When building HPI as a WAR file, the war file is environmentally agnostic by default.  When you are building HPI, simply set your environment like this:
+When building HPI as a WAR file, the war file is environmentally agnostic by default.  When you are building HPI, simply set your environment to something like below.  This example is for Alfresco, but it's a similar setup for Documentum or HBase (just change your `context` and `restServiceContext`):
 
 ```json
 {
