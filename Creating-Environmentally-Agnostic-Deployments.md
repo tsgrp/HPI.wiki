@@ -29,7 +29,7 @@ See: https://github.com/tsgrp/OpenContent/wiki/External-Properties
 In order for the `WizardAdmin.war` to be agnostic, follow these steps:
 
 1. Do not set `tomcat.home` per environment.  This variable is only used during build time
-1. Ensure that the `webapp.home` path is the same in all environments
+1. Ensure that the `webapp.home` path is the same in all environments.  Note - this is the path where the logs, temp and xsl folders are located.  By default it's just in the webapp itself, but it doesn't have to be.
 1. Ensure that OpenContent is accessible on the same server and port as WizardAdmin
   - This is the default
   - For alfresco, you most likely will need to set it since `WizardAdmin.war` is rarely deployed to the Alfresco Tomcat.  Instead, do this:
