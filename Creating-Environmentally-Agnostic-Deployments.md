@@ -32,7 +32,7 @@ In order for the `WizardAdmin.war` to be agnostic, follow these steps:
 1. Ensure that the `webapp.home` path is the same in all environments.  Note - this is the path where the logs, temp and xsl folders are located.  By default it's just in the webapp itself, but it doesn't have to be.
 1. Ensure that OpenContent is accessible on the same server and port as WizardAdmin
   - This is the default
-  - For alfresco, you most likely will need to set it since `WizardAdmin.war` is rarely deployed to the Alfresco Tomcat.  Instead, do this:
+  - For Alfresco, you most likely will need to set it since `WizardAdmin.war` is rarely deployed to the Alfresco Tomcat.  Instead, do this:
     - Set the `OC_REST_URL` to a path starting with `/`.  For example, set it to `/alfresco/OpenContent` _not_ `http://myserver:8080/alfresco/OpenContent`.
     - Use Apache to proxy requests to `/alfresco` on port 80 to the correct port.  Since HPI requires this setup due to the Same Origin Policy (See: https://github.com/tsgrp/HPI/wiki/Installation-guide#same-origin-policy), this is probably already set up.
 1. For Documentum, either:
