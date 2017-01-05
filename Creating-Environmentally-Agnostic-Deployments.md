@@ -24,3 +24,14 @@ Some notes:
 
 ## OpenContent
 See: https://github.com/tsgrp/OpenContent/wiki/External-Properties
+
+## Wizard Admin
+In order for the `WizardAdmin.war` to be agnostic, follow these steps:
+
+1. Do not set `tomcat.home` per environment.  This variable is only used during build time
+1. Ensure that the `webapp.home` path is the same in all environments
+1. Ensure that OpenContent is accessible on the same server and port as WizardAdmin
+  - This is the default
+  - For alfresco, you most likely will need to set it since `WizardAdmin.war` is rarely deployed to the Alfresco Tomcat.  Instead, do this:
+    - Set the `OC_REST_URL` to a path starting with `/`.  For example, set it to `/alfresco/OpenContent` _not_ `http://myserver:8080/alfresco/OpenContent`.
+    - Use Apache to proxy requests to `/alfresco` on port 80 to the correct port.  Since HPI requires this setup due to the Same Origin Policy (See: https://github.com/tsgrp/HPI/wiki/Installation-guide#same-origin-policy), this is probably already set up.
