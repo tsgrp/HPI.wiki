@@ -35,3 +35,6 @@ In order for the `WizardAdmin.war` to be agnostic, follow these steps:
   - For alfresco, you most likely will need to set it since `WizardAdmin.war` is rarely deployed to the Alfresco Tomcat.  Instead, do this:
     - Set the `OC_REST_URL` to a path starting with `/`.  For example, set it to `/alfresco/OpenContent` _not_ `http://myserver:8080/alfresco/OpenContent`.
     - Use Apache to proxy requests to `/alfresco` on port 80 to the correct port.  Since HPI requires this setup due to the Same Origin Policy (See: https://github.com/tsgrp/HPI/wiki/Installation-guide#same-origin-policy), this is probably already set up.
+1. For Documentum, either:
+  - Have the same docbase name in each environment (this is rare)
+  - Follow the "externalizing" instructions for OpenContent and Documentum.  Remove the `AbtServer.properties` from the WAR and place it into the shared classpath location.
