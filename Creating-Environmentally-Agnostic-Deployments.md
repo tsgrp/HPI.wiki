@@ -38,3 +38,21 @@ In order for the `WizardAdmin.war` to be agnostic, follow these steps:
 1. For Documentum, either:
   - Have the same docbase name in each environment (this is rare)
   - Follow the "externalizing" instructions for OpenContent and Documentum.  Remove the `AbtServer.properties` from the WAR and place it into the shared classpath location.
+
+## OpenAnnotate
+Note - as of Jan 2017, OA wars cannot be environmentally agnostic.  However, we are working on something described below:
+
+The only environment specific properties are typically:
+
+```properties
+ocRestEndpointAddress=
+clientRequestUrl=
+
+collaborationEndpoint=
+```
+
+The following best practices can ensure the war file can be ported between multiple environments:
+
+1. Similar to above, OA and OpenContent must be accessible from the same server and port.  This can be a physical tie, or a proxy through Apache.
+1. The `ocRestEndpointAddress` can utilize `localhost` as the host name.  So for example: `ocRestEndpointAddress=http://localhost:8080/alfresco/OpenContent`
+1. The client endpoint address can be set relatively.  For example: `clientRequestUrl=/alfresco/OpenContent`
