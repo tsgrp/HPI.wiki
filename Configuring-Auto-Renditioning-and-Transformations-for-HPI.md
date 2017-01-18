@@ -68,6 +68,16 @@ transformserver.password=pwd-here
 transformserver.url=http://mytransserver:8080/transformation-server
 ```
 
+If configured properly, during startup you should see output like the following in the `alfresco.log` (near the end of all the startup output):
+
+```
+04:34:38,012 INFO  [org.alfresco.repo.management.subsystems.ChildApplicationContextFactory] [localhost-startStop-1] Starting 'transformationserver' subsystem, ID: [transformationserver, default]
+04:34:38,090 INFO  [com.westernacher.wps.alfresco.transformation.client.ConnectionTester] [localhost-startStop-1] The connection to the Transformation Server has been established.
+04:34:38,106 INFO  [com.westernacher.wps.alfresco.transformation.client.ConnectionTester] [localhost-startStop-1] The Transformation Server version is 1.4.1
+04:34:38,106 INFO  [org.alfresco.repo.management.subsystems.ChildApplicationContextFactory] [localhost-startStop-1] Startup of 'transformationserver' subsystem, ID: [transformationserver, default] complete
+04:34:39,200 INFO  [com.westernacher.wps.alfresco.transformation.client.LicenseVerifierImpl] [DefaultScheduler_Worker-9] Successfully validated Transformation Server license (valid until Mar 24, 2017 7:00:00 PM)
+```
+
 As with the internal transformer section above, any type that should be auto-transformed should have the `tsg:renditioned` aspect set as mandatory.
 
 ## Documentum
