@@ -11,9 +11,7 @@ In order to run HPI 2.1+, the following need to be installed on your system:
 #### Node.js
 Various releases of Node, as well as upgrading to the latest version, is made easy with nodist. Grab it from 
 [https://github.com/marcelklehr/nodist](https://github.com/marcelklehr/nodist)
-and follow the DIY installation instructions. (NOTE: the git command will install it to the directory the command is run from).  Note - be sure to install node version **4.x** and make it your "global" node version.  For example:
-
-`nodist 4.7.2`
+and follow the DIY installation instructions. (NOTE: the git command will install it to the directory the command is run from).  Note - be sure to install node version **4.x** and make it your "global" node version.
 
 * Run the installer
 * Test that you can run NPM by opening a command window, running the command ```npm -v``` and verifying that it outputs an installed version
