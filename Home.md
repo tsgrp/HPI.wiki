@@ -57,7 +57,7 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Single Sign On]]
 
-[[Installing SSL with SSO]]
+[[Installing SSL]]
 
 ### HPI Features
 
