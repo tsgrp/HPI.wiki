@@ -3,7 +3,7 @@ The server setup required to run HPI vary based on client needs as well as the t
 **Application Components for Every Installation**
 - HPI - web application
 - OpenContent - web services layer.  See the [OpenContent Install Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for information specific to OpenContent.
-- Java Application server - required to run OpenContent and potentially HPI, OpenAnnotate, and Active Wizard Admin.  TSG recommends Apache Tomcat 6.x or above.
+- Java Application server - required to run OpenContent and potentially HPI, OpenAnnotate, and Active Wizard Admin.  TSG recommends Apache Tomcat 7.x or above.
 
 **Server Requirements**
 - Both physical and virtual servers are acceptable.  TSG clients have used Windows, Linux and UNIX servers in production successfully.
