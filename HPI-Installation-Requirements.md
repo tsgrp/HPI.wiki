@@ -48,8 +48,7 @@ The following sections discuss requirements for each of the major HPI applicatio
 
 **Notes**
 - TSG recommends installing HPI, OpenContent OpenAnnotate, and AW admin to a separate application server (not on the Documentum Content Server).  
-  - Depending on application server load, these applications can be installed to the same application server as Webtop.  However, this setup may not be desirable based on server load.
-- If full text search is required, the xPlore full text search engine is preferred.  The FAST engine will work if needed for content servers 6.5 and prior.
+  - Depending on application server load, these WARs can be installed to the same application server as Webtop.
 - The Documentum docbroker and docbase ports must be open to the application server running OpenContent.
 
 ## HPI for Solr
