@@ -101,6 +101,8 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [User Management Tab](https://github.com/tsgrp/HPI/wiki/User-Management-Tab)
 
+[[HPI Themes]]
+
 ## HPI Developer Documentation
 
 [README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
