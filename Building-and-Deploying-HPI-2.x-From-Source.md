@@ -97,7 +97,7 @@ You can look at another env for formatting examples, but it should be JSON with 
 * port: [node.js only:] port your node.js service proxy (OpenContent) should point to. Defaults to `8080`.
 * host: [node.js only] hostname your node.js service proxy sends OC calls to
 * tomcatHome: [Tomcat only] The Tomcat home location to deploy the built `hpi.war` file to during the build.
-* configOverrides : This object will be overlayed on top of the requirejs config last. Useful for certain scenarios where the app needs properties that change by env (OpenAnnotate url for instance).
+* configOverrides : This object will be overlayed on top of the requirejs config last.
 
 Here's an example of an env file for a Documentum project (works for both node.js and tomcat builds):
 
