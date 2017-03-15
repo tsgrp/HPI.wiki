@@ -80,7 +80,7 @@ http://www.ranorex.com/blog/ranorexpath-tips-and-tricks/
 Example Path | Description
 --- | ---
 `.//div[#'attributeSearch'] | Find the div on the page with the given ID
-`.//div[@class='myClass'] | Find the div on the page where the class attribute is set to the given value.  If there's more than one class for the target div, this path *will not* match.  If it's a possibility that more than one class is present, use `~` instead.  Also note that since we are not selecting by ID, more than one element may match.  If this happens, only the first is selected.
+`.//div[@class='myClass'] | Find the div on the page where the class attribute is set to the given value.  If there's more than one class for the target div, this path **will not** match.  If it's a possibility that more than one class is present, use ~ instead.  Also note that since we are not selecting by ID, more than one element may match.  If this happens, only the first is selected.
 `.//div[#'actionButtons']//button[@innertext='Click Here']` | Inspect the children of the actionButtons div. Look for a child button with the given inner text.  Note that `@text` inspects the text attribute, whereas `@innertext` looks at any text contained in the element.
 `.//div[@class~'primary']` | Select the div on the page that contains the given class
 `.//button[@class~'btn' and @innertext='Submit']` | select the button on the page that contains the class `btn` and the given inner text
