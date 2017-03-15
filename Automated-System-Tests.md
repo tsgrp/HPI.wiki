@@ -75,6 +75,7 @@ http://www.ranorex.com/blog/ranorexpath-tips-and-tricks/
   - Select on any other attribute like this: `[@class='hidden']`
   - Use `~` for contains (it's actually regex).
   - Use `>` for starts with.
+  - Use `<` for ends with.
 
 Example Path | Description
 --- | ---
