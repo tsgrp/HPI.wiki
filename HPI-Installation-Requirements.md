@@ -33,6 +33,7 @@ The following sections discuss requirements for each of the major HPI applicatio
 **Notes**
 - OpenContent is deployed as an Alfresco subsystem rather than a separate WAR file.
 - TSG recommends installing HPI, OpenAnnotate, and AW admin to a separate application server (not on the Alfresco tomcat).
+- Alfresco can have high memory requirements for Solr. Review Alfresco sizing guides for your Alfresco version to ensure enough memory is allocated. See http://docs.alfresco.com/4.1/concepts/solrnodes-memory.html for 4.1.
 
 ## HPI for Documentum
 **Additional Application Components**
