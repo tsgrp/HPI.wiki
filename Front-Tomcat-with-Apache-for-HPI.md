@@ -32,6 +32,7 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
            LoadModule proxy_module modules/mod_proxy.so
            LoadModule proxy_ajp_module modules/mod_proxy_ajp.so
            LoadModule rewrite_module modules/mod_rewrite.so
+           LoadModule proxy_http_module modules/mod_proxy_http.so
 
 1. Modify the httpd-vhosts.conf file (${apache.home}\conf\extra\httpd-vhosts.conf).  Remove the sample virtual hosts from the file by deleting the `<VirtualHost *:80>` sections.
 
