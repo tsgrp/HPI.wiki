@@ -16,6 +16,7 @@ Checkbox | 2.1 | Yes | Yes | Yes | Yes
 DateBox<sup>2</sup> | 2.1 | Yes | Yes | Yes | Yes
 DatetimeBox | 2.3 | Yes | Yes | Yes | Yes
 Dropdown | 2.1 | Yes | Yes | Yes | Yes
+NumericRangeSearch | 2.5 | No | Yes | No | No
 ProximityDateSearch<sup>4</sup> | 2.4 | Yes | Yes | Yes | Yes
 Radio Button | 2.1 | Yes | Yes | Yes | Yes
 Textarea | 2.3 | Yes | Yes | Yes | Yes
@@ -72,6 +73,7 @@ View All Documents | 2.2 | Yes | Yes | Yes
 Doc Viewer - PDF.js | 2.3 | Yes | Yes | Yes
 Doc Viewer - Video.js | 2.3 | Yes | Yes | Yes
 Doc Viewer - Image Viewer | 2.3 | Yes | Yes | Yes
+Doc Viewer - Image View with manipulation controls | 2.5 | Yes | Yes | Yes
 Doc Viewer - HTML Viewer | 2.3 | Yes | Yes | Yes
 View Doc from Link<sup>1</sup> | 2.5 | Yes | Yes | Yes
 
@@ -95,8 +97,10 @@ Bulk Import - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N
 Bulk Import - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A | No
 Bulk Import - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A | Not Tested
 Bulk Import - Heads Up Indexing | 2.4 | Yes (only PDFs) <sup>10</sup>| Yes | N/A | Yes (only PDFs) <sup>10</sup>
+Bulk Import - Lookup Similar Objects | 2.5 | Not Tested | Yes | N/A | Not Tested
 Bulk Import - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A | Not Tested
 Bulk Import - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Yes | N/A | Yes
+Bulk Upload - Process Required Tags | 2.5 | Yes | Yes | N/A | Yes
 Cancel Checkout | 2.1 | Yes | Yes | No | Yes
 Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
@@ -111,6 +115,7 @@ Combine PDF - save to repo | 2.5 | Yes | Yes | N/A | Yes
 Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Task | 2.5 | Yes | Yes | N/A | Yes
+Create Contentless Object | 2.5 | Not Tested | Not Tested | N/A | Yes
 Create Doc from Template | 2.4 | Yes | Yes | N/A | Not Tested 
 Create Folder | 2.1 | Yes | Yes | No | Yes
 Create Folder (Bulk from Spreadsheet) | 2.4 | Not Tested | Yes | N/A | Not Tested
@@ -145,6 +150,7 @@ Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Redact Document (Permanent) | 2.3 | Yes | Yes | N/A | Yes
 Redact Document (Role Based) | 2.3 | No | Yes | N/A | No
 Remove From Collection | 2.1 | Yes | Yes | No | Yes
+Required Tags / Docs | 2.5 | Yes | Yes | N/A | Yes
 Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Run Impact Assessment <sup>1</sup> | 2.0 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
 Send Email | 2.1 | Yes | Yes (2.2) | No | Yes
@@ -224,17 +230,22 @@ Note: currently, only features added in Sept 2015 and after are listed here.
 
 Feature | Version | Documentum | Alfresco | Hbase
 --- | --- | --- | --- | ---
+Attach Document from Folder | 2.5 | Not Tested | Yes | Not Tested
+Create PDF with Adobe Template | 2.5 | Yes | Yes | Yes
 Form Micro States | 2.4 | Yes | Yes | Yes
 Launch Form From Folder | 2.5 | Not Tested | Yes | Not Tested
-Attach Document from Folder | 2.5 | Not Tested | Yes | Not Tested
+Preview Attached Image | 2.5 | Yes | Yes | Yes
+Streamline Mode | 2.5 | Yes | Yes | Yes
 Task Reminder Emails | 2.5 | Not Tested | Yes | Not Tested
 To Be Read Workflow | 2.5 | Not Tested | Yes | Not Tested
 
 ### Other General HPI Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
+Attribute Driven Security | 2.5 | No | No | No | Yes
 Custom Header Links | 2.4 | Yes | Yes | Yes | Yes
 Custom Header Link Icons | 2.5 | Yes | Yes | Yes | Yes
+External Form Validation | 2.5 | Not Tested | Yes | Not Tested | Not Tested
 Group Admin | 2.4 | No | No | No | Yes
 HotDocs Integration | 2.4 | Not Tested | Yes | N/A | Not Tested
 Picklist - Simple (Admin defined adhoc) | 2.4 | Yes | Yes | Yes | Yes
@@ -248,10 +259,12 @@ Trac Security | 2.5 | Yes | Yes | N/A | Yes
 ### Other Search Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
+Admin Search tool | 2.5 | Yes | Yes | Yes | Yes
 Client Side Faceting | 2.4 | Yes | Yes | Yes | Yes
 Custom Icon Display | 2.5 | Yes | Yes | Yes | Yes
+OpenAnnotate Auto-Search | 2.5 | Yes | Yes | Yes | Yes
 Query Restrictions<sup>1</sup> | 2.5 | No | Yes | No | No
-Admin Search tool | 2.5 | Yes | Yes | Yes | Yes
+
 
 Notes:
 - <sup>1</sup> - Query restrictions allow the administrator to add additional criteria to the search based on the trac, type being searched on, and the user's group.  For example, if the user is in group_a, tack on criteria to make sure only documents with attribute `site` set to 'Chicago'.  Currently, only Alfresco/FTS is supported.
