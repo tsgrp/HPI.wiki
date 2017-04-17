@@ -62,7 +62,7 @@ Notes:
 - The HPI Stage is not supported for 'HPI Portal' implementations against Lucene/Solr
 
 Feature | Version | Documentum | Alfresco | HBase
---- | --- | --- | --- | --- | ---
+--- | --- | --- | --- | ---
 Export Native Content | 2.2 | Yes | Yes | Yes
 Folder Tags | 2.1 | Yes | Yes (2.2) | Yes
 Query-based Relationships | 2.2 | Yes | Yes | Yes
