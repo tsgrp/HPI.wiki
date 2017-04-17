@@ -168,7 +168,7 @@ Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Workflow | 2.1 | Yes | Yes | N/A | Yes
 Upload New Version<sup>4</sup> | 2.1 | Yes | Yes | N/A | Yes
-Upload Image as New Version<sup>12</sup> | 2.5 | Yes | Yes | N/A | Yes
+Upload Image as New Version<sup>12</sup> | 2.5 | Yes (2.6) | Yes | N/A | Yes (2.6)
 Unlock Document | 2.5 | No | Yes | N/A | No
 Unaquire Workflow Task<sup>7</sup> | 2.4 | Not Tested | Yes | N/A | Not Tested
 View All Documents | 2.2 | Yes | Yes | N/A | Yes
