@@ -16,7 +16,7 @@ Please note that as of May 2015, the Send to DocuSign action should work for any
 
 ### Alfresco
 1. Add a folder to the repository to store DocuSign data
-  * Defaults to `/hpi/default/docuSignData`
+  * Defaults to `/hpi/docuSignData`
   * Alfresco Permissions - HPI Administrators - Coordinator, EVERYONE - Contributor
   * Eventual Dctm ACL should give HPI Administrators and admingroup DELETE access and dm_world WRITE access.
 
@@ -29,7 +29,7 @@ TBD - Documentum support for pulling in completed DocuSign items is not yet avai
 * `docusign.password` - DocuSign user password, [encrypted with the TSGEncrypter] (https://github.com/tsgrp/OpenContent/wiki/Encrypting-a-Password#obtaining-a-tsg-encrypted-password).
 * `docusign.integratorKey` - see setup step above
 * `docusign.login.url` - the login URL is defaulted to the DocuSign dev sandbox URL in `universal-defaults.properties`.  You will want to override this for production environments
-* `docusign.hpi.dataPath` - The folder where DocuSign data objects should be stored.  Defaults to `/hpi/default/docuSignData`
+* `docusign.hpi.dataPath` - The folder where DocuSign data objects should be stored.  Defaults to `/hpi/docuSignData`
 * `docusign.completed.version.policy` - When a document is completed in docusign, it is versioned in the repository.  This property controls whether the version is a major or minor version.  Note that for TSG Controlled Documents, versioning is not possible.  If a controlled document is sent out for DocuSign, the PDF rendition is replaced in the repository when DocuSign completes it's process.  The object is *not* versioned in the repository.
 
 ## Module-Context Updates
