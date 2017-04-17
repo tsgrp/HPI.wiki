@@ -16,7 +16,7 @@ First, ensure that the template type is configured in HPI and available to creat
 1. Add the Object Type `hpiTemplate`
 1. Add the `hpiTemplate` Object Type to a form that is used for a [Bulk Upload Action](https://github.com/tsgrp/hpi/wiki/Bulk-Upload) (be sure to add the attribute `hpiTargetType` and make it a reqired attribute)
 
-Next, navigate to a folder where you would like to place templates.  For example, this could be `/hpi/Templates`, but doesn't have to be. **NOTE:** The security on this folder will determine who can create and manage templates.  Then, simply upload templates to the repository:
+Next, navigate to a folder where you would like to place templates.  For example, this could be `/hpi/default/Templates`, but doesn't have to be. **NOTE:** The security on this folder will determine who can create and manage templates.  Then, simply upload templates to the repository:
 
 1. Execute the Bulk Upload action with the desired templates
   * Set the Object Type to the HPI Template Type
