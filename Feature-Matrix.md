@@ -135,8 +135,10 @@ Export Form Data | 2.3 | Yes | Yes | No | Yes
 Export Search Results | 2.1 | Yes | Yes | Yes | Yes
 Edit Doc with Google Docs | 2.3 | No | Yes | No | No
 Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes
+Finish Indexing | 2.5 | No | Yes | N/A | No
 Generate Contract | 2.4 | No | Yes | No | No
 Get Document Link<sup>9</sup> | 2.5 | Yes | Yes | N/A | Yes
+Lock Document | 2.5 | No | Yes | N/A | No
 Manage Relationships | 2.3 | Yes | Not Tested | N/A | Not Tested
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested
@@ -150,7 +152,7 @@ Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Redact Document (Permanent) | 2.3 | Yes | Yes | N/A | Yes
 Redact Document (Role Based) | 2.3 | No | Yes | N/A | No
 Remove From Collection | 2.1 | Yes | Yes | No | Yes
-Required Tags / Docs | 2.5 | Yes | Yes | N/A | Yes
+Required Documents / Tags | 2.5 | Yes | Yes | N/A | Yes
 Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Run Impact Assessment <sup>1</sup> | 2.0 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
 Send Email | 2.1 | Yes | Yes (2.2) | No | Yes
@@ -166,6 +168,8 @@ Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Workflow | 2.1 | Yes | Yes | N/A | Yes
 Upload New Version<sup>4</sup> | 2.1 | Yes | Yes | N/A | Yes
+Upload Image as New Version<sup>12</sup> | 2.5 | Yes | Yes | N/A | Yes
+Unlock Document | 2.5 | No | Yes | N/A | No
 Unaquire Workflow Task<sup>7</sup> | 2.4 | Not Tested | Yes | N/A | Not Tested
 View All Documents | 2.2 | Yes | Yes | N/A | Yes
 View Document Audit | 2.3 (beta) | Yes | Yes (ocAudit Application only) | N/A | Yes
@@ -191,6 +195,7 @@ Notes:
   - Is streamed directly to the user, rather than viewed in the stage.  As of 2.5, streaming is the only option.  Stage support could be added at a future time.
 - <sup>10</sup> Only documents that are PDFs or Images will work for 'Heads Up Indexing'. This is because of the asynchronous nature of transforming documents and a chance that the document won't have been rendered to a PDF before OpenAnnotate asks for it.
 - <sup>11</sup> Microsoft updated their API, so this feature is currently broken for all backends.
+- <sup>12</sup> This action is used by the image viewer to save a manipulated image back to the repo as a new version.
 
 ### HPI Dashboard
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
