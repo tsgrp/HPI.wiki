@@ -96,7 +96,7 @@ Bulk Import - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues
 Bulk Import - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A | Not Tested
 Bulk Import - Heads Up Indexing | 2.4 | Yes (only PDFs) <sup>10</sup>| Yes | N/A | Yes (only PDFs) <sup>10</sup>
 Bulk Import - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A | Not Tested
-Bulk Import - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Not Tested | N/A | Not Tested
+Bulk Import - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Yes | N/A | Not Tested
 Cancel Checkout | 2.1 | Yes | Yes | No | Yes
 Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
