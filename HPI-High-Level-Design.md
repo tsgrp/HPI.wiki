@@ -12,12 +12,6 @@ HPI is a JavaScript application based on Bootstrap.js and jQuery that runs in a 
 HPI Communicates with OpenContent via Ajax requests within the browser.  OpenContent processes the request against the configured repository and then returns the appropriate result.  Most of the time, the result is JSON data, but can sometimes be other data (ex: viewing a document sends the document's contents).
 
 ## Client Environment
-HPI can run within any modern browser including:
-
-- IE9+ - TSG Recommends IE10+ for performance and better HTML5 support.
-- Recent versions of Firefox
-- Recent versions of Google Chrome
-
 HPI does not require any other browser plugins such as Java or Flash.  See the [[HPI Installation Requirements]] for more information.
 
 ## Server Environment
