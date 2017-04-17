@@ -243,6 +243,7 @@ To Be Read Workflow | 2.5 | Not Tested | Yes | Not Tested
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
 Attribute Driven Security | 2.5 | No | No | No | Yes
+Attribute Encryption at Rest<sup>1</sup> | 2.5 | N/A (vendor supported) | N/A (vendor supported) | No | Yes
 Custom Header Links | 2.4 | Yes | Yes | Yes | Yes
 Custom Header Link Icons | 2.5 | Yes | Yes | Yes | Yes
 External Form Validation | 2.5 | Not Tested | Yes | Not Tested | Not Tested
@@ -255,6 +256,9 @@ Picklist - Data Dictionary | 2.1 | No | Yes | No | No
 Tour (Search) | 2.5 | Yes | Yes | Yes | Yes
 Tour (Stage) | 2.5 | Yes | Yes | Yes | Yes
 Trac Security | 2.5 | Yes | Yes | N/A | Yes
+
+Notes:
+- <sup>1</sup> Both Documentum and Alfresco provide encryption at rest, hence it's not applicable for us to re-invent the wheel.
 
 ### Other Search Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
