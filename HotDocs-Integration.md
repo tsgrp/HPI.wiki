@@ -29,7 +29,7 @@ Create a Wizard form to collect the information you would like to send to the Ho
   * `hot.docs.subscriber.id`
   * `hot.docs.signing.key`
 
-1. In the repository, create the following folder structure: `/hpi/data-merge-templates`. Place your hdpkg file here. It must be named the same as the Wizard form, lowercase, with all spaces replaces with underscores. For example, the form `Master Services Agreement` should be named `master_services_agreement` (note the absence of the hdpkg extension).
+1. In the repository, create the following folder structure: `/hpi/{app-id}/data-merge-templates`. Place your hdpkg file here. It must be named the same as the Wizard form, lowercase, with all spaces replaces with underscores. For example, the form `Master Services Agreement` should be named `master_services_agreement` (note the absence of the hdpkg extension).
 
 ### 5. HPI Setup
 1. Add the createWizardForm-wfDocumentDestination to your desired trac. This trac should be where the generated document will be placed. Ex: for the contract management scenario, this is the contractManagement trac.
