@@ -4,7 +4,8 @@ The pages below describe necessary steps for upgrading HPI.  This page only cove
 For all upgrades you must verify all configurations with the latest HPI admin.  We recommend the following steps:
 
 1. Read through all upgrade information for HPI here an in the Version Specific Information section below.
-1. Backup your existing configs, most likely located in `/hpi/configs`
+1. Backup your existing configs, most likely located in `/hpi/default/configs`
+  - Note - the addition of the `appId` in the path was added as of HPI 2.6.  Pre this release, configs are located in `/hpi/configs`
 1. Deploy the latest HPI and OpenContent.  Optionally deploy the latest OpenAnnotate and Active Wizard Admin applications as well.
 1. Follow any instructions specific to your new version (see below).
 1. Login to HPI as an HPI Administrator and visit all areas of the admin, verifying and updating configs as directed in the version specific information below. 
