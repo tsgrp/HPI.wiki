@@ -1,5 +1,7 @@
 When you log into a new HPI, if a default config cannot be found, you will be redirected to the admin. Here are the basic steps for configuring HPI 2.x.
 
+Note - this page assumes the default HPI application ID of `default`.  [See this page](https://github.com/tsgrp/HPI/wiki/Building-and-Deploying-HPI-2.x-From-Source#organizing-a-new-hpi-project) for information on how to set the HPI application ID to another value.
+
 ## Setup Repo
 
 **Documentum**
@@ -9,9 +11,10 @@ Nothing to do - if you've installed the HPI dar, the folders and permissions are
 Path | ACL | Notes
 --- | --- | ---
 /hpi | hpi_user_acl | 
-/hpi/configs | hpi_admin_acl | 
+/hpi/default | hpi_user_acl | HPI 2.6+ adds the application ID folder for configs and user preferences.
+/hpi/default/configs | hpi_admin_acl | 
+/hpi/default/user | hpi_user_acl | 
 /hpi/Templates | hpi_admin_acl | HPI 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
-/hpi/user | hpi_user_acl | 
 
 **Alfresco**
 
@@ -20,11 +23,12 @@ Using share, first create the hpi_administrators group and add some users to it.
 Path | Permissions | Notes
 --- | --- | ---
 /hpi | Do not inherit permissions. EVERYONE - Consumer, hpi_administrators - Coordinator | 
-/hpi/configs | Inherit permissions. | 
+/hpi/default | Inherit permissions | HPI 2.6+ adds the application ID folder for configs and user preferences.
+/hpi/default/configs | Inherit permissions. | 
 /hpi/data-merge-templates | Inherit Permissions | Only needed if using the Contract Management solution or HPI Data Merge functionality.
 /hpi/docuSignData | Do not inherit Permissions - EVERYONE - Contributor, hpi_administrators - Coordinator
 /hpi/Templates | Inherit permissions. | HPI 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
-/hpi/user | Do not inherit permissions.  EVERYONE - Coordinator | 
+/hpi/default/user | Do not inherit permissions.  EVERYONE - Coordinator | 
 *Notes:*
 - The initial HPI folder structure can be automatically created via a webscript.  See the official [installation guide](https://github.com/tsgrp/hpi/wiki/Installation-guide#hpi-1) for instructions.
 
