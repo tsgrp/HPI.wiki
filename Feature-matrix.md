@@ -42,7 +42,7 @@ Tableview | 2.1 | Yes | Yes | Yes | Yes
 Gridview | 2.1 | Yes, but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails | Yes, but no thumbnails
 Listview | 2.1 | but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails | Yes, but no thumbnails
 Search Facets | 2.1 | Yes (2.4) | Yes | Yes (2.4) | Yes (2.5)
-Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2) | Not Tested
+Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2) | Yes, via JDBC picklist impl (2.5)
 Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes | Yes | Yes
 User Saved Search | 2.1 | Yes | Yes | Yes (2.5) | Yes
 Public Saved Search | 2.5 | Yes | Yes | Yes (2.5) | Yes
@@ -82,12 +82,12 @@ Notes:
 
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
-Acquire Workflow Task | 2.3 | Yes | Yes | No | Not Tested
+Acquire Workflow Task | 2.3 | Yes | Yes | No | Yes
 Add to Collection | 2.1 | Yes | Yes | No | Yes
 Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No | Yes
 Annotate | 2.1 | Yes | Yes | No | Yes
 Bulk Delete Attribute | 2.5 | Not Tested | Yes | N/A | Not Tested
-Bulk Properties | 2.1 | Yes | Yes | N/A | Not Tested
+Bulk Properties | 2.1 | Yes | Yes | N/A | Yes
 Bulk Import <sup>2</sup>| 2.2 | Yes | Yes | N/A | Yes
 Bulk Import - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A | Not Tested
 Bulk Import - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A | Not Tested
@@ -96,21 +96,21 @@ Bulk Import - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues
 Bulk Import - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A | Not Tested
 Bulk Import - Heads Up Indexing | 2.4 | Yes (only PDFs) <sup>10</sup>| Yes | N/A | Yes (only PDFs) <sup>10</sup>
 Bulk Import - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A | Not Tested
-Bulk Import - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Yes | N/A | Not Tested
+Bulk Import - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Yes | N/A | Yes
 Cancel Checkout | 2.1 | Yes | Yes | No | Yes
 Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Change Collection Visibility | 2.1 | Yes | Yes | No | Yes
 Checkin | 2.1 | Yes | Yes | N/A | Yes
 Checkin From OneDrive <sup>11</sup> | 2.5 | Not Tested | Yes | N/A | Not Tested
-Checkout | 2.1 | Yes | Yes | N/A | Not Tested
+Checkout | 2.1 | Yes | Yes | N/A | Yes
 Checkout to OneDrive <sup>11</sup> | 2.5 | Not Tested | Yes | N/A | Not Tested
 Close Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A | Yes
 Combine PDF - save to repo | 2.5 | Yes | Yes | N/A | Yes
 Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Complete Task | 2.5 | Yes | Yes | N/A | Not Tested
+Complete Task | 2.5 | Yes | Yes | N/A | Yes
 Create Doc from Template | 2.4 | Yes | Yes | N/A | Not Tested 
 Create Folder | 2.1 | Yes | Yes | No | Yes
 Create Folder (Bulk from Spreadsheet) | 2.4 | Not Tested | Yes | N/A | Not Tested
@@ -118,7 +118,7 @@ Create Folder (No Context) | 2.1 | Yes | Yes | No | Yes
 Create Related Form <sup>1</sup> | 2.1 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
 Create Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Delegate Workflow Task | 2.3 | Yes | Yes | N/A | Not Tested
+Delegate Workflow Task | 2.3 | Yes | Yes | N/A | Yes
 Delegate Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Delete Document(s) | 2.1 | Yes | Yes | No | Yes
 Document Notes<sup>8</sup> | 2.1 | Yes | Yes (2.4) | No | Yes
@@ -126,7 +126,7 @@ Document Notes Security | 2.4 | No | Yes | No | No
 Download As Zip | 2.1 | Yes | Yes | Yes | Yes
 Download Document | 2.1 | Yes | Yes | Yes | Yes
 Export Folder | 2.2 | Yes | Yes | No | Yes
-Export Form Data | 2.3 | Yes | Yes | No | Not Tested
+Export Form Data | 2.3 | Yes | Yes | No | Yes
 Export Search Results | 2.1 | Yes | Yes | Yes | Yes
 Edit Doc with Google Docs | 2.3 | No | Yes | No | No
 Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes
@@ -136,21 +136,21 @@ Manage Relationships | 2.3 | Yes | Not Tested | N/A | Not Tested
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested
 Move Document | 2.4 | Yes | Yes | N/A | No
-Obsolete Document | 2.3 | No | Yes | No | Not Tested
-Periodic Review | 2.3 | No | Yes | No | Not Tested
-Promote / Demote Doc (Bulk) | 2.3 | Yes | Yes | N/A | Not Tested
+Obsolete Document | 2.3 | No | Yes | No | Yes
+Periodic Review | 2.3 | No | Yes | No | Yes
+Promote / Demote Doc (Bulk) | 2.3 | Yes | Yes | N/A | Yes
 Property Integrity Check | 2.4 | Yes | Yes | N/A | Yes
 Power Promote Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Redact Document (Permanent) | 2.3 | Yes | Yes | N/A | Yes
-Redact Document (Role Based) | 2.3 | Yes | Yes | N/A | Not Tested
+Redact Document (Role Based) | 2.3 | No | Yes | N/A | No
 Remove From Collection | 2.1 | Yes | Yes | No | Yes
 Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Run Impact Assessment <sup>1</sup> | 2.0 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
 Send Email | 2.1 | Yes | Yes (2.2) | No | Yes
 Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A | Yes
 Send Notification - Document | 2.1 | Yes | Yes | No | Yes
-Send to Docusign | 2.4 | Yes (return not yet implemented) | Yes | N/A | Not Tested (return not yet implemented)
+Send to Docusign | 2.4 | Yes (return not yet implemented) | Yes | N/A | Yes (return not yet implemented)
 Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Yes
 Set Rendition (Request re-render) | 2.5 | No | Yes | N/A | Not Tested
@@ -158,7 +158,7 @@ Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No | Not Tested
 Split PDF | 2.4 | No (close - just needs relationships set up) | Yes | N/A | No (config issue?)
 Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Start Workflow | 2.1 | Yes | Yes | N/A | Not Tested
+Start Workflow | 2.1 | Yes | Yes | N/A | Yes
 Upload New Version<sup>4</sup> | 2.1 | Yes | Yes | N/A | Yes
 Unaquire Workflow Task<sup>7</sup> | 2.4 | Not Tested | Yes | N/A | Not Tested
 View All Documents | 2.2 | Yes | Yes | N/A | Yes
@@ -190,7 +190,7 @@ Notes:
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
 --- | --- | --- | --- | --- | ---
 Saved Search (Admin) | 2.1 | Yes | Yes | Yes | Yes
-Inbox | 2.1 | Yes | Yes | N/A | Not Tested
+Inbox | 2.1 | Yes | Yes | N/A | Yes
 Active Wizard Inbox | 2.1 | Yes | No | N/A | Yes
 Recent Objects | 2.2 | Yes | Yes | Not Tested | Yes
 
@@ -205,7 +205,7 @@ Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
 Manage Saved Searches | 2.4 | Yes | Yes | N/A | Yes
 Clear Table View Column Preferences | 2.4 | Yes | Yes | Not Tested | Yes
 Clear Dashlet Order Preferences | 2.4 | Yes | Yes | N/A | Yes
-Execute Saved Search and Return Excel Results | 2.5 | Not Tested | Yes | Not Tested | Not Tested
+Execute Saved Search and Return Excel Results | 2.5 | Yes | Yes | Not Tested | Yes
 
 ### HPI Indexer
 The HPI indexer can be launched from a saved search dashlet.  The HPI side of the indexer simply allows the user to quickly edit document properties.  The typical client requirements involve pieces outside of HPI.  For example:
@@ -224,7 +224,7 @@ Note: currently, only features added in Sept 2015 and after are listed here.
 
 Feature | Version | Documentum | Alfresco | Hbase
 --- | --- | --- | --- | ---
-Form Micro States | 2.4 | Yes | Yes | Not Tested
+Form Micro States | 2.4 | Yes | Yes | Yes
 Launch Form From Folder | 2.5 | Not Tested | Yes | Not Tested
 Attach Document from Folder | 2.5 | Not Tested | Yes | Not Tested
 Task Reminder Emails | 2.5 | Not Tested | Yes | Not Tested
@@ -238,10 +238,9 @@ Custom Header Link Icons | 2.5 | Yes | Yes | Yes | Yes
 Group Admin | 2.4 | No | No | No | Yes
 HotDocs Integration | 2.4 | Not Tested | Yes | N/A | Not Tested
 Picklist - Simple (Admin defined adhoc) | 2.4 | Yes | Yes | Yes | Yes
-Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | Yes (via SQL) | ???
+Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | Yes (via JDBC) | Yes (via JDBC)
 Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)| Yes (need to write endpoint code)
 Picklist - Data Dictionary | 2.1 | No | Yes | No | No
-Picklist - JSON | 2.3 | Yes | Yes | Yes | Yes
 Tour (Search) | 2.5 | Yes | Yes | Yes | Yes
 Tour (Stage) | 2.5 | Yes | Yes | Yes | Yes
 Trac Security | 2.5 | Yes | Yes | N/A | Yes
@@ -252,6 +251,7 @@ Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 Client Side Faceting | 2.4 | Yes | Yes | Yes | Yes
 Custom Icon Display | 2.5 | Yes | Yes | Yes | Yes
 Query Restrictions<sup>1</sup> | 2.5 | No | Yes | No | No
+Admin Search tool | 2.5 | Yes | Yes | Yes | Yes
 
 Notes:
 - <sup>1</sup> - Query restrictions allow the administrator to add additional criteria to the search based on the trac, type being searched on, and the user's group.  For example, if the user is in group_a, tack on criteria to make sure only documents with attribute `site` set to 'Chicago'.  Currently, only Alfresco/FTS is supported.
@@ -259,15 +259,15 @@ Notes:
 ### Other Stage Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
-MSG Email Processing Upon Import - [see here](https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | Not Tested
+MSG Email Processing Upon Import - [see here](https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | Yes
 Tag Tracking Folders | 2.4 | No | Yes | N/A | No
 
 ### Other Non-Active Wizard Activiti Workflow Features
 Feature | Version | Documentum | Alfresco | HBase
 --- | --- | --- | --- | ---
-Process non-active wizard tasks in HPI for any Activiti template | 2.5 | Yes | Yes | Not Tested
-Send task emails | 2.5 | Yes | Yes | Not Tested
-Send workflow finished or aborted email | 2.5 | Yes | Yes | Not Tested
+Process non-active wizard tasks in HPI for any Activiti template | 2.5 | Yes | Yes | Yes
+Send task emails | 2.5 | Yes | Yes | Yes
+Send workflow finished or aborted email | 2.5 | Yes | Yes | Yes
 
 ### Localization
 Localization support was added in HPI 2.4.  HPI admin is English only, but does have some localizations. The following languages have been added:
