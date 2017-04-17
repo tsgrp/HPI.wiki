@@ -163,6 +163,7 @@ Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Yes
 Set Rendition (Request re-render) | 2.5 | No | Yes | N/A | Not Tested
 Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No | Not Tested
+Signature <sup>13</sup> | 2.5 | Yes | Yes | No | Yes
 Split PDF | 2.4 | No (close - just needs relationships set up) | Yes | N/A | No (config issue?)
 Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
@@ -196,6 +197,7 @@ Notes:
 - <sup>10</sup> Only documents that are PDFs or Images will work for 'Heads Up Indexing'. This is because of the asynchronous nature of transforming documents and a chance that the document won't have been rendered to a PDF before OpenAnnotate asks for it.
 - <sup>11</sup> Microsoft updated their API, so this feature is currently broken for all backends.
 - <sup>12</sup> This action is used by the image viewer to save a manipulated image back to the repo as a new version.
+- <sup>13</sup> This action is used by OpenAnnotate's signature mode.  This action only works if the document has a PDF rendition.
 
 ### HPI Dashboard
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
