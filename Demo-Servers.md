@@ -27,7 +27,7 @@ To create your configs, follow these steps:
 1. Copy the folders to /hpi/myclient-demo. 
 1. If you accidentally move the folders rather than copy, immediately move them back to /hpi/default and try again.
 
-Now, update the HPI appId on the deployed HPI instance by editing the `require-{hash}`.js and configure your demo!  Before configuring, make a small change to something (ex: App Config) and make sure the modified date changes on the expected object (your demo config, not the config in `/hpi/default/configs`) just to be sure the app ID change has taken effect.
+Now, update the HPI appId on the deployed HPI instance by editing the `require-{hash}`.js and configure your demo!  [See this page](https://github.com/tsgrp/HPI/wiki/Building-and-Deploying-HPI-2.x-From-Source#organizing-a-new-hpi-project) for more information on setting the HPI app ID.  Before configuring, make a small change to something (ex: App Config) and make sure the modified date changes on the expected object (your demo config, not the config in `/hpi/default/configs`) just to be sure the app ID change has taken effect.
 
 After your demo is complete, change the HPI app ID back to `default`.  Note that the Edge environments will do this automatically every night and the Release environments will automatically revert overnight on the 1st and 15th of every month.
 
