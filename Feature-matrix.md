@@ -104,13 +104,13 @@ Change Collection Visibility | 2.1 | Yes | Yes | No | Yes
 Checkin | 2.1 | Yes | Yes | N/A | Yes
 Checkin From OneDrive <sup>11</sup> | 2.5 | Not Tested | Yes | N/A | Not Tested
 Checkout | 2.1 | Yes | Yes | N/A | Not Tested
-Checkout to OneDrive <sup>11</sup> | 2.5 | Not Tested | Yes (see issue [#1125](https://github.com/tsgrp/HPI/issues/1125)) | N/A | Not Tested
+Checkout to OneDrive <sup>11</sup> | 2.5 | Not Tested | Yes | N/A | Not Tested
 Close Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A | Yes
 Combine PDF - save to repo | 2.5 | Yes | Yes | N/A | Yes
 Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Complete Task | 2.5 | Not Tested | Yes | N/A | Not Tested
+Complete Task | 2.5 | Yes | Yes | N/A | Not Tested
 Create Doc from Template | 2.4 | Yes | Yes | N/A | Not Tested 
 Create Folder | 2.1 | Yes | Yes | No | Yes
 Create Folder (Bulk from Spreadsheet) | 2.4 | Not Tested | Yes | N/A | Not Tested
@@ -118,14 +118,14 @@ Create Folder (No Context) | 2.1 | Yes | Yes | No | Yes
 Create Related Form <sup>1</sup> | 2.1 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
 Create Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Delegate Workflow Task | 2.3 | Not Tested | Yes | N/A | Not Tested
+Delegate Workflow Task | 2.3 | Yes | Yes | N/A | Not Tested
 Delegate Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Delete Document(s) | 2.1 | Yes | Yes | No | Yes
 Document Notes<sup>8</sup> | 2.1 | Yes | Yes (2.4) | No | Yes
 Document Notes Security | 2.4 | No | Yes | No | No
 Download As Zip | 2.1 | Yes | Yes | Yes | Yes
 Download Document | 2.1 | Yes | Yes | Yes | Yes
-Export Folder | 2.2 | Yes | Not Tested | No | Yes
+Export Folder | 2.2 | Yes | Yes | No | Yes
 Export Form Data | 2.3 | Yes | Yes | No | Not Tested
 Export Search Results | 2.1 | Yes | Yes | Yes | Yes
 Edit Doc with Google Docs | 2.3 | No | Yes | No | No
@@ -138,7 +138,7 @@ Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested
 Move Document | 2.4 | Yes | Yes | N/A | No
 Obsolete Document | 2.3 | No | Yes | No | Not Tested
 Periodic Review | 2.3 | No | Yes | No | Not Tested
-Promote / Demote Doc (Bulk) | 2.3 | Yes | Not Tested | N/A | Not Tested
+Promote / Demote Doc (Bulk) | 2.3 | Yes | Yes | N/A | Not Tested
 Property Integrity Check | 2.4 | Yes | Yes | N/A | Yes
 Power Promote Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
@@ -158,10 +158,10 @@ Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No | Not Tested
 Split PDF | 2.4 | No (close - just needs relationships set up) | Yes | N/A | No (config issue?)
 Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Start Workflow | 2.1 | Not Tested | Yes | N/A | Not Tested
-Upload New Version<sup>4</sup> | 2.1 | Yes | Not Tested | N/A | Yes
+Start Workflow | 2.1 | Yes | Yes | N/A | Not Tested
+Upload New Version<sup>4</sup> | 2.1 | Yes | Yes | N/A | Yes
 Unaquire Workflow Task<sup>7</sup> | 2.4 | Not Tested | Yes | N/A | Not Tested
-View All Documents | 2.2 | Yes | Not Tested | N/A | Yes
+View All Documents | 2.2 | Yes | Yes | N/A | Yes
 View Document Audit | 2.3 (beta) | Yes | Yes (ocAudit Application only) | N/A | Yes
 View/Edit Properties | 2.1 | Yes | Yes | Yes (view) No (edit) | Yes
 View Locations | 2.4 | Yes | Yes | N/A | Yes
@@ -190,7 +190,7 @@ Notes:
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
 --- | --- | --- | --- | --- | ---
 Saved Search (Admin) | 2.1 | Yes | Yes | Yes | Yes
-Inbox | 2.1 | Not Tested | Yes | N/A | Not Tested
+Inbox | 2.1 | Yes | Yes | N/A | Not Tested
 Active Wizard Inbox | 2.1 | Yes | No | N/A | Yes
 Recent Objects | 2.2 | Yes | Yes | Not Tested | Yes
 
@@ -208,15 +208,16 @@ Clear Dashlet Order Preferences | 2.4 | Yes | Yes | N/A | Yes
 Execute Saved Search and Return Excel Results | 2.5 | Not Tested | Yes | Not Tested | Not Tested
 
 ### HPI Indexer
-The HPI indexer has only been implemented on Alfresco, so this section will be pretty simple for now.
+The HPI indexer can be launched from a saved search dashlet.  The HPI side of the indexer simply allows the user to quickly edit document properties.  The typical client requirements involve pieces outside of HPI.  For example:
 
-Also - The Indexer needs some work to be integrated into HPI 2.2+.
+1. How do the documents enter the system?  How are they marked for indexing?  The HPI saved search dashlet should be configured to look for these documents.
+1. Once the properties are set, is the document moved?  This is typically handed in a TBO (Documentum) or in Behaviors (Alfresco, Ex: TSG's autofile AMP).
+1. How is the document removed from the queue?  This can be handled by HPI form config (ex: a hidden attribute) or by TBOs/Behaviors.
 
-Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
---- | --- | --- | --- | --- | ---
-HPI Indexer | 2.1 | No | Yes* | No | No
+Feature | Version | Documentum | Alfresco | Hbase
+--- | --- | --- | --- | ---
+HPI Indexer | 2.5 | Yes | Yes | Yes
 
-*The scenario is fairly specific currently and will need additional development before it's truly out of the box.  It also only works on HPI 2.1.
 
 ### Active Wizard Module Features
 Note: currently, only features added in Sept 2015 and after are listed here.
@@ -243,14 +244,14 @@ Picklist - Data Dictionary | 2.1 | No | Yes | No | No
 Picklist - JSON | 2.3 | Yes | Yes | Yes | Yes
 Tour (Search) | 2.5 | Yes | Yes | Yes | Yes
 Tour (Stage) | 2.5 | Yes | Yes | Yes | Yes
-Trac Security | 2.5 | Not Tested | Yes | N/A | Not Tested
+Trac Security | 2.5 | Yes | Yes | N/A | Yes
 
 ### Other Search Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
 Client Side Faceting | 2.4 | Yes | Yes | Yes | Yes
 Custom Icon Display | 2.5 | Yes | Yes | Yes | Yes
-Query Restrictions<sup>1</sup> | 2.5 | NO | Yes | No | No
+Query Restrictions<sup>1</sup> | 2.5 | No | Yes | No | No
 
 Notes:
 - <sup>1</sup> - Query restrictions allow the administrator to add additional criteria to the search based on the trac, type being searched on, and the user's group.  For example, if the user is in group_a, tack on criteria to make sure only documents with attribute `site` set to 'Chicago'.  Currently, only Alfresco/FTS is supported.
@@ -258,25 +259,23 @@ Notes:
 ### Other Stage Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
-MSG Email Processing Upon Import - [see here] (https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | Not Tested
+MSG Email Processing Upon Import - [see here](https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | Not Tested
 Tag Tracking Folders | 2.4 | No | Yes | N/A | No
 
 ### Other Non-Active Wizard Activiti Workflow Features
 Feature | Version | Documentum | Alfresco | HBase
 --- | --- | --- | --- | ---
-Process non-active wizard tasks in HPI for any Activiti template | 2.5 | Not Tested | Yes | Not Tested
-Send task emails | 2.5 | Not Tested | Yes | Not Tested
-Send workflow finished or aborted email | 2.5 | Not Tested | Yes | Not Tested
+Process non-active wizard tasks in HPI for any Activiti template | 2.5 | Yes | Yes | Not Tested
+Send task emails | 2.5 | Yes | Yes | Not Tested
+Send workflow finished or aborted email | 2.5 | Yes | Yes | Not Tested
 
 ### Localization
-Localization support was added in HPI 2.4.  Note that not all of HPI is localized.  We currently have only localized the portions of HPI that are used by our clients that require localization.  HPI admin is English only. The following languages have been added:
+Localization support was added in HPI 2.4.  HPI admin is English only, but does have some localizations. The following languages have been added:
 
 Language | Version
 --- | ---
 English | 2.1
 French | 2.4
-
-Note - Localization is currently in progress for other languages.
 
 ### Removed Actions and Features
 
