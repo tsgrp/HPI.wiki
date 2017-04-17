@@ -1,7 +1,7 @@
 ## How To Limit a User's Trac Access
 As of HPI 2.5, Trac Security can be configured based on repository groups in the HPI admin.  This is the recommended approach, however the repository security method outlined below will still function.
 
-**The items below are left here for HPI < 2.5**
+**The items below are left here for HPI < v2.5**
 
 ### Documentum
 1. Create a ACL (trac_name_acl)
