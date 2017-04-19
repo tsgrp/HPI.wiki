@@ -43,7 +43,7 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[HPI and the Repository Connection]]
 
-[[HPI Application ID]]
+[[HPI For Multiple User Communities]]
 
 [[Configuring Auto-Renditioning and Transformations for HPI]]
 
