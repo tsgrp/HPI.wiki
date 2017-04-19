@@ -1,0 +1,46 @@
+When a client would like to have multiple user communities using HPI, there are a few ways to set this up.  This page will overview these scenarios.
+
+Note that in the scenarios below that involve an HPI Application ID, this functionality is only available in HPI 2.6 and above.
+
+## One HPI, One OpenContent
+With this approach, utilize the configuration capabilities of HPI as well as repository security to separate user groups:
+
+- Dashboard - tie dashlets to one one or more user groups as appropriate
+- Repository Security - Configure repository security to ensure users in the proper groups can view/edit/delete the appropriate documents.
+- HPI Tracs - separate document types by trac as appropriate.
+- If necessary, utilize the HPI admin Trac Security config to show and hide tracs based on group membership
+
+*Pros*
+- One environment to maintain
+- Users can work on documents across tracs if necessary
+
+*Cons*
+- May not be possible to separate user communities if repository groups are not clearly defined
+- It's not currently possible for one HPI to have a user community that doesn't see Dashboard or Search if either is configured
+
+## Multiple HPIs, each with their own OpenContent
+Utilizing this approach, each HPI can be configured totally independently of the other.  The OpenContent for each HPI can point to a separate repository or the same repository.  If the OpenContent WARs are utilizing the same repository, you must separate out each HPI with a separate application ID with one being set to `default`.
+
+Note that if you're running OC against Alfresco, in order to utilize this approach you'll have to install a separate Alfresco repository for each HPI implementation. This is due to OpenContent being an embedded subsystem within Alfresco.
+
+*Pros*
+- User communities are completely separate (may be a pro for some)
+- HPIs can be configured independently
+- HPIs can be upgraded separately
+
+*Cons*
+- User communities are completely separate (may be a con for some)
+- Multiple environments to set up and maintain
+- Does not work well in the Alfresco world since each HPI needs a separate Alfresco install
+- Cannot share documents across HPI instances if each OC is tied to a separate repository
+
+## Multiple HPIs pointing to the same OpenContent
+Each HPI can specify an `appId` in it's `config-project.js` file.  See xxxx here for instructions on how to 
+
+*Pros*
+- This is the best option for Alfresco clients who want multiple HPIs but do not want to install a new Alfresco repository
+- HPIs can be configured independently
+
+*Cons*
+- More than likely, each HPI utilizing a common OC must be upgraded at the same time.  There may be cases where an older HPI will work against a newer OC, but testing would need to be done to be sure.
+- Users must proxy their inbox on the `default` HPI.  This means that all users must have the ability to at least login to the `default` HPI and set user preferences.  See XXXXXX this issue for more details and updates.
