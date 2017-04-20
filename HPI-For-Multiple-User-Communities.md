@@ -3,7 +3,7 @@ When a client would like to have multiple user communities using HPI, there are 
 Note that in the scenarios below that involve an HPI Application ID, this functionality is only available in HPI 2.6 and above.
 
 ## One HPI, One OpenContent
-With this approach, utilize the configuration capabilities of HPI as well as repository security to separate user groups:
+With this approach, utilize the configuration capabilities of HPI as well as repository security to separate users by group:
 
 - Dashboard - tie dashlets to one one or more user groups as appropriate
 - Repository Security - Configure repository security to ensure users in the proper groups can view/edit/delete the appropriate documents.
