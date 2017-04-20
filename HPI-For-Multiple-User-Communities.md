@@ -40,7 +40,7 @@ Note that if you're running OC against Alfresco, in order to utilize this approa
 - Cannot share documents across HPI instances if each OC is tied to a separate repository
 
 ## Multiple HPIs pointing to the same OpenContent
-Each HPI must specify an `appId` in it's `config-project.js` file.  See xxxx here for instructions on how to 
+Each HPI must specify an `appId` in it's `config-project.js` file.  See [here for instructions](https://github.com/tsgrp/HPI/wiki/Building-and-Deploying-HPI-2.x-From-Source#organizing-a-new-hpi-project) on how to setup an HPI project folder with an alternate application ID.
 
 Note that at least one HPI **must** have an application ID of `default`.
 
