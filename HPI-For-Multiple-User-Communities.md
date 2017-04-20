@@ -16,7 +16,7 @@ With this approach, utilize the configuration capabilities of HPI as well as rep
 
 *Cons*
 - May not be possible to separate user communities if repository groups are not clearly defined
-- It's not currently possible for one HPI to have a user community that doesn't see Dashboard or Search if either is configured
+- Certain areas in HPI are not configurable by group.  For example, it's not possible to show the Search or Dashboard header links based on group membership.  So, for example, it's not possible to have one group see the Search page but another not.  Similarly, if you have Dashboard configured as the login landing page in Application Config, this applies to all users logging in to HPI, regardless of group membership.
 
 ## Multiple HPIs, each with their own OpenContent
 Utilizing this approach, each HPI can be configured totally independently of the other.  The OpenContent for each HPI can point to a separate repository or the same repository.  If the OpenContent WARs are utilizing the same repository, you must separate out each HPI with a separate application ID with one being set to `default`.
