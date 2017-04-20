@@ -13,10 +13,14 @@ With this approach, utilize the configuration capabilities of HPI as well as rep
 *Pros*
 - One environment to maintain
 - Users can work on documents across tracs if necessary
+- One centralized set of HPI configurations to maintain
+- One URL for end users to go to
 
 *Cons*
 - May not be possible to separate user communities if repository groups are not clearly defined
+- Upgrading HPI affects all user communities (could be a pro in some cases)
 - Certain areas in HPI are not configurable by group.  For example, it's not possible to show the Search or Dashboard header links based on group membership.  Similarly, if you have Dashboard configured as the login landing page in Application Config, this applies to all users logging in to HPI, regardless of group membership.
+- System downtime cannot be segmented per user community
 
 ## Multiple HPIs, each with their own OpenContent
 Utilizing this approach, each HPI can be configured totally independently of the other.  The OpenContent for each HPI can point to a separate repository or the same repository.  If the OpenContent WARs are utilizing the same repository, you must separate out each HPI with a separate application ID with one being set to `default`.
@@ -27,6 +31,7 @@ Note that if you're running OC against Alfresco, in order to utilize this approa
 - User communities are completely separate (may be a pro for some)
 - HPIs can be configured independently
 - HPIs can be upgraded separately
+- System downtime can be segmented per user community
 
 *Cons*
 - User communities are completely separate (may be a con for some)
@@ -35,12 +40,16 @@ Note that if you're running OC against Alfresco, in order to utilize this approa
 - Cannot share documents across HPI instances if each OC is tied to a separate repository
 
 ## Multiple HPIs pointing to the same OpenContent
-Each HPI can specify an `appId` in it's `config-project.js` file.  See xxxx here for instructions on how to 
+Each HPI must specify an `appId` in it's `config-project.js` file.  See xxxx here for instructions on how to 
+
+Note that at least one HPI **must** have an application ID of `default`.
 
 *Pros*
 - This is the best option for Alfresco clients who want multiple HPIs but do not want to install a new Alfresco repository
 - HPIs can be configured independently
+- More than likely, if OpenContent is upgraded for one HPI instance, it still should work with an older version of HPI 2.x.  There may be cases where an older HPI will not work against a newer OC, but testing would need to be done to be sure.
 
 *Cons*
-- More than likely, each HPI utilizing a common OC must be upgraded at the same time.  There may be cases where an older HPI will work against a newer OC, but testing would need to be done to be sure.
-- Users must proxy their inbox on the `default` HPI.  This means that all users must have the ability to at least login to the `default` HPI and set user preferences.  See XXXXXX this issue for more details and updates.
+- Active Wizard does not currently have the same concept as HPI with application ID.  AW forms are shared across all of OpenContent.  Currently, AW forms can only be filtered based on the type of an attached workflow document.
+- Users must proxy their inbox on the `default` HPI.  This means that all users must have the ability to at least login to the `default` HPI and set user preferences.  See [this issue](https://github.com/tsgrp/HPI/issues/1366) for more details and updates.
+- Depending on how HPIs are upgraded, we may end up maintaining an older version of HPI against a newer OC, which as time goes on will more likely run into breaking changes.
