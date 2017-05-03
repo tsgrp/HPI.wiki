@@ -1,3 +1,5 @@
+Note - for troubleshooting client support items, see: [[Client Support Troubleshooting]]
+
 # Chrome Freezing during Action?
 This has been seen when javascript code gets stuck in an infinite loop. Breakpoint and follow the code path to discover where this is happening. 
 
