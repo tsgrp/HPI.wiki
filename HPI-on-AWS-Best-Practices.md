@@ -1,5 +1,7 @@
 ## Setting up HPI on AWS
 
+![](https://github.com/tsgrp/HPI/blob/master/wiki-images/aws/AWS%20-%20Page%201.png)
+
 1. Register your domain with AWS or allow AWS to manage the domain in Route 53
 
 1. Fire up your Tomcat/Alfresco instance on port 8080 as usual on an EC2 instance (only port 8080 needs to be opened up, and eventually it should ONLY be open from the load balancer, NOT to the world)
