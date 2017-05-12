@@ -1,8 +1,7 @@
 Configuring workflow forms in HPI admin
 
-## Workflow Forms
 
-### Delegate Workflow Form
+## Delegate Workflow Form
 * Create a new Workflow form for Delegate Workflow Task using Workflow Forms in HPI admin. 
 * Use the add attributes dropdown and select the "Assignees" attribute. 
 * Check that the name is "bpm_assignees". 
