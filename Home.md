@@ -105,6 +105,8 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[HPI Themes]]
 
+[[Workflow Form Configuration]]
+
 ## HPI Developer Documentation
 
 [README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
