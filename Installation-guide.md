@@ -47,7 +47,7 @@ Note, if this setting is changed, the docbase must be restarted prior to using H
 If User or Type security is required, then run the following query on the docbase _after_ configuring HPI:
 
 ```sql
-UPDATE dm_sysobject (all) objects SET acl_domain = (SELECT owner_name FROM dm_acl WHERE object_name = 'hpi_admin_acl') SET acl_name = 'hpi_admin_acl' WHERE FOLDER('/hpi/configs', DESCEND);
+UPDATE dm_sysobject (all) objects SET acl_domain = (SELECT owner_name FROM dm_acl WHERE object_name = 'hpi_admin_acl') SET acl_name = 'hpi_admin_acl' WHERE FOLDER('/hpi/default/configs', DESCEND);
 ```
 
 #### Search Results Limiting
