@@ -42,10 +42,10 @@ In order for the `WizardAdmin.war` to be agnostic, follow these steps:
 ## OpenAnnotate
 Note - as of Jan 2017, the only way to make an OA war environmentally agnostic is with the shared properties method.  The following steps should be followed:
 
-1. Remove the `override-placeholders.properties` from the war
-1. Place the file in the tomcat shared classpath location
+1. Remove all environment specific properties from the war
+1. Create an `openannotate-override-placeholders.properties` file in the tomcat shared classpath location.  Place environmentally specific properties in this file.
 
-However, we are working on something described below that will make this process easier.  See below:
+Note - for URL properties, we are working on something described below that will make this process easier.  See below:
 
 The only environment specific properties are typically:
 
