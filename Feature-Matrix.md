@@ -300,6 +300,9 @@ Language | Version
 --- | ---
 English | 2.1
 French | 2.4
+Spanish | 2.5
+German | 2.5
+Japanese | 2.5
 
 ### Removed Actions and Features
 
