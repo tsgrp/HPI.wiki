@@ -1,4 +1,4 @@
-Follow the steps on this page to setup Scanning paper documents into HPI. Currently, this functionality is set using HTML5 and Dynamic Web TWAIN (DWT) Version 12.2.
+Follow the steps on this page to setup Scanning paper documents into HPI. Currently, this functionality is set using HTML5 and Dynamic Web TWAIN (DWT) Version 12.3.1.
 
 
 ## Install Scanner Drivers
@@ -7,7 +7,7 @@ You must have a TWAIN-compliant scanner plugged into your machine with the prope
 For TSGers, talk to Tony about getting the portable Ambir bar scanner and software.
 
 ## Install Dynamic Web TWAIN
-Run the DynamicWebTwain12.2.exe installation file.  There's nothing too tricky here - simple install.
+Run the DynamicWebTwain12.3.1.exe installation file.  There's nothing too tricky here - simple install.
 
 Assuming HPI is already configured to use DWT, you should now be able to scan documents into HPI.  If DWT has not been setup, follow the steps below.
 
