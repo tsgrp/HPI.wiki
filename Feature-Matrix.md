@@ -274,11 +274,11 @@ Admin Search tool | 2.5 | Yes | Yes | Yes | Yes
 Client Side Faceting | 2.4 | Yes | Yes | Yes | Yes
 Custom Icon Display | 2.5 | Yes | Yes | Yes | Yes
 OpenAnnotate Auto-Search | 2.5 | Yes | Yes | Yes | Yes
-Query Restrictions<sup>1</sup> | 2.5 | No | Yes | No | No
+Query Restrictions<sup>1</sup> | 2.5 | Yes (2.6) | Yes | No | No
 
 
 Notes:
-- <sup>1</sup> - Query restrictions allow the administrator to add additional criteria to the search based on the trac, type being searched on, and the user's group.  For example, if the user is in group_a, tack on criteria to make sure only documents with attribute `site` set to 'Chicago'.  Currently, only Alfresco/FTS is supported.
+- <sup>1</sup> - Query restrictions allow the administrator to add additional criteria to the search based on the trac, type being searched on, and the user's group.  For example, if the user is in group_a, tack on criteria to make sure only documents with attribute `site` set to 'Chicago'.
 
 ### Other Stage Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
