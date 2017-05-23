@@ -7,7 +7,7 @@ You must have a TWAIN-compliant scanner plugged into your machine with the prope
 For TSGers, talk to Tony about getting the portable Ambir bar scanner and software.
 
 ## Install Dynamic Web TWAIN
-Run the DynamicWebTwain12.3.1.exe installation file.  There's nothing too tricky here - simple install.
+Run the `DynamicWebTWAINHTML5Edition.exe` installation file.  There's nothing too tricky here - simple install.
 
 Assuming HPI is already configured to use DWT, you should now be able to scan documents into HPI.  If DWT has not been setup, follow the steps below.
 
