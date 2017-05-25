@@ -162,13 +162,18 @@ In the above query, the $ prefixed tokens should refer to the `OC Name` of the a
 #### Users in Group Picklists
 Alfresco does not provide an easy way to query for users in a group.  So, a `usersInGroup` picklist was created to provide this ability.  The syntax is simple:
 
-`usersInGroup|groupName`
+`usersInGroup|groupName|query|format`
 
 For example, to get users in the Wizard Contributors group, you could define an OC picklist like the following:
 
 ```xml
+<entry key="wizardContributors" value="usersInGroup|GROUP_wizard_contributors|$query$|$firstName$ $lastName$"/>
+```
+If you want to list all users in a group and ignore any queries(in other words, not have an async picklist), you can simply omit the last 2 parameters, as follows:
+```xml
 <entry key="wizardContributors" value="usersInGroup|GROUP_wizard_contributors"/>
 ```
+Note that the currently supported tokens are $firstName$, $lastName$, and $userName$ for the format. 
 
 As of this writing (May 2016), there's no control over the picklist label/value or sorting.  The defaults are:
 
