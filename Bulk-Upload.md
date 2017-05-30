@@ -114,7 +114,7 @@ Note that you can always get back to your Client ID by going to the Credentials 
 1. Set Client ID (Explained above)
 1. Set Link Type to 'direct'
 1. Choose whether to allow a user to select multiple documents to upload
-[[https://github.com/tsgrp/HPI/blob/master/wiki-images/BulkUpload-Box-Apps.png]]
+[[https://github.com/tsgrp/HPI/blob/master/wiki-images/BulkUpload-Box-ClientID.PNG]]
 
 #### Bulk Upload View
 1. When configured, Box upload will be a button next to the other upload buttons
