@@ -96,3 +96,27 @@ Note that you can always get back to your Client ID by going to the Credentials 
 #### Configuration Options
 **Gmail Client Id:** The client id from registering the application with Google. See above for instructions
 
+
+### Enabling Upload From Box
+
+#### Box Application
+1. Create an application in Box or use an existing one
+1. Go to https://app.box.com/developers/console to view existing apps or create a new one
+[[BulkUpload-Box-Apps.png]]
+1. Within an application, under the configuration tab, we can see the Client ID that we will need to use in the bulk upload admin (picture below)
+1. Below the client ID will also be the redirect URI that will need to redirect back to HPI    
+(ex. https://localhost:8080/hpi/dummy/path)
+
+#### Bulk Upload Config
+1. Select Bulk Upload Action
+1. Set 'Enable Cloud Integration' slider to Yes
+1. Choose 'Box' from dropdown selecting which application to integrate with (Box is the only one at the moment)
+1. Set Client ID (Explained above)
+1. Set Link Type to 'direct'
+1. Choose whether to allow a user to select multiple documents to upload
+[[BulkUpload-Box-Apps.png]]
+
+#### Bulk Upload View
+1. When configured, Box upload will be a button next to the other upload buttons
+[[BulkUpload-Box-Upload.PNG]]
+
