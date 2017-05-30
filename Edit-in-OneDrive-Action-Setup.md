@@ -22,4 +22,4 @@
 1. If Give Edit Ability Slider is set to true, there will be another slider setting whether to send an email to all users with Write permission on the document any time it is checked out to OneDrive. If set to false, the document will simply show up in those users' Shared Folder on OneDrive.
 1. Click Save Config.
 
-[[https://github.com/tsgrp/HPI/blob/master/wiki-images/onedrive-hpi2.png]]
+[[https://github.com/tsgrp/HPI/blob/master/wiki-images/onedrive-hpi2.PNG]]
