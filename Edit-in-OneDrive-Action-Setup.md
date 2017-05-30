@@ -18,6 +18,8 @@
 ### (CheckoutToOneDrive, CheckinFromOneDrive, CancelCheckout)
 1. Select the action.
 1. Enter the ClientId and the Redirect URL from the newly registered Application. (for the CancelCheckout action select "yes" on the slider asking whether or not to check OneDrive).
+1. Set 'Give Edit Ability' Slider depending on whether you want Share Permissions in OneDrive to be automatically sent to any users with Write Permission on that Document.
+1. If Give Edit Ability Slider is set to true, there will be another slider setting whether to send an email to all users with Write permission on the document any time it is checked out to OneDrive. If set to false, the document will simply show up in those users' Shared Folder on OneDrive.
 1. Click Save Config.
 
 [[https://github.com/tsgrp/HPI/blob/master/wiki-images/onedrive-hpi.png]]
