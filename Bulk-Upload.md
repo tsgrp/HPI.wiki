@@ -103,6 +103,7 @@ Note that you can always get back to your Client ID by going to the Credentials 
 1. Create an application in Box or use an existing one
 1. Go to https://app.box.com/developers/console to view existing apps or create a new one
 [[https://github.com/tsgrp/HPI/blob/master/wiki-images/BulkUpload-Box-Apps.png]]
+1. When asked what type of app you are building, choose `Partner Integration`
 1. Within an application, under the configuration tab, we can see the Client ID that we will need to use in the bulk upload admin (picture below)
 1. Below the client ID will also be the redirect URI that will need to redirect back to HPI    
 (ex. https://localhost:8080/hpi/dummy/path)
