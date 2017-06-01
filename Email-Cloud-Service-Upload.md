@@ -6,11 +6,7 @@ Sending an email in HPI now supports the option to share attachments through Cit
 You can sign up for a 30-day free trial here - http://www.sharefile.com/. An account is required to upload content.
 
 #### 2. Get a ShareFile API Key
-Go to http://api.sharefile.com/rest, select to request an API key and enter the required information. The most important part of this process is selecting a valid redirect URI. **No loopback IP addresses such as localhost or 127.0.0.1 are allowed!** A valid, externally accessible domain is required. Your redirect uri should be set to 
-     
-     http://<domain><hpi-root>/sharefile-oauth-return
-
-This is the landing page that the user is taken to after authenticating with ShareFile. The state of the stage before the redirect is saved in a "state" variable and used to recreate the stage environment after authentication. For more information see `oauthrouter.js`. 
+Go to http://api.sharefile.com/rest, select to request an API key and enter the required information. For HPI, it's fine to simply check the `I don't know or will not use a Redirect URI` checkbox.
 
 Once you submit this request, you will receive an email from ShareFile containing your ClientID and ClientSecret. Additionally, enter the redirect URI you provided in your request for an API key. It is important to provide the exact redirect URI, since this is passed in as an authentication parameter and compared to the one registered with. If they are different, an error will be thrown and the user will be unable to authenticate. 
 
