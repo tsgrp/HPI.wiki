@@ -76,6 +76,9 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 
 	    #Proxy all requests for HPI
 	    ProxyPass /hpi http://${your-server-name}:9090/hpi
+
+            #Using ProxyPassReverse doesn't forward to port 9090, just keeps /hpi
+            #ProxyPassReverse /hpi http://${your-server-name}:9090/hpi
         
 	    #Proxy all requests for OA
 	    ProxyPass /OpenAnnotate http://${your-server-name}:9090/OpenAnnotate
