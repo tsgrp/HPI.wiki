@@ -11,9 +11,7 @@ Go to http://api.sharefile.com/rest, select to request an API key and enter the 
 Once you submit this request, you will receive an email from ShareFile containing your ClientID and ClientSecret. Additionally, enter the redirect URI you provided in your request for an API key. It is important to provide the exact redirect URI, since this is passed in as an authentication parameter and compared to the one registered with. If they are different, an error will be thrown and the user will be unable to authenticate. 
 
 #### 3. Configure Cloud Send in HPI Admin
-In the stage configuration for the Trac of your choice, open the configuration for the sendEmail action. The "Enable Cloud Send?" option should be set to "Yes". In the section below, enter the Client Id and Client Secret you received from ShareFile. 
-
-The Send Email action will now contain a switch under "Attachments" that enables the user to "Attach" or "Share" the selected objects. Toggle the switch to "Share" to upload with Citrix ShareFile. Note that right now you cannot choose to attach certain items and share others. 
+In the stage configuration for the Trac of your choice, open the configuration for the sendEmail action. The "Enable Cloud Send?" option should be set to "Yes".
 
 ### Resources
 * http://api.sharefile.com/rest/
