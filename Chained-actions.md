@@ -12,7 +12,7 @@ Mandatory Action Parameters: Any mandatory parameters needed for each action mus
 
 Action 'Independence': The actions in the chained action executer must be 'independent' of each other. This means that you cannot use the result of one action as a parameter of the next action. If you do need this, look at the EmailWithFolderNoteActionExecuter which extends ChainedActionExecuter. 
 
-###Bean Configuration###
+### Bean Configuration
 
 Within OpenContent, where you are configuring your action (probably project-bean-config), create a bean that lists the actions in the order they should be fired. In addition to the list of actions, you'll need to include both a requiredConditionEvaluatorList and nonRequiredConditionEvaluatorList (condition-alwaystrue for both) so that the chained executor can pick up the mandatory properties for both of the actions to be executed.
 
@@ -40,6 +40,6 @@ Here's a dummy example (wouldn't work due to conflicting conditions on the actio
 		<property name="description" value="Chained action that checks out a document and then cancels the checkout"/>
 	</bean>
 
-###Notes###
+###Notes
 
 If you are creating a 'new' action, you will need a new action js/html in HPI.
