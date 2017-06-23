@@ -22,7 +22,7 @@ All non-required conditions actions will be evaluated by the chained action. Thi
 Further conditions that must be met to show the action, supporting both AND and OR. This should be `condition-alwaystrue` unless using `ignoreSubActionConditionEvals`. See `Ignore SubAction Condition Evaluators`below.
 
 ### Ignore SubAction Conditions Evaluators
-When using a Chained Actions Executer, all conditions on all subActions are evaluated and must return `true` in order for the chained action to be shown. If you want to ignore all subAction conditions and define your own Required, Non-Required, and Grouped Conditions, set `ignoreSubActionConditionEvals` to `true` and configure the necessary conditions on the chained action executer accordingly.
+When using a Chained Actions Executer, all conditions on all subActions are evaluated and must return `true` in order for the chained action to be shown. If you want to ignore all subAction conditions and define your own Required, Non-Required, and Grouped Conditions, set `ignoreSubActionConditionEvals` to `true` and configure the necessary conditions on the chained action executer accordingly. **THIS MUST BE THE FIRST PROPERTY SET IN THE BEAN IN ORDER TO AVOID THE SUBACTION CONDITION EVALUATORS FROM FIRING**
 
 *NOTE*: This flag simply ignores the conditions when evaluating if the action should appear or not for the user, it does not affect the action's execution itself. (i.e. if a subAction has `condition-write-conditionevaluator`, `ignoreSubActionConditionEvals` is used, and the conditions configured on the chained action executer give a user that does not have write ability on the given object access to the action, executing that action will result in a failure in OC)
 
