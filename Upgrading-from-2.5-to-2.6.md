@@ -14,5 +14,5 @@ Alternatively, you could also simply install a clean HPI 2.6 in a QA/Test enviro
 1. Upgrade the production environment to HPI 2.5
 1. Port the configurations from QA/Test to Production.
 
-### Configuration Notes
-TBD based on 2.6 development
+## Split PDF Action
+If you have a Split PDF action configured under a prior version of HPI, you may need to remove and re-add the tracs from the action configuration in order to view them in the Split PDF Action.
