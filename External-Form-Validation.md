@@ -23,4 +23,5 @@ The ruleValue must exactly match the name of the OpenContent condition bean, oth
 ## Configuring the Condition for a Given Property
 Next, the HPI Admin allows you to actually specify - for a **required field****** -  what the condition which validates the property is.
 
-This configuration can be performed in the Form Config screen; simply scroll to your chosen property and select the "Rules" dropdown, and from there, select the Condition which applies. Note that if you do not see an option to configure conditions, then the conditions are not yet configured in the HPI config-project configuration.
+This configuration can be performed in the Form Config screen; simply scroll to your chosen property and select the "Rules" dropdown, and from there, select the Condition which applies. There will also be a checkbox "Clear Invalid Selected Values" that when checked will clear out the control if the value comes back as invalid. 
+Note that if you do not see an option to configure conditions, then the conditions are not yet configured in the HPI config-project configuration.
