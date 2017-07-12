@@ -25,7 +25,7 @@ The following sections discuss requirements for each of the major HPI applicatio
 ## HPI for Alfresco
 
 **Additional Application Components**
-- Alfresco 4.2.3.1
+- Alfresco Enterprise (see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for version information
 - OpenAnnotate (WAR) - required if using OpenAnnotate for document annotations
 - Active Wizard admin (WAR) - required if using Active Wizard for forms and workflow
 
@@ -36,7 +36,7 @@ The following sections discuss requirements for each of the major HPI applicatio
 
 ## HPI for Documentum
 **Additional Application Components**
-- Documentum 5.3 SP6 and above.  Version 6.6 or above preferred.
+- Documentum (see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for version information
 - OpenAnnotate (WAR) - required if using OpenAnnotate for document annotations
 - Active Wizard admin (WAR) - required if using Active Wizard for forms and workflow
 - Activiti Database
@@ -54,6 +54,7 @@ The following sections discuss requirements for each of the major HPI applicatio
 ## HPI for Solr
 
 **Additional Application Components**
+- Hadoop / HBase (see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for version information
 - Apache Solr 4.x - typically installed to the same application server as OpenContent, but can be separate
 - OpenMigrate - typically installed to the same machine as HPI / OpenContent, but can be separate.  This server must have access to Solr as well as the source repository.
 
