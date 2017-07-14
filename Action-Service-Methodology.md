@@ -4,7 +4,7 @@ The Action Service Methodology is the concept that every action in HPI should ha
 Here is FolderNotes.Service as an example.
 
 `	FolderNotes.Service = {
-		getParameters: function(options){
+                        getParameters: function(options){
 			var currentDate = DateFormat.format.date(new Date(),"E, d MM yyyy hh-mm-ss a");
 			return {
 				note_id: options.note_id || "",
