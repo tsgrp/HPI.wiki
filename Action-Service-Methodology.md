@@ -54,3 +54,18 @@ FolderNotes.Service = {
 	}
 };	
 ```
+And here is a  downloaddocument.js calling the FolderNotes.Service:
+```
+FolderNotes.Service.execute({
+	parameters: {
+		parentID: parentId,
+		note_content: noteContent,
+		note_rel_type: self.config.get("folderNoteRelationship"),
+		note_object_type: self.config.get("folderNoteObjectType"),
+		property_map:{
+			note_attachment: attachment,
+			note_type: window.localize("modules.actions.downloadDocument.documentDownloaded")
+		}
+	}
+});
+```
