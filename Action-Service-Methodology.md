@@ -1,5 +1,17 @@
 The Action Service Methodology is the concept that every action in HPI should have its own Action.Service that other files in HPI can call to execute that action. This provides a single place for the code to reside, allowing for changing of parameters to be done easily and less duplicate code to be written.
 
+# Structure
+An action service should contain an execute function the developer to pass in a JSON that can contain the following structure:
+```
+{
+  parameters : {}, //all the parameters needed to execute the action
+  successFunction: function(){}, //An optional custom on success function
+  errorFunction: function(){}, //An optional custom on error function
+  global: true, //whether the execution should run with global false or true
+  async: false, //whether the execution should be synchronous or not
+} 
+```
+The action service should also determine what parameters can be optionally passed in or not. For instance, if the parameter isADocument is true 90% of the time; an action service may determine to default isADocument to true unless told otherwise. 
 # Example
 Here is FolderNotes.Service as an example.
 
