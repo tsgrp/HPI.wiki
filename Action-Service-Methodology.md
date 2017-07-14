@@ -1,7 +1,7 @@
 The Action Service Methodology is the concept that every action in HPI should have its own Action.Service that other files in HPI can call to execute that action. This provides a single place for the code to reside, allowing for changing of parameters to be done easily and less duplicate code to be written.
 
 # Structure
-An action service should contain an execute function the developer to pass in a JSON that can contain the following structure:
+An action service should contain an execute function that will accept a javascript object that can contain the following structure:
 ```
 {
   parameters : {}, //all the parameters needed to execute the action
