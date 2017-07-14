@@ -11,7 +11,7 @@ An action service should contain an execute function the developer to pass in a 
   async: false, //whether the execution should be synchronous or not
 } 
 ```
-The action service should also determine what parameters can be optionally passed in or not. For instance, if the parameter isADocument is true 90% of the time; an action service may determine to default isADocument to true unless told otherwise. 
+The action service should also determine what parameters can be optionally passed in or not. For instance, if the parameter `isADocument` is true 90% of the time; an action service may determine to default `isADocument` to true unless told otherwise. 
 # Example
 Here is FolderNotes.Service as an example.
 
