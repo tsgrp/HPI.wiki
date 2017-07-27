@@ -39,10 +39,9 @@ Notes:
 ### HPI Search
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
 --- | --- | --- | --- | --- | ---
-Tableview | 2.1 | Yes | Yes | Yes | Yes
-Gridview | 2.1 | Yes, but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails | Yes, but no thumbnails
-Listview | 2.1 | but currently has issues paginating and thumbnails will not show until we integrate with thumbnail server | Yes | Yes, but no thumbnails | Yes, but no thumbnails
-Search Facets | 2.1 | Yes (2.4) | Yes | Yes (2.4) | Yes (2.5)
+Table View | 2.1 | Yes | Yes | Yes | Yes
+Grid View | 2.6 | No (need to integrate with thumbnail server) | Yes | No (need to create thumbnail service somehow) | No (need to create thumbnail service somehow)
+Search Facets | 2.4 | Yes (2.4) | Yes | Yes (2.4) | Yes (2.5)
 Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2) | Yes, via JDBC picklist impl (2.5)
 Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes | Yes | Yes
 User Saved Search | 2.1 | Yes | Yes | Yes (2.5) | Yes
@@ -91,6 +90,7 @@ Annotate | 2.1 | Yes | Yes | No | Yes
 Bulk Delete Attribute | 2.5 | Not Tested | Yes | N/A | Not Tested
 Bulk Properties | 2.1 | Yes | Yes | N/A | Yes
 Bulk Upload <sup>2</sup>| 2.2 | Yes | Yes | N/A | Yes
+Bulk Upload - Box Integration | 2.6 | Yes | Yes | N/A | Yes
 Bulk Upload - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A | Not Tested
 Bulk Upload - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A | Not Tested
 Bulk Upload - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A | Not Tested
@@ -145,6 +145,7 @@ Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested
 Move Document | 2.4 | Yes | Yes | N/A | No
 Obsolete Document | 2.3 | No | Yes | No | Yes
+Open in New Tab | 2.6 | Yes | Yes | Yes | Yes
 Periodic Review | 2.3 | No | Yes | No | Yes
 Promote / Demote Doc (Bulk) | 2.3 | Yes | Yes | N/A | Yes
 Property Integrity Check | 2.4 | Yes | Yes | N/A | Yes
@@ -278,6 +279,7 @@ Client Side Faceting | 2.4 | Yes | Yes | Yes | Yes
 Custom Icon Display | 2.5 | Yes | Yes | Yes | Yes
 OpenAnnotate Auto-Search | 2.5 | Yes | Yes | Yes | Yes
 Query Restrictions<sup>1</sup> | 2.5 | Yes (2.6) | Yes | No | No
+CMIS Query Implementation | 2.6 | No | Yes | N/A | N/A
 
 
 Notes:
@@ -314,4 +316,5 @@ Feature | Version Added | Version Removed | Description
 Get Lock Owner | 2.1 | 2.3 | Removed in favor of direct Ajax calls to OC
 Add Documents <sup>2</sup>| 2.1 | 2.3 | Use Bulk Upload Instead
 Acquire Wizard Workflow Task | 2.1 | 2.4 | Replaced by generic Acquire action
+List View | 2.1 | 2.6 | Removed in favor of the new grid view and table view merge
 
