@@ -211,9 +211,6 @@ Inbox | 2.1 | Yes | Yes | N/A | Yes
 Active Wizard Inbox | 2.1 | Yes | No | N/A | Yes
 Recent Objects | 2.2 | Yes | Yes | Not Tested | Yes
 
-### HPI Folder Browser
-A trac-based HPI folder browser was added in HPI 2.4.  Folder browser only will work on a Documentum or Alfresco back-end.
-
 ### HPI User Preferences
 A central location for managing user preferences
 
@@ -316,5 +313,6 @@ Feature | Version Added | Version Removed | Description
 Get Lock Owner | 2.1 | 2.3 | Removed in favor of direct Ajax calls to OC
 Add Documents <sup>2</sup>| 2.1 | 2.3 | Use Bulk Upload Instead
 Acquire Wizard Workflow Task | 2.1 | 2.4 | Replaced by generic Acquire action
+Folder Browser | 2.4 | 2.5 | Removed due to lack of client support and other priorities
 List View | 2.1 | 2.6 | Removed in favor of the new grid view and table view merge
 
