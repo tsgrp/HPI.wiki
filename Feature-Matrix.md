@@ -151,7 +151,8 @@ Property Integrity Check | 2.4 | Yes | Yes | N/A | Yes
 Power Promote Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Redact Document (Permanent) | 2.3 | Yes | Yes | N/A | Yes
-Redact Document (Role Based) | 2.3 | No | Yes | N/A | No
+Redact Document (Role Based) <sup>14</sup> | 2.3 | No | Yes | N/A | No
+Redact to a Copy <sup>14</sup> | 2.6 | Yes | Not Tested | N/A | Not Tested
 Remove From Collection | 2.1 | Yes | Yes | No | Yes
 Required Documents / Tags | 2.5 | Yes | Yes | N/A | Yes
 Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
@@ -199,6 +200,7 @@ Notes:
 - <sup>11</sup> Microsoft updated their API, so this feature is currently broken for all backends.
 - <sup>12</sup> This action is used by the image viewer to save a manipulated image back to the repo as a new version.
 - <sup>13</sup> This action is used by OpenAnnotate's signature mode.  This action only works if the document has a PDF rendition.
+- <sup>14</sup> In a role based redact, the object is updated with the redacted content and the original is copied to a separate object as a child document.  The redact to a copy action is the opposite - the redacted content is a new object as a child of the original document.
 
 ### HPI Dashboard
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
