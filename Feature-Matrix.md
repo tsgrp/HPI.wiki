@@ -90,16 +90,17 @@ Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No | Yes
 Annotate | 2.1 | Yes | Yes | No | Yes
 Bulk Delete Attribute | 2.5 | Not Tested | Yes | N/A | Not Tested
 Bulk Properties | 2.1 | Yes | Yes | N/A | Yes
-Bulk Import <sup>2</sup>| 2.2 | Yes | Yes | N/A | Yes
-Bulk Import - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A | Not Tested
-Bulk Import - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A | Not Tested
-Bulk Import - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A | Not Tested
-Bulk Import - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A | No
-Bulk Import - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A | Not Tested
-Bulk Import - Heads Up Indexing | 2.4 | Yes (only PDFs) <sup>10</sup>| Yes | N/A | Yes (only PDFs) <sup>10</sup>
-Bulk Import - Lookup Similar Objects | 2.5 | Not Tested | Yes | N/A | Not Tested
-Bulk Import - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A | Not Tested
-Bulk Import - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Yes | N/A | Yes
+Bulk Upload <sup>2</sup>| 2.2 | Yes | Yes | N/A | Yes
+Bulk Upload - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A | Not Tested
+Bulk Upload - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A | Not Tested
+Bulk Upload - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A | Not Tested
+Bulk Upload - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A | No
+Bulk Upload - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A | Not Tested
+Bulk Upload - Email Templates | 2.6 | Yes | Not Tested | N/A | Not Tested
+Bulk Upload - Heads Up Indexing | 2.4 | Yes (only PDFs) <sup>10</sup>| Yes | N/A | Yes (only PDFs) <sup>10</sup>
+Bulk Upload - Lookup Similar Objects | 2.5 | Not Tested | Yes | N/A | Not Tested
+Bulk Upload - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A | Not Tested
+Bulk Upload - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Yes | N/A | Yes
 Bulk Upload - Process Required Tags | 2.5 | Yes | Yes | N/A | Yes
 Cancel Checkout | 2.1 | Yes | Yes | No | Yes
 Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
@@ -309,6 +310,6 @@ Japanese | 2.5
 Feature | Version Added | Version Removed | Description
 --- | --- | --- | ---
 Get Lock Owner | 2.1 | 2.3 | Removed in favor of direct Ajax calls to OC
-Add Documents <sup>2</sup>| 2.1 | 2.3 | Use Bulk Import Instead
+Add Documents <sup>2</sup>| 2.1 | 2.3 | Use Bulk Upload Instead
 Acquire Wizard Workflow Task | 2.1 | 2.4 | Replaced by generic Acquire action
 
