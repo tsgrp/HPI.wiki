@@ -16,7 +16,7 @@ If for some reason you manually make the config files from scratch, make sure to
 # Import #
 
 The import side of the config archiver works by converting a user uploaded file to a base-64 encoded string and sending it to an OC REST endpoint where that string is decoded and converted into a ZipInputStream and handled entry by entry. 
-Import Documentation
+
 
 ## Using the import tool ## 
 
