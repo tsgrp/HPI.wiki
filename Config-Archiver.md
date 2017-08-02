@@ -2,7 +2,7 @@
 
 # Export #
 
-The export functionality of the Config Archiver sends an AJAX call to a OC REST endpoint and recursively builds a ZipStream of the current appId folder of the user that sent the request. The stream is then converted to binary data and downloaded on the front end. The two elements of the export tab are the user preference switch and the export button.  Having the user preferences switch on "Enable" will include all user specific documents in the zip (any documents not starting with "trac-") as well as trac documents. Disabling user preferences will ONLY include documents that begin with "trac-" Clicking the export button will immediately trigger a request to OC and the subsequent download.  The name of the zip that is downloaded will be exactly the same as the current appId for that user.  
+The export functionality of the Config Archiver makes an AJAX call to a OC REST endpoint and recursively builds a ZipStream of the current appId folder of the user that sent the request. The stream is then converted to binary data and downloaded on the front end. The two elements of the export tab are the user preference switch and the export button.  Having the user preferences switch on "Enable" will include all user specific documents in the zip (any documents not starting with "trac-") as well as trac documents. Disabling user preferences will ONLY include documents that begin with "trac-" Clicking the export button will immediately trigger a request to OC and the subsequent download.  The name of the zip that is downloaded will be exactly the same as the current appId for that user.  
 
 ## Using the Export tool ##
 
@@ -10,7 +10,7 @@ It is important to note that if the user exports the same config multiple times,
 
 ### Importing custom configs ###
 
-If for some reason you manually make the config files from scratch, make sure to select the `config` and `user` folder as a group and zip the files from that level.  If your `config` and `user` folders are inside of another folder and you intend to use that folder name as the new appId and you zip the folder that contains the `default` and `user` folders, the new file structure in the docbase will be `hpi/zipname/appId/config-user/`.  The import tool expects the zip to contain the `config` and `user` folders to be the top most folders in the zip.  
+If for some reason you manually make the config files from scratch, make sure to select the `config` and `user` folder as a group and zip the files from that level.  If your `config` and `user` folders are inside of another folder and you intend to use that folder name as the new appId and you zip the folder that contains the `default` and `user` folders, the new file structure in the docbase will be `hpi/zipname/appId/config-user/`.  The import tool expects the `config` and `user` folders to be the top most folders in the zip.  
 
 
 # Import #
