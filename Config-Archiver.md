@@ -1,4 +1,4 @@
-> The Config Archiver is an application that makes moving config files to, from, and between any OC database easy. It is located in the "Tools" section within HPI admin. 
+> The Config Archiver is an application that makes moving HPI config files to, from, and between any OpenContent repository easy. It is located in the "Tools" section within HPI admin. 
 
 # Export #
 
