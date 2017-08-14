@@ -4,7 +4,7 @@ Note - this page assumes the default HPI application ID of `default`.  [See this
 
 ## Setup Repo
 
-**Documentum**
+### Documentum
 
 Nothing to do - if you've installed the HPI dar, the folders and permissions are already setup at /hpi.  For reference, the folder structure should look like:
 
@@ -16,7 +16,7 @@ Path | ACL | Notes
 /hpi/default/user | hpi_user_acl | 
 /hpi/Templates | hpi_admin_acl | HPI 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
 
-**Alfresco**
+### Alfresco
 The initial HPI folder structure can be automatically created via a webscript.  See the official [installation guide](https://github.com/tsgrp/hpi/wiki/Installation-guide#hpi-1) for instructions.
 
 For reference, the folder structure should look like:
