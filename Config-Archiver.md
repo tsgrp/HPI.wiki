@@ -21,7 +21,10 @@ Based on the above, the Config Archiver can be used to archive and update config
 If during the Import, you are creating an application ID that does not yet exist, you must follow some manual steps to update the configuration security.  This extra step was not included in the Import utility due to the differences in security across ECM systems.  In the future, the following steps could be automated.
 
 ### Alfresco
+Login to Alfresco Share as `admin`.  Review the security settings for the `/hpi/default/configs` and `/hpi/default/user` folders or the [documentation here](https://github.com/tsgrp/HPI/wiki/Configuring-a-new-instance#alfresco) if no configs exist.  Set permissions on the corresponding folders for the new application ID to match.  For example, with the default setup, you will need to:
 
+1. Edit permissions for `/hpi/{the-app-id}/configs`.  Remove permission inheritance and update to match `/hpi/default/configs`
+1. Edit permissions for `/hpi/{the-app-id}/user`.  Remove permission inheritance and update to match `/hpi/default/user`
 
 ### Documentum
 Run the following queries as a repository administrator.  Be sure to replace `{the-app-id}` with your application ID where necessary.
