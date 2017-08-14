@@ -12,11 +12,10 @@ To import configs, simply access the Import section of the Config Archiver and d
 
 Remember that the system will assume that the name of the zip file (minus the extension) is the HPI application ID.  The import will handle this in one of two ways:
 
-1. If the application ID already exists, any files that already exist will be versioned
+1. If the application ID already exists, any existing config files will be versioned
 1. If the application ID does not exist, the application ID will be created and all configs in the zip will be placed into this application ID.
 
 Based on the above, the Config Archiver can be used to archive and update configs as well as generate a new application ID.  For example, you could export `default.zip`, rename the zip file to `hpiForClaims.zip` and then use this zip file to create a new `hpiForClaims` application ID.
-
 
 ### Permissions
 If the user uploads a completely new appId it is important to know that there is currently no code in the Config Archiver that sets permissions - they must be manually set. The default permission set for new imports in Documentum is currently `hpi_user_acl` rather than `hpi_admin_acl` which is the typical acl for the `config` folder and its contents.  This only applies for new appIds as docs that are versioned inherit the acl from the previous document.
