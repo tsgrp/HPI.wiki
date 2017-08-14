@@ -17,6 +17,30 @@ Remember that the system will assume that the name of the zip file (minus the ex
 
 Based on the above, the Config Archiver can be used to archive and update configs as well as generate a new application ID.  For example, you could export `default.zip`, rename the zip file to `hpiForClaims.zip` and then use this zip file to create a new `hpiForClaims` application ID.
 
-### Permissions
-If the user uploads a completely new appId it is important to know that there is currently no code in the Config Archiver that sets permissions - they must be manually set. The default permission set for new imports in Documentum is currently `hpi_user_acl` rather than `hpi_admin_acl` which is the typical acl for the `config` folder and its contents.  This only applies for new appIds as docs that are versioned inherit the acl from the previous document.
+## App Id Creation - Set Security
+If during the Import, you are creating an application ID that does not yet exist, you must follow some manual steps to update the configuration security.  This extra step was not included in the Import utility due to the differences in security across ECM systems.  In the future, the following steps could be automated.
 
+### Alfresco
+
+
+### Documentum
+Run the following queries as a repository administrator.  Be sure to replace `{the-app-id}` with your application ID where necessary.
+
+**Update the `configs` folder to have the admin ACL**
+```sql
+update dm_folder objects
+set acl_domain = (select owner_name from dm_acl where object_name = 'hpi_admin_acl') 
+set acl_name = 'hpi_admin_acl'
+where any r_folder_path = '/hpi/{the-app-id}/configs';
+```
+
+**Update objects in the `configs` folder to have the admin ACL**
+```sql
+update dm_sysobject objects
+set acl_domain = (select owner_name from dm_acl where object_name = 'hpi_admin_acl') 
+set acl_name = 'hpi_admin_acl'
+where FOLDER('/hpi/{the-app-id}/configs', DESCEND);
+```
+
+### HBase
+TBD
