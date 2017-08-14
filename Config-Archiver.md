@@ -17,7 +17,7 @@ Remember that the system will assume that the name of the zip file (minus the ex
 
 Based on the above, the Config Archiver can be used to archive and update configs as well as generate a new application ID.  For example, you could export `default.zip`, rename the zip file to `hpiForClaims.zip` and then use this zip file to create a new `hpiForClaims` application ID.
 
-## App Id Creation - Set Security
+## Application ID Creation - Set Security
 If during the Import, you are creating an application ID that does not yet exist, you must follow some manual steps to update the configuration security.  This extra step was not included in the Import utility due to the differences in security across ECM systems.  In the future, the following steps could be automated.
 
 ### Alfresco
