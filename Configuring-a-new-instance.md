@@ -17,20 +17,19 @@ Path | ACL | Notes
 /hpi/Templates | hpi_admin_acl | HPI 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
 
 **Alfresco**
+The initial HPI folder structure can be automatically created via a webscript.  See the official [installation guide](https://github.com/tsgrp/hpi/wiki/Installation-guide#hpi-1) for instructions.
 
-Using share, first create the hpi_administrators group and add some users to it.  Then, create the following folders:
+For reference, the folder structure should look like:
 
 Path | Permissions | Notes
 --- | --- | ---
-/hpi | Do not inherit permissions. EVERYONE - Consumer, hpi_administrators - Coordinator | 
+/hpi | Do not inherit permissions. EVERYONE - Contributor | 
 /hpi/default | Inherit permissions | HPI 2.6+ adds the application ID folder for configs and user preferences.
-/hpi/default/configs | Inherit permissions. | 
+/hpi/default/configs | Do not inherit permissions.  EVERYONE - Consumer, hpi_administrators - Coordinator | 
+/hpi/default/user | Do not inherit permissions.  EVERYONE - Coordinator | 
 /hpi/data-merge-templates | Inherit Permissions | Only needed if using the Contract Management solution or HPI Data Merge functionality.
 /hpi/docuSignData | Do not inherit Permissions - EVERYONE - Contributor, hpi_administrators - Coordinator
-/hpi/Templates | Inherit permissions. | HPI 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
-/hpi/default/user | Do not inherit permissions.  EVERYONE - Coordinator | 
-*Notes:*
-- The initial HPI folder structure can be automatically created via a webscript.  See the official [installation guide](https://github.com/tsgrp/hpi/wiki/Installation-guide#hpi-1) for instructions.
+/hpi/Templates | Do not inherit permissions.  EVERYONE - Consumer, hpi_administrators - Coordinator | HPI 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
 
 **Solr**
 
