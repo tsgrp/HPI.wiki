@@ -1,5 +1,7 @@
 > The Config Archiver makes moving HPI config files to, from, and between any OpenContent repository easy. It is located in the "Tools" section within HPI admin. 
 
+Note that the Config Archiver tool only works for OpenContent back ends that utilize the repository to store configurations.  By default, OC for Alfresco and Documentum utlilize the repository, whereas Hbase and Solr utilize the filesystem.  Plans are in place to move HPI configs to the Hbase repository.  No plans are currently in place to move HPI Configs for OC on Solr to the repository.  If you are using Solr or Hbase with filesystem configs, you can 'archive' and the configs by zipping up the filesystem configs root folder.
+
 # Exporting Configs
 Use the export config section to export the current HPI configurations as a zip file.  When exporting configs, all Trac user preferences files are automatically archived since these files contain public saved searches.  By default, the archiver does not include individual user's preferences files in the archive, but this can be controlled by the `Include User Preferences` slider.
 
@@ -46,4 +48,4 @@ where FOLDER('/hpi/{the-app-id}/configs', DESCEND);
 ```
 
 ### HBase
-TBD
+TBD - will be filled in when Hbase utilizes the repository config service by default.
