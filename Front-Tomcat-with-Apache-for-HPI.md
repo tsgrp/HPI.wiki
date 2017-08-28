@@ -46,6 +46,8 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 	    ServerAlias ${your-server-name}
 
 	    AllowEncodedSlashes On
+	    LimitRequestFieldSize 65536
+	    ProxyIOBufferSize 65536
 
 	    #Optional - these two lines redirect the root URL (/) to /hpi.
 	    RewriteEngine on
@@ -69,22 +71,18 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 	        Allow from all
 	    </Location>
 
-	    #Proxy alfresco requests to Alfresco Tomcat
-	    ProxyPass /alfresco ajp://${your-server-name}:8009/
-	    # OR, use HTTP like this:
+	    #ALFRESCO ONLY: Proxy /alfresco requests to Alfresco's Tomcat
+	    ProxyPass /alfresco ajp://${your-TOMCAT-server-name}:8009/
+	    # OR, use HTTP like this (use AJP in a production environment, as HTTP has more overhead and issues):
 	    # ProxyPass /alfresco http://${your-server-name}:8080/alfresco
 
-	    #Proxy all requests for HPI
-	    ProxyPass /hpi http://${your-server-name}:9090/hpi
-
-            #Using ProxyPassReverse doesn't forward to port 9090, just keeps /hpi
-            #ProxyPassReverse /hpi http://${your-server-name}:9090/hpi
-        
-	    #Proxy all requests for OA
-	    ProxyPass /OpenAnnotate http://${your-server-name}:9090/OpenAnnotate
-
-	    #Proxy all requests for WizardAdmin
-	    ProxyPass /WizardAdmin http://${your-server-name}:9090/WizardAdmin
+	    #Proxy all requests at the root to the Tomcat that actually has the application in question ex: 
+            #   /hpi
+            #   /OpenAnnotate
+            #   /WizardAdmin
+            #   /OpenContent [Documentum/Hadoop/Solr only]) 
+            # This is generally a separate tomcat than the Tomcat running Alfresco for Alfresco environments
+	    ProxyPass / ajp://${your-TOMCAT-server-name}:9009/
 
     </VirtualHost>
 ```
