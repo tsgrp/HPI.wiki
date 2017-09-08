@@ -1,5 +1,5 @@
-#The Case Against Knockout
-####By: Max Stein
+# The Case Against Knockout
+#### By: Max Stein
 
 Sometimes you fall so head over heels in love with someone, you don't see anything but good. Their flaws are staring you in the face, and you ignore them. No matter what your friends or internet blog posts tell you, you still believe you can fix them, you'll be the _one_ to make it work.
 
@@ -19,8 +19,8 @@ Lastly a word about Unit Testing. This is the what clinched the deal for me. I f
 
 That is the bottom line. Knockout makes it too easy to get something working with badly designed code that will turn out not to scale well or be hard to maintain. Whereas, with a backbone/jquery approach, yes it’s more code, but you also have to spend more time thinking about it, which creates a better more sound product.
 
-#Trac to the Future
-####By: Max Stein
+# Trac to the Future
+#### By: Max Stein
 
 _Editorial Note (GGS - Nov 2014): The concept of HPI Forms and the "One Trac To Rule Them All" was successfully implemented as of HPI 2.3_
 
