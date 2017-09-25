@@ -43,7 +43,7 @@ transformserver.password=pwd-here
 transformserver.url=http://mytransserver:8080/transformation-server
 ```
 
-Note - if users plan on importing MSG files to the repository, these go against the internal transformation server.  Ensure that MSG files are renditioned with the external transformation server by including this line in the `alfresco-global.properties`:
+Note - if users plan on importing MSG files, ensure that these files are renditioned with the external transformation server by including this line in the `alfresco-global.properties`:
 
 ```Properties
 content.transformer.remoteServer.extensions.msg.pdf.supported=true
