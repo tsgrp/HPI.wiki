@@ -61,4 +61,4 @@ The following best practices can ensure the war file can be ported between multi
 
 1. Similar to above, OA and OpenContent must be accessible from the same server and port.  This can be a physical tie, or a proxy through Apache.
 1. The `ocRestEndpointAddress` can utilize `localhost` as the host name.  So for example: `ocRestEndpointAddress=http://localhost:8080/alfresco/OpenContent`
-1. The client endpoint address can be set relatively.  For example: `clientRequestUrl=/alfresco/OpenContent`
+1. The client endpoint address can be set relatively if OpenContent and OpenAnnotate are on the same server or an Apache proxy is in place to route the request appropriately.  For example: `clientRequestUrl=/alfresco/OpenContent`
