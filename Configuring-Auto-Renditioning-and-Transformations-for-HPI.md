@@ -1,7 +1,7 @@
 When configured properly, OpenContent will automatically generate PDF renditions needed to preview files in the Stage. See below for how to configure auto-renditioning.
 
 ## Alfresco (Internal JOD / OO Transformation Server)
-1 - Make sure Alfresco is shut down. In ALFRESCO_HOME/tomcat/shared/classes/alfresco-global.properties, disable OpenOffice and enable the JOD Converter and set them on different ports.  Different ports isn't a requirement, but if you decide you want to have OOO instead of JOD, it makes switching easier.  Alfresco recommends that only one of these is enabled at a time.
+Make sure Alfresco is shut down. In ALFRESCO_HOME/tomcat/shared/classes/alfresco-global.properties, disable OpenOffice and enable the JOD Converter and set them on different ports.  Different ports isn't a requirement, but if you decide you want to have OOO instead of JOD, it makes switching easier.  Alfresco recommends that only one of these is enabled at a time.
 
 ```
 ooo.enabled=false
@@ -22,32 +22,7 @@ jodconverter.taskQueueTimeout=300000
 
 Note that if you up the maxSourceSize parameters, you may also want to update the timeout values so that bigger documents have time to render.
 
-2 - If you are using the Jod converter, add the following to alfresco-global.properties:
-
-```
-### HPI - Configure auto renditioning for Office mimetypes
-content.transformer.complex.JodConverter.PdfBox.extensions.xlsm.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.pptm.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.xls.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.sldm.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.xltx.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.docx.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.potx.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.xlsx.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.pptx.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.xlam.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.ppt.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.docm.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.xltm.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.dotx.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.sldx.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.ppsm.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.ppam.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.dotm.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.doc.txt.supported=true
-content.transformer.complex.JodConverter.PdfBox.extensions.ppsx.txt.supported=true
-```
-3 - When creating your content model, any types that should be automatically renditioned to PDF for display in the stage must have the following mandatory aspect:
+When creating your content model, any types that should be automatically renditioned to PDF for display in the stage must have the following mandatory aspect:
 ```xml
 <type name="my:type">
 	<title>My Auto-Renditioning Type</title>
@@ -66,6 +41,12 @@ Once you've installed the external transformation server, there are no additiona
 transformserver.username=user-here
 transformserver.password=pwd-here
 transformserver.url=http://mytransserver:8080/transformation-server
+```
+
+Note - if users plan on importing MSG files to the repository, these go against the internal transformation server.  Ensure that MSG files are renditioned with the external transformation server by including this line in the `alfresco-global.properties`:
+
+```Properties
+content.transformer.remoteServer.extensions.msg.pdf.supported=true
 ```
 
 If configured properly, during startup you should see output like the following in the `alfresco.log` (near the end of all the startup output):
