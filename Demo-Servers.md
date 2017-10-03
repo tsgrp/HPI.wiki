@@ -21,11 +21,9 @@ Client demo configs should be in /hpi/*my-client-demo*/configs
 
 To create your configs, follow these steps:
 
-1. Login to Webtop or DA on demos2.tsgrp.com or Share on release2 as an hpi_administrator
-1. Navigate to /hpi and create a folder for your demo.  For example 'myclient-demo'.
-1. Navigate to /hpi/default and select the `configs` and `user` folders.
-1. Copy the folders to /hpi/myclient-demo. 
-1. If you accidentally move the folders rather than copy, immediately move them back to /hpi/default and try again.
+1. Login to HPI on edge1 or edge2 as an hpi_administrator
+1. Navigate to the Config Archiver in the admin.  Export the application configs.  It's up to you if you want user preferences to come along.  This will download a `default.zip`
+1. Rename `default.zip` to something like `myclient-demo.zip`.  Use the Import tool to import the configs.
 
 Now, update the HPI appId on the deployed HPI instance by editing the `require-{hash}`.js and configure your demo!  [See this page](https://github.com/tsgrp/HPI/wiki/Building-and-Deploying-HPI-2.x-From-Source#organizing-a-new-hpi-project) for more information on setting the HPI app ID.  Before configuring, make a small change to something (ex: App Config) and make sure the modified date changes on the expected object (your demo config, not the config in `/hpi/default/configs`) just to be sure the app ID change has taken effect.
 
