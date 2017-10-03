@@ -26,9 +26,13 @@ To create your configs, follow these steps:
 1. Rename `default.zip` to something like `myclient-demo.zip`.  Use the Import tool to import the new configs.
 1. Navigate to /hpi in either DA or Share to make sure the `/hpi/myclient-demo` folder was created successfully and `/hpi/default` is untouched.
 
-Now, update the HPI appId on the deployed HPI instance by editing the `require-{hash}`.js and configure your demo!  [See this page](https://github.com/tsgrp/HPI/wiki/Building-and-Deploying-HPI-2.x-From-Source#organizing-a-new-hpi-project) for more information on setting the HPI app ID.  Before configuring, make a small change to something (ex: App Config) and make sure the modified date changes on the expected object (your demo config, not the config in `/hpi/default/configs`) just to be sure the app ID change has taken effect.
+Now, update the HPI appId on the deployed HPI instance by editing the `require-{hash}`.js and configure your demo!  [See this page](https://github.com/tsgrp/HPI/wiki/Building-and-Deploying-HPI-2.x-From-Source#organizing-a-new-hpi-project) for more information on setting the HPI app ID.
+
+Before configuring, make a small change to something (ex: App Config) and make sure the modified date changes on the expected object (your demo config, not the config in `/hpi/default/configs`) just to be sure the app ID change has taken effect.
 
 After your demo is complete, change the HPI app ID back to `default`.  Note that the Edge environments will do this automatically every night and the Release environments will automatically revert overnight on the 1st and 15th of every month.
+
+Alternatively, you can copy `/hpi` to a separate `/myclient-demo` webapp.  If you go this route, you'll also need to modify the `"root"` property in `require-{hash}.js` as well as modify the base HREF in `/WEB-INF/jsp/index.jsp`.
 
 ## Demo Environment Users and Scenarios
 **Note** - The dmadmin (Documentum) and admin (Alfresco) passwords are **not** available for general use.  You should NOT be logging in as these users for demos or edge testing!
