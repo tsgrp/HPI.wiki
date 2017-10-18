@@ -47,3 +47,5 @@ Expire header caching can easily be implemented into HPI's `web.xml` file. To en
   </filter-mapping>
 ```
 Change `5 days` to any number and length of time you see fit for your client: _year(s), month(s), week(s), day(s), hour(s), minute(s), second(s)_. For more information on configuring the Expire Headers for tomcat, please visit https://tomcat.apache.org/tomcat-7.0-doc/config/filter.html#Expires_Filter
+
+# Gruntfile changes
