@@ -50,4 +50,4 @@ Change `5 days` to any number and length of time you see fit for your client: _y
 
 # Gruntfile changes
 1. To uglify your require js file, find the requirejs task and change the optimize option from none to uglify
-2. To exclude unused modules from your requiredjs, find the copy task and in the expand option for the source code (should by default have src: "app/**") and change the src option to an array still beginning with "app/\**", but then with an !before each module you would like to remove. Ex: {expand: true, src: ["app/\**", "!app/modules/dashboard/**", "!app/templates/dashboard/**"],dest: "BUILD/"}
+2. To exclude unused modules from your requiredjs, find the copy task and in the expand option for the source code (should by default have src: "app/**") and change the src option to an array still beginning with "app/**", but then with an !before each module you would like to remove. Ex: {expand: true, src: ["app/**", "!app/modules/dashboard/**", "!app/templates/dashboard/**"],dest: "BUILD/"}
