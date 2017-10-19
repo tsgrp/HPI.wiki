@@ -49,5 +49,5 @@ Expire header caching can easily be implemented into HPI's `web.xml` file. To en
 Change `5 days` to any number and length of time you see fit for your client: _year(s), month(s), week(s), day(s), hour(s), minute(s), second(s)_. For more information on configuring the Expire Headers for tomcat, please visit https://tomcat.apache.org/tomcat-7.0-doc/config/filter.html#Expires_Filter
 
 # Gruntfile changes
-1. To uglify your require js file, find the requirejs task and change the optimize option from none to uglify
-2. To exclude unused modules from your requiredjs, find the copy task and in the expand option for the source code (should by default have src: "app/**") and change the src option to an array still beginning with "app/**", but then with an !before each module you would like to remove. Ex: {expand: true, src: ["app/**", "!app/modules/dashboard/**", "!app/templates/dashboard/**"],dest: "BUILD/"}
+1. To uglify your require js file, find the requirejs task and change the _optimize_ option from none to uglify
+2. To exclude unused modules from your requiredjs, find the _copy_ task and in the expand option for the source code (should by default have src: "app/**") and change the src option to an array still beginning with "app/**", but then with an !before each module you would like to remove. Ex: {expand: true, src: ["app/**", "!app/modules/dashboard/**", "!app/templates/dashboard/**"],dest: "BUILD/"}
