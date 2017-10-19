@@ -49,5 +49,19 @@ Expire header caching can easily be implemented into HPI's `web.xml` file. To en
 Change `5 days` to any number and length of time you see fit for your client: _year(s), month(s), week(s), day(s), hour(s), minute(s), second(s)_. For more information on configuring the Expire Headers for tomcat, please visit https://tomcat.apache.org/tomcat-7.0-doc/config/filter.html#Expires_Filter
 
 # Gruntfile changes
-1. To uglify your require js file, find the requirejs task and change the _optimize_ option from none to uglify
-2. To exclude unused modules from your requiredjs, find the _copy_ task and in the expand option for the source code (should by default have src: "app/**") and change the src option to an array still beginning with "app/**", but then with an !before each module you would like to remove. Ex: {expand: true, src: ["app/**", "!app/modules/dashboard/**", "!app/templates/dashboard/**"],dest: "BUILD/"}
+1. To uglify your require js file, find the _requirejs_ task and change the _optimize_ option from ``none`` to ``uglify``
+2. To exclude unused modules from your requiredjs, find the _copy:base_ task and in the _files_ option for the app source code (should by default have src: ``"app/**"``) and change the _src_ option to an array still beginning with ``"app/**"``, but then with an ``!`` before each module you would like to remove. 
+    - Ex: if you want to remove the dashboard module:  ``{expand: true, src: ["app/**", "!app/modules/dashboard/**", "!app/templates/dashboard/**"],dest: "BUILD/"}``
+    - Note: When you remove a module from the build, you will need to remove the references to it. In the example above removing the dashboard module, you will need to update your ``configuredrouters.js`` to remove the DashboardRouter.
+    - With our example here is what the entire _files_ option in the _copy:base_ task should look like
+
+```
+    files: [
+        {src: "index.html", dest: "BUILD/index.html"},
+        {expand: true, src: ["app/**", "!app/modules/dashboard/**", "!app/templates/dashboard/**"],dest: "BUILD/"},
+        {expand: true, src: ["assets/**"], dest: "BUILD/"},
+        {expand: true, src: "hpi-wrapper/**", dest:"BUILD/"},
+        {expand: true, src: "test/**", dest:"BUILD/"},
+        {src: "test/mockjquery.js", dest: "BUILD/test/mockjquery.js"}
+    ]
+```
