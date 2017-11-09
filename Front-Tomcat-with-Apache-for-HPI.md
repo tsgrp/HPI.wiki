@@ -77,7 +77,8 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 	    </Location>
 
 	    #ALFRESCO ONLY: Proxy /alfresco requests to Alfresco's Tomcat
-	    ProxyPass /alfresco ajp://${your-TOMCAT-server-name}:8009/
+	    ProxyPass /alfresco ajp://${your-TOMCAT-server-name}:8009/alfresco
+	    ProxyPass /share ajp://${your-TOMCAT-server-name}:8009/share
 	    # OR, use HTTP like this (use AJP in a production environment, as HTTP has more overhead and issues):
 	    # ProxyPass /alfresco http://${your-server-name}:8080/alfresco
 
