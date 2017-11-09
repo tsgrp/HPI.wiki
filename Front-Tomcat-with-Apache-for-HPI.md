@@ -10,7 +10,7 @@ This page also assumes that you're deploying HPI with the following setup:
 Obtain installation files from https://httpd.apache.org/download.cgi
 
 ### Windows
-Obtain binaries from https://www.apachelounge.com/download/ or any other [3rd party listed by Apache](https://httpd.apache.org/docs/current/platform/windows.html#down)
+Obtain binaries from https://www.apachelounge.com/download/
 
 Install Apache to `C:\Apache\Apache2.4` (change to your desired version as appropriate).  This is referred to as `${apache.home}` below.
 
