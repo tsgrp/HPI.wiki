@@ -1,9 +1,4 @@
-# Go Here instead:
-https://github.com/tsgrp/OpenAnnotate/wiki/Fronting-OpenAnnotate-server-with-nginx-or-Apache
-
-# No really, go there ^ instead.
-
-Use the Instructions below to front HPI installed on a webserver such as Tomcat with Apache.  This page assumes you're on the TSG network.  For a client environment, appropriate server values should be used.  
+Use the Instructions below to front HPI/OpenAnnotate/ActiveWizard installed on a webserver such as Tomcat with Apache.  This page assumes you're on the TSG network.  For a client environment, appropriate server values should be used.  
 
 This page also assumes that you're deploying HPI with the following setup:
 
@@ -18,6 +13,11 @@ Obtain installation files from https://httpd.apache.org/download.cgi
 Obtain binaries from https://www.apachelounge.com/download/ or any other [3rd party listed by Apache](https://httpd.apache.org/docs/current/platform/windows.html#down)
 
 Install Apache to `C:\Apache\Apache2.4` (change to your desired version as appropriate).  This is referred to as `${apache.home}` below.
+
+- Navigate to `${apache.home}` and open up `httpd.conf`
+- Find the line that has ServerRoot on it  
+   - It should default to something like `ServerRoot "c:/Apache24"`
+   - Change the ServerRoot to where you extracted Apache
 
 Note that if you download the msi installer you'll need to provide the following information:  
 
