@@ -18,15 +18,7 @@ Install Apache to `C:\Apache\Apache2.4` (change to your desired version as appro
 - Find the line that has ServerRoot on it  
    - It should default to something like `ServerRoot "c:/Apache24"`
    - Change the ServerRoot to where you extracted Apache
-
-Note that if you download the msi installer you'll need to provide the following information:  
-
-```    
-Network Domain: tsg.office
-Server Name: <COMPUTER_NAME>.tsg.office
-Administrator's Email: <YOUR_TSG_EMAIL>
-On Port 80 for all users should be checked
-```
+   - There are 3-4 other places this same property pointing to c:/Apache24 will need to be updated
 
 ## Connect Apache Web Server to Alfresco Tomcat
 Note, remember to replace `${apache.home}` in all steps below with the Apache installation home folder from your installation.
