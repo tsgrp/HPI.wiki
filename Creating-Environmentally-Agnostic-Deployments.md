@@ -41,7 +41,7 @@ In order for the `WizardAdmin.war` to be agnostic, follow these steps:
   - Follow the "externalizing" instructions for OpenContent and Documentum.  Remove the `AbtServer.properties` from the WAR and place it into the shared classpath location.
 
 ## OpenAnnotate
-Note - as of Jan 2017, the only way to make an OA war environmentally agnostic is with the shared properties method.  The following steps should be followed:
+Note - as of Jan 2017, the only way to make an OA war environmentally agnostic is with the shared properties method, similar to OpenContent.  Once your `shared` folder is set up (see the OC wiki linked to above), the following steps should be followed:
 
 1. Remove all environment specific properties from the war
 1. Create an `openannotate-override-placeholders.properties` file in the tomcat shared classpath location.  Place environmentally specific properties in this file.
