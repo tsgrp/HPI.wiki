@@ -273,7 +273,7 @@ Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
 Admin Search tool | 2.5 | Yes | Yes | Yes | Yes
 Client Side Faceting | 2.4 | Yes | Yes | Yes | Yes
-Custom Icon Display | 2.5 | Yes | Yes | Yes | Yes
+Configurable Search Result Indicator Icons | 2.5 | Yes | Yes | Yes | Yes
 OpenAnnotate Auto-Search | 2.5 | Yes | Yes | Yes | Yes
 Query Restrictions<sup>1</sup> | 2.5 | Yes (2.6) | Yes | No | No
 CMIS Query Implementation | 2.6 | No | Yes | N/A | N/A
