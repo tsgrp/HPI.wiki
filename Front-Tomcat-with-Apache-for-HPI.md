@@ -23,13 +23,15 @@ Install Apache to `C:\Apache\Apache2.4` (change to your desired version as appro
 ## Connect Apache Web Server to Alfresco Tomcat
 Note, remember to replace `${apache.home}` in all steps below with the Apache installation home folder from your installation.
 
-1. Modify httpd.conf (${apache.home}\conf\httpd.conf) to load the Virtual Hosts configuration file, and the Proxy, ProxyAJP, and Rewrite modules.  **Uncomment** the following lines:
+1. (WINDOWS) Modify httpd.conf (${apache.home}\conf\httpd.conf) to load the Virtual Hosts configuration file, and the Proxy, ProxyAJP, and Rewrite modules.  **Uncomment** the following lines:
 
            Include conf/extra/httpd-vhosts.conf
            LoadModule proxy_module modules/mod_proxy.so
            LoadModule proxy_ajp_module modules/mod_proxy_ajp.so
            LoadModule rewrite_module modules/mod_rewrite.so
            LoadModule proxy_http_module modules/mod_proxy_http.so
+
+(UBUNTU) Run `sudo a2enmod proxy`, `sudo a2enmod proxy_ajp`, `sudo a2enmod rewrite`, and `sudo a2enmod proxy_http`.
 
 1. Modify the httpd-vhosts.conf file (${apache.home}\conf\extra\httpd-vhosts.conf).  Remove the sample virtual hosts from the file by deleting the `<VirtualHost *:80>` sections.
 
