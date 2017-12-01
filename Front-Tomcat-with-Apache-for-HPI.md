@@ -31,7 +31,7 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
            LoadModule rewrite_module modules/mod_rewrite.so
            LoadModule proxy_http_module modules/mod_proxy_http.so
 
-(UBUNTU) Run `sudo a2enmod proxy`, `sudo a2enmod proxy_ajp`, `sudo a2enmod rewrite`, and `sudo a2enmod proxy_http`.
+    (UBUNTU) Run `sudo a2enmod proxy`, `sudo a2enmod proxy_ajp`, `sudo a2enmod rewrite`, and `sudo a2enmod proxy_http`.
 
 1. Modify the httpd-vhosts.conf file (${apache.home}\conf\extra\httpd-vhosts.conf).  Remove the sample virtual hosts from the file by deleting the `<VirtualHost *:80>` sections.
 
