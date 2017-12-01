@@ -33,7 +33,9 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 
     (UBUNTU) Run `sudo a2enmod proxy`, `sudo a2enmod proxy_ajp`, `sudo a2enmod rewrite`, and `sudo a2enmod proxy_http`.
 
-1. Modify the httpd-vhosts.conf file (${apache.home}\conf\extra\httpd-vhosts.conf).  Remove the sample virtual hosts from the file by deleting the `<VirtualHost *:80>` sections.
+1. (WINDOWS) Modify the httpd-vhosts.conf file (${apache.home}\conf\extra\httpd-vhosts.conf).  Remove the sample virtual hosts from the file by deleting the `<VirtualHost *:80>` sections.
+
+   (UBUNTU) Create a file in the `conf-available` folder named `httpd-vhosts.conf` (with the text as specified in the next step). Run `sudo a2enconf httpd-vhosts` then `service apache2 reload` to apply changes.
 
 1. Add a new virtual host that points to the Alfresco Tomcat and Tomcat running HPI/OA/WizardAdmin by adding the following lines, making updates to server names and paths as needed:
 
