@@ -69,7 +69,7 @@ Query | Filter Settings
 **See all open top priority items** | Click on Milestones and choose the latest HPI release number.
 **See all top priority issues or enhancements** | Choose the latest HPI release milestone and either `issue` or `enhancement` from the label list.
 **See what's assigned to a given person** | Select the person from the Assignee list, or click on their icon if they're already assigned to an issue.
-**Assigned to _somebody_** | Unfortunately, this isn't possible.  Perhaps GitHub will add it someday?
+**Assigned to _somebody_** | Use the filter `assignee:*`
 
 What if you're saying to yourself, "I want to be a GitHub issue searching ninja!".  Ok, well then [check out this page](https://help.github.com/articles/searching-issues/).  You'll want to use your new skilz in this section above the issue list:
 
