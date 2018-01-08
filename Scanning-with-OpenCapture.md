@@ -20,8 +20,7 @@ HPI must be setup with the product key for DWT.  Follow these steps:
 1. Save the config
 
 ## Dynamsoft License Information
-- For TSGers, you can find DWT and license/product key information in the setup/dynamsoft folder in SVN
-  - TSG has a NFR (Not for Resale) license.  **DO NOT GIVE OUT** this license key.
+- For TSGers, our demo servers have a NFR (Not for Resale) license.  **DO NOT GIVE OUT** this license key.
 - If you're evaluating HPI, go to https://www.dynamsoft.com/ to get a 30 day trial license.
 
 ### Obtaining a Product Key
