@@ -96,7 +96,6 @@ Bulk Upload - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A | N
 Bulk Upload - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A | Not Tested
 Bulk Upload - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A | No
 Bulk Upload - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A | Not Tested
-Bulk Upload - Email Templates | 2.6 | Yes | Not Tested | N/A | Not Tested
 Bulk Upload - Heads Up Indexing | 2.4 | Yes (only PDFs) <sup>10</sup>| Yes | N/A | Yes (only PDFs) <sup>10</sup>
 Bulk Upload - Lookup Similar Objects | 2.5 | Not Tested | Yes | N/A | Not Tested
 Bulk Upload - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A | Not Tested
@@ -160,6 +159,7 @@ Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Run Impact Assessment <sup>1</sup> | 2.0 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
 Send Email | 2.1 | Yes | Yes (2.2) | No | Yes
 Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A | Yes
+Send Email - Email Templates | 2.6 | Yes | Not Tested | N/A | Not Tested
 Send Notification - Document | 2.1 | Yes | Yes | No | Yes
 Send to Docusign | 2.4 | Yes (return not yet implemented) | Yes | N/A | Yes (return not yet implemented)
 Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
