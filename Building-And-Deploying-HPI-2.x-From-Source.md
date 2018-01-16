@@ -36,13 +36,13 @@ This will install the required node-modules for HPI.
 
 ### Build Options
 
+Note that you may use either `grunt` commands or `npm` commands to build and run HPI. `grunt` is the actual task runner utilized, while the `npm run ...` syntax allows the use of "shortcut" builds. As a rule, the `grunt` builds will always be supported, whereas the `npm` shortcut builds will allow useful aliases for those who wish to use it. The current shortcut builds are defined in the `package.json` file.
+
 #### Grunt Targets
 ```
-PRIMARY TARGETS (you can and should invoke these directly)
-
-help - return some helpful information on the build.
 server - builds and assembles unminified, uncompressed assets and runs in lightweight NodeJS server, watching for changes to the filesystem and automatically rebuilding and relaunching the server.
 tomcat - builds and assembles unminified, uncompressed assets and deploys to Tomcat server as web app folder.
+help - return some helpful information on the build.
 ```
 
 #### Dev Versus Release Builds
