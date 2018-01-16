@@ -74,7 +74,7 @@ Note that a build may only be DEV or RELEASE, not both. The intention is for bot
 * `--noisy` - use if you want to output detailed logs. This is a first step to debugging build issues.
 * `--verbose` - use if you want to output VERY detailed logs. This is a second step to debugging build issues. This is the native Grunt verbose option.
 
-#### Common Build Commands
+#### Example Build Commands
 
 `grunt server --project=hpi-demo-alf --env=myenvname --includeTests` - this command runs a hpi-demo-alf project on a node server which watches for changes to both the code and test folders. Runs unit test suite every time after rebuilding.
 
