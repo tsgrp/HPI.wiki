@@ -36,7 +36,7 @@ This will install the required node-modules for HPI.
 
 ### Build Options
 
-Note that you may use either `grunt` commands or `npm` commands to build and run HPI. `grunt` is the actual task runner utilized, while the `npm run ...` syntax allows the use of "shortcut" builds. As a rule, the `grunt` builds will always be supported, whereas the `npm` shortcut builds will allow useful aliases for those who wish to use it. The current shortcut builds are defined in the `package.json` file.
+Note that you may use either `grunt` commands or `npm` commands to build and run HPI. `grunt` is the actual task runner utilized, while the `npm run ...` syntax allows the use of "shortcut" builds. As a rule, the `grunt` builds will always be supported, whereas the `npm` shortcut builds will allow useful aliases for those who wish to use it. The current shortcut builds are defined in the `package.json` file. Feel free to add your own, just don't commit those changes back to trunk if you do.
 
 #### Grunt Targets
 ```
