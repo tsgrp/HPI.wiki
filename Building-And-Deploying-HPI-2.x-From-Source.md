@@ -44,6 +44,20 @@ help - return some helpful information on the build.
 server - builds and assembles unminified, uncompressed assets and runs in lightweight NodeJS server, watching for changes to the filesystem and automatically rebuilding and relaunching the server.
 tomcat - builds and assembles unminified, uncompressed assets and deploys to Tomcat server as web app folder.
 ```
+
+#### Dev Versus Release Builds
+
+The DEV builds are intended for local development use. They are designed to build as quickly as possible and shorten development cycles.
+
+The RELEASE builds are intended for deployment to client environments. They will take longer to build, but will minify and uglify code to serve in a minimal number of assets. This build also protects against caching between builds with the cachebuster hpi-requireJS feature.
+
+Note that a build may only be DEV or RELEASE, not both. The intention is for both the NodeJS and the Tomcat builds of HPI to be compatible with both DEV and RELEASE options. At this point, the builds are supported as thus:
+
+* NodeJS DEV - supported
+* NodeJS RELEASE - not supported
+* Tomcat DEV - supported
+* Tomcat RELEASE - supported
+
 #### Grunt Options
 
 * `--project` - string specifying the directory and project json configuration file and source overrides. Required to build.
@@ -59,15 +73,6 @@ tomcat - builds and assembles unminified, uncompressed assets and deploys to Tom
 * `--unminified` - use if you want to build a release build but do not want to minify the requireJS. Defaults to "false".
 * `--noisy` - use if you want to output detailed logs. This is a first step to debugging build issues.
 * `--verbose` - use if you want to output VERY detailed logs. This is a second step to debugging build issues. This is the native Grunt verbose option.
-
-#### Dev Versus Release Builds
-
-Note that a build may only be DEV or RELEASE, not both. The intention is for both the NodeJS and the Tomcat builds of HPI to be compatible with both DEV and RELEASE options. At this point, the builds are supported as thus:
-
-* NodeJS DEV - supported
-* NodeJS RELEASE - not supported
-* Tomcat DEV - supported
-* Tomcat RELEASE - supported
 
 #### Common Build Commands
 
