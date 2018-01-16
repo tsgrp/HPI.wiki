@@ -39,26 +39,41 @@ This will install the required node-modules for HPI.
 #### Grunt Targets
 ```
 PRIMARY TARGETS (you can and should invoke these directly)
+
 help - return some helpful information on the build.
 server - builds and assembles unminified, uncompressed assets and runs in lightweight NodeJS server, watching for changes to the filesystem and automatically rebuilding and relaunching the server.
 tomcat - builds and assembles unminified, uncompressed assets and deploys to Tomcat server as web app folder.
 ```
 #### Grunt Options
 
-`--project` - string specifying the directory and project json configuration file and source overrides. Required to build.
-`--env` - string specifying the directory and environment json configuration file and source overrides. Not required.
-`--ocContext` - string specifying the OpenContent service URL base. Overrides project/env configuration if supplied.
-`--ocPort` - string specifying the OpenContent port. Overrides project/env configuration if supplied.
-`--ocServer` - string specifying the OpenContent server, ie, `localhost` or `127.0.0.110`. Overrides project/env configuration if supplied.
-`--hpiPort` - string specifying the NodeJS server port.
-`--dev` - ensures assets are unminified and uncompressed. Meant for local development. Defaults to "true".
-`--release` - ensures assets are minified and uglified. Creates a hpi.war when used with the `tomcat` target. Defaults to "false".
-`--includeTests` - include unit tests in the build. Defaults to "false"
-`--noWatch` - do not watch the filesystem when running a NodeJS server. Can save CPU. Defaults to "false"
-`--unminified` - use if you want to build a release build but do not want to minify the requireJS. Defaults to "false".
+* `--project` - string specifying the directory and project json configuration file and source overrides. Required to build.
+* `--env` - string specifying the directory and environment json configuration file and source overrides. Not required.
+* `--ocContext` - string specifying the OpenContent service URL base. Overrides project/env configuration if supplied.
+* `--ocPort` - string specifying the OpenContent port. Overrides project/env configuration if supplied.
+* `--ocServer` - string specifying the OpenContent server, ie, `localhost` or `127.0.0.110`. Overrides project/env configuration if supplied.
+* `--hpiPort` - string specifying the NodeJS server port.
+* `--dev` - ensures assets are unminified and uncompressed. Meant for local development. Defaults to "true".
+* `--release` - ensures assets are minified and uglified. Creates a hpi.war when used with the `tomcat` target. Defaults to "false".
+* `--includeTests` - include unit tests in the build. Defaults to "false"
+* `--noWatch` - do not watch the filesystem when running a NodeJS server. Can save CPU. Defaults to "false"
+* `--unminified` - use if you want to build a release build but do not want to minify the requireJS. Defaults to "false".
+* `--noisy` - use if you want to output detailed logs. This is a first step to debugging build issues.
+* `--verbose` - use if you want to output VERY detailed logs. This is a second step to debugging build issues. This is the native Grunt verbose option.
 
 #### Dev Versus Release Builds
 
+Note that a build may only be DEV or RELEASE, not both. The intention is for both the NodeJS and the Tomcat builds of HPI to be compatible with both DEV and RELEASE options. At this point, the builds are supported as thus:
+
+* NodeJS DEV - supported
+* NodeJS RELEASE - not supported
+* Tomcat DEV - supported
+* Tomcat RELEASE - supported
+
+#### Common Build Commands
+
+`grunt server --project=hpi-demo-alf --env=myenvname --includeTests` - this command runs a hpi-demo-alf project on a node server which watches for changes to both the code and test folders. Runs unit test suite every time after rebuilding.
+
+`grunt tomcat --project=myclientname --env=myclienttestbox --release` - this command builds the myclientname project for the myclienttestbox environment and produces a `hpi.war` asset with minified, uglified hpi-requireJS code with source maps.
 
 ## Development and Deployment
 
