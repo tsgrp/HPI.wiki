@@ -47,7 +47,7 @@ HPI against HBase | hpi-demo-hbase | wizardHbase
 Creating a project folder is simple:
 * In `$HPI_HOME$/project/` create a folder with whatever you want to call your project
 * Create a `project/PROJECTNAME/app/configs/config-project.js` file. This file is used for specifying custom configuration options, such as URL paths and custom actions for clients.
-* To use/set an ApplicationID that is different than `default` you simply add the `addId` property to the `app/modules/hpiadmin` config for your project.  It should just be the desired ApplicationID without any leading or trailing slashes.
+* To use/set an ApplicationID that is different than `default` you simply add the `appId` property to the `app/modules/hpiadmin` config for your project.  It should just be the desired ApplicationID without any leading or trailing slashes.
 
 The `config-project.js` file is useful for action customizations for clients. Please see the article on [Overriding an action](https://github.com/tsgrp/hpi/wiki/Overriding-an-action) for more information on customizing actions for a client.
 
