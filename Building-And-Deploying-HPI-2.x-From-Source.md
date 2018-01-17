@@ -87,6 +87,6 @@ For internal TSG development, the following projects are typically used:
 
 Scenario | HPI Project | OC Project
 --- | --- | ---
-HPI against Documentum. (Default repository is `hpi_dev_71` | dctm or hpi-demo-dctm | hpiDctm or wizardDctm
-HPI against local Alfresco | alfresco or hpi-demo-alf | hpiAlfresco or wizardAlfresco
+HPI against Documentum. (Default repository is `hpi_dev_71` | hpi-demo-dctm | hpi-demo-dctm or wizardDctm
+HPI against local Alfresco | hpi-demo-alf | hpi-demo-alf
 HPI against HBase | hpi-demo-hbase | wizardHbase
