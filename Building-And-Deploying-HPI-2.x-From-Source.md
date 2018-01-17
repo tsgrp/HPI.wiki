@@ -1,8 +1,6 @@
 Note - the build dependencies were overhauled in a January 2018 commit. See [this page](https://github.com/tsgrp/HPI/wiki/Building-and-Deploying-HPI-2.x-From-Source-(deprecated-as-of-Jan-2018)) for build instructions pre SVN commit #19530
 
 ----------------------
-----------------------
-----------------------
 In order to run HPI 2.6+, the following need to be installed on your system:
 
 * nodist - Manages various releases of Node.js (Windows) - https://github.com/marcelklehr/nodist
