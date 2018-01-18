@@ -4,9 +4,9 @@ When adding a new localization, please...
 1. Add the new localization to ALL six .json files (de.json, en.json, es.json, fr.json, it.json, ja.json). Also, please nesure that all files are still the same length after you update them. 
 2. Note the generic section. Please do not add a localization for any words or phrases that can be found in the generic section.
 * This is an example of a bad key:
-`"modules.actions.advancedCombineToPDF.search": "Search"`
+```"modules.actions.advancedCombineToPDF.search": "Search"```
 * Here is an example of how that key should be done:
-`"modules.actions.advancedCombineToPDF.searchResults": "Search results will appear below the search box. Select all controlled documents"`
+```"modules.actions.advancedCombineToPDF.searchResults": "Search results will appear below the search box. Select all controlled documents"```
 "Search" is a already generic localization, but the second example is specific and doesn't appear more than once in the .json file.
 3. Please put your new localization in alphabetical order.
 
