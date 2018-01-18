@@ -1,5 +1,10 @@
 HPI supports a number of ways to localize text, whether it be for a client need, a language need, or a code customization need. This article will cover explaining what the different methods are, and when to use them.
 
+When adding a new localization, please...
+1. Add the new localization to ALL six .json files (de.json, en.json, es.json, fr.json, it.json, ja.json).
+2. Note the generic section. Please do not add a localization for any words or phrases that can be found in the generic section.
+3. Please put your new localization in alphabetical order.
+
 The three primary methods of localization in HPI are as follows:
 
 - Admin localization: when you want a module to show or behave differently via configuration by changing settings in the Admin.
