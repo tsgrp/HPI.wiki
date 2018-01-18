@@ -12,6 +12,7 @@ When adding a new localization, please...
 "modules.actions.advancedCombineToPDF.searchResults": "Search results will appear below the search box. Select all controlled documents"
 ```
 "Search" is a already generic localization, but the second example is specific and doesn't appear more than once in the .json file.
+
 3. Please put your new localization in alphabetical order.
 
 The three primary methods of localization in HPI are as follows:
