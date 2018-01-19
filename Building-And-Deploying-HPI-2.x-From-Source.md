@@ -185,36 +185,31 @@ You can optionally put the markup right into client.css but this is not best pra
 ### Building and Running HPI
 Here is the basic build process:
 * Copy all of `assets/` and `app/` to `BUILD` directory
-* If an project is applied copy the `project/assets` and `project/app/` into the `BUILD` directory
+* Apply the `project/assets` and `project/app/` into the `BUILD` directory
 * If an env is supplied copy the `project/env/{ENVNAME}/assets` and `project/env/{ENVNAME}/app/` into the `BUILD` directory on top of the core folders (overriding)
 * Combine the Core, Action and Project configs into a single config file.
 * Compile all the styles to a single file
-* Create an `index.html` file in the `BUILD` directory (different files depending on build level)
+* Create an `index.html` (NodeJS) / `index.jsp` (Tomcat) file in the `BUILD` directory (different files depending on build level)
 
-And if this is debug/release does the above plus:
+And if this is a RELEASE build, it does the above plus:
 * optimize all js files into a single file
-* minify the combined `require.js` and `index.css`
-* compress the minified `require.js` and `index.css`
-* Copy all the necessary files from the `BUILD` directory to the `dist` directory
+* minify the combined `hpi-require.js` and `index.css`
+* uglify the minified `hpi-require.min.js` and `index.css`
+* create a cachebuster version of the `hpi-require.min.js` file
+* if a Tomcat build, creates a `hpi.war` asset in DIST
 
-There are a few deployment levels as follows:
+There are two deployment types as follows:
 
 1. dev - Use for development
-2. debug - Optimized - Use for debugging a release build
-3. release - Optimized, minified, compressed - Use for production
+1. release - Optimized, minified, compressed - Use for production
 
-The first deployment level is useful for development and runs on a node server. Use the server target to start a server and 'watch' the application files. When you change a file in your application it is automatically deployed to the server (this can take a few seconds). So all you have to do is refresh the page.
+The first deployment level is useful for development and, when using the `server` target, runs on a node server. Use the server target to start a server and 'watch' the application files. When you change a file in your application it is automatically deployed to the server (this can take a few seconds). So all you have to do is refresh the page.
 
-    grunt clean server --project=myproject --env=computername
+    grunt server --project=myproject --env=computername
 
-The clean command is important, because if you deleted files, they will remain in the BUILD folder the next time you build, which will cause a false sense of security since these files are really gone.
+Note that the clean command is run by default. Note that this is causing performance issues in some Windows environments due to slow filesystem processing and may be removed from default runs in the future.
 
-The next two levels are debug and release. They are almost the same, except in release, all `js` and `css` files are minified and compressed. With these levels you have two target options:
-
-* distDebug/distRelease - These targets place the ready to go application in the `DIST` directory. From there you can copy the files onto a server for deployment.
-* serverDebug/serverRelease - If you want to try out the debug/release code on the node server. NOTE: There is no watch setup, so if you make changes you'll have to re-run the build.
-
-_Note: You can use the ```--verbose``` flag with any of the build commands to see more log info if you are experiencing issues._
+_Note: You can use the ```--noisy``` flag to see additional TSG build log output. If you're still having issues, you can run both ```--noisy``` and ```--verbose``` flags with any of the build commands to see more log info if you are experiencing issues._
 
 #### Deploying HPI
 ##### Tomcat
@@ -224,17 +219,18 @@ Add the desired Tomcat root path to your `computername.json` env file (see `camb
 
 and run the command:
 
-    grunt tomcatDebug --project=myproject --env=computername
+    grunt tomcat --project=myproject --env=computername
 
-This command will create a war file called `hpi.war` in the `DIST` directory. If you have a tomcat root path specified it will also copy the built war file to `tomcatRoot + /webapps/`.
+In DEV mode, this command will create a `/tomcat` folder in the `BUILD_TOMCAT` directory. If you have a tomcat root path specified it will also copy the folder to `tomcatRoot + /webapps/hpi` and will attempt to delete the previous `/hpi` directory, if there is one.
+
+If you run this command in RELEASE mode:
+
+    grunt tomcat --project=myproject --env=computername --release
+
+This command will additionally compress the directory into a `hpi.war` in the DIST directory. If you have a tomcat root path specified it will copy the WAR to `tomcatRoot + /webapps/` and will attempt to delete the previous `/hpi` directory, if there is one.
 
 ##### Apache HTTP Server
-To create a static directory for use with an Apache HTTP Server, run the following command:
-
-    grunt distDebug --project=myproject --env=computername
-
-This command will create a static web directory in the DIST folder. This can be placed in a directory specified in your Apache httpd.conf file. Note that your configuration will have to rewrite all incoming requests to `/index.html`.
-
+This has been deprecated. In theory bringing this back would be a copy task from the `/BUILD` directory into a `/DIST` directory.
 
 ## Backend Setup (OC) 
 HPI's main connection to a repository is through OpenContent.  We use its RESTful API to interact with the content server.
