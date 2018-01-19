@@ -36,7 +36,7 @@ Notes:
 - <sup>3</sup> The Textarea List control is a repeating text area that also appends an optional timestamp to the end of each entry.  Can only be applied to a repeating attribute.
 - <sup>4</sup> The Proximity Date field allows users to search on dates in proximity to today's date.  For example: dates within 2 weeks, or in the next 6 months.  This control is called ProximityDate*Search* to indicate this control type is only useful for search forms.
 
-### HPI Search
+### OpenContent Search
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
 --- | --- | --- | --- | --- | ---
 Table View | 2.1 | Yes | Yes | Yes | Yes
@@ -50,16 +50,22 @@ Search on all versions | 2.1 | Yes | No<sup>1</sup> | N/A | Yes
 Limit Search Results | 2.2 | Yes | Yes | Yes (2.3) | Yes
 Advanced Search<sup>2</sup> | 2.4 | Yes | Yes | Not Tested | Not Tested
 Composite Type Searching | 2.5 | Not Tested | Yes | Not Tested | Not Tested
+Search Case Sensitive Mode | 2.6 | Yes | Yes | N/A | N/A
+Revert Columns to Admin Defaults<sup>3</sup> | 2.6 | Yes | Yes | Yes | Yes
+Revert Columns to Standard View<sup>4</sup> | 2.6 | Yes | Yes | Yes | Yes
 
 Notes:
 - <sup>1</sup> Although we have not implemented searching on all document versions for Alfresco, this is not an issue for the Compliance Solution module in the Active Wizard.  This is because every major version is a new node in the repository.  See [[TSG Compliance Solution]] for more information.
 - <sup>2</sup>The Advanced Search module allows users to search on attributes and choose whether the values are AND'ed or OR'd.  
+- <sup>3</sup> This option reverts the user's column preferences to the admin default settings.
+- <sup>4</sup> This option _temporarily_ shows columns in the admin default settings, but does not alter the user's preferences.
 
-### HPI Stage
+
+### OCMS Stage Features
 Notes:
 
 - Items here are for features of the stage that are not OpenContent Actions.  See below for OC Action support.
-- The HPI Stage is not supported for 'HPI Portal' implementations against Lucene/Solr
+- The Stage is not supported for 'Consumer Portal' implementations against Lucene/Solr
 
 Feature | Version | Documentum | Alfresco | HBase
 --- | --- | --- | --- | ---
@@ -70,6 +76,8 @@ Relation-based Relationships | 2.1 | Yes | Yes | Yes
 Show Annotated PDF | 2.1 | Yes | Yes | Yes
 View All Documents | 2.2 | Yes | Yes | Yes
 Doc Viewer - PDF.js | 2.3 | Yes | Yes | Yes
+Doc Viewer - OpenAnnotate | 2.5 | Yes | Yes | Yes
+Doc Viewer - OpenAnnotateVideo | 2.6 | No | Yes | No
 Doc Viewer - Video.js | 2.3 | Yes | Yes | Yes
 Doc Viewer - Image Viewer | 2.3 | Yes | Yes | Yes
 Doc Viewer - Image View with manipulation controls | 2.5 | Yes | Yes | Yes
@@ -79,7 +87,7 @@ View Doc from Link<sup>1</sup> | 2.5 | Yes | Yes | Yes
 Notes:
 - <sup>1</sup> HPI has always had the ability to view documents using a stage link, but this feature was added to stream a document back directly outside of the HPI stage.
 
-### OpenContent Actions
+### OCMS Actions
 
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
@@ -112,6 +120,7 @@ Checkout to OneDrive <sup>11</sup> | 2.5 | Not Tested | Yes | N/A | Not Tested
 Close Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A | Yes
 Combine PDF - save to repo | 2.5 | Yes | Yes | N/A | Yes
+Combine PDF - Generate PDF Renditions | 2.6 | Not Tested | Yes | N/A | Not Tested
 Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Task | 2.5 | Yes | Yes | N/A | Yes
@@ -138,6 +147,7 @@ Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes
 Finish Indexing | 2.5 | No | Yes | N/A | No
 Generate Contract | 2.4 | No | Yes | No | No
 Get Document Link<sup>9</sup> | 2.5 | Yes | Yes | N/A | Yes
+Get Document Link - Shortlink Support | 2.6 | No | No | N/A | Yes
 Lock Document | 2.5 | No | Yes | N/A | No
 Manage Relationships | 2.3 | Yes | Not Tested | N/A | Not Tested
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes
@@ -182,6 +192,7 @@ View Locations | 2.4 | Yes | Yes | N/A | Yes
 View Renditions | 2.4 | Yes | Yes | N/A | Yes
 View Versions | 2.1 | Yes | Yes | N/A | Yes
 View Versions - Compare Versions with Workshare Compare | 2.4 | Yes | Yes | N/A | Yes
+View Versions - Revert to Previous Version | 2.6 | Not Tested | Yes | N/A | Not Tested
 View Wizard Audit Events <sup>1</sup> | 2.2 | Yes | Yes | N/A | Yes
 View Wizard Workflow Status <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 
@@ -203,7 +214,7 @@ Notes:
 - <sup>13</sup> This action is used by OpenAnnotate's signature mode.  This action only works if the document has a PDF rendition.
 - <sup>14</sup> In a role based redact, the object is updated with the redacted content and the original is copied to a separate object as a child document.  The redact to a copy action is the opposite - the redacted content is a new object as a child of the original document.
 
-### HPI Dashboard
+### OpenContent Dashboard
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
 --- | --- | --- | --- | --- | ---
 Saved Search (Admin) | 2.1 | Yes | Yes | Yes | Yes
@@ -211,7 +222,7 @@ Inbox | 2.1 | Yes | Yes | N/A | Yes
 Active Wizard Inbox | 2.1 | Yes | No | N/A | Yes
 Recent Objects | 2.2 | Yes | Yes | Not Tested | Yes
 
-### HPI User Preferences
+### OCMS User Preferences
 A central location for managing user preferences
 
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
@@ -221,7 +232,7 @@ Clear Table View Column Preferences | 2.4 | Yes | Yes | Not Tested | Yes
 Clear Dashlet Order Preferences | 2.4 | Yes | Yes | N/A | Yes
 Execute Saved Search and Return Excel Results | 2.5 | Yes | Yes | Not Tested | Yes
 
-### HPI Indexer
+### OCMS Indexer
 The HPI indexer can be launched from a saved search dashlet.  The HPI side of the indexer simply allows the user to quickly edit document properties.  The typical client requirements involve pieces outside of HPI.  For example:
 
 1. How do the documents enter the system?  How are they marked for indexing?  The HPI saved search dashlet should be configured to look for these documents.
@@ -250,6 +261,7 @@ To Be Read Workflow | 2.5 | Not Tested | Yes | Not Tested
 ### Other General HPI Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
+Add or Update OC License | 2.6 | Yes | Yes | Yes | Yes
 Attribute Driven Security | 2.5 | No | No | No | Yes
 Attribute Encryption at Rest<sup>1</sup> | 2.5 | N/A (vendor supported) | N/A (vendor supported) | No | Yes
 Custom Header Links | 2.4 | Yes | Yes | Yes | Yes
@@ -257,6 +269,7 @@ Custom Header Link Icons | 2.5 | Yes | Yes | Yes | Yes
 External Form Validation | 2.5 | Not Tested | Yes | Not Tested | Not Tested
 Group Admin | 2.4 | No | No | No | Yes
 HotDocs Integration | 2.4 | Not Tested | Yes | N/A | Not Tested
+Non-Mandatory Aspects | 2.6 | No | Yes | N/A | N/A
 Picklist - Simple (Admin defined adhoc) | 2.4 | Yes | Yes | Yes | Yes
 Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | Yes (via JDBC) | Yes (via JDBC)
 Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)| Yes (need to write endpoint code)
