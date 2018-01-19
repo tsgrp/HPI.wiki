@@ -258,12 +258,13 @@ Streamline Mode | 2.5 | Yes | Yes | Yes
 Task Reminder Emails | 2.5 | Not Tested | Yes | Not Tested
 To Be Read Workflow | 2.5 | Not Tested | Yes | Not Tested
 
-### Other General HPI Features
+### Other General OCMS Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
 Add or Update OC License | 2.6 | Yes | Yes | Yes | Yes
 Attribute Driven Security | 2.5 | No | No | No | Yes
 Attribute Encryption at Rest<sup>1</sup> | 2.5 | N/A (vendor supported) | N/A (vendor supported) | No | Yes
+Config Archiver | 2.6 | Yes | Yes | No | Yes
 Custom Header Links | 2.4 | Yes | Yes | Yes | Yes
 Custom Header Link Icons | 2.5 | Yes | Yes | Yes | Yes
 External Form Validation | 2.5 | Not Tested | Yes | Not Tested | Not Tested
