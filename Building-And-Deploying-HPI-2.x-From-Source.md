@@ -26,12 +26,19 @@ Verify that you can run the commmand: grunt -version (it should just spit out th
 
 Navigate to your HPI code folder (dir with Gruntfile.js) and run the following command:
 
-* `npm install`
-* NOTE: if you are having problems downloading some packages due to SSL errors, run the following command: npm config set strict-ssl false - or better yet, update the npm version you are using
-This will install the required node-modules for HPI.
+```
+npm install
+```
+This will download build dependencies for HPI and place them into the `node_modules` folder
 
+##### Having issues?
+* if you are having problems downloading some packages due to SSL errors, run the following command: `npm config set strict-ssl false` - or better yet, update the npm version you are using.
 * NOTE: On Windows 10 some users have had issues with the `node-gyp` module not building or erroring out when running `npm install`. Try running `npm install --global --production windows-build-tools` from an admin-privileged command prompt, then retrying the `npm install`. See [here](https://github.com/nodejs/node-gyp#installation) for additional information.
-
+* If you are trying to build from behind a corporate firewall, you may encounter issues, make sure to add a proxy and ssl proxy - something like this will work 
+```
+    npm config set proxy http://proxy.company.com:8080 
+    npm config set https-proxy http://proxy.company.com:8080
+```
 ## Build Commands
 
 ### Build Options
