@@ -34,7 +34,7 @@ Reference: https://developers.google.com/identity/protocols/OAuth2UserAgent
 * In the Available Actions section, select checkinFromCloudService and select 'Google Drive' as your cloud service to Edit online with.
 * Input the Client ID that you generated in the previous step in to the config for this action.
 * Once finished, select checkoutFromCloudService and input the Client ID in to the config for this action.
-* Lastly, select the cancelCheckout action from the list of available action, choose Google Drive as the Cloud Service and input the Client ID in to the GoogleDrive Client ID.
+* Lastly, select the cancelCheckout action from the list of available action, choose Google Drive as the Cloud Service and input the Client ID in to the GoogleDrive Client ID field.
 * Save the config.
 
 ## Microsoft OneDrive
