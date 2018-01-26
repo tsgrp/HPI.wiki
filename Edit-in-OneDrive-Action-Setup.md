@@ -1,4 +1,4 @@
-# Edit in OneDrive Action Setup
+# Edit in OneDrive Setup
 ## Register OneDrive Application
 ### (Assumes user has a OneDrive Account)
 1. Navigate to the [Microsoft account Developer Center](http://go.microsoft.com/fwlink/p/?LinkId=193157) and login.
@@ -15,8 +15,9 @@
 [[https://github.com/tsgrp/HPI/blob/master/wiki-images/onedrive-create4.png]]
 
 ## Configure Action in HPI
-### (CheckoutToOneDrive, CheckinFromOneDrive, CancelCheckout)
+### (CheckoutToCloudService, CheckinFromCloudService, CancelCheckout)
 1. Select the action.
+1. In the `Edit Online With` slider, choose "Office Online"
 1. Enter the ClientId and the Redirect URL from the newly registered Application. (for the CancelCheckout action select "yes" on the slider asking whether or not to check OneDrive).
 1. Set 'Give Edit Ability' Slider depending on whether you want Share Permissions in OneDrive to be automatically sent to any users with Write Permission on that Document.
 1. If Give Edit Ability Slider is set to true, there will be another slider setting whether to send an email to all users with Write permission on the document any time it is checked out to OneDrive. If set to false, the document will simply show up in those users' Shared Folder on OneDrive.
