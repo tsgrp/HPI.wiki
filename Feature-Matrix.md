@@ -114,9 +114,9 @@ Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Change Collection Visibility | 2.1 | Yes | Yes | No | Yes
 Checkin | 2.1 | Yes | Yes | N/A | Yes
-Checkin From OneDrive <sup>11</sup> | 2.5 | Not Tested | Yes | N/A | Not Tested
+Checkin From Cloud Service <sup>11</sup> | 2.5 - OneDrive 2.6, - Google | OneDrive Only | Yes | N/A | Not Tested
 Checkout | 2.1 | Yes | Yes | N/A | Yes
-Checkout to OneDrive <sup>11</sup> | 2.5 | Not Tested | Yes | N/A | Not Tested
+Checkout to Cloud Service <sup>11</sup> | 2.5 - OneDrive, 2.6 - Google | OneDrive Only | Yes | N/A | Not Tested
 Close Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A | Yes
 Combine PDF - save to repo | 2.5 | Yes | Yes | N/A | Yes
@@ -209,7 +209,7 @@ Notes:
   - Is tied to a specific version OR to a certain attribute value (Ex: the Effective Version)
   - Is streamed directly to the user, rather than viewed in the stage.  As of 2.5, streaming is the only option.  Stage support could be added at a future time.
 - <sup>10</sup> Only documents that are PDFs or Images will work for 'Heads Up Indexing'. This is because of the asynchronous nature of transforming documents and a chance that the document won't have been rendered to a PDF before OpenAnnotate asks for it.
-- <sup>11</sup> Microsoft updated their API, so this feature is currently broken for all backends.
+- <sup>11</sup> These actions were previously called something like 'checkoutToOneDrive' in HPI 2.5.
 - <sup>12</sup> This action is used by the image viewer to save a manipulated image back to the repo as a new version.
 - <sup>13</sup> This action is used by OpenAnnotate's signature mode.  This action only works if the document has a PDF rendition.
 - <sup>14</sup> In a role based redact, the object is updated with the redacted content and the original is copied to a separate object as a child document.  The redact to a copy action is the opposite - the redacted content is a new object as a child of the original document.
