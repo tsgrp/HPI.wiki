@@ -1,3 +1,8 @@
+# DEPRECATION WARNING
+This action described below has been deprecated and will be removed from HPI.  See the [[Edit Online Configurations]] page to use the updated Google Drive integration.
+
+Note that the below information is only valid for Alfresco 4.x.
+
 # Google Docs Integration
 This article describes the Google Docs HPI integration. There are several important things to note when using this integration:
 
