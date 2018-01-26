@@ -93,7 +93,7 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Download Document / Export Native Content]]
 
-[[Google Docs Integration]]
+[[Edit Online Configurations]] - Google Drive and OneDrive
 
 [[Email Cloud Service Link Ingestion]]
 
