@@ -19,7 +19,7 @@ Ensure that the URL and driver class name match the database you want the Query 
 
 Within OC, this then enables the Query Impl to have a direct line against the database, vs. having to use a repository API. 
 
-Next, in your OCMS configuration, add the following configuration to your `app` object:
+Next, in your OCMS configuration, add the following configuration to your `app` object in your config-project.js:
 
 ```json
 "modules/hpiadmin/adminsearchtool/adminsearchtool" : {
