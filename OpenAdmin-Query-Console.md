@@ -21,8 +21,8 @@ Within OC, this then enables the Query Impl to have a direct line against the da
 
 Next, in your OCMS configuration, add the following configuration to your `app` object:
 
-```javascript
-	"modules/hpiadmin/adminsearchtool/adminsearchtool" : {
+```json
+"modules/hpiadmin/adminsearchtool/adminsearchtool" : {
 	passthroughQueryEnabled: true,
 }
 ```
