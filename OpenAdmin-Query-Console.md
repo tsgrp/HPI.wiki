@@ -29,7 +29,7 @@ Next, in your OCMS configuration, add the following configuration to your `app` 
 
 This communicates to OCMS that it should render the front-end portion of the console for users with access to OpenAdmin.
 
-At this point, the Query Console should be usable. 
+At this point, the Query Console should be usable. Navigate to the OpenAdmin screen, select tools from the bottom left, and then select the Search Tool. The Query Console appears below the Update Properties tool.
 
 ## Example Queries for Alfresco
 Provided below are a few example queries for running in Alfresco.
@@ -66,5 +66,11 @@ WHERE
  n.audit_created LIKE '2017-10-03%'
 ;
 ```
+
+```sql
+SELECT COUNT n.id
+    FROM alf_node n
+```
+
 
 Further examples are available on the following page: https://blog.dbi-services.com/alfresco-some-useful-database-queries/
