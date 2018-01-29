@@ -73,5 +73,42 @@ SELECT COUNT n.id
     FROM alf_node n
 ```
 
+Get a count of all nodes of type "insuranceDemo:claimsDocument".
+```sql
+SELECT COUNT(n.id)
+FROM
+    alf_node n,
+    alf_namespace type_ns,
+    alf_qname type_name
+WHERE
+    type_ns.uri = 'http://www.tsgrp.com/model/insuranceDemo/1.0'
+    AND type_name.local_name = 'claimsDocument'
+    AND type_name.id = n.type_qname_id
+```
+
+Get the IDs ad names of all nodes of type "insuranceDemo:claimsDocument".
+```sql
+SELECT
+    n.id AS objectName,
+    n.uuid AS UUID,
+    props.string_value AS objectName
+FROM
+    alf_node n,
+    alf_node_properties props,
+    alf_qname q,
+    alf_namespace ns,
+    alf_namespace type_ns,
+    alf_qname type_name
+WHERE
+    ns.uri = 'http://www.alfresco.org/model/content/1.0' 
+    AND ns.id = q.ns_id 
+    AND type_ns.uri = 'http://www.tsgrp.com/model/insuranceDemo/1.0'
+    AND type_name.local_name = 'claimsDocument'
+    AND type_name.id = n.type_qname_id
+    AND q.local_name = 'name' 
+    AND props.qname_id = q.id 
+    AND props.node_id = n.id
+```
+
 
 Further examples are available on the following page: https://blog.dbi-services.com/alfresco-some-useful-database-queries/
