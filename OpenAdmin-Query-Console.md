@@ -67,6 +67,7 @@ WHERE
 ;
 ```
 
+Get a count of all documents in all stores in Alfresco.
 ```sql
 SELECT COUNT n.id
     FROM alf_node n
