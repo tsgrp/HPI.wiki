@@ -36,20 +36,32 @@ Provided below are a few example queries for running in Alfresco.
 
 Finding all documents with "TSG" in the name:
 ```sql
-SELECT n.id AS DB_ID, n.uuid AS UUID, props.string_value FROM alf_node n, alf_node_properties props, alf_qname q, alf_namespace ns
-WHERE ns.uri = 'http://www.alfresco.org/model/content/1.0'
-AND ns.id = q.ns_id
-AND q.local_name = 'name'
-AND props.qname_id = q.id
-AND props.string_value LIKE '%TSG%'
-AND props.node_id = n.id
+SELECT
+    n.id AS DB_ID,
+    n.uuid AS UUID,
+    props.string_value 
+FROM
+    alf_node n,
+    alf_node_properties props,
+    alf_qname q,
+    alf_namespace ns 
+WHERE
+    ns.uri = 'http://www.alfresco.org/model/content/1.0' 
+    AND ns.id = q.ns_id 
+    AND q.local_name = 'name' 
+    AND props.qname_id = q.id 
+    AND props.string_value LIKE '%TSG%' 
+    AND props.node_id = n.id
 ```
 
 Finding all documents created on a given date:
 
 ```sql
-SELECT n.id AS DB_ID, n.uuid AS UUID F
- FROM alf_node n
+SELECT 
+    n.id AS DB_ID, 
+    n.uuid AS UUID
+FROM 
+    alf_node n
 WHERE
  n.audit_created LIKE '2017-10-03%'
 ;
