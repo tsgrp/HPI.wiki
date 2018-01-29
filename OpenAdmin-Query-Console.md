@@ -89,7 +89,7 @@ WHERE
 Get the IDs ad names of all nodes of type "insuranceDemo:claimsDocument".
 ```sql
 SELECT
-    n.id AS objectName,
+    n.id AS DB_ID,
     n.uuid AS UUID,
     props.string_value AS objectName
 FROM
