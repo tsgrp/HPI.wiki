@@ -67,6 +67,8 @@ Note that a build may only be DEV or RELEASE, not both. The intention is for bot
 
 #### Grunt Options
 
+* `--fast` - for direct copying of edited files to the BUILD dir, doesn't run full `copy` command of all files. Highly recommended for development.
+
 * `--project` - string specifying the directory and project json configuration file and source overrides. Required to build.
 * `--env` - string specifying the directory and environment json configuration file and source overrides. Not required.
 * `--ocContext` - string specifying the OpenContent service URL base. Overrides project/env configuration if supplied.
