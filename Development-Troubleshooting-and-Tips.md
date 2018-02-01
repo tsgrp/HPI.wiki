@@ -78,7 +78,7 @@ For better or worse, lots of listeners are setup on the global app variable out 
 
 **Solution**: See all of the listeners called in order by opening your web console and adding in
 
-`window.myEvents = []
+`window.myEvents = []\n
 app.on("all", function() { myEvents.push(arguments); })`
 
 and then perform the action in the application you are debugging. After running, log out myEvents by running
