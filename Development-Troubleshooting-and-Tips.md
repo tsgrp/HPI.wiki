@@ -78,12 +78,16 @@ For better or worse, lots of listeners are setup on the global app variable out 
 
 **Solution**: See all of the listeners called in order by opening your web console and adding in
 
-```window.myEvents = []
-app.on("all", function() { myEvents.push(arguments); })```
+```
+window.myEvents = []
+app.on("all", function() { myEvents.push(arguments); })
+```
 
 and then perform the action in the application you are debugging. After running, log out myEvents by running
 
-```console.log(myEvents)```
+```
+console.log(myEvents)
+```
 
 in the web console. All of the events trigger on app will show up in order.
 
