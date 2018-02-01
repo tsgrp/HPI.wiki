@@ -65,10 +65,28 @@ This error occurs when Solr cannot successfully communicate with Alfresco becaus
 **Further Questions?** Ask Devin S. (Devin[0])
 
 # Grunt hogging your CPU?
-**Workaround**: in your gruntfile.js add the following option to your watch task: 'options: { interval: 5007 }'.
+**Workaround**: when starting grunt, pass in the option --noWatch.
 
-**Note**: this can cause grunt watch to work inconsistently and you might need to restart grunt manually after each code change, but it should stop it from hogging your CPU.
+**Note**: this will completely turn off the watch option in grunt, meaning that if you make any changes in the code while --noWatch is enabled, they will not show up until a restart.
 
 **Found From**: https://github.com/gruntjs/grunt-contrib-watch/issues/35
 
-**Further Questions?** Ask Andy L
+**Further Questions?** Ask Dan G
+
+# Having problems debugging listeners?
+For better or worse, lots of listeners are setup on the global app variable out of necessity. Debugging around problems that hit many global listeners can quickly devolve into a mess.
+
+**Solution**: See all of the listeners called in order by opening your web console and adding in
+
+`window.myEvents = []
+app.on("all", function() { myEvents.push(arguments); })`
+
+and then perform the action in the application you are debugging. After running, log out myEvents by running
+
+`console.log(myEvents)`
+
+in the web console. All of the events trigger on app will show up in order.
+
+**Note**: This will only be showing you events trigger on the global app variable, not events that are non-globally scoped to other variables. So while this is a good start, it won't necessarily show you all of the events that are running when performing an action in the application.
+
+**Further Questions?** Ask Dan G or Joe Hof
