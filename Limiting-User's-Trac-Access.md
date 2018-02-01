@@ -8,6 +8,8 @@ As of HPI 2.5, Trac Security can be configured based on repository groups in the
 
 Now, every time a user tries to access a secured trac, the application will check the Trac Security config to see if they a part of a group that is allowed to access the trac. If the user has no tracs they are allowed to access, they will be logged out of the application and be notified to contact their system administrator.
 
+***
+
 The above method is the recommended approach for limiting trac access, however the repository security method outlined below will still function.
 
 **The items below are left here for HPI < v2.5**
