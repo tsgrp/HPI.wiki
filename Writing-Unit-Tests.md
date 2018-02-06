@@ -52,7 +52,7 @@ First things first - read the documentation! We use the jasmine testing suite to
 
 After reading the documentation above, the next best resource are other tests in HPI. Big caveat here - no test you write will be the exact same as another test (even if you are testing the same method), so make sure your test is complete, tests what you expect it to test, and doesn’t cause any phantom errors (see below).
 
-##What should my unit test look like?
+## What should my unit test look like?
 
 This depends heavily on what module you are testing, but in general a test should do the following:
 
