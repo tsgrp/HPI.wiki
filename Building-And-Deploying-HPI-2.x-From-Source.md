@@ -89,6 +89,27 @@ Note that a build may only be DEV or RELEASE, not both. The intention is for bot
 
 `grunt tomcat --project=myclientname --env=myclienttestbox --release` - this command builds the myclientname project for the myclienttestbox environment and produces a `hpi.war` asset with minified, uglified hpi-requireJS code with source maps.
 
+### Build Filters
+App, asset, and test files may be filtered from builds using paths defined in `appSrc.json`, `assetSrc.json`, and `testSrc.json` project files.
+
+Here's an example of an `appSrc.json` file that filters out the dashboard module: 
+```
+{
+    "defaults": [
+        "app/**",
+        "!app/dashboardrouter.js",
+        "!app/modules/dashboard/**",
+        "!app/templates/dashboard/**"
+    ]
+}
+```
+
+A `!` is used to specify files and directories to exclude, and specific files being excluded must include their file extension. 
+
+To use this filter, add a `--filterApp=defaults` parameter to your build or `"filterApp": "defaults"` to your env.json file. Assets and tests could be filtered in the same way by defining the paths to filter in the proper json file and setting the `filterAssets`, or `filterTests` commands/environment settings accordingly. 
+
+Note: when removing router files such as `dashboardrouter.js` above, you must also remove the router from your `configured-routers.js` project file.
+
 ## Development and Deployment
 
 ### Common Development Build Projects
