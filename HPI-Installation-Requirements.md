@@ -54,7 +54,6 @@ The following sections discuss requirements for each of the major HPI applicatio
 ## HPI for Solr
 
 **Additional Application Components**
-- Hadoop / HBase (see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for version information)
 - Apache Solr 4.x - typically installed to the same application server as OpenContent, but can be separate
 - OpenMigrate - typically installed to the same machine as HPI / OpenContent, but can be separate.  This server must have access to Solr as well as the source repository.
 
@@ -68,6 +67,7 @@ The following sections discuss requirements for each of the major HPI applicatio
 
 ## HPI for Hadoop/HBase
 **Additional Application Components**
+- Hadoop / HBase (see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for version information)
 - Apache Solr 5.x - typically installed to the same application server as OpenContent, but can be separate/clustered for large environments
 
 ## Apache Configuration Updates for Alfresco
