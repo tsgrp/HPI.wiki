@@ -1,5 +1,5 @@
 # Overview
-Tableview is a core HPI module that is used in Search, View All Documents, and Collections. Below is a check list of testing scenarios a developers should go through if touching any of these files:
+Tableview is a core HPI module that is used in Search, View All Documents, and Collections. Below is a check list of testing scenarios a developer should go through if touching any of these files:
 * tableview.js
 * searchresults.js
 * searchresultscontrols.js
@@ -161,3 +161,16 @@ Tableview is a core HPI module that is used in Search, View All Documents, and C
   * Going from one search to another?
     * Does filter but does not properly update the filter input box with the filter text
   * Going from search to stage and back?
+
+## Actions
+Do the following actions work as expected in Collections, Search, and View All Documents?
+* Delete Document
+  * When deleting a document, does the view update to to remove that document?
+    * Not in thumbnail view for VAD or Search
+  * Does the search results message update to the correct number of documents
+    * Currently not working in any scenario
+* Soft Delete
+* Bulk Properties
+* Download As Zip
+* Export Folder
+* Export Forms
