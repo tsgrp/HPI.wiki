@@ -106,11 +106,11 @@ Tableview is a core HPI module that is used in Search, View All Documents, and C
     * Columns
     * Pagination
 * Does Right clicking popup a context menu?
-  * Does it correctly bring up group actions vs single doc actions
+  * Does it correctly bring up group actions vs single doc actions?
 * Does the actions drop down disappear when no docs are selected?
-  * Show single doc actions when one doc is selected
+  * Show single doc actions when one doc is selected?
   * Show group actions when multiple docs are selected?
-* Does check all and uncheck all work
+* Does check all and uncheck all work?
   * Currently Broken in Trunk when on the last page
 * When returning to tableview or thumbnail view from std view, predefined view from userPreferences SHOULD be reapplied. 
 * You should not be able to see the following
@@ -120,11 +120,11 @@ Tableview is a core HPI module that is used in Search, View All Documents, and C
   * Results Per page
 
 ## View All Documents
-* Does sorting persist when switching from thumbnail view to table view
-* Does Right clicking popup a context menu?
-  * Does it correctly bring up group actions vs single doc actions
+* Does sorting persist when switching from thumbnail view to table view?
+* Does right clicking cause a context menu to popup?
+  * Does it correctly bring up group actions vs single doc actions?
 * Does the actions drop down disappear when no docs are selected?
-  * Show single doc actions when one doc is selected
+  * Show single doc actions when one doc is selected?
   * Show group actions when multiple docs are selected?
 * Does Results Per Page work?
   * Does it persist when switching between thumbnail view and tableview?
@@ -132,9 +132,9 @@ Tableview is a core HPI module that is used in Search, View All Documents, and C
   * Make sure to test all cases with multiple pages
   * Does it persist between thumbnail view and tableview?
     * It does from tableview to thumbnail view but not from thumbnail view to tableview, (issue already)
-* Does check all and uncheck all work
+* Does check all and uncheck all work?
   * Currently Broken in Trunk when on the last page
-* Does the SearchControlResults properly display the number of results available
+* Does the SearchControlResults properly display the number of results available?
   * With text filtering?
   * With facet filtering?
   * With predefined views?
@@ -148,7 +148,7 @@ Tableview is a core HPI module that is used in Search, View All Documents, and C
 * Can you alter what is shown in the table correctly? (Choosing columns to display, force fit, Reorder the columns, etc)
   * Adding too many columns causes the values in certain rows to become blank (issue already)
   * Making the window small with force fit on and then turning it off and making the window big again causes weird pagination issues
-* Does resizing the window properly adjust the table
+* Does resizing the window properly adjust the table?
 * Can you select all or multiple rows and the indicator updates to the number of docs selected?
 *When resetting table view do the following go back to their defaults?
   * Filtering
