@@ -70,6 +70,55 @@ Tableview is a core HPI module that is used in Search, View All Documents, and C
     * Does filter but does not properly update the filter input box with the filter text
   * Going from search to stage and back?
 ## Standard Table View in Search
+* When going from tableview or thumbnail view, does the Standardize table set the results per page to the defaulted config option?
+  * When going back to tableview or thumbnail view, does the results per page update to what was there before going into standardized table?
+* Nothing should persist from the other views
+    * Sorting
+    * Filtering
+    * Results per page
+    * Facets
+    * Columns
+    * Pagination
+* Does Right clicking popup a context menu?
+  * Does it correctly bring up group actions vs single doc actions
+* Does the actions drop down disappear when no docs are selected?
+  * Show single doc actions when one doc is selected
+  * Show group actions when multiple docs are selected?
+* Does check all and uncheck all work
+  * Currently Broken in Trunk when on the last page
+* When returning to tableview or thumbnail view from standardized table, no predefined views should be reapplied. 
+* You should not be able to see the following
+  * Facets
+  * Predefined Views
+  * Text Filter
+  * Results Per page
+    * Broken in Trunk
+## Standard Table View in VAD
+* When going from tableview or thumbnail view, does the Standardize table set the results per page to the defaulted config option?
+  * When going back to tableview or thumbnail view, does the results per page update to what was there before going into standardized table?
+* Nothing should persist from the other views
+    * Sorting
+    * Filtering
+    * Results per page
+    * Facets
+    * Columns
+    * Pagination
+* Does Right clicking popup a context menu?
+  * Does it correctly bring up group actions vs single doc actions
+* Does the actions drop down disappear when no docs are selected?
+  * Show single doc actions when one doc is selected
+  * Show group actions when multiple docs are selected?
+* Does check all and uncheck all work
+  * Currently Broken in Trunk when on the last page
+* When returning to tableview or thumbnail view from std view, predefined view from userPreferences SHOULD be reapplied. 
+* You should not be able to see the following
+  * Facets
+  * Predefined Views
+  * Text Filter
+  * Results Per page
+
+
+
 
 
 
