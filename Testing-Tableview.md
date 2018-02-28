@@ -81,11 +81,11 @@ Tableview is a core HPI module that is used in Search, View All Documents, and C
     * Columns
     * Pagination
 * Does Right clicking popup a context menu?
-  * Does it correctly bring up group actions vs single doc actions
+  * Does it correctly bring up group actions vs single doc actions?
 * Does the actions drop down disappear when no docs are selected?
-  * Show single doc actions when one doc is selected
+  * Show single doc actions when one doc is selected?
   * Show group actions when multiple docs are selected?
-* Does check all and uncheck all work
+* Does check all and uncheck all work?
   * Currently Broken in Trunk when on the last page
 * When returning to tableview or thumbnail view from standardized table, no predefined views should be reapplied. 
 * You should not be able to see the following
