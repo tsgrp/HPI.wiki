@@ -34,6 +34,7 @@ Search Results View is a core HPI module that is used in Search, View All Docume
   * Show group actions when multiple docs are selected?
 * Does Results Per Page work?
   * Does it persist when switching between thumbnail view and tableview?
+  * Does it save the results per page and reapply when another search is performed?
 * Does pagination work correctly?
   * Make sure to test all cases with multiple pages
   * Does it persist between thumbnail view and tableview?
@@ -114,6 +115,7 @@ Search Results View is a core HPI module that is used in Search, View All Docume
   * Show group actions when multiple docs are selected?
 * Does Results Per Page work?
   * Does it persist when switching between thumbnail view and tableview?
+  * Does it save the results per page and reapply when re-entering VAD?
 * Does pagination work correctly?
   * Make sure to test all cases with multiple pages
   * Does it persist between thumbnail view and tableview?
