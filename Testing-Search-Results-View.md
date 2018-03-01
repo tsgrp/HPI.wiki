@@ -1,5 +1,5 @@
 # Overview
-Tableview is a core HPI module that is used in Search, View All Documents, and Collections. Below is a check list of testing scenarios a developer should go through if touching any of these files:
+Search Results View is a core HPI module that is used in Search, View All Documents, and Collections. Below is a check list of testing scenarios a developer should go through if touching any of these files:
 * tableview.js
 * searchresults.js
 * searchresultscontrols.js
