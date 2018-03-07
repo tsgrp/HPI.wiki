@@ -142,6 +142,8 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Writing System Tests]]
 
+[[Search Results View Testing Scenarios]]
+
 [[Creating Dashlets]]
 
 [[Date Formatting]]
