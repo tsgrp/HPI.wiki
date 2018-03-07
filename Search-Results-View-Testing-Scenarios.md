@@ -17,6 +17,10 @@ Search Results View is a core HPI module that is used in Search, View All Docume
 * Results Per Page
 * Pagination
   * Make sure to test all cases with multiple pages
+  * Next?
+  * Prev?
+  * Go to page?
+  * Make sure to test all pagination controls with at least 3 pages
 * Does check all and uncheck all work
 * Does the SearchControlResults properly display the number of results available
   * With text filtering?
@@ -38,6 +42,10 @@ Search Results View is a core HPI module that is used in Search, View All Docume
 * Does pagination work correctly?
   * Make sure to test all cases with multiple pages
   * Does it persist between thumbnail view and tableview?
+  * Next?
+  * Prev?
+  * Go to page?
+  * Make sure to test all pagination controls with at least 3 pages
 * Does check all and uncheck all work?
 * Does the SearchControlResults properly display the number of results available?
   * With text filtering?
@@ -119,6 +127,10 @@ Search Results View is a core HPI module that is used in Search, View All Docume
 * Does pagination work correctly?
   * Make sure to test all cases with multiple pages
   * Does it persist between thumbnail view and tableview?
+  * Next?
+  * Prev?
+  * Go to page?
+  * Make sure to test all pagination controls with at least 3 pages
 * Does check all and uncheck all work?
 * Does the SearchControlResults properly display the number of results available?
   * With text filtering?
