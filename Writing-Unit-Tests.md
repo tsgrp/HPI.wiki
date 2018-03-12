@@ -205,8 +205,10 @@ describe('viewproperties', function() {
   describe('action view', function(){
     describe('functionality:', function(){
       describe('print', function(){ 
-        it('correctly builds up the html on a new window', function(){ 
+        it('correctly builds up the html on a new window', function(){
+          //viewproperties aciton functionality: print correctly builds up the html on a new window.
         it('opens a new window and calls the print function on that window', function(){
+          //viewproperties aciton functionality: print opens a new window and calls the print function on that window.
 ```
 
 * When spying on a function and using andCallFake, the function you pass in will replace the function you are spying on. Make sure it takes in the same parameters and returns the same thing as the function you are spying on.
