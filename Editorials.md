@@ -65,7 +65,7 @@ That is the bottom line. Knockout makes it too easy to get something working wit
 # Trac to the Future
 #### By: Max Stein
 
-_Editorial Note (GGS - Nov 2014): The concept of HPI Forms and the "One Trac To Rule Them All" was successfully implemented as of HPI 2.3_
+_Editorial Note (GGS - Nov 2014): The concept of HPI Forms and the "One OTC To Rule Them All" was successfully implemented as of HPI 2.3_
 
 Tracs, the most notorious of HPI concepts dates back to the beginning. The goal was to provide different 'perspectives' (You heard it here first) to the same data or rather the docbase as a whole. Allowing different user groups to see different folders/document types and have different views and actions that made the sense for the way they worked.
 
