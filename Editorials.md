@@ -1,3 +1,15 @@
+# Copy Pasta - A TSG Tale
+#### By: Joe Hof
+
+I saw something recently which lets me illustrate why we should be really careful when copying code and doing something I call "fixing the symptom and not the problem." This is all code from our repo and live in trunk. (well, was, we fixed it)
+
+**Commit One**
+_tableview.js_
+
+`pagingInfo.pageSize = pagingInfo.pageSizep < 1 ? window.resultsPerPage : pagingInfo.pageSize;`
+
+This code was added to tableview about a year ago, and was also code reviewed. The line was highlighted in the compare. In and of itself the typo isn't a HUGE deal, but then copy pasta happens.
+
 # The Case Against Knockout
 #### By: Max Stein
 
