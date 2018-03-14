@@ -7,7 +7,9 @@ I saw something recently which lets me illustrate why we should be really carefu
 
 _tableview.js_
 
-`pagingInfo.pageSize = pagingInfo.pageSizep < 1 ? window.resultsPerPage : pagingInfo.pageSize;`
+```javascript
+pagingInfo.pageSize = pagingInfo.pageSizep < 1 ? window.resultsPerPage : pagingInfo.pageSize;
+```
 
 Important note: pageSizep is NOT defined anywhere else in the HPI code base, it is simply a typo.
 
@@ -19,7 +21,9 @@ _thumbnailview.js_
 
 Thumbnailview now needs some new paging logic, so we go to tableview which already pages, great! We copy over lots of stuff including the line from above:
 
-`pagingInfo.pageSize = pagingInfo.pageSizep < 1 ? window.resultsPerPage : pagingInfo.pageSize;`
+```javascript
+pagingInfo.pageSize = pagingInfo.pageSizep < 1 ? window.resultsPerPage : pagingInfo.pageSize;
+```
 
 So now we have bad code in two places, but wait! It gets better.
 
@@ -29,7 +33,9 @@ _tableview.js_ and _thumbnailview.js_
 
 Huzzah! We realized that this pagingInfo.pageSizep variable is ALWAYS undefined in the code, because, you know, it is a typo and doesn't exist. We are going to fix it right?
 
-`pagingInfo.pageSize = (_.isUndefined(pagingInfo.pageSizep) || pagingInfo.pageSizep < 1)  ? window.resultsPerPage : pagingInfo.pageSize;`
+```javascript
+pagingInfo.pageSize = (_.isUndefined(pagingInfo.pageSizep) || pagingInfo.pageSizep < 1)  ? window.resultsPerPage : pagingInfo.pageSize;
+```
 
 This is classic "fixing the symptom and not the problem." Instead of critically looking at the line and asking WHY, why is pageSizep undefined (which is obvious), we just slap an undefined check on it and move along.
 
