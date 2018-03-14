@@ -1,14 +1,39 @@
 # Copy Pasta - A TSG Tale
 #### By: Joe Hof
 
-I saw something recently which lets me illustrate why we should be really careful when copying code and doing something I call "fixing the symptom and not the problem." This is all code from our repo and live in trunk. (well, was, we fixed it)
+I saw something recently which lets me illustrate why we should be really careful when copying code and doing something I call "fixing the symptom and not the problem." This is all code from our repo and live in trunk. (well, it _was_ in trunk, it is now fixed)
 
 **Commit One**
+
 _tableview.js_
 
 `pagingInfo.pageSize = pagingInfo.pageSizep < 1 ? window.resultsPerPage : pagingInfo.pageSize;`
 
 This code was added to tableview about a year ago, and was also code reviewed. The line was highlighted in the compare. In and of itself the typo isn't a HUGE deal, but then copy pasta happens.
+
+**Commit Two**
+
+_thumbnailview.js_
+
+Thumbnailview now needs some new paging logic, so we go to tableview which already pages, great! We copy over lots of stuff including the line from above:
+
+`pagingInfo.pageSize = pagingInfo.pageSizep < 1 ? window.resultsPerPage : pagingInfo.pageSize;`
+
+So now we have bad code in two places, but wait! It gets better.
+
+**Commit Three**
+
+_tableview.js_ and _thumbnailview.js_
+
+Huzzah! We realized that this pagingInfo.pageSizep variable is ALWAYS undefined in the code, because, you know, it is a typo and doesn't exist. We are going to fix it right?
+
+`pagingInfo.pageSize = (_.isUndefined(pagingInfo.pageSizep) || pagingInfo.pageSizep < 1)  ? window.resultsPerPage : pagingInfo.pageSize;`
+
+This is classic "fixing the symptom and not the problem." Instead of critically looking at the line and asking WHY, why is that undefined (which is obvious), we just slap an undefined check on it and move along.
+
+***
+
+I really just wanted to write this up to show how easily bad code can 1) get copied around and 2) get even worse. So when you are copying code, look at the code you are copying, it's going to have your name on the blame in the SVN. And when fixing a problem, look at the code and ask WHY the problem is happening first before just making the error no longer occur with a if check.
 
 # The Case Against Knockout
 #### By: Max Stein
