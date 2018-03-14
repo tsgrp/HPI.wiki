@@ -9,6 +9,8 @@ _tableview.js_
 
 `pagingInfo.pageSize = pagingInfo.pageSizep < 1 ? window.resultsPerPage : pagingInfo.pageSize;`
 
+Important note: pageSizep is NOT defined anywhere else in the HPI code base, it is simply a typo.
+
 This code was added to tableview about a year ago, and was also code reviewed. The line was highlighted in the compare. In and of itself the typo isn't a HUGE deal, but then copy pasta happens.
 
 **Commit Two**
