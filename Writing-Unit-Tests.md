@@ -88,13 +88,41 @@ In this example, the variable `ApplicationConfig` is imported into the spec file
 Spy objects allow us to control the execution of methods that we would not like to execute during a particular unit test. There are many scenarios as to why we would spy on a method. A few are: the method in question executes code from an external module, the method is an ajax (network) call, or you simply need the method in question to return a specific object during a test run, for which you will have to override the execution. There are many options to handle a spy, the most common include: `spyOn(x, 'y')` - which simply skips the method, `spyOn(x, 'y').and.returnValue({})` - which returns a value as the result calling the method, `spyOn(x, 'y').and.callFake(func(){})` - which calls and executes the provided fake function.
 
 **beforeEach**
-This is a block of code that is executed within the context of the describe upon which it is located, BEFORE the start of every test.
+This is a block of code that is executed within the context of the describe upon which it is located, BEFORE the start of every test. beforeEach blocks compound on each other in the case of nested describe blocks, meaning that the outermost describe's beforeEach will be executed at the very beginning of the test, moving inwards to the nested describes, until the unit test is executed. These blocks of code should be in charge of setting up most (the entire) describe block so that each unit test is as minimal as possible. Why this setup? If the describe and its beforeEach are in charge of setting up all of the materials we need for the section of code we are testing, then each unit test can and will test a unit of code, since the setup has been taken care of.
 
 **afterEach**
-This is a block of code that is executed within the context of the describe upon which it is located, AFTER the end of every test.
+This is a block of code that is executed within the context of the describe upon which it is located, AFTER the end of every test. afterEach blocks compound on each other and are executed from the innermost describe towards the outermost describe. These blocks of code should be in charge of cleaning up any variables that are global in context and need to be reused in more than one unit test.
 
 **expect**
-TODO: expect section.
+Expect statements assert the success or failure of a unit test. Here are various examples of expect statements:
+```
+expect(insertViewSpy).toHaveBeenCalledWith('#readOnlyViewProperties', mockReadOnlyViewPropsLayout);
+
+
+expect(applyBindingsSpy).toHaveBeenCalledWith(mockViewPropsVM, viewPropertiesView.$el[0]);
+
+
+expect(serializeResult).toEqual({
+    modal : true,
+    rightSide : false,
+    isReadOnly: false
+});
+
+
+expect(htmlSpy.calls.count()).toBe(3);
+_.each(htmlSpy.calls.allArgs(), function(argItem, index)
+    if(index === 0){
+        expect(argItem).toEqual([]);
+    } else if(index === 1){
+        expect(argItem).toEqual(['<link rel="stylesheet" href="' + window.location.origin + '/hpi/' + 'assets/css/index.css"> <link rel="stylesheet" href="' + window.location.origin + '/hpi/' + 'assets/css/styles/readonlyprint.css">']);
+    } else if(index === 2){
+        expect(argItem).toEqual(['<div class="fakeHtml"></div>']);
+    }
+});
+```
+
+
+
 
 ## Where should my test go in the spec file?
 
