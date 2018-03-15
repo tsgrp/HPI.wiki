@@ -155,6 +155,33 @@ Search Results View is a core HPI module that is used in Search, View All Docume
   * Going from one search to another?
   * Going from search to stage and back?
 
+## Advanced Combine To PDF
+* Does pagination work correctly?
+  * Make sure to test all cases with multiple pages
+  * Next?
+  * Prev?
+  * Go to page?
+  * Make sure to test all pagination controls with at least 3 pages
+* Results Per Page
+* Do the following columns appear if configured and do they work properly?
+  * Adjusting the Ordering (This includes altering the order based on the input box and drag/dropping rows)
+  * Selecting and Deselecting a document for the ACTPDF
+  * Page Selection (Run oa and test that it properly will exclude certain documents)
+  * Bookmark column
+* Is the following disabled or not there?
+  * checkbox column
+  * filtering based on text, facets, or predefined views
+  * Only tableview is available (No thumbnail view, Reset tableview, or Standard tableview)
+  * check all and uncheck all options
+  * Right clicking
+  * sorting by clicking a column
+  * Column order and size does not get saved to userPreferences
+  * Row selection (AKA clicking on the row, wont highlight it)
+  * The actions drop down.
+  * The Column Picker
+* Does resizing the window properly adjust the table?
+* Does the SearchControlResults properly display the number of results available?
+
 ## Actions
 Do the following actions work as expected in Collections, Search, and View All Documents?
 * Delete Document
