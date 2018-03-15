@@ -50,6 +50,52 @@ First things first - read the documentation! We use the Jasmine testing suite to
 
 After reading the documentation above, the next best resource are other tests in HPI, our prime example is the `viewPropertiesSpec.js` file. Big caveat here - no test you write will be the exact same as another test (even if you are testing the same method), so make sure your test is complete, tests what you expect it to test, un-intrusive of other code, covers as much of the code as possible, and doesn’t cause any phantom errors (see below).
 
+Here's a list, with examples of commonly used mechanisms to complete unit tests:
+
+**describe**
+Describe blocks are containers that allow us to organize unit tests. Every spec file should have at least one describe section, the section that describes the file we are testing. Spec files, however, should have various describe sections to segment and organize the tests. A rule of thumb I've always followed, is that a describe section should NEVER test code that expects the same spy to produce two different results.
+
+**it**
+It blocks contain a single unit test. This means that every it tests one single block of code, such as an if statement, a loop, a single callback method, etc. However, even though it blocks should be granular, sometimes they have to traverse other lines of code to make it to the part we want to test. Therefore it is important that every it block contains as many expect statements as possible: expecting variables to equal a value, expecting spies to have been called, expecting objects to be defined, undefined, truthy or falsey, etc.
+
+**Mock objects**
+Mock objects are javascript objects that we expect to have defined in the application, but due to the fact that we are simply running tests, disengaged from the application, we need to fake or mock out some objects. Some examples of fake and mock objects:
+
+A fake ViewModel object
+```
+// Fake out the viewModel we will be using, since we don't really need the functionality
+var mockViewPropsVM = {
+    model: function(){
+        var vmObject = {};
+
+        vmObject.folderNotes;
+        vmObject.useReadOnlyControls;
+
+        return vmObject;
+   }
+};
+```
+
+A call to get fake configs and use them when a network call is made. 
+```
+appCtxGetAppConfigSpy = spyOn(app.context.configService, 'getApplicationConfig').and.callFake(function(callback){
+     callback(ApplicationConfig.getConfig());
+});
+```
+In this example, the variable `ApplicationConfig` is imported into the spec file. This config, like many other configs, are defined in their own config files under the folder `{hpiRoot}/test/tests/mock-hpi-configs/*`. The configs here are meant to be used in unit tests, fetched every time a new test is run (in beforeEach statements).
+
+**Spy objects**
+Spy objects allow us to control the execution of methods that we would not like to execute during a particular unit test. There are many scenarios as to why we would spy on a method. A few are: the method in question executes code from an external module, the method is an ajax (network) call, or you simply need the method in question to return a specific object during a test run, for which you will have to override the execution. There are many options to handle a spy, the most common include: `spyOn(x, 'y')` - which simply skips the method, `spyOn(x, 'y').and.returnValue({})` - which returns a value as the result calling the method, `spyOn(x, 'y').and.callFake(func(){})` - which calls and executes the provided fake function.
+
+**beforeEach**
+This is a block of code that is executed within the context of the describe upon which it is located, BEFORE the start of every test.
+
+**afterEach**
+This is a block of code that is executed within the context of the describe upon which it is located, AFTER the end of every test.
+
+**expect**
+TODO: expect section.
+
 ## Where should my test go in the spec file?
 
 If you read the documentation, you know that tests are divided into "describe" sections and each test uses an "it" function to run an individual test. Describes can be nested, which is useful for creating very specific testing sections. 
