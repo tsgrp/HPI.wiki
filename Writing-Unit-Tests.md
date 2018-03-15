@@ -40,7 +40,7 @@ A unit test should not test the following:
 
 ## Where should my unit test file go?
 
-Most files in HPI have a corresponding unit test file, following the structure in {hpiRoot}/code/app/* in the directory {hpiRoot}/code/test/tests/app/*. For example, viewproperties.js has a corresponding viewPropertiesSpec.js file in {hpiRoot}/code/test/tests/app/modules/actions/viewproperties. 
+Most files in HPI have a corresponding unit test file, following the structure in `{hpiRoot}/code/app/*` in the directory `{hpiRoot}/code/test/tests/app/*`. For example, `viewproperties.js` has a corresponding `viewPropertiesSpec.js` file in `{hpiRoot}/code/test/tests/app/modules/actions/viewproperties/*`. 
 
 If the file you are writing a unit test for doesn’t have a spec file, create a new one. Use the file 'viewPropertiesSpec.js' as an example of the syntax and structure that needs to be used in the new test. This file is highly commented and should be read quite thoroughly to understand what structure the tests should have. Please refer to your analyst with any questions.
 
