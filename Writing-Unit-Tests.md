@@ -119,6 +119,12 @@ _.each(htmlSpy.calls.allArgs(), function(argItem, index)
         expect(argItem).toEqual(['<div class="fakeHtml"></div>']);
     }
 });
+
+expect((viewPropertiesViewModel.doneFetching instanceof Function)).toBeTruthy(); //ko variable
+
+expect(appRSAHTriggerSpy).toHaveBeenCalledWith('showError', 'ID was not provided. Please contact Administrator');
+expect(fsReadOnlySpy).not.toHaveBeenCalled();
+
 ```
 
 
