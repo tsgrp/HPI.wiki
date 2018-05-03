@@ -1,4 +1,4 @@
-HPI issues and enhancements are all managed in [HPI's GitHub Issue Tracker](https://github.com/tsgrp/hpi/issues).  This page describes how TSG manages the HPI issue list.
+OCMS issues and enhancements are all managed in [OCMS's GitHub Issue Tracker](https://github.com/tsgrp/hpi/issues).  This page describes how TSG manages the HPI issue list.
 
 ## Item Labels
 All items should be given labels to allow for quick filtering on the main issues page.
@@ -7,19 +7,19 @@ All items should be given labels to allow for quick filtering on the main issues
 All items should be either labeled as `issue` or `enhancement` as appropriate.  Issues are items that are causing some sort of problem in the system.  Enhancements are new features or upgrades to existing functionality.
 
 ### Other Labels
-Use other labels as appropriate.  If you think a new label is needed, talk to the HPI Product Manager.  
+Use other labels as appropriate.  If you think a new label is needed, talk to the OCMS Product Manager.  
 
 **Other Notes**
 - The `High Priority` label is used to denote an issue that will prevent us from pushing code to our Release environments.  - Do not label an item both `Documentum` and `Alfresco` because the issue affects both platforms.  These tags should only be used when an item only affects Documentum _or_ Alfresco.  If we started tagging items that affected both with these labels, 95% of the issues would be tagged with both, making filtering impossible.
-- The `Active Wizard` tag should be used for items that are related to Active Wizard functionality, but are really part of HPI.  For example, issues with any of the Active Wizard actions in HPI would be tagged as `Active Wizard`.
+- The `Active Wizard` tag should be used for items that are related to Active Wizard functionality, but are really part of OCMS.  For example, issues with any of the Active Wizard actions in OCMS would be tagged as `Active Wizard`.
 
 ## Item Priority
-We manage item priority based on the assigned milestone.  Milestones will either be an HPI version number or "Upon Client Request".  
+We manage item priority based on the assigned milestone.  Milestones will either be an OCMS version number or "Upon Client Request".  
 
 Milestone Name | Meaning
 --- | ---
-HPI ${versionNumber} | Items that should be implemented in the given release.  Once a release is complete, no items should have that milestone.
-HPI 2.x | Items that are are not top priority, but should be implemented at some point  in the future.  More than likely, these are items that would be difficult to implement as part of a project.
+OCMS ${versionNumber} | Items that should be implemented in the given release.  Once a release is complete, no items should have that milestone.
+OCMS 2.x | Items that are are not top priority, but should be implemented at some point  in the future.  More than likely, these are items that would be difficult to implement as part of a project.
 Upon Client Request | Items that will be added when requested as part of a client project.
 
 ## Working on an Item
@@ -31,14 +31,14 @@ When working on an item, be sure to follow these guidelines:
   - Unassign yourself from the issue
 - Once you fix the issue, you must do the following before committing to trunk:
   - Ensure all applicable unit tests are created
-  - Get a Code Review (CR) by an HPI/OC Tech Arch or Analyst
+  - Get a Code Review (CR) by an OCMS/OC Tech Arch or Analyst
 - Commit the issue to trunk
   - In your commit log, be sure to mention:
     - The issue URL
     - Short description of the fix
     - Who was the code reviewer (for example: `CR: Joe`)
 - Close the issue in GitHub.  Add a comment that mentions:
-  - The HPI and / or OC revision numbers of the commit
+  - The OCMS and / or OC revision numbers of the commit
   - Who did the CR
 - After closing the issue, leave yourself assigned.  This way, if the issue crops up again, we know who last worked on it
 
@@ -66,8 +66,8 @@ Query | Filter Settings
 --- | ---
 **See all open issues** | Click on labels and choose `issue`
 **See all open enhancements** | Click on labels and choose `enhancement`.  Note that more than one label can be selected.  So, if you're following along and didn't clear your selection of `issue`, you're now viewing items tagged with both `issue` and `enhancement`, which will be very few.
-**See all open top priority items** | Click on Milestones and choose the latest HPI release number.
-**See all top priority issues or enhancements** | Choose the latest HPI release milestone and either `issue` or `enhancement` from the label list.
+**See all open top priority items** | Click on Milestones and choose the latest OCMS release number.
+**See all top priority issues or enhancements** | Choose the latest OCMS release milestone and either `issue` or `enhancement` from the label list.
 **See what's assigned to a given person** | Select the person from the Assignee list, or click on their icon if they're already assigned to an issue.
 **Assigned to _anybody_** | Use the filter `assignee:*`
 
