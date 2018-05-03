@@ -1,4 +1,4 @@
-Since HPI has moved towards online documentation (GitHub) and electronic testing, use the below listing to map the Software Development Lifecycle Documentation to where the information is located:
+Since OCMS is documented online (GitHub) and tested electronically, use the below listing to map the Software Development Lifecycle Documentation to where the information is located:
 
 ### Project Plan
 * New Features: [[Feature Matrix]]
@@ -11,7 +11,7 @@ Since HPI has moved towards online documentation (GitHub) and electronic testing
 [[Feature Matrix]]
 
 ### System Design Specification
-[[HPI High Level Design]]
+[[High Level Design]]
 
 ### Test Plan
 [[Continuous integration]]
