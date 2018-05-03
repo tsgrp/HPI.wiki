@@ -1,7 +1,7 @@
 Users in the `hpi_administrators` group may update HPI configurations as described below.
 
-## HPI Administration
-Login to HPI as an HPI Administrator.  Navigate to the admin and visit the following sections:
+## OCMS Administration
+Login to OCMS as an HPI Administrator.  Navigate to the admin and visit the following sections:
 
 ### Application Config
 Upon entering the admin, you will automatically be taken to this config.  Fill out the sections as directed.  Be sure to configure `hpi_administrators` as an allowed group to the HPI Admin.  Other groups can be added as well depending on your security settings.
