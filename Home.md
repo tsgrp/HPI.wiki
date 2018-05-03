@@ -3,9 +3,9 @@ Welcome to the OpenContent Management Suite (OCMS) wiki!  Note that this product
 This is the current and latest version of the Wiki for the latest and greatest version of OCMS.
 
 ## Product Documentation
-[[HPI High Level Design]]
+[[High Level Design]]
 
-[[HPI Installation Requirements]]
+[[Installation Requirements]]
 
 [[Installation Guide]]
 
