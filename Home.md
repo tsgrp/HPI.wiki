@@ -1,6 +1,6 @@
-Welcome to the HPI wiki!
+Welcome to the OpenContent Management Suite (OCMS) wiki!  Note that this product was previously called the OpenContent High Performance Interface, or HPI.
 
-This is the current and latest version of the Wiki for the latest and greatest version of HPI (2.5).
+This is the current and latest version of the Wiki for the latest and greatest version of OCMS.
 
 ## Product Documentation
 [[HPI High Level Design]]
