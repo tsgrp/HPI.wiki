@@ -21,7 +21,7 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Issue and Enhancement Management]]
 
-[[Building And Deploying HPI 2.x From Source]]
+[[Building And Deploying From Source]]
 
 [[Configuring A New Instance]]
 
