@@ -1,28 +1,28 @@
-The server setup required to run HPI vary based on client needs as well as the type of HPI being installed.  Below are some general guidelines and TSG recommendations.
+The server setup required to run OCMS vary based on client needs as well as the type of OCMS being installed.  Below are some general guidelines and TSG recommendations.
 
 **Application Components for Every Installation**
-- HPI - web application
-- OpenContent - web services layer.  See the [OpenContent Install Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for information specific to OpenContent.
-- Java Application server - required to run OpenContent and potentially HPI, OpenAnnotate, and Active Wizard Admin.  TSG recommends Apache Tomcat 7.x or above.
+- OCMS - web application
+- OpenContent Services - web services layer.  See the [OpenContent Services Install Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for information specific to OpenContent Services.
+- Java Application server - required to run OpenContent Services and potentially OCMS, OpenAnnotate, and Active Wizard Admin.  TSG recommends Apache Tomcat 7.x or above.
 
 **Server Requirements**
 - Both physical and virtual servers are acceptable.  TSG clients have used Windows, Linux and UNIX servers in production successfully.
 - TSG recommends 64-bit architecture servers
-- Application servers can be load balanced for performance as well as HA/DR, however *sticky sessions* are required.  In other words, if a user accesses HPI on Server A, that HPI instance must communicate with the same OpenContent for the entire session.
-- HPI can be installed as a Java web application (WAR) or as a JavaScript application on the web server.  If Single Sign-On (SSO) is required, then HPI must be installed as a WAR to a Java application server.
+- Application servers can be load balanced for performance as well as HA/DR, however *sticky sessions* are required.  In other words, if a user accesses OCMS on Server A, that instance must communicate with the same OpenContent Services for the entire session.
+- OCMS can be installed as a Java web application (WAR) or as a JavaScript application on the web server.  If Single Sign-On (SSO) is required, then OCMS must be installed as a WAR to a Java application server.
 - As always, the more RAM the better.  TSG typically recommends a minimum of 2GB of heap on the application server.  At least 4GB is preferable.
-- When runing Java 7 or lower, OpenContent requires 256MB of PermGen space in the heap.  See the [OpenContent Memory Requirements](https://github.com/tsgrp/OpenContent/wiki/Installation-guide#memory-requirements).
+- When runing Java 7 or lower, OpenContent Services requires 256MB of PermGen space in the heap.  See the [OpenContent Memory Requirements](https://github.com/tsgrp/OpenContent/wiki/Installation-guide#memory-requirements) page.
 
 **Client Requirements**
 
 The following web browsers are supported:
-- Internet Explorer 11 and above.  IE9 and IE10 are no longer supported by Microsoft, but can be used for HPI clients if desired.  Additional project time may be needed for application tweaks to support old IE versions.
+- Internet Explorer 11 and above.  IE9 and IE10 are no longer supported by Microsoft, but can be used for OCMS clients if desired.  Additional project time may be needed for application tweaks to support old IE versions.
 - Chrome (any recent version)
 - Firefox (any recent version)
 
-The following sections discuss requirements for each of the major HPI application categories:
+The following sections discuss requirements for each of the major OCMS application categories:
 
-## HPI for Alfresco
+## OCMS for Alfresco
 
 **Additional Application Components**
 - Alfresco Enterprise (see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for version information)
@@ -30,11 +30,11 @@ The following sections discuss requirements for each of the major HPI applicatio
 - Active Wizard admin (WAR) - required if using Active Wizard for forms and workflow
 
 **Notes**
-- OpenContent is deployed as an Alfresco subsystem rather than a separate WAR file.
-- TSG recommends installing HPI, OpenAnnotate, and AW admin to a separate application server (not on the Alfresco tomcat).
+- OpenContent Services is deployed as an Alfresco subsystem rather than a separate WAR file.
+- TSG recommends installing OCMS, OpenAnnotate, and AW admin to a separate application server (not on the Alfresco tomcat).
 - Alfresco can have high memory requirements for Solr. Review Alfresco sizing guides for your Alfresco version to ensure enough memory is allocated. See http://docs.alfresco.com/4.1/concepts/solrnodes-memory.html for 4.1.
 
-## HPI for Documentum
+## OCMS for Documentum
 **Additional Application Components**
 - Documentum (see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for version information)
 - OpenAnnotate (WAR) - required if using OpenAnnotate for document annotations
@@ -42,20 +42,20 @@ The following sections discuss requirements for each of the major HPI applicatio
 - Activiti Database
   - Required if using either of the following:
     - Active Wizard workflow
-    - HPI notifications on Activiti.  Alternatively, `dmi_queue_item` objects can be used for notifications, but functionality is limited.
+    - OCMS notifications on Activiti.  Alternatively, `dmi_queue_item` objects can be used for notifications, but functionality is limited.
   - See the [Activiti FAQ](http://activiti.org/faq.html#WhichDatabasesDoesActivitiSupport) for a list of the databases that Activiti supports.
   - Using a separate tablespace within the same database that Documentum sits on top of is acceptable.
 
 **Notes**
-- TSG recommends installing HPI, OpenContent OpenAnnotate, and AW admin to a separate application server (not on the Documentum Content Server).  
+- TSG recommends installing OCMS, OpenContent Services, OpenAnnotate, and AW admin to a separate application server (not on the Documentum Content Server).  
   - Depending on application server load, these WARs can be installed to the same application server as Webtop.
 - The Documentum docbroker and docbase ports must be open to the application server running OpenContent.
 
-## HPI for Solr
+## OCMS for Solr
 
 **Additional Application Components**
-- Apache Solr 4.x - typically installed to the same application server as OpenContent, but can be separate
-- OpenMigrate - typically installed to the same machine as HPI / OpenContent, but can be separate.  This server must have access to Solr as well as the source repository.
+- Apache Solr 4.x - typically installed to the same application server as OCMS / OpenContent Services, but can be separate
+- OpenMigrate - typically installed to the same machine as OCMS / OpenContent Services, but can be separate.  This server must have access to Solr as well as the source repository.
 
 **Notes**
 - Plan hard drive space accordingly:
@@ -63,17 +63,17 @@ The following sections discuss requirements for each of the major HPI applicatio
   - The Solr index - typically 10-20% of content size.  As a benchmark, one client had 20 million documents and an approximately 10GB Solr index.
   - OpenMigrate - depending on a configurable document size threshold, some documents may be temporarily written to disk during the migration. 
 - OpenMigrate should have at least 1-2GB of RAM depending on the migration size
-- The application server running HPI/OpenContent should have at least 2GB of RAM.
+- The application server running OCMS/OpenContent should have at least 2GB of RAM.
 
-## HPI for Hadoop/HBase
+## OCMS for Hadoop/HBase
 **Additional Application Components**
 - Hadoop / HBase (see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for version information)
 - Apache Solr 5.x - typically installed to the same application server as OpenContent, but can be separate/clustered for large environments
 
 ## Apache Configuration Updates for Alfresco
-HPI has some routes that are formatted like the following:
+OCMS has some routes that are formatted like the following:
 ```
-/hpi/{hpi-module}/{object-id}
+/hpi/{ocms-module}/{object-id}
 ```
 In the above case, the object ID is URL encoded.  This means that using Alfresco as a back-end, causes forward slashes in the object ID to be URL encoded to `%2F`.  By default, neither Tomcat nor Apache serve any URLs with a URL encoded forward (or back) slash.  
 
@@ -83,9 +83,8 @@ To work around the issue on the Alfresco Tomcat itself, add the following config
 -Dorg.apache.tomcat.util.buf.UDecoder.ALLOW_ENCODED_SLASH=true
 ```
 
-To work around the issue on Apache, add the following configuration to the `httpd-vhosts.conf` file for the host(s) HPI is running on:
+To work around the issue on Apache, add the following configuration to the `httpd-vhosts.conf` file for the host(s) OCMS is running on:
 
 ```
 AllowEncodedSlashes On
 ```
-
