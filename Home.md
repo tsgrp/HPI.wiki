@@ -9,7 +9,7 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Installation Guide]]
 
-[[HPI Administration Guide]]
+[[OCMS Administration Guide]]
 
 [[HPI Upgrade Information]]
 
