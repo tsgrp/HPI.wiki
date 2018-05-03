@@ -98,7 +98,7 @@ Add a trac config for every trac in your application.  Select the appropriate se
 Select the types that this trac will use.  This configuration is used so that OCMS knows what trac to put documents on if there is no trac context.  OCMS uses the following logic:
 
 1. If coming from a trac-aware module, the document will be sent to the stage on the context trac.  For example, if you search for a document in the 'Engineering' trac, clicking on the document will take you to the document using the Engineering Trac's stage config.
-1. If coming from a non trac-aware module, the document will be sent to the stage on the trac as configured in the trac config.  For example, if the user clicks on an Engineering document in the Dashboard or in a Notification, HPI will look for any trac configs that contain the Engineering document's type in the "Types used in trac" list.  If only one trac is found, the user will be taken to the stage for that trac.  If the Engineering document's type is found in more than one trac, the user will be given a choice as to what trac to use.
+1. If coming from a non trac-aware module, the document will be sent to the stage on the trac as configured in the trac config.  For example, if the user clicks on an Engineering document in the Dashboard or in a Notification, OCMS will look for any trac configs that contain the Engineering document's type in the "Types used in trac" list.  If only one trac is found, the user will be taken to the stage for that trac.  If the Engineering document's type is found in more than one trac, the user will be given a choice as to what trac to use.
 
 If you would like to limit what users have access to each trac, [see this](https://github.com/tsgrp/hpi/wiki/Limiting-User's-Trac-Access).
 
