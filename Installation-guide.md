@@ -1,5 +1,5 @@
 # OCMS Installation Guide
-This document explains how to install OCMS.  This guide assumes that OCMS has already been built for the target environment.  See the the [[Building and Deploying HPI 2.x From Source]] guide for more information on how to build OCMS.  TSG typically performs this task for our clients.
+This document explains how to install OCMS.  This guide assumes that OCMS has already been built for the target environment.  See the the [[Building and Deploying HPI From Source]] guide for more information on how to build OCMS.  TSG typically performs this task for our clients.
 
 Before beginning installation, please verify the [[Installation Requirements]].  If you are using an Apache web server, be sure to follow [these configuration updates](https://github.com/tsgrp/HPI/wiki/Installation-Requirements#apache-configuration-updates-for-alfresco).
 
