@@ -1,23 +1,23 @@
-Users in the `hpi_administrators` group may update HPI configurations as described below.
+By default, users in the `hpi_administrators` group may update OCMS configurations as described below.  The administration group can be configured to a different set of groups if needed per implementation.
 
 ## OCMS Administration
-Login to OCMS as an HPI Administrator.  Navigate to the admin and visit the following sections:
+Login to OCMS as an Administrator.  Navigate to the admin and visit the following sections:
 
 ### Application Config
-Upon entering the admin, you will automatically be taken to this config.  Fill out the sections as directed.  Be sure to configure `hpi_administrators` as an allowed group to the HPI Admin.  Other groups can be added as well depending on your security settings.
+Upon entering the admin, you will automatically be taken to this config.  Fill out the sections as directed.  Be sure to configure `hpi_administrators` as an allowed group to the OCMS Admin.  Other groups can be added as well depending on your security settings.
 
 ### Object Type Config
-Add all types that will be used in HPI.  Configure labels and other settings as needed.  Types must be added to the Object Type config before continuing. 
+Add all types that will be used in OCMS.  Configure labels and other settings as needed.  Types must be added to the Object Type config before continuing. 
 
 **Notes:**
 
-- The Object Type Config must contain at least one type for much of the rest of the HPI admin to work properly.  Be sure to configure your types before continuing.
+- The Object Type Config must contain at least one type for much of the rest of the OCMS admin to work properly.  Be sure to configure your types before continuing.
 - Be sure to configure any container types as having `Container` set to `true`.  Common types that require this setting:
   - Any folder types
   - Active Wizard Page Set Instance (Form Instance) object and any subtypes
 
 ### Other single-file configs
-The following config sections are only set up once per HPI installation.  Navigate to the following tabs to configure:
+The following config sections are only set up once per OCMS installation.  Navigate to the following tabs to configure:
 
 - **Picklists** - Add any picklists that will be used throughout the application (optional)
 - **Dashboard** - Configure dashlets that appear on the Dashboard (optional)
@@ -29,13 +29,13 @@ Create forms for the types you would like users to interact with in the Forms ta
 Note that forms can be reused.  For example, you may choose to use the same form for View/Edit Properties and Bulk Edit Properties.
 
 #### Recommended Forms
-Forms allow for a broad range of flexibility in HPI.  So much so, that starting from scratch can be daunting unless you are very familiar with configuring HPI.  If you are just starting out with HPI, TSG recommends creating the following forms:
+Forms allow for a broad range of flexibility in OCMS.  So much so, that starting from scratch can be daunting unless you are very familiar with configuring OCMS.  If you are just starting out with OCMS, TSG recommends creating the following forms:
 
 Form Name | Configured Types | Notes
 --- | --- | ---
-**createObj{tracName}** | Any type that can be created using an HPI form.  Examples: Documents, Folders, HPI Notes.  | This form name should contain a trac name if certain tracs only allow certain types.  Or, a generic 'createObject' form could be used across tracs if desired.  Active Wizard Form Instances do not need to be configured here since they are not created with an HPI form. The createObject form should be selected for actions such as: bulkUpload, createFolder, folderNotes.
+**createObj{tracName}** | Any type that can be created using an OCMSform.  Examples: Documents, Folders, Notes.  | This form name should contain a trac name if certain tracs only allow certain types.  Or, a generic 'createObject' form could be used across tracs if desired.  Active Wizard Form Instances do not need to be configured here since they are not created with an OCMS form. The createObject form should be selected for actions such as: bulkUpload, createFolder, folderNotes.
 **search{tracName}** | Any type that can be searched for on the given Trac. | Using the typical trac names for the TSG Controlled Document Solution, this would give us two search configs: searchWizard and searchControlledDocs.  This form should be selected for the Advanced Search for the given trac.
-**viewProperties** | Any type that can utilize the view/edit properties action in HPI | This form should be used for the viewProperties and bulkProperties actions.
+**viewProperties** | Any type that can utilize the view/edit properties action in OCMS | This form should be used for the viewProperties and bulkProperties actions.
 
 ### Search Config
 Configure search, including modules for Advanced Search, Search Results View (Table/Grid/List), Search Facets, etc.  Typically search configurations are named the same as the trac name; however, you can apply a search config to multiple tracs.
@@ -52,8 +52,8 @@ Behavior that can be configured include:
 * Which attributes are displayed to the user
 * Which attributes are returned in the results, but initially hidden to the user (table view only)
 * What should happen when a user clicks on a result
-  * Navigate to the HPI stage
-  * Navigate to the HPI stage in "Wizard" mode (container ID and document ID are the same)
+  * Navigate to the OCMS stage
+  * Navigate to the OCMS stage in "Wizard" mode (container ID and document ID are the same)
   * Stream the object contents
 
 Additionally, the admin can configure a set of actions that can be executed on a single search result item.  Grid and list view present these as an actions button next to each item.  Table view present these actions as a right click menu.
@@ -62,13 +62,13 @@ Additionally, the admin can configure a set of actions that can be executed on a
 Allows the administrator to configure advanced search forms for each object type in a given trac.  Typically, the admin is configuring about 3-5 attributes a primary search criteria, with other attributes as secondary.  Secondary attributes appear below the "more fields" button.
 
 #### Facets
-Configure attributes that HPI will facet on after search results are returned.  Currently, this is only supported when the back-end repository is Alfresco.
+Configure attributes that OCMS will facet on after search results are returned.  Currently, this is only supported when the back-end repository is Alfresco.
 
 #### Group Actions
 Configure actions that can be executed on multiple search results at once.
 
 ### Stage Config
-Configure how documents should appear in the HPI stage.  This includes configurations for modules such as Stage Info, Doc Viewer, Folder Tags and Related Objects.  As with search configs, stage configs are typically named with the trac name.
+Configure how documents should appear in the OCMS stage.  This includes configurations for modules such as Stage Info, Doc Viewer, Folder Tags and Related Objects.  As with search configs, stage configs are typically named with the trac name.
 
 #### Stage Info
 Configure the properties that appear for each type in the stage.  Can be configured for the folder loaded into the stage, or the document currently in view.
@@ -87,7 +87,7 @@ Configure the available actions on the folder (or Active Wizard form) loaded in 
 #### Doc Viewer
 Configure:
 
-- Which file types should be streamed vs. downloaded in HPI.
+- Which file types should be streamed vs. downloaded in OCMS.
 - Actions that should display above the document when loaded in the stage
 - Whether or not to burn in Annotations when viewing PDFs
 
@@ -95,18 +95,18 @@ Configure:
 Add a trac config for every trac in your application.  Select the appropriate search config and stage config that your trac will use.
 
 **Types Used In Trac**
-Select the types that this trac will use.  This configuration is used so that HPI knows what trac to put documents on if there is no trac context.  HPI uses the following logic:
+Select the types that this trac will use.  This configuration is used so that OCMS knows what trac to put documents on if there is no trac context.  OCMS uses the following logic:
 
 1. If coming from a trac-aware module, the document will be sent to the stage on the context trac.  For example, if you search for a document in the 'Engineering' trac, clicking on the document will take you to the document using the Engineering Trac's stage config.
 1. If coming from a non trac-aware module, the document will be sent to the stage on the trac as configured in the trac config.  For example, if the user clicks on an Engineering document in the Dashboard or in a Notification, HPI will look for any trac configs that contain the Engineering document's type in the "Types used in trac" list.  If only one trac is found, the user will be taken to the stage for that trac.  If the Engineering document's type is found in more than one trac, the user will be given a choice as to what trac to use.
 
 If you would like to limit what users have access to each trac, [see this](https://github.com/tsgrp/hpi/wiki/Limiting-User's-Trac-Access).
 
-## HPI 2.2
-Largely the same as HPI 2.1, except the Admin has been updated to use tabs rather than the navigation bar on the right.
+## OCMS 2.2
+Largely the same as OCMS 2.1, except the Admin has been updated to use tabs rather than the navigation bar on the right.
 
-## HPI 2.1
-Login to HPI as an `hpi_administrator`.  Navigate to the admin and:
+## OCMS 2.1
+Login to OCMS as an `hpi_administrator`.  Navigate to the admin and:
 
 ### Create an Application Config
 1. Click the plus sign by the ApplicationConfig link
