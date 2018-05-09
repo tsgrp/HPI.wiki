@@ -1,22 +1,27 @@
-This page details the features listed in the HPI [[Feature Matrix]] and where the feature is tested.
+This page details the features listed in the OCMS [[Feature Matrix]] and where the feature is tested.
 
-## HPI Feature Matrix Test Trace
+## OCMS Feature Matrix Test Trace
 
-### HPI Search
+### OCMS Search
 Feature | Test Script
 --- | ---
-Tableview | tableViewSpec.js
-Gridview | gridViewSpec.js
-Listview | listViewSpec.js
-Search Facets | 
+Tableview | searchResultsSpec, tableViewSpec.js
+Gridview | searchResultsSpec.js
+Search Facets | facetSearchSpec.js
 Cascading Attributes | formSupportSpec.js
 Full Text Search | 
 User Saved Search | savedSearchSpec.js
+Public Saved Search | savedSearchSpec.js
 Search on all versions | advancedSearchSpec.js
-Limit Search Results | 
+Limit Search Results | searchResultsSpec.js
+Advanced Search | advancedSearchSpec.js
+Composite Type Searching | attributeSearchSpec.js
+Search Case Sensitive Mode | attributeSearchSpec.js
+Revert Columns to Admin Defaults | searchResultsSpec.js
+Revert Columns to Standard View | saerchResultsSpec.js
 
-### HPI Stage
-Note, as with the Feature Matrix, the items listed here are in the HPI stage, but are not OpenContent actions.
+### OCMS Stage
+Note, as with the Feature Matrix, the items listed here are in the OCMS stage, but are not OpenContent actions.
 
 Feature | Test Script
 --- | ---
@@ -28,8 +33,11 @@ Show Annotated PDF | docViewerSpec.js
 View All Documents / Recent Documents | viewAllDocumentsSpec.js
 Doc Viewer - PDF.js | docviewerSpec.js
 Doc Viewer - Video.js | docviewerSpec.js, videoViewerSpec.js
+Doc Viewer - OpenAnnotate | docviewerSpec.js
+Doc Viewer - OpenAnnotateVideo | docviewerSpec.js
 Doc Viewer - Image Viewer | docviewerSpec.js
 Doc Viewer - HTML Viewer | docviewerSpec.js
+View Doc from Link | docviewerSpec.js
 
 ### OpenContent Actions
 Feature | Test Script
@@ -40,14 +48,7 @@ Add to Collection | *Basic Action*
 Add to Collection (Doc Viewer) | *Basic Action*
 Annotate | *Basic Action*
 Bulk Properties | bulkPropertiesSpec.js
-Bulk Import | bulkUploadSpec.js
-Bulk Import - Drop Off Scanning (Cover Page Generation) | bulkUploadSpec.js
-Bulk Import - Email Ingestion from Gmail | bulkUploadSpec.js
-Bulk Import - Cloud Links Ingestion for Dropbox | bulkUploadSpec.js
-Bulk Import - Cloud Links Ingestion for Google Drive | bulkUploadSpec.js
-Bulk Import - Cloud Links Ingestion for Microsoft OneDrive | bulkUploadSpec.js
-Bulk Import - Make Document New Version as Existing Doc | bulkUploadSpec.js
-Bulk Import - OpenCapture Integration | bulkUploadSpec.js
+Bulk Upload | bulkUploadSpec.js
 Cancel Checkout | *Basic Action*
 Cancel Wizard Form | *Basic Action*
 Cancel Wizard Workflow | *Basic Action*
@@ -61,7 +62,6 @@ Complete Wizard Review Route | *Basic Action*
 Complete Task | completeTaskSpec.js
 Create Doc from Template | createDocFromTemplateSpec.js
 Create Folder | createFolderSpec.js 
-Create Folder (No Context) | createFolderSpec.js
 Create Related Form  | N/A - feature not yet implemented in HPI 2.1+
 Create Wizard Form | createWizardFormSpec.js
 Create Wizard Form (From Workflow Docs) | createWizardFormSpec.js
@@ -95,8 +95,8 @@ Resume (Edit) Form | *Basic Action*
 Run Impact Assessment | N/A - feature not yet implemented in HPI 2.1+ 
 Send Email | sendEmailSpec.js
 Send Email chained with Folder Note | sendEmailSpec.js
-Send Notification - Document | 
-Send Notification - Folder | 
+Send Notification - Document | sendNotificationSpec.js
+Send Notification - Folder | sendNotificationSpec.js
 Send to Docusign | sendToDocusignSpec.js
 Set Effective Dates | setEffectiveDateSpec.js
 Set Effective Dates (From Collection) | setEffectiveDateSpec.js
@@ -137,7 +137,8 @@ Clear Table View Column Preferences | userPreferencesSpec.js
 Clear Dashlet Order Preferences | userPreferencesSpec.js
 
 ### HPI Indexer
-N/A - this module has not been fully integrated into HPI 2.2+ trunk
+Feature | Test Script
+--- | ---
 
 ### Other HPI Features
 Feature | Test Script
@@ -148,5 +149,5 @@ Picklists - Web Service | N/A - Not available in HPI 2.2+
 Picklists - Data Dictionary | N/A - Not available in HPI 2.2+
 Picklists - JSON | N/A - Placeholder for HPI 2.4
 Import MSG | bulkUploadSpec.js
+Form Controls | formSupportSpec.js
 
-Last Updated as of HPI 2.3 features and HPI Rev 12576
