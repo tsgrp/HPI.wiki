@@ -1,11 +1,11 @@
 ## Introduction 
-This page details common HPI features and the level of support for Documentum, Alfresco, and Lucene/Solr where applicable.  If there's something you feel is missing here, check with the HPI Product Manager and ask that it be added to the matrix.
+This page details common OCMS features and the level of support for Documentum, Alfresco, and Lucene/Solr where applicable.  If there's something you feel is missing here, check with the OCMS Product Manager and ask that it be added to the matrix.
 
 **Notes**
-* A feature marked 'Not Tested' means that it was written in generic code and tested for one of our backend repositories, but has not yet been tested for others.  Based on how HPI and OC work, the action *should* work.  Most likely, this scenario arises when a client wants to implement a feature and their chosen back-end is Alfresco.  If we write the feature using generic code, the feature *should* work for Documentum as well, but since the client is Alfresco, it hasn't been tested yet.
+* A feature marked 'Not Tested' means that it was written in generic code and tested for one of our backend repositories, but has not yet been tested for others.  Based on how OpenContent Services work, the action *should* work.  Most likely, this scenario arises when a client wants to implement a feature and their chosen back-end is Alfresco.  If we write the feature using generic code, the feature *should* work for Documentum as well, but since the client is Alfresco, it hasn't been tested yet.
 * The version column notes the initial version the feature was introduced.  However, it may not have been implemented on all platforms.  So, you may see some rows where there is a version number in parentheses next to 'Yes'.  This means that it was implemented for the corresponding repository for that release.
 
-## HPI Feature Matrix
+## OCMS Feature Matrix
 
 ### Form Controls
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
@@ -25,12 +25,12 @@ Textbox | 2.1 | Yes | Yes | Yes | Yes
 
 Notes:
 - All fields can have Rules applied to them.  Rules are as follows:
-  - Hidden (HPI 2.4) - When checked, the field will be on the form, but will not be visible to the user
-  - Visibility Dependent (HPI 2.4) - Allows the administrator to define that the field will be visible only when another field of the form has a value of `true`.
+  - Hidden (2.4) - When checked, the field will be on the form, but will not be visible to the user
+  - Visibility Dependent (2.4) - Allows the administrator to define that the field will be visible only when another field of the form has a value of `true`.
 - Some fields have Options.  Example options include:
   - Textbox - min/max characters, Regex pattern validation
   - Autocomplete / Dropdown - Picklist, cascading settings
-  - Date boxes - allow user to type in date.  As of HPI 2.4, calendar can be limited to past or future
+  - Date boxes - allow user to type in date.  As of OCMS 2.4, calendar can be limited to past or future
 - <sup>1</sup> The computed control is read only.  It's value is derived from an admin defined pattern based on other attributes.  For example, if a policy folder has two attributes called `policy_num` and `policy_year` the object name can be computed from these attributes and automatically set to the pattern `{policy_num} - {policy_year}`.
 - <sup>2</sup> Support for allowing a user to type in the date field was added in HPI 2.4.
 - <sup>3</sup> The Textarea List control is a repeating text area that also appends an optional timestamp to the end of each entry.  Can only be applied to a repeating attribute.
@@ -201,15 +201,15 @@ Notes:
 - <sup>2</sup> Bulk Upload action replaces the old Add Documents action.
 - <sup>3</sup> These are experimental actions that are not fully developed.
 - <sup>4</sup> Action is deprecated and will be removed.
-- <sup>5</sup> The Advanced Combine to PDF action replaces the Combine PDF action in HPI 2.3.
+- <sup>5</sup> The Advanced Combine to PDF action replaces the Combine PDF action in v2.3.
 - <sup>6</sup> OpenCapture currently is only supported on the Plugin version of Dynamsoft Image Capture Suite (ICS).  This means that OpenCapture will only work on Chrome and Firefox.  Internet Explorer support will only be available if we [implement the ActiveX version](https://github.com/tsgrp/hpi/issues/397) of ICS.
-- <sup>7</sup> As of HPI 2.4, the unaquire task action only works for non-Active Wizard workflows.  AW task support will be added upon client request.
-- <sup>8</sup> As of HPI 2.4, Document Notes are now repeating.  In other words, a note can be attached to more than one document.
-- <sup>9</sup> Previous to the Get Document Link action, you could always copy and past the URL in the stage to return to a document.  However, with this action, HPI can generate a link that:
+- <sup>7</sup> As of v2.4, the unaquire task action only works for non-Active Wizard workflows.  AW task support will be added upon client request.
+- <sup>8</sup> As of v2.4, Document Notes are now repeating.  In other words, a note can be attached to more than one document.
+- <sup>9</sup> Previous to the Get Document Link action, you could always copy and past the URL in the stage to return to a document.  However, with this action, OCMS can generate a link that:
   - Is tied to a specific version OR to a certain attribute value (Ex: the Effective Version)
   - Is streamed directly to the user, rather than viewed in the stage.  As of 2.5, streaming is the only option.  Stage support could be added at a future time.
 - <sup>10</sup> Only documents that are PDFs or Images will work for 'Heads Up Indexing'. This is because of the asynchronous nature of transforming documents and a chance that the document won't have been rendered to a PDF before OpenAnnotate asks for it.
-- <sup>11</sup> These actions were previously called something like 'checkoutToOneDrive' in HPI 2.5.
+- <sup>11</sup> These actions were previously called something like 'checkoutToOneDrive' in v2.5.
 - <sup>12</sup> This action is used by the image viewer to save a manipulated image back to the repo as a new version.
 - <sup>13</sup> This action is used by OpenAnnotate's signature mode.  This action only works if the document has a PDF rendition.
 - <sup>14</sup> In a role based redact, the object is updated with the redacted content and the original is copied to a separate object as a child document.  The redact to a copy action is the opposite - the redacted content is a new object as a child of the original document.
@@ -233,15 +233,15 @@ Clear Dashlet Order Preferences | 2.4 | Yes | Yes | N/A | Yes
 Execute Saved Search and Return Excel Results | 2.5 | Yes | Yes | Not Tested | Yes
 
 ### OCMS Indexer
-The HPI indexer can be launched from a saved search dashlet.  The HPI side of the indexer simply allows the user to quickly edit document properties.  The typical client requirements involve pieces outside of HPI.  For example:
+The indexer can be launched from a saved search dashlet.  The interface side of the indexer simply allows the user to quickly edit document properties.  The typical client requirements involve pieces outside of OCMS.  For example:
 
-1. How do the documents enter the system?  How are they marked for indexing?  The HPI saved search dashlet should be configured to look for these documents.
+1. How do the documents enter the system?  How are they marked for indexing?  The saved search dashlet should be configured to look for these documents.
 1. Once the properties are set, is the document moved?  This is typically handed in a TBO (Documentum) or in Behaviors (Alfresco, Ex: TSG's autofile AMP).
-1. How is the document removed from the queue?  This can be handled by HPI form config (ex: a hidden attribute) or by TBOs/Behaviors.
+1. How is the document removed from the queue?  This can be handled by OCMS form config (ex: a hidden attribute) or by TBOs/Behaviors.
 
 Feature | Version | Documentum | Alfresco | Hbase
 --- | --- | --- | --- | ---
-HPI Indexer | 2.5 | Yes | Yes | Yes
+OCMS Indexer | 2.5 | Yes | Yes | Yes
 
 
 ### Active Wizard Module Features
@@ -305,12 +305,12 @@ Tag Tracking Folders | 2.4 | No | Yes | N/A | No
 ### Other Non-Active Wizard Activiti Workflow Features
 Feature | Version | Documentum | Alfresco | HBase
 --- | --- | --- | --- | ---
-Process non-active wizard tasks in HPI for any Activiti template | 2.5 | Yes | Yes | Yes
+Process non-active wizard tasks in OCMS for any Activiti template | 2.5 | Yes | Yes | Yes
 Send task emails | 2.5 | Yes | Yes | Yes
 Send workflow finished or aborted email | 2.5 | Yes | Yes | Yes
 
 ### Localization
-Localization support was added in HPI 2.4.  HPI admin is English only, but does have some localizations. The following languages have been added:
+Localization support was added in v2.4.  OCMS Admin is English only, but does have some localizations. The following languages have been added:
 
 Language | Version
 --- | ---
