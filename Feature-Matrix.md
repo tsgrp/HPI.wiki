@@ -129,7 +129,7 @@ Create Doc from Template | 2.4 | Yes | Yes | N/A | Not Tested
 Create Folder | 2.1 | Yes | Yes | No | Yes
 Create Folder (Bulk from Spreadsheet) | 2.4 | Not Tested | Yes | N/A | Not Tested
 Create Folder (No Context) | 2.1 | Yes | Yes | No | Yes
-Create Related Form <sup>1</sup> | 2.1 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
+Create Related Form <sup>1</sup> | 2.1 | No | Yes | No | No
 Create Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Delegate Workflow Task | 2.3 | Yes | Yes | N/A | Yes
@@ -221,6 +221,7 @@ Saved Search (Admin) | 2.1 | Yes | Yes | Yes | Yes
 Inbox | 2.1 | Yes | Yes | N/A | Yes
 Active Wizard Inbox | 2.1 | Yes | No | N/A | Yes
 Recent Objects | 2.2 | Yes | Yes | Not Tested | Yes
+Dashboard tabs | 2.6 | Yes | Yes | Yes | Yes
 
 ### OCMS User Preferences
 A central location for managing user preferences
@@ -242,6 +243,7 @@ The indexer can be launched from a saved search dashlet.  The interface side of 
 Feature | Version | Documentum | Alfresco | Hbase
 --- | --- | --- | --- | ---
 OCMS Indexer | 2.5 | Yes | Yes | Yes
+OCMS Indexer - Support for Multiple Document Types | 2.6 | Not Tested | Yes | Not Tested
 
 
 ### Active Wizard Module Features
@@ -286,6 +288,8 @@ Notes:
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
 Admin Search tool | 2.5 | Yes | Yes | Yes | Yes
+Admin Search Tool - Passthrough SQL Query | 2.6 | No | Yes | N/A | N/A
+Admin Search Tool - Direct SQL | 2.6 | No | Yes | N/A | N/A
 Client Side Faceting | 2.4 | Yes | Yes | Yes | Yes
 Configurable Search Result Indicator Icons | 2.5 | Yes | Yes | Yes | Yes
 OpenAnnotate Auto-Search | 2.5 | Yes | Yes | Yes | Yes
