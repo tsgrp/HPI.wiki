@@ -43,26 +43,30 @@ View Doc from Link | docviewerSpec.js
 Feature | Test Script
 --- | ---
 Acquire Wizard Workflow Task | N/A - removed in HPI 2.4
-Acquire Workflow Task | *Basic Action*
-Add to Collection | *Basic Action*
-Add to Collection (Doc Viewer) | *Basic Action*
-Annotate | *Basic Action*
+Acquire Workflow Task | _Basic Action_
+Add to Collection | _Basic Action_
+Add to Collection (Doc Viewer) | _Basic Action_
+Annotate | _Basic Action_
+Bulk Delete Attribute | bulkDeleteAttributeSpec.js
 Bulk Properties | bulkPropertiesSpec.js
 Bulk Upload | bulkUploadSpec.js
-Cancel Checkout | *Basic Action*
-Cancel Wizard Form | *Basic Action*
-Cancel Wizard Workflow | *Basic Action*
-Change Collection Visibility | *Basic Action*
+Cancel Checkout | _Basic Action_
+Cancel Wizard Form | _Basic Action_
+Cancel Wizard Workflow | _Basic Action_
+Change Collection Visibility | _Basic Action_
 Checkin | checkinSpec.js
-Checkout | *Basic Action*
-Close Wizard Form | *Basic Action*
-Combine PDF (Advanced) | advancedCombineToPdfSpec.js
+Checkin from Cloud Service | checkinFromOneDriveSpec.js
+Checkout | _Basic Action_
+Checkout to Cloud Service | checkoutToCloudService.js
+Close Wizard Form | _Basic Action_
+Combine PDF | advancedCombineToPdfSpec.js
 Complete Wizard Approval Route | completeWizardApprovalRouteSpec.js
-Complete Wizard Review Route | *Basic Action*
+Complete Wizard Review Route | _Basic Action_
 Complete Task | completeTaskSpec.js
 Create Doc from Template | createDocFromTemplateSpec.js
+Create Contentless Object | createContentlessObjectSpec.js
 Create Folder | createFolderSpec.js 
-Create Related Form  | N/A - feature not yet implemented in HPI 2.1+
+Create Related Form  | _Basic Action_
 Create Wizard Form | createWizardFormSpec.js
 Create Wizard Form (From Workflow Docs) | createWizardFormSpec.js
 Delegate Workflow Task | delegateWorkflowTaskSpec.js
@@ -73,28 +77,32 @@ Download As Zip | downloadAsZipSpec.js
 Download Document | downloadDocumentSpec.js
 Export Folder | exportFolderSpec.js
 Export Form Data | exportFormSpec.js
-Export Search Results | *Basic Action*
+Export Search Results | _Basic Action_
 Edit Doc with Google Docs | 
+Finish Indexing | 
 Folder Notes | folderNotesSpec.js
+Get Document Link | getDocumentLinkSpec.js
+Lock Document | 
 Manage Relationships | 
 Manage Workflow Doc Relationships | 
 Mail Merge Doc | mailMergeFieldsSpec.js
 Move Document | moveDocumentSpec.js
 Obsolete Document | obsoleteDocumentSpec.js
+Open in New Tab | openNewTabSpec.js
 Periodic Review | performPeriodicReviewSpec.js
 Promote / Demote Doc (Bulk) | promoteOrDemoteSpec.js
 Property Integrity Check | propertyIntegrityCheckSpec.js
 Power Promote | powerPromoteSpec.js
 Power Promote (From Collection) | powerPromoteSpec.js
 Reassign Wizard Workflow Task | reassignWizardWorkflowTaskSpec.js 
-Redact Document (Permanent) | *Basic Action*
-Redact Document (Role Based) | *Basic Action*
-Remove From Collection | *Basic Action*
+Redact Document (Permanent) | _Basic Action_
+Redact Document to a Copy | redactedAsCopySpec.js
+Remove From Collection | _Basic Action_
 Remove Relationship | N/A - feature not yet implemented in HPI 2.1+
-Resume (Edit) Form | *Basic Action*
+Resume (Edit) Form | _Basic Action_
+Required Documents | bulkUploadSpec.js
 Run Impact Assessment | N/A - feature not yet implemented in HPI 2.1+ 
 Send Email | sendEmailSpec.js
-Send Email chained with Folder Note | sendEmailSpec.js
 Send Notification - Document | sendNotificationSpec.js
 Send Notification - Folder | sendNotificationSpec.js
 Send to Docusign | sendToDocusignSpec.js
@@ -102,52 +110,101 @@ Set Effective Dates | setEffectiveDateSpec.js
 Set Effective Dates (From Collection) | setEffectiveDateSpec.js
 Set Rendition | setRenditionSpec.js
 Split PDF | splitPdfSpec.js
-Start Wizard Approval Workflow | *Basic Action*
+Start Wizard Approval Workflow | _Basic Action_
 Start Wizard Review Workflow | 
 Start Workflow | startWorkflowSpec.js
 Upload New Version | 
+Unaquire Workflow Task | unacquireWorkflowTaskSpec.js
+Unlock Document | 
 View All Documents | viewAllDocumentsSpec.js
 View Document Audit | viewAuditEventsSpec.js 
 View/Edit Properties | viewPropertiesSpec.js
 View Locations | viewLocationsSpec.js
 View Renditions | viewRenditionsSpec.js
-View Versions | 
-View Versions - Compare Versions | *Basic Action*
-View Wizard Audit Events | *Basic Action*
-View Wizard Workflow Status | *Basic Action*
+View Versions | viewVersionsSpec.js
+View Versions - Compare Versions | _Basic Action_
+View Wizard Audit Events | _Basic Action_
+View Wizard Workflow Status | _Basic Action_
 
-### HPI Dashboard
+### Dashboard
 Feature | Test Script
 --- | ---
 Saved Search | savedSearchDashletSpec.js
-Indexer Inbox | N/A - not implemented in HPI 2.2+
-Active Wizard Inbox | 
+Inbox | inboxSpec.js
+Active Wizard Inbox | inboxSpec.js
 Recent Objects | recentObjectsSpec.js
+Dashboard tabs | dashboardSpec.js
 
-### HPI Folder Browser
-Feature | Test Script
---- | ---
-Folder Browser | folderBrowserSpec.js
-
-### HPI User Preferences
+### User Preferences
 Feature | Test Script
 --- | ---
 Manage Saved Searches | userPreferencesSpec.js
 Clear Table View Column Preferences | userPreferencesSpec.js
 Clear Dashlet Order Preferences | userPreferencesSpec.js
+Execute Saved Search and Return Excel Results | userPreferencesSpec.js
 
-### HPI Indexer
+### Indexer
 Feature | Test Script
 --- | ---
+Indexer | 
 
-### Other HPI Features
+### Active Wizard Module Features
+Note: currently, only features added in Sept 2015 and after are listed here.
 Feature | Test Script
 --- | ---
+Attach Document from Folder | attachDocsControlSpec.js
+Create PDF with Adobe Template | 
+Form Micro States | wizardWorkflowSpec.js
+Launch Form From Folder | activeFormRouterSpec.js
+Preview Attached Image | N/A
+Streamline Mode | activeFormRouterSpec.js
+Task Reminder Emails | N/A
+To Be Read Workflow | N/A
+
+### Other Features
+Feature | Test Script
+--- | ---
+Add or Update OC License | 
+Attribute Driven Security | N/A
+Attribute Encryption at Rest | N/A
+Config Archiver | 
+Custom Header Links | headerSpec.js
+Custom Header Link Icons | headerSpec.js
+External Form Validation | validationServiceSpec
+Form Controls | formSupportSpec.js
+Group Admin | 
+HotDocs Integration | 
+Non-Mandatory Aspects | 
 Picklists - Static  | N/A - placeholder for HPI 2.4
 Picklists - OpenContent |
 Picklists - Web Service | N/A - Not available in HPI 2.2+
 Picklists - Data Dictionary | N/A - Not available in HPI 2.2+
 Picklists - JSON | N/A - Placeholder for HPI 2.4
-Import MSG | bulkUploadSpec.js
-Form Controls | formSupportSpec.js
+Tour (Search) | 
+Tour (Stage) |
+Trac Security | securitySpec.js
 
+### Other Search Features
+Feature | Test Script
+--- | --- 
+Admin Search tool | 
+Admin Search Tool - Passthrough SQL Query | 
+Admin Search Tool - Direct SQL | 
+Client Side Faceting | facetSearchSpec.js
+Configurable Search Result Indicator Icons | searchResultsSpec.js
+OpenAnnotate Auto-Search | N/A
+Query Restrictions | attributeSearchSpec.js
+CMIS Query Implementation | 
+
+### Other Stage Features
+Feature | Test Script
+--- | --- 
+MSG Email Processing Upon Import | bulkUploadSpec.js
+Tag Tracking Folders | bulkUPloadSpec.js
+
+### Other Non-Active Wizard Activiti Workflow Features
+Feature | Test Script
+--- | --- 
+Process non-active wizard tasks in OCMS for any Activiti template | *workflow*Spec.js (ex: startWorkflowSpec, delegateWorfklowTaskSpec, etc)
+Send task emails | N/A
+Send workflow finished or aborted email | N/A
