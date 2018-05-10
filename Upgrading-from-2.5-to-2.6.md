@@ -17,7 +17,7 @@ Certain action configured under a prior version of OCMS will require that you re
 
 - Split PDF 
   - No need to remove entirely.  Remove the tracs from the action configuration in order to view them in the Split PDF Action.
-- Generate Link
+- Get Document Link
 - Advanced Combine to PDF
   - Note that this action is no longer available as a folder action.  Use Combine PDF as a group action in View All Docs instead.
 
