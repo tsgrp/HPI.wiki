@@ -150,6 +150,7 @@ Indexer |
 
 ### Active Wizard Module Features
 Note: currently, only features added in Sept 2015 and after are listed here.
+
 Feature | Test Script
 --- | ---
 Attach Document from Folder | attachDocsControlSpec.js
