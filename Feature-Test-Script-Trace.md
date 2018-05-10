@@ -85,6 +85,7 @@ Lock Document | lockServiceSpec.js
 Manage Relationships | 
 Manage Workflow Doc Relationships | 
 Mail Merge Doc | mailMergeFieldsSpec.js
+Merge Folders | (N/A - no UI as of v2.6)
 Move Document | moveDocumentSpec.js
 Obsolete Document | obsoleteDocumentSpec.js
 Open in New Tab | openNewTabSpec.js
@@ -108,6 +109,7 @@ Send to Docusign | sendToDocusignSpec.js
 Set Effective Dates | setEffectiveDateSpec.js
 Set Effective Dates (From Collection) | setEffectiveDateSpec.js
 Set Rendition | setRenditionSpec.js
+Soft Delete Document | deleteDocumentSpec.js
 Split PDF | splitPdfSpec.js
 Start Wizard Approval Workflow | _Basic Action_
 Start Wizard Review Workflow | 
@@ -121,7 +123,6 @@ View/Edit Properties | viewPropertiesSpec.js
 View Locations | viewLocationsSpec.js
 View Renditions | viewRenditionsSpec.js
 View Versions | viewVersionsSpec.js
-View Versions - Compare Versions | _Basic Action_
 View Wizard Audit Events | _Basic Action_
 View Wizard Workflow Status | _Basic Action_
 
