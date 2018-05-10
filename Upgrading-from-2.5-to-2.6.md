@@ -14,3 +14,10 @@ Alternatively, you could also simply install a clean OCMS 2.6 in a QA/Test envir
 
 ## Split PDF Action
 If you have a Split PDF action configured under a prior version of OCMS, you may need to remove and re-add the tracs from the action configuration in order to view them in the Split PDF Action.
+
+## Alfresco Chain Versionable
+For Alfresco clients on the 2.5 or previous implementation of the Controlled Document solution, upgrading to 2.6 must be done by either:
+
+- Migrating all content from the old document types to the new Chain Versionable Construct (development required)
+or
+- Updating OpenContent to use the `legacy` types and aspects to support the old object model and security
