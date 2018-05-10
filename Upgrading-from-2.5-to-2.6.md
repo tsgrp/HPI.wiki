@@ -15,8 +15,11 @@ Alternatively, you could also simply install a clean OCMS 2.6 in a QA/Test envir
 ## Action Configurations
 Certain action configured under a prior version of OCMS will require that you remove and re-add the configuration in order to work properly.  
 
-- Split PDF - remove the tracs from the action configuration in order to view them in the Split PDF Action.
+- Split PDF 
+  - No need to remove entirely.  Remove the tracs from the action configuration in order to view them in the Split PDF Action.
 - Generate Link
+- Advanced Combine to PDF
+  - Note that this action is no longer available as a folder action.  Use Combine PDF as a group action in View All Docs instead.
 
 ## Alfresco Chain Versionable
 For Alfresco clients on the 2.5 or previous implementation of the Controlled Document solution, upgrading to 2.6 must be done by either:
