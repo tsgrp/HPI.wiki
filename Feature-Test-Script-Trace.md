@@ -78,11 +78,10 @@ Download Document | downloadDocumentSpec.js
 Export Folder | exportFolderSpec.js
 Export Form Data | exportFormSpec.js
 Export Search Results | _Basic Action_
-Edit Doc with Google Docs | 
 Finish Indexing | 
 Folder Notes | folderNotesSpec.js
 Get Document Link | getDocumentLinkSpec.js
-Lock Document | 
+Lock Document | lockServiceSpec.js
 Manage Relationships | 
 Manage Workflow Doc Relationships | 
 Mail Merge Doc | mailMergeFieldsSpec.js
@@ -168,16 +167,16 @@ Feature | Test Script
 Add or Update OC License | 
 Attribute Driven Security | N/A
 Attribute Encryption at Rest | N/A
-Config Archiver | 
+Config Archiver | N/A
 Custom Header Links | headerSpec.js
 Custom Header Link Icons | headerSpec.js
 External Form Validation | validationServiceSpec
 Form Controls | formSupportSpec.js
 Group Admin | 
-HotDocs Integration | 
-Non-Mandatory Aspects | 
+HotDocs Integration | N/A
+Non-Mandatory Aspects | N/A
 Picklists - Static  | N/A - placeholder for HPI 2.4
-Picklists - OpenContent |
+Picklists - OpenContent | N/A
 Picklists - Web Service | N/A - Not available in HPI 2.2+
 Picklists - Data Dictionary | N/A - Not available in HPI 2.2+
 Picklists - JSON | N/A - Placeholder for HPI 2.4
@@ -195,7 +194,7 @@ Client Side Faceting | facetSearchSpec.js
 Configurable Search Result Indicator Icons | searchResultsSpec.js
 OpenAnnotate Auto-Search | N/A
 Query Restrictions | attributeSearchSpec.js
-CMIS Query Implementation | 
+CMIS Query Implementation | N/A
 
 ### Other Stage Features
 Feature | Test Script
