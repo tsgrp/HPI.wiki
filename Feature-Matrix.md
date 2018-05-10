@@ -142,7 +142,6 @@ Download Document | 2.1 | Yes | Yes | Yes | Yes
 Export Folder | 2.2 | Yes | Yes | No | Yes
 Export Form Data | 2.3 | Yes | Yes | No | Yes
 Export Search Results | 2.1 | Yes | Yes | Yes | Yes
-Edit Doc with Google Docs | 2.3 | No | Yes | No | No
 Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes
 Finish Indexing | 2.5 | No | Yes | N/A | No
 Generate Contract | 2.4 | No | Yes | No | No
@@ -334,4 +333,5 @@ Add Documents <sup>2</sup>| 2.1 | 2.3 | Use Bulk Upload Instead
 Acquire Wizard Workflow Task | 2.1 | 2.4 | Replaced by generic Acquire action
 Folder Browser | 2.4 | 2.5 | Removed due to lack of client support and other priorities
 List View | 2.1 | 2.6 | Removed in favor of the new grid view and table view merge
+Edit Doc with Google Docs | 2.3 | 2.6 | Removed in favor of the Cloud Service action.  This action was Alfresco Specific and could never be supported on other platforms.
 
