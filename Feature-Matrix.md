@@ -151,6 +151,7 @@ Lock Document | 2.5 | No | Yes | N/A | No
 Manage Relationships | 2.3 | Yes | Not Tested | N/A | Not Tested
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested
+Merge Folders (Service only, no UI) | 2.6 | No | Yes | N/A | No
 Move Document | 2.4 | Yes | Yes | N/A | No
 Obsolete Document | 2.3 | No | Yes | No | Yes
 Open in New Tab | 2.6 | Yes | Yes | Yes | Yes
@@ -176,6 +177,7 @@ Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Yes
 Set Rendition (Request re-render) | 2.5 | No | Yes | N/A | Not Tested
 Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No | Not Tested
 Signature <sup>13</sup> | 2.5 | Yes | Yes | No | Yes
+Soft Delete Document | 2.6 | No | No | N/A | Yes
 Split PDF | 2.4 | No (close - just needs relationships set up) | Yes | N/A | No (config issue?)
 Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
@@ -251,6 +253,7 @@ Note: currently, only features added in Sept 2015 and after are listed here.
 Feature | Version | Documentum | Alfresco | Hbase
 --- | --- | --- | --- | ---
 Attach Document from Folder | 2.5 | Not Tested | Yes | Not Tested
+Chain Versioning Module for Alfresco | 2.6 | N/A | Yes | N/A
 Create PDF with Adobe Template | 2.5 | Yes | Yes | Yes
 Form Micro States | 2.4 | Yes | Yes | Yes
 Launch Form From Folder | 2.5 | Not Tested | Yes | Not Tested
