@@ -40,7 +40,7 @@ Notes:
 Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
 --- | --- | --- | --- | --- | ---
 Table View | 2.1 | Yes | Yes | Yes | Yes
-Grid View | 2.6 | No (need to integrate with thumbnail server) | Yes | No (need to create thumbnail service somehow) | No (need to create thumbnail service somehow)
+Grid View | 3.0 | No (need to integrate with thumbnail server) | Yes | No (need to create thumbnail service somehow) | No (need to create thumbnail service somehow)
 Search Facets | 2.4 | Yes (2.4) | Yes | Yes (2.4) | Yes (2.5)
 Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2) | Yes, via JDBC picklist impl (2.5)
 Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes | Yes | Yes
@@ -50,9 +50,9 @@ Search on all versions | 2.1 | Yes | No<sup>1</sup> | N/A | Yes
 Limit Search Results | 2.2 | Yes | Yes | Yes (2.3) | Yes
 Advanced Search<sup>2</sup> | 2.4 | Yes | Yes | Not Tested | Not Tested
 Composite Type Searching | 2.5 | Not Tested | Yes | Not Tested | Not Tested
-Search Case Sensitive Mode | 2.6 | Yes | Yes | N/A | N/A
-Revert Columns to Admin Defaults<sup>3</sup> | 2.6 | Yes | Yes | Yes | Yes
-Revert Columns to Standard View<sup>4</sup> | 2.6 | Yes | Yes | Yes | Yes
+Search Case Sensitive Mode | 3.0 | Yes | Yes | N/A | N/A
+Revert Columns to Admin Defaults<sup>3</sup> | 3.0 | Yes | Yes | Yes | Yes
+Revert Columns to Standard View<sup>4</sup> | 3.0 | Yes | Yes | Yes | Yes
 
 Notes:
 - <sup>1</sup> Although we have not implemented searching on all document versions for Alfresco, this is not an issue for the Compliance Solution module in the Active Wizard.  This is because every major version is a new node in the repository.  See [[TSG Compliance Solution]] for more information.
@@ -77,7 +77,7 @@ Show Annotated PDF | 2.1 | Yes | Yes | Yes
 View All Documents | 2.2 | Yes | Yes | Yes
 Doc Viewer - PDF.js | 2.3 | Yes | Yes | Yes
 Doc Viewer - OpenAnnotate | 2.5 | Yes | Yes | Yes
-Doc Viewer - OpenAnnotateVideo | 2.6 | No | Yes | No
+Doc Viewer - OpenAnnotateVideo | 3.0 | No | Yes | No
 Doc Viewer - Video.js | 2.3 | Yes | Yes | Yes
 Doc Viewer - Image Viewer | 2.3 | Yes | Yes | Yes
 Doc Viewer - Image View with manipulation controls | 2.5 | Yes | Yes | Yes
@@ -98,7 +98,7 @@ Annotate | 2.1 | Yes | Yes | No | Yes
 Bulk Delete Attribute | 2.5 | Not Tested | Yes | N/A | Not Tested
 Bulk Properties | 2.1 | Yes | Yes | N/A | Yes
 Bulk Upload <sup>2</sup>| 2.2 | Yes | Yes | N/A | Yes
-Bulk Upload - Box Integration | 2.6 | Yes | Yes | N/A | Yes
+Bulk Upload - Box Integration | 3.0 | Yes | Yes | N/A | Yes
 Bulk Upload - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A | Not Tested
 Bulk Upload - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A | Not Tested
 Bulk Upload - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A | Not Tested
@@ -114,13 +114,13 @@ Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Change Collection Visibility | 2.1 | Yes | Yes | No | Yes
 Checkin | 2.1 | Yes | Yes | N/A | Yes
-Checkin From Cloud Service <sup>11</sup> | 2.5 - OneDrive 2.6, - Google | OneDrive Only | Yes | N/A | Not Tested
+Checkin From Cloud Service <sup>11</sup> | 2.5 - OneDrive 3.0, - Google | OneDrive Only | Yes | N/A | Not Tested
 Checkout | 2.1 | Yes | Yes | N/A | Yes
-Checkout to Cloud Service <sup>11</sup> | 2.5 - OneDrive, 2.6 - Google | OneDrive Only | Yes | N/A | Not Tested
+Checkout to Cloud Service <sup>11</sup> | 2.5 - OneDrive, 3.0 - Google | OneDrive Only | Yes | N/A | Not Tested
 Close Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A | Yes
 Combine PDF - save to repo | 2.5 | Yes | Yes | N/A | Yes
-Combine PDF - Generate PDF Renditions | 2.6 | Not Tested | Yes | N/A | Not Tested
+Combine PDF - Generate PDF Renditions | 3.0 | Not Tested | Yes | N/A | Not Tested
 Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Task | 2.5 | Yes | Yes | N/A | Yes
@@ -146,15 +146,15 @@ Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes
 Finish Indexing | 2.5 | No | Yes | N/A | No
 Generate Contract | 2.4 | No | Yes | No | No
 Get Document Link<sup>9</sup> | 2.5 | Yes | Yes | N/A | Yes
-Get Document Link - Shortlink Support | 2.6 | No | No | N/A | Yes
+Get Document Link - Shortlink Support | 3.0 | No | No | N/A | Yes
 Lock Document | 2.5 | No | Yes | N/A | No
 Manage Relationships | 2.3 | Yes | Not Tested | N/A | Not Tested
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested
-Merge Folders (Service only, no UI) | 2.6 | No | Yes | N/A | No
+Merge Folders (Service only, no UI) | 3.0 | No | Yes | N/A | No
 Move Document | 2.4 | Yes | Yes | N/A | No
 Obsolete Document | 2.3 | No | Yes | No | Yes
-Open in New Tab | 2.6 | Yes | Yes | Yes | Yes
+Open in New Tab | 3.0 | Yes | Yes | Yes | Yes
 Periodic Review | 2.3 | No | Yes | No | Yes
 Promote / Demote Doc (Bulk) | 2.3 | Yes | Yes | N/A | Yes
 Property Integrity Check | 2.4 | Yes | Yes | N/A | Yes
@@ -162,14 +162,14 @@ Power Promote Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Redact Document (Permanent) | 2.3 | Yes | Yes | N/A | Yes
 Redact Document (Role Based) <sup>14</sup> | 2.3 | No | Yes | N/A | No
-Redact to a Copy <sup>14</sup> | 2.6 | Yes | Not Tested | N/A | Not Tested
+Redact to a Copy <sup>14</sup> | 3.0 | Yes | Not Tested | N/A | Not Tested
 Remove From Collection | 2.1 | Yes | Yes | No | Yes
 Required Documents / Tags | 2.5 | Yes | Yes | N/A | Yes
 Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Run Impact Assessment <sup>1</sup> | 2.0 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
 Send Email | 2.1 | Yes | Yes (2.2) | No | Yes
 Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A | Yes
-Send Email - Email Templates | 2.6 | Yes | Not Tested | N/A | Not Tested
+Send Email - Email Templates | 3.0 | Yes | Not Tested | N/A | Not Tested
 Send Notification - Document | 2.1 | Yes | Yes | No | Yes
 Send to Docusign | 2.4 | Yes (return not yet implemented) | Yes | N/A | Yes (return not yet implemented)
 Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
@@ -177,13 +177,13 @@ Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Yes
 Set Rendition (Request re-render) | 2.5 | No | Yes | N/A | Not Tested
 Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No | Not Tested
 Signature <sup>13</sup> | 2.5 | Yes | Yes | No | Yes
-Soft Delete Document | 2.6 | No | No | N/A | Yes
+Soft Delete Document | 3.0 | No | No | N/A | Yes
 Split PDF | 2.4 | No (close - just needs relationships set up) | Yes | N/A | No (config issue?)
 Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Workflow | 2.1 | Yes | Yes | N/A | Yes
 Upload New Version<sup>4</sup> | 2.1 | Yes | Yes | N/A | Yes
-Upload Image as New Version<sup>12</sup> | 2.5 | Yes (2.6) | Yes | N/A | Yes (2.6)
+Upload Image as New Version<sup>12</sup> | 2.5 | Yes (3.0) | Yes | N/A | Yes (3.0)
 Unlock Document | 2.5 | No | Yes | N/A | No
 Unaquire Workflow Task<sup>7</sup> | 2.4 | Not Tested | Yes | N/A | Not Tested
 View All Documents | 2.2 | Yes | Yes | N/A | Yes
@@ -193,7 +193,7 @@ View Locations | 2.4 | Yes | Yes | N/A | Yes
 View Renditions | 2.4 | Yes | Yes | N/A | Yes
 View Versions | 2.1 | Yes | Yes | N/A | Yes
 View Versions - Compare Versions with Workshare Compare | 2.4 | Yes | Yes | N/A | Yes
-View Versions - Revert to Previous Version | 2.6 | Not Tested | Yes | N/A | Not Tested
+View Versions - Revert to Previous Version | 3.0 | Not Tested | Yes | N/A | Not Tested
 View Wizard Audit Events <sup>1</sup> | 2.2 | Yes | Yes | N/A | Yes
 View Wizard Workflow Status <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 
@@ -222,7 +222,7 @@ Saved Search (Admin) | 2.1 | Yes | Yes | Yes | Yes
 Inbox | 2.1 | Yes | Yes | N/A | Yes
 Active Wizard Inbox | 2.1 | Yes | No | N/A | Yes
 Recent Objects | 2.2 | Yes | Yes | Not Tested | Yes
-Dashboard tabs | 2.6 | Yes | Yes | Yes | Yes
+Dashboard tabs | 3.0 | Yes | Yes | Yes | Yes
 
 ### OCMS User Preferences
 A central location for managing user preferences
@@ -244,7 +244,7 @@ The indexer can be launched from a saved search dashlet.  The interface side of 
 Feature | Version | Documentum | Alfresco | Hbase
 --- | --- | --- | --- | ---
 OCMS Indexer | 2.5 | Yes | Yes | Yes
-OCMS Indexer - Support for Multiple Document Types | 2.6 | Not Tested | Yes | Not Tested
+OCMS Indexer - Support for Multiple Document Types | 3.0 | Not Tested | Yes | Not Tested
 
 
 ### Active Wizard Module Features
@@ -253,7 +253,7 @@ Note: currently, only features added in Sept 2015 and after are listed here.
 Feature | Version | Documentum | Alfresco | Hbase
 --- | --- | --- | --- | ---
 Attach Document from Folder | 2.5 | Not Tested | Yes | Not Tested
-Chain Versioning Module for Alfresco | 2.6 | N/A | Yes | N/A
+Chain Versioning Module for Alfresco | 3.0 | N/A | Yes | N/A
 Create PDF with Adobe Template | 2.5 | Yes | Yes | Yes
 Form Micro States | 2.4 | Yes | Yes | Yes
 Launch Form From Folder | 2.5 | Not Tested | Yes | Not Tested
@@ -265,16 +265,16 @@ To Be Read Workflow | 2.5 | Not Tested | Yes | Not Tested
 ### Other General OCMS Features
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
-Add or Update OC License | 2.6 | Yes | Yes | Yes | Yes
+Add or Update OC License | 3.0 | Yes | Yes | Yes | Yes
 Attribute Driven Security | 2.5 | No | No | No | Yes
 Attribute Encryption at Rest<sup>1</sup> | 2.5 | N/A (vendor supported) | N/A (vendor supported) | No | Yes
-Config Archiver | 2.6 | Yes | Yes | No | Yes
+Config Archiver | 3.0 | Yes | Yes | No | Yes
 Custom Header Links | 2.4 | Yes | Yes | Yes | Yes
 Custom Header Link Icons | 2.5 | Yes | Yes | Yes | Yes
 External Form Validation | 2.5 | Not Tested | Yes | Not Tested | Not Tested
 Group Admin | 2.4 | No | No | No | Yes
 HotDocs Integration | 2.4 | Not Tested | Yes | N/A | Not Tested
-Non-Mandatory Aspects | 2.6 | No | Yes | N/A | N/A
+Non-Mandatory Aspects | 3.0 | No | Yes | N/A | N/A
 Picklist - Simple (Admin defined adhoc) | 2.4 | Yes | Yes | Yes | Yes
 Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | Yes (via JDBC) | Yes (via JDBC)
 Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)| Yes (need to write endpoint code)
@@ -290,13 +290,13 @@ Notes:
 Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
 --- | --- | --- | --- | --- | ---
 Admin Search tool | 2.5 | Yes | Yes | Yes | Yes
-Admin Search Tool - Passthrough SQL Query | 2.6 | No | Yes | N/A | N/A
-Admin Search Tool - Direct SQL | 2.6 | No | Yes | N/A | N/A
+Admin Search Tool - Passthrough SQL Query | 3.0 | No | Yes | N/A | N/A
+Admin Search Tool - Direct SQL | 3.0 | No | Yes | N/A | N/A
 Client Side Faceting | 2.4 | Yes | Yes | Yes | Yes
 Configurable Search Result Indicator Icons | 2.5 | Yes | Yes | Yes | Yes
 OpenAnnotate Auto-Search | 2.5 | Yes | Yes | Yes | Yes
-Query Restrictions<sup>1</sup> | 2.5 | Yes (2.6) | Yes | No | No
-CMIS Query Implementation | 2.6 | No | Yes | N/A | N/A
+Query Restrictions<sup>1</sup> | 2.5 | Yes (3.0) | Yes | No | No
+CMIS Query Implementation | 3.0 | No | Yes | N/A | N/A
 
 
 Notes:
@@ -323,7 +323,7 @@ Language | Version
 English | 2.1
 French | 2.4
 German | 2.5
-Italian | 2.6
+Italian | 3.0
 Spanish | 2.5
 Japanese | 2.5
 
@@ -335,6 +335,6 @@ Get Lock Owner | 2.1 | 2.3 | Removed in favor of direct Ajax calls to OC
 Add Documents <sup>2</sup>| 2.1 | 2.3 | Use Bulk Upload Instead
 Acquire Wizard Workflow Task | 2.1 | 2.4 | Replaced by generic Acquire action
 Folder Browser | 2.4 | 2.5 | Removed due to lack of client support and other priorities
-List View | 2.1 | 2.6 | Removed in favor of the new grid view and table view merge
-Edit Doc with Google Docs | 2.3 | 2.6 | Removed in favor of the Cloud Service action.  This action was Alfresco Specific and could never be supported on other platforms.
+List View | 2.1 | 3.0 | Removed in favor of the new grid view and table view merge
+Edit Doc with Google Docs | 2.3 | 3.0 | Removed in favor of the Cloud Service action.  This action was Alfresco Specific and could never be supported on other platforms.
 
