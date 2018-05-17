@@ -39,4 +39,4 @@ Make sure your tomcat server is shut down. You must import existing configuratio
 See [[Configuring Auto-Renditioning and Transformations for HPI]]
 
 ## Configure HPI
-See the [[HPI Administration Guide]] for more information.
+See the [[OCMS Administration Guide]] for more information.
