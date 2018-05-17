@@ -1,4 +1,4 @@
-When you log into a new HPI, if a default config cannot be found, you will be redirected to the admin. Here are the basic steps for configuring HPI 2.x.
+When you log into a new OCMS, if a default config cannot be found, you will be redirected to the admin. Here are the basic steps for configuring OCMS 2.x.
 
 Note - this page assumes the default HPI application ID of `default`.  [See this page](https://github.com/tsgrp/HPI/wiki/Building-and-Deploying-HPI-2.x-From-Source#organizing-a-new-hpi-project) for information on how to set the HPI application ID to another value.
 
@@ -24,12 +24,12 @@ For reference, the folder structure should look like:
 Path | Permissions | Notes
 --- | --- | ---
 /hpi | Do not inherit permissions. EVERYONE - Contributor | 
-/hpi/default | Inherit permissions | HPI 2.6+ adds the application ID folder for configs and user preferences.
+/hpi/default | Inherit permissions | OCMS 3.0+ adds the application ID folder for configs and user preferences.
 /hpi/default/configs | Do not inherit permissions.  EVERYONE - Consumer, hpi_administrators - Coordinator | 
 /hpi/default/user | Do not inherit permissions.  EVERYONE - Coordinator | 
 /hpi/data-merge-templates | Inherit Permissions | Only needed if using the Contract Management solution or HPI Data Merge functionality.
 /hpi/docuSignData | Do not inherit Permissions - EVERYONE - Contributor, hpi_administrators - Coordinator
-/hpi/Templates | Do not inherit permissions.  EVERYONE - Consumer, hpi_administrators - Coordinator | HPI 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
+/hpi/Templates | Do not inherit permissions.  EVERYONE - Consumer, hpi_administrators - Coordinator | OCMS 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
 
 **Solr**
 
