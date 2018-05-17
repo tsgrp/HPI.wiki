@@ -11,7 +11,7 @@ Nothing to do - if you've installed the HPI dar, the folders and permissions are
 Path | ACL | Notes
 --- | --- | ---
 /hpi | hpi_user_acl | 
-/hpi/default | hpi_user_acl | HPI 2.6+ adds the application ID folder for configs and user preferences.
+/hpi/default | hpi_user_acl | OCMS 3.0+ adds the application ID folder for configs and user preferences.
 /hpi/default/configs | hpi_admin_acl | 
 /hpi/default/user | hpi_user_acl | 
 /hpi/Templates | hpi_admin_acl | HPI 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
