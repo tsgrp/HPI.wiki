@@ -31,7 +31,7 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Information Needed to Build]]
 
-[[HPI Quick Search Guide]]
+[[Quick Search Guide]]
 
 ### Continuous Integration
 [[Continuous Integration]]
