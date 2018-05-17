@@ -1,6 +1,6 @@
-When a client would like to have multiple user communities using HPI, there are a few ways to set this up.  This page will overview these scenarios.
+When a client would like to have multiple user communities using OCMS, there are a few ways to set this up.  This page will overview these scenarios.  Note that this page will use the term HPI to refer to the front end interface portion of OCMS.
 
-Note that in the scenarios below that involve an HPI Application ID, this functionality is only available in HPI 2.6 and above. In HPI 2.6 and above, the project folder can specify an `appId` in it's `config-project.js` file.  See [here for instructions](https://github.com/tsgrp/HPI/wiki/Building-and-Deploying-HPI-2.x-From-Source#organizing-a-new-hpi-project) on how to setup an HPI project folder with an alternate application ID.
+Note that in the scenarios below that involve an Application ID, this functionality is only available in OCMS 3.0 and above. In 3.0 and above, the project folder can specify an `appId` in it's `config-project.js` file.  See [here for instructions](https://github.com/tsgrp/HPI/wiki/Building-and-Deploying-HPI-2.x-From-Source#organizing-a-new-hpi-project) on how to setup an HPI project folder with an alternate application ID.
 
 Note that at least one HPI **must** have an application ID of `default`.
 
