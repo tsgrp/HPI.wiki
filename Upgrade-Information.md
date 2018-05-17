@@ -22,4 +22,4 @@ For all HPI upgrades for Documentum, you must install the new hpi DAR project un
 
 [[Upgrading from 2.4 to 2.5]]
 
-[[Upgrading from 2.5 to 2.6]]
+[[Upgrading from 2.5 to 3.0]]
