@@ -6,6 +6,7 @@ Search Results View is a core HPI module that is used in Search, View All Docume
 * viewalldocuments.js
 * facetsearch.js
 * thumbnailview.js
+* OCQuery.js
 * ANY Slick Grid files
 
 # List of Scenarios
