@@ -85,7 +85,7 @@ Lock Document | lockServiceSpec.js
 Manage Relationships | 
 Manage Workflow Doc Relationships | 
 Mail Merge Doc | mailMergeFieldsSpec.js
-Merge Folders | (N/A - no UI as of v2.6)
+Merge Folders | (N/A - no UI as of v3.0)
 Move Document | moveDocumentSpec.js
 Obsolete Document | obsoleteDocumentSpec.js
 Open in New Tab | openNewTabSpec.js
