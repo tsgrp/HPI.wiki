@@ -19,7 +19,7 @@ We manage item priority based on the assigned milestone.  Milestones will either
 Milestone Name | Meaning
 --- | ---
 OCMS ${versionNumber} | Items that should be implemented in the given release.  Once a release is complete, no items should have that milestone.
-OCMS 2.x | Items that are are not top priority, but should be implemented at some point  in the future.  More than likely, these are items that would be difficult to implement as part of a project.
+OCMS ${majorVersionNum}.x | Items that are are not top priority, but should be implemented at some point  in the future.  More than likely, these are items that would be difficult to implement as part of a project.
 Upon Client Request | Items that will be added when requested as part of a client project.
 
 ## Working on an Item
