@@ -33,7 +33,7 @@ Before configuring, make a small change to something (ex: App Config) and make s
 
 After your demo is complete, change the HPI app ID back to `default`.  Note that the Edge environments will do this automatically every night and the Release environments will automatically revert overnight on the 1st and 15th of every month.
 
-Alternatively, you can copy `/hpi` to a separate `/myclient-demo` webapp.  If you go this route, you'll also need to modify the `"root"` property in `require-{hash}.js` as well as modify the base HREF in `/WEB-INF/jsp/index.jsp`.
+Alternatively, you can copy `/hpi` to a separate `/myclient-demo` webapp.  If you go this route, you'll also need to modify the `"root"` property in `require-{hash}.js` as well as modify the base HREF in `/WEB-INF/jsp/index.jsp`.  Search the file for `{appId:"` and change the value from `default` to whatever your new application ID is.
 
 ## Demo Environment Users and Scenarios
 **Note** - The dmadmin (Documentum) and admin (Alfresco) passwords are **not** available for general use.  You should NOT be logging in as these users for demos or edge testing!
