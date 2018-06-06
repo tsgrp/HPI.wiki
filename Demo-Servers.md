@@ -27,7 +27,7 @@ To create your configs, follow these steps:
 1. Navigate to /hpi in either DA or Share to make sure the `/hpi/myclient-demo` folder was created successfully and `/hpi/default` is untouched.
 1. Update permissions on the `user` and `configs` folders under `/hpi/myclient-demo` appropriately [as described here](https://github.com/tsgrp/HPI/wiki/Config-Archiver#application-id-creation---set-security).
 
-Now, update the HPI appId on the deployed HPI instance by editing the `require-{hash}`.js and configure your demo!  [See this page](https://github.com/tsgrp/HPI/wiki/Building-and-Deploying-HPI-2.x-From-Source#organizing-a-new-hpi-project) for more information on setting the HPI app ID.
+Now, update the HPI appId on the deployed HPI instance by editing the `require-{hash}`.js and configure your demo!  [See this page](https://github.com/tsgrp/HPI/wiki/Building-and-Deploying-From-Source#organizing-a-new-hpi-project) for more information on setting the HPI app ID.
 
 Before configuring, make a small change to something (ex: App Config) and make sure the modified date changes on the expected object (your demo config, not the config in `/hpi/default/configs`) just to be sure the app ID change has taken effect.
 
