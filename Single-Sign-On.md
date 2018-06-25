@@ -23,6 +23,12 @@ isSSOSiteminder=false
 ```
 
 ### OKTA settings
+**OKTA Setup**
+SSO, Recipient, Destination URLs: http://<domain>/hpi/saml/SSO
+
+Audience: http://<domain>/hpi/saml/metadata
+
+**HPI Properties**
 ```bash
 oktaSSO=true
 ssoEndpoint=/authentication/oktaLogin
