@@ -21,3 +21,25 @@ ssoEndpoint=/authentication/newSession
 # Indicates whether or not SiteMinder is used for SSO
 isSSOSiteminder=false
 ```
+
+### OKTA settings
+```bash
+oktaSSO=true
+ssoEndpoint=/authentication/oktaLogin
+ocURL=http://<domain>/alfresco/OpenContent
+entityId=http://<domain>/hpi/saml/metadata
+entityBaseURL=http://<domain>/hpi
+
+metadata.file=aais_hpi_metadata.xml
+```
+**If using SSL**
+replace your `contextProvider` bean with the following
+```
+<bean id="contextProvider" class="org.springframework.security.saml.context.SAMLContextProviderLB">
+     <property name="scheme" value="https"/>
+     <property name="serverName" value="<domain>"/>
+     <property name="serverPort" value="443"/>
+     <property name="includeServerPortInRequestURL" value="false"/>
+     <property name="contextPath" value="/hpi"/>
+</bean>
+```
