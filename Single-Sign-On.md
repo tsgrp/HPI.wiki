@@ -38,7 +38,7 @@ ocURL=http://<domain>/alfresco/OpenContent
 entityId=http://<domain>/hpi/saml/metadata
 entityBaseURL=http://<domain>/hpi
 
-metadata.file=aais_hpi_metadata.xml
+metadata.file=metadata.xml
 ```
 **If using SSL**
 replace your `contextProvider` bean with the following
