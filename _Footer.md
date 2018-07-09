@@ -1,1 +1,1 @@
-**High Performance Interface (HPI) &nbsp;&nbsp; &copy; Technology Services Group**
+**OpenContent Management Suite (OCMS) &nbsp;&nbsp; &copy; Technology Services Group**
