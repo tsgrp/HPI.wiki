@@ -38,11 +38,9 @@ EG. - we need the attribute "Employee Address" localized to French for a search 
 
 This will need to be repeated for any label in the Object Type Config we would expect to be localized.  Remember that localization files must contain valid JSON syntax.
 
-    Full Localization Support
+    Localization Support
     * English
     * French
-
-    Partial Localization Support
     * German
     * Spanish
     * Japanese
