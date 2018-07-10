@@ -1,18 +1,24 @@
-HPI utilizes a tool called [Ranorex](http://www.ranorex.com/) for automated system testing.  This page describes our setup and gives some tips with working with Ranorex.
+OCMS utilizes a tool called [Ranorex](http://www.ranorex.com/) for automated system testing.  This page describes our setup and gives some tips with working with Ranorex.
 
-## HPI Automated System Test Setup
+## Automated System Test Setup
 
 ### Test Cases
-The following test cases exist (As of October 2016) in HPI's system test case suite:
+The following test cases exist (As of July 2019) in OCMS's system test case suite:
 
-Test Case | Chrome | Firefox | IE11 | IE9
---- | --- | --- | --- | ---
-Login and Logout | X | X | X | X
-Dashboard | X | X | X | X
-Search | X | X | X | X
-Collections | X | X | X | X
-Insurance Solution | X | X | X | --
-Flash Bulk Import | -- | -- | -- | X
+Test Case | Chrome | Firefox | IE11
+--- | --- | --- | ---
+Config Archiver | X | -- | --
+Login and Logout | X | X | X
+Dashboard | X | X | X
+Collections | X | X | X
+Create Folder and Add Docs | X | X | X
+View and Edit Properties | X | X | X
+Search | X | X | X
+Combine PDF | X | X | X
+Edit Document | X | X | X
+Folder Notes | X | X | X
+Send Email | X | X | X
+Export Folder | X | X | X
 
 **Notes** 
 
