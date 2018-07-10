@@ -291,7 +291,7 @@ The following configurations and data setup are required for system tests to wor
   - Policy
   - Underwriting Document
 
-Both tracs should be configured as per current edge1 and edge2 configurations.
+Both tracs should be set up as per current edge1 and edge2 configurations.
 
 ### Data Setup
 
