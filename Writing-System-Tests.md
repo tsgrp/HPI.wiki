@@ -1,0 +1,1 @@
+See: https://github.com/tsgrp/HPI/wiki/Automated-System-Tests#writing-system-tests
