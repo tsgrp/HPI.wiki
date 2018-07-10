@@ -27,18 +27,8 @@ Search Test Case Includes
 - Attribute Search
 - Saved Search
 
-Insurance Solution Test Case Includes
-  - Create New Folder
-  - View and Update Folder Properties
-  - Folder Notes
-  - Add Document (Single)
-  - Add Email with Attachments (Bulk Import)
-  - Create Doc from Template
-  - View Document
-
 ### Test Schedule
-- Modern Browsers: Tests run every Monday at 7pm against edge1 and edge2
-- IE9: Tests run every Tuesday at 7pm against edge1 and edge2
+All tests run once a week.
 
 ## Writing System Tests
 
@@ -289,3 +279,5 @@ Testing to see if an element is visible or not is straightforward, but in somewh
 - Match Value: True or False
 
 For this option to work, the element must exist on the page.  If you want to test to see if the element exists or not, see the section above.
+
+## Environment Setup for System Tests
