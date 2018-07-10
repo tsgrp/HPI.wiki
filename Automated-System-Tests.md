@@ -281,3 +281,20 @@ Testing to see if an element is visible or not is straightforward, but in somewh
 For this option to work, the element must exist on the page.  If you want to test to see if the element exists or not, see the section above.
 
 ## Environment Setup for System Tests
+The following configurations and data setup are required for system tests to work properly
+
+### Tracs and Types:
+
+- Controlled Docs
+  - Quality Document
+- Underwriting
+  - Policy
+  - Underwriting Document
+
+### Data Setup
+
+- At least 4 Effective Controlled docs
+- One policy with a policy number beginning with `stspolicy-`.  This policy should include the following documents from `trunk\demo-docs\Insurance`:
+  - `Policy Contract.pdf`
+  - `Quote for Public DNO.msg` (and the two attached documents from the email - `2013 Financials.pdf` and `2013 Annual Report.pdf`
+  - `New Policy Welcome Template.docx` (created from template)
