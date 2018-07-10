@@ -283,6 +283,18 @@ For this option to work, the element must exist on the page.  If you want to tes
 ## Environment Setup for System Tests
 The following configurations and data setup are required for system tests to work properly
 
+### Users
+The following users must be present:
+
+- stsinsurance
+- stsconsumer
+- stsadmin
+
+Reserved for future use:
+- stsawcontrib
+- stsawapprover
+- stsqdauthor
+
 ### Tracs and Types:
 
 - Controlled Docs
