@@ -3,7 +3,7 @@ OCMS utilizes a tool called [Ranorex](http://www.ranorex.com/) for automated sys
 ## Automated System Test Setup
 
 ### Test Cases
-The following test cases exist (As of July 2019) in OCMS's system test case suite:
+The following test cases exist (As of July 2018) in OCMS's system test case suite:
 
 Test Case | Chrome | Firefox | IE11
 --- | --- | --- | ---
