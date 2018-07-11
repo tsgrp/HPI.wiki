@@ -1,4 +1,3 @@
-# Edit in OneDrive Setup
 <!---
 Note - as of July 2018 the Microsoft Account Developer Center has been updated.  The steps and screens outlined below may be slightly different.  Notes:
 
