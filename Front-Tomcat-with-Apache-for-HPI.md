@@ -30,6 +30,8 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
            LoadModule proxy_ajp_module modules/mod_proxy_ajp.so
            LoadModule rewrite_module modules/mod_rewrite.so
            LoadModule proxy_http_module modules/mod_proxy_http.so
+           LoadModule deflate_module modules/mod_deflate.so   #optional - only needed if you plan on using the gzip flate stuff below
+
 
     (UBUNTU) Run `sudo a2enmod proxy`, `sudo a2enmod proxy_ajp`, `sudo a2enmod rewrite`, and `sudo a2enmod proxy_http`.
 
@@ -71,6 +73,20 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 	        Order Deny,Allow
 	        Allow from all
 	    </Location>
+
+            #Optional - if you want to gzip static files before you send them out to clients, add the below
+            <Location />
+                AddOutputFilterByType DEFLATE text/plain
+		AddOutputFilterByType DEFLATE text/html
+		AddOutputFilterByType DEFLATE text/xml
+		AddOutputFilterByType DEFLATE text/css
+		AddOutputFilterByType DEFLATE application/xml
+		AddOutputFilterByType DEFLATE application/xhtml+xml
+		AddOutputFilterByType DEFLATE application/rss+xml
+		AddOutputFilterByType DEFLATE application/javascript
+		AddOutputFilterByType DEFLATE application/x-javascript
+		AddOutputFilterByType DEFLATE application/json
+            </Location>
 
 	    #ALFRESCO ONLY: Proxy /alfresco requests to Alfresco's Tomcat
 	    ProxyPass /alfresco ajp://${your-TOMCAT-server-name}:8009/alfresco
