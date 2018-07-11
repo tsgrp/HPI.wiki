@@ -1,4 +1,9 @@
 # Edit in OneDrive Setup
+Note - as of July 2018 the Microsoft Account Developer Center has been updated.  The steps and screens outlined below may be slightly different.  Notes:
+
+- The Application ID is the same as the Client ID
+- There's no API section anymore.  Create your application using the `Web` platform
+
 ## Register OneDrive Application
 ### (Assumes user has a OneDrive Account)
 1. Navigate to the [Microsoft account Developer Center](http://go.microsoft.com/fwlink/p/?LinkId=193157) and login.
