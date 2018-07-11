@@ -308,10 +308,11 @@ Both tracs should be set up as per current edge1 and edge2 configurations.
 ### Data Setup
 
 - At least 4 Effective Controlled docs
-- One policy with a policy number beginning with `stspolicy-`.  This policy should include the following documents from `trunk\demo-docs\Insurance`:
-  - `Policy Contract.pdf`
-  - `Quote for Public DNO.msg` (and the two attached documents from the email - `2013 Financials.pdf` and `2013 Annual Report.pdf`
-  - `New Policy Welcome Template.docx` (created from template)
+- One policy with a policy number beginning with `stspolicy-`.  This policy should include the following documents from `trunk\demo-docs\Insurance`, with folder tags in parens:
+  - `Policy Contract.pdf` (Contracts)
+  - `Quote for Public DNO.msg` (Correspondence)
+    - And the two attached documents from the email - `2013 Financials.pdf` (Investigation) and `2013 Annual Report.pdf` (Reports)
+  - `New Policy Welcome Template.docx`, created from template (Correspondence)
 
 ### Other Notes
 
