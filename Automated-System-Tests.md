@@ -312,3 +312,10 @@ Both tracs should be set up as per current edge1 and edge2 configurations.
   - `Policy Contract.pdf`
   - `Quote for Public DNO.msg` (and the two attached documents from the email - `2013 Financials.pdf` and `2013 Annual Report.pdf`
   - `New Policy Welcome Template.docx` (created from template)
+
+### Other Notes
+
+- Since the Office Online integration is configured, before running tests you must:
+  - Ensure the environment is set up for Office Online integration.  See [[Edit in OneDrive Action Setup]]
+  - Ensure that the `infrastructure@tsgrp.com` user is signed in to Office Online and set to remember authentication.  The tests currently assume the authentication is set up and remembered (it won't try to log in).
+  - Test to make sure it works (checkout / checkin / cancel checkout)
