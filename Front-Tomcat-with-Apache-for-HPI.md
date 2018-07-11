@@ -75,7 +75,7 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 	    </Location>
 
             #Optional - if you want to gzip static files before you send them out to clients, add the below
-            <Location />
+            <Location /hpi>
                 AddOutputFilterByType DEFLATE text/plain
 		AddOutputFilterByType DEFLATE text/html
 		AddOutputFilterByType DEFLATE text/xml
