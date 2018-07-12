@@ -295,6 +295,8 @@ Reserved for future use:
 - stsawapprover
 - stsqdauthor
 
+Be sure to login as any user and turn off the tours in the user preferences.
+
 ### Tracs and Types:
 
 - Controlled Docs
