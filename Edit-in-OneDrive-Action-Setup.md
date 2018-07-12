@@ -1,10 +1,4 @@
-<!---
-Note - as of July 2018 the Microsoft Account Developer Center has been updated.  The steps and screens outlined below may be slightly different.  Notes:
-
-- The Application ID is the same as the Client ID
-- There's no API section anymore.  Create your application using the `Web` platform
-
---->
+Note - as of July 2018 the Microsoft Account Developer Center has been updated.  The steps below can be roughly followed with the new application, but it seems that the current code doesn't work properly.  See https://github.com/tsgrp/HPI/issues/1732
 
 ## Register OneDrive Application
 ### (Assumes user has a OneDrive Account)
