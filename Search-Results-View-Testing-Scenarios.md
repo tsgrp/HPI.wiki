@@ -137,6 +137,7 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
   * Prev?
   * Go to page?
   * Make sure to test all pagination controls with at least 3 pages
+  * Does page number persist when switching between tableview and thumbnail view?
 * Does check all and uncheck all work?
 * Does the SearchControlResults properly display the number of results available?
   * With text filtering?
