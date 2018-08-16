@@ -70,7 +70,7 @@ The following sections discuss requirements for each of the major OCMS applicati
 - Hadoop / HBase (see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for version information)
 - Apache Solr 5.x - typically installed to the same application server as OpenContent, but can be separate/clustered for large environments
 
-## Apache Configuration Updates for Alfresco
+## OCMS for Alfresco
 OCMS has some routes that are formatted like the following:
 ```
 /hpi/{ocms-module}/{object-id}
