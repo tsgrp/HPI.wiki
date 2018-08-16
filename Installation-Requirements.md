@@ -34,6 +34,25 @@ The following sections discuss requirements for each of the major OCMS applicati
 - TSG recommends installing OCMS, OpenAnnotate, and AW admin to a separate application server (not on the Alfresco tomcat).
 - Alfresco can have high memory requirements for Solr. Review Alfresco sizing guides for your Alfresco version to ensure enough memory is allocated. See http://docs.alfresco.com/4.1/concepts/solrnodes-memory.html for 4.1.
 
+### Additional OCMS Configuration for Alfresco
+OCMS has some routes that are formatted like the following:
+```
+/hpi/{ocms-module}/{object-id}
+```
+In the above case, the object ID is URL encoded.  This means that using Alfresco as a back-end, causes forward slashes in the object ID to be URL encoded to `%2F`.  By default, neither Tomcat nor Apache serve any URLs with a URL encoded forward (or back) slash.  
+
+To work around the issue on the Alfresco Tomcat itself, add the following configuration to the to your Java Opts / CATALINA_OPTS.  To update the java options, go to {TOMCAT_HOME}/bin and run tomcat7w.exe //ES//{TOMCAT_SERVICE_NAME}
+
+```
+-Dorg.apache.tomcat.util.buf.UDecoder.ALLOW_ENCODED_SLASH=true
+```
+
+To work around the issue on Apache, add the following configuration to the `httpd-vhosts.conf` file for the host(s) OCMS is running on:
+
+```
+AllowEncodedSlashes On
+```
+
 ## OCMS for Documentum
 **Additional Application Components**
 - Documentum (see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for version information)
@@ -69,22 +88,3 @@ The following sections discuss requirements for each of the major OCMS applicati
 **Additional Application Components**
 - Hadoop / HBase (see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for version information)
 - Apache Solr 5.x - typically installed to the same application server as OpenContent, but can be separate/clustered for large environments
-
-## OCMS for Alfresco
-OCMS has some routes that are formatted like the following:
-```
-/hpi/{ocms-module}/{object-id}
-```
-In the above case, the object ID is URL encoded.  This means that using Alfresco as a back-end, causes forward slashes in the object ID to be URL encoded to `%2F`.  By default, neither Tomcat nor Apache serve any URLs with a URL encoded forward (or back) slash.  
-
-To work around the issue on the Alfresco Tomcat itself, add the following configuration to the to your Java Opts / CATALINA_OPTS.  To update the java options, go to {TOMCAT_HOME}/bin and run tomcat7w.exe //ES//{TOMCAT_SERVICE_NAME}
-
-```
--Dorg.apache.tomcat.util.buf.UDecoder.ALLOW_ENCODED_SLASH=true
-```
-
-To work around the issue on Apache, add the following configuration to the `httpd-vhosts.conf` file for the host(s) OCMS is running on:
-
-```
-AllowEncodedSlashes On
-```
