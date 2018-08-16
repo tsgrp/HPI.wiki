@@ -34,7 +34,7 @@ The following sections discuss requirements for each of the major OCMS applicati
 - TSG recommends installing OCMS, OpenAnnotate, and AW admin to a separate application server (not on the Alfresco tomcat).
 - Alfresco can have high memory requirements for Solr. Review Alfresco sizing guides for your Alfresco version to ensure enough memory is allocated. See http://docs.alfresco.com/4.1/concepts/solrnodes-memory.html for 4.1.
 
-### Additional OCMS Configuration for Alfresco
+### Additional Configurations for Alfresco
 OCMS has some routes that are formatted like the following:
 ```
 /hpi/{ocms-module}/{object-id}
