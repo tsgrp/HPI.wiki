@@ -126,6 +126,8 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
   * Results Per page
 
 ## View All Documents
+* Does sorting work?
+  * If in a timezone other than what is configured in HPI, does sorting rerender dates/times to the correct values?
 * Does sorting persist when switching from thumbnail view to table view?
 * Does right clicking cause a context menu to popup?
   * Does it correctly bring up group actions vs single doc actions?
