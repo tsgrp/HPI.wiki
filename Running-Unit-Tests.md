@@ -13,7 +13,7 @@ When you start up HPI via the grunt server command, karma should launch the conf
 Alternative to the browser method outlined above, you can also run tests using the `karma-jenkins` task from the command line.  For example:
 
 ```
-grunt karma:jenkins --project=your-project --env=your-env
+grunt clean build karma:jenkins --project=your-project --env=your-env
 ```
 
 One benefit to this approach is that the above command is how our Continuous Integration server (Jenkins) runs the tests.
