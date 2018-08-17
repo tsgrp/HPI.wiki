@@ -32,6 +32,7 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
 
 ## Search (Thumbnail view and Tableview)
 * Does Sorting work?
+  * If in a timezone other than what is configured in HPI, does sorting rerender dates/times to the correct values?
 * Does sorting persist when switching from thumbnail view to table view?
 * Does Right clicking cause a context menu to popup?
   * Does it correctly bring up group actions vs single doc actions
