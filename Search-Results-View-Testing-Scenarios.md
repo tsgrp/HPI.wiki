@@ -73,6 +73,8 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
   * Going from search to stage and back?
 
 ## Standard Table View in Search
+* Does sorting work?
+  * If in a timezone other than what is configured in HPI, does sorting rerender dates/times to the correct values?
 * When going from tableview or thumbnail view, does the Standardize table set the results per page to the defaulted config option?
   * When going back to tableview or thumbnail view, does the results per page update to what was there before going into standardized table?
 * Nothing should persist from the other views
