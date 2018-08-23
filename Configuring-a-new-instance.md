@@ -1,4 +1,4 @@
-When you log into a new OCMS, if a default config cannot be found, you will be redirected to the admin. Here are the basic steps for configuring OCMS 2.x.
+When you log into a new OCMS, if a default config cannot be found, you will be redirected to the admin. Here are the basic steps for configuring OCMS.
 
 Note - this page assumes the default HPI application ID of `default`.  [See this page](https://github.com/tsgrp/HPI/wiki/Building-and-Deploying-HPI-2.x-From-Source#organizing-a-new-hpi-project) for information on how to set the HPI application ID to another value.
 
