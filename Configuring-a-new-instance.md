@@ -1,6 +1,6 @@
 When you log into a new OCMS, if a default config cannot be found, you will be redirected to the admin. Here are the basic steps for configuring OCMS.
 
-Note - this page assumes the default application ID of `default`.  [See this page](https://github.com/tsgrp/HPI/wiki/Configuring-a-new-instance#organizing-a-new-hpi-project) for information on how to set the application ID to another value.
+Note - this page assumes the default application ID of `default`.  [See this page](https://github.com/tsgrp/HPI/wiki/Building-And-Deploying-From-Source#organizing-a-new-hpi-project) for information on how to set the application ID to another value.
 
 ## Setup Repo
 
