@@ -25,22 +25,22 @@ Upon Client Request | Items that will be added when requested as part of a clien
 ## Working on an Item
 When working on an item, be sure to follow these guidelines:
 
-- Always be sure to assign yourself when starting the issue.  That way, we'll be sure not to have two people working on the same issue at the same time
+- Always assign yourself when starting the issue.  That way, we'll be sure not to have two people working on the same issue at the same time
 - If you get pulled on to something else _before_ finishing the issue:
   - Document how far you got on the issue as a comment in GitHub
-  - Unassign yourself from the issue
+  - Un-assign yourself from the issue
 - Once you fix the issue, you must do the following before committing to trunk:
   - Ensure all applicable unit tests are created
   - Get a Code Review (CR) by an OCMS/OC Tech Arch or Analyst
 - Commit the issue to trunk
-  - In your commit log, be sure to mention:
+  - In your commit log document the following:
     - The issue URL
     - Short description of the fix
-    - Who was the code reviewer (for example: `CR: Joe`)
+    - Names of all code reviewers (for example: `CR: Joe Hews, Mary Smith`)
 - Close the issue in GitHub.  Add a comment that mentions:
   - The OCMS and / or OC revision numbers of the commit
   - Who did the CR
-- After closing the issue, leave yourself assigned.  This way, if the issue crops up again, we know who last worked on it
+- After closing the issue, leave yourself assigned.  This way, if questions surrounding the update should arise, others know who last worked on it.
 
 ## Adding an Item
 When adding an item, be sure to supply the following:
