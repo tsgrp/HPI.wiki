@@ -1,7 +1,7 @@
 TSG uses Slack to communicate within the organization.  If you're a part of TSG, you should already be added to Slack.  All projects should have a dedicated channel to communicate.  Other channels you may want to join are below:
 
 ### Product Channels
-- #hpi
+- #ocms
 - #opencontent
 - #openannotate
 - #wizard
