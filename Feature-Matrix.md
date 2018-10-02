@@ -104,6 +104,7 @@ Bulk Upload - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A | N
 Bulk Upload - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A | Not Tested
 Bulk Upload - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A | No
 Bulk Upload - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A | Not Tested
+Bulk Upload - Extension Whitelist | 3.1 | Yes | Yes | N/A | Yes
 Bulk Upload - Heads Up Indexing | 2.4 | Yes (only PDFs) <sup>10</sup>| Yes | N/A | Yes (only PDFs) <sup>10</sup>
 Bulk Upload - Lookup Similar Objects | 2.5 | Not Tested | Yes | N/A | Not Tested
 Bulk Upload - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A | Not Tested
@@ -124,6 +125,7 @@ Combine PDF - Generate PDF Renditions | 3.0 | Not Tested | Yes | N/A | Not Teste
 Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Task | 2.5 | Yes | Yes | N/A | Yes
+Copy Text (Table View Only) | 3.1 | Yes | Yes | Yes | Yes
 Create Contentless Object | 2.5 | Not Tested | Not Tested | N/A | Yes
 Create Doc from Template | 2.4 | Yes | Yes | N/A | Not Tested 
 Create Folder | 2.1 | Yes | Yes | No | Yes
@@ -189,6 +191,7 @@ Unaquire Workflow Task<sup>7</sup> | 2.4 | Not Tested | Yes | N/A | Not Tested
 View All Documents | 2.2 | Yes | Yes | N/A | Yes
 View Document Audit | 2.3 (beta) | Yes | Yes (ocAudit Application only) | N/A | Yes
 View/Edit Properties | 2.1 | Yes | Yes | Yes (view) No (edit) | Yes
+View Folder Terms | 3.1 | Not Tested | Yes | N/A | Not Tested
 View Locations | 2.4 | Yes | Yes | N/A | Yes
 View Renditions | 2.4 | Yes | Yes | N/A | Yes
 View Versions | 2.1 | Yes | Yes | N/A | Yes
@@ -223,6 +226,7 @@ Inbox | 2.1 | Yes | Yes | N/A | Yes
 Active Wizard Inbox | 2.1 | Yes | No | N/A | Yes
 Recent Objects | 2.2 | Yes | Yes | Not Tested | Yes
 Dashboard tabs | 3.0 | Yes | Yes | Yes | Yes
+Reporting Dashlet | 3.1 | Yes | Yes | Not Tested | Not Tested
 
 ### OCMS User Preferences
 A central location for managing user preferences
@@ -255,7 +259,9 @@ Feature | Version | Documentum | Alfresco | Hbase
 Attach Document from Folder | 2.5 | Not Tested | Yes | Not Tested
 Chain Versioning Module for Alfresco | 3.0 | N/A | Yes | N/A
 Create PDF with Adobe Template | 2.5 | Yes | Yes | Yes
+Create PDF with Word Mail Merge Template | 3.1 | Yes | Yes | Not Tested
 Form Micro States | 2.4 | Yes | Yes | Yes
+Generic Jobs | 3.1 | Not Tested | Not Tested | Yes
 Launch Form From Folder | 2.5 | Not Tested | Yes | Not Tested
 Preview Attached Image | 2.5 | Yes | Yes | Yes
 Streamline Mode | 2.5 | Yes | Yes | Yes
