@@ -19,17 +19,17 @@ Follow the DIY installation instructions here (https://github.com/marcelklehr/no
 Run the following commands:
 
 `npm install -g grunt-cli`
-NOTE: if you have multiple versions of HPI on your machine, you may want to run npm install grunt-cli to avoid anything clashing with your global npm loaded libraries.
+NOTE: if you have multiple versions of OCMS on your machine, you may want to run npm install grunt-cli to avoid anything clashing with your global npm loaded libraries.
 Verify that you can run the commmand: grunt -version (it should just spit out the version number)
 
 #### Project Builds
 
-Navigate to your HPI code folder (dir with Gruntfile.js) and run the following command:
+Navigate to your OCMS code folder (dir with Gruntfile.js) and run the following command:
 
 ```
 npm install
 ```
-This will download build dependencies for HPI and place them into the `node_modules` folder
+This will download build dependencies for OCMS and place them into the `node_modules` folder
 
 ##### Having issues?
 * if you are having problems downloading some packages due to SSL errors, run the following command: `npm config set strict-ssl false` - or better yet, update the npm version you are using.
@@ -43,7 +43,7 @@ This will download build dependencies for HPI and place them into the `node_modu
 
 ### Build Options
 
-Note that you may use either `grunt` commands or `npm` commands to build and run HPI. `grunt` is the actual task runner utilized, while the `npm run ...` syntax allows the use of "shortcut" builds. As a rule, the `grunt` builds will always be supported, whereas the `npm` shortcut builds will allow useful aliases for those who wish to use it. The current shortcut builds are defined in the `package.json` file. Feel free to add your own, just don't commit those changes back to trunk if you do.
+Note that you may use either `grunt` commands or `npm` commands to build and run OCMS. `grunt` is the actual task runner utilized, while the `npm run ...` syntax allows the use of "shortcut" builds. As a rule, the `grunt` builds will always be supported, whereas the `npm` shortcut builds will allow useful aliases for those who wish to use it. The current shortcut builds are defined in the `package.json` file. Feel free to add your own, just don't commit those changes back to trunk if you do.
 
 #### Grunt Targets
 ```
@@ -58,7 +58,7 @@ The DEV builds are intended for local development use. They are designed to buil
 
 The RELEASE builds are intended for deployment to client environments. They will take longer to build, but will minify and uglify code to serve in a minimal number of assets. This build also protects against caching between builds with the cachebuster hpi-requireJS feature.
 
-Note that a build may only be DEV or RELEASE, not both. The intention is for both the NodeJS and the Tomcat builds of HPI to be compatible with both DEV and RELEASE options. At this point, the builds are supported as thus:
+Note that a build may only be DEV or RELEASE, not both. The intention is for both the NodeJS and the Tomcat builds of OCMS to be compatible with both DEV and RELEASE options. At this point, the builds are supported as thus:
 
 * NodeJS DEV - supported
 * NodeJS RELEASE - not supported
@@ -115,35 +115,35 @@ Note: when removing router files such as `dashboardrouter.js` above, you must al
 ### Common Development Build Projects
 For internal TSG development, the following projects are typically used:
 
-Scenario | HPI Project | OC Project
+Scenario | Project | OC Project
 --- | --- | ---
-HPI against Documentum. (Default repository is `hpi_dev_71` | hpi-demo-dctm | hpi-demo-dctm or wizardDctm
-HPI against local Alfresco | hpi-demo-alf | hpi-demo-alf
-HPI against HBase | hpi-demo-hbase | wizardHbase
+OCMS against Documentum. (Default repository is `hpi_dev_71` | hpi-demo-dctm | hpi-demo-dctm or wizardDctm
+OCMS against local Alfresco | hpi-demo-alf | hpi-demo-alf
+OCMS against HBase | hpi-demo-hbase | wizardHbase
 
 ### Organizing a New HPI Project
 
 #### Project Folder
 Creating a project folder is simple:
-* In `$HPI_HOME$/project/` create a folder with whatever you want to call your project
+* In `$OCMS_HOME$/project/` create a folder with whatever you want to call your project
 * Create a `project/PROJECTNAME/app/configs/config-project.js` file. This file is used for specifying custom configuration options, such as URL paths and custom actions for clients.
 * To use/set an ApplicationID that is different than `default` you simply add the `appId` property to the `app/modules/hpiadmin` config for your project.  It should just be the desired ApplicationID without any leading or trailing slashes.
 
 The `config-project.js` file is useful for action customizations for clients. Please see the article on [Overriding an action](https://github.com/tsgrp/hpi/wiki/Overriding-an-action) for more information on customizing actions for a client.
 
-Now you can use your project with the command line arg ```--project=PROJECTNAME```, detailed in the "Building and Running HPI" section below.
+Now you can use your project with the command line arg ```--project=PROJECTNAME```, detailed in the "Building and Running OCMS" section below.
 
 Within your project folder you may override existing core HPI files or create project specific files (such as actions and unit tests).
 
-#### Overriding an existing core HPI file
+#### Overriding an existing core file
 
 **Please use EXTREME CAUTION when overriding files. Pay careful attention to your extension strategy and consider if there is an opportunity to extend the core file rather than completely override it.**
 
-To override an existing core HPI file, add a file with the same name as the file you wish to override in a similar folder structure. 
+To override an existing core OCMS file, add a file with the same name as the file you wish to override in a similar folder structure. 
 
 For example, if I wanted to override the file:
 
-    $HPI_HOME$/app/modules/actions/checkin.js
+    $OCMS_HOME$/app/modules/actions/checkin.js
 
 I would add the following file to my project folder:
 
@@ -155,21 +155,27 @@ Any additional files you include in `PROJECTNAME/app` or `PROJECTNAME/assets` wi
 
 So if I have a new action for my project I need to add, I can add the file to the following location:
 
-    $HPI_HOME$/project/PROJECTNAME/app/modules/actions/myNewAction.js
+    $OCMS_HOME$/project/PROJECTNAME/app/modules/actions/myNewAction.js
 
-#### Environment Files
+#### Environment and Configuration Files
 Where projects should contain configurations and customization common to a specific project, environment files contain configurations specific to the environment the application will run in. Things like URLs, ports and paths the application will need to run. These settings will be different for each environment a project is built for (Dev/QA/Prod/etc.).
 
-HPI handles environment settings through the use of `env.json` files. The file should be named with the convention `COMPUTERNAME.json` and be placed in:
-    
-    $HPI_HOME/project/PROJECTNAME/env/COMPUTERNAME
+Project level configurations can be overridden in the project folder.  Simply mirror the application structure in your project folder and the files will be replaced appropriately.  See the previous section for examples of `app` overrides.  Another example would be overriding properties files in the `hpi-wrapper`.  To override these at the project level, place the appropriate files here:
 
-You can also provide app, asset, and hpi-wrapper overrides at this level if you have to change a file by environment.
+```
+$OCMS_HOME$/project/PROJECTNAME/hpi-wrapper/hpi/src/main/resources
+```
+
+OCMS handles environment settings through the use of `env.json` files. The file should be named with the convention `COMPUTERNAME.json` and be placed in:
+    
+    $OCMS_HOME/project/PROJECTNAME/env/COMPUTERNAME
+
+You can also provide app, asset, and hpi-wrapper overrides at this level if you have to change a file by environment.  Note - environment overrides will overlay on top of any project overrides.
 
 You specify the env you want to use with the `--env` option. If a project was provided the build script will look in the project directory first before falling back to the main env folder.
 
-    \\This command will look for HPI_HOME/project/abbvie/env/kedzie.json, throwing a warning if neither is found.
-    --project=abbvie --env=kedzie
+    \\This command will look for OCMS_HOME/project/hpi-demo-alf/env/kedzie.json, throwing a warning if neither is found.
+    --project=hpi-demo-alf --env=kedzie
 
 
 You can look at another env for formatting examples, but it should be JSON with the following keys:
@@ -214,7 +220,7 @@ You can optionally put the markup right into client.css but this is not best pra
 * Add a ```styles``` folder inside ```css``` and add your .styl files and any markup necessary.  **Be sure that you are being HIGHLY SELECTIVE with your CSS Selectors, as to not cause issues with other styles outside of your customization!**
 * Images can be added inside the ```styles``` directory, to a folder called ```img``` - they will be copied into the build img folder.
 
-### Building and Running HPI
+### Building and Running OCMS
 Here is the basic build process:
 * Copy all of `assets/` and `app/` to `BUILD` directory
 * Apply the `project/assets` and `project/app/` into the `BUILD` directory
@@ -243,7 +249,7 @@ Note that the clean command is run by default. Note that this is causing perform
 
 _Note: You can use the ```--noisy``` flag to see additional TSG build log output. If you're still having issues, you can run both ```--noisy``` and ```--verbose``` flags with any of the build commands to see more log info if you are experiencing issues._
 
-#### Deploying HPI
+#### Deploying OCMS
 ##### Tomcat
 Add the desired Tomcat root path to your `computername.json` env file (see `cambridge.json` for an example):
 
@@ -265,7 +271,7 @@ This command will additionally compress the directory into a `hpi.war` in the DI
 This has been deprecated. In theory bringing this back would be a copy task from the `/BUILD` directory into a `/DIST` directory.
 
 ## Backend Setup (OC) 
-HPI's main connection to a repository is through OpenContent.  We use its RESTful API to interact with the content server.
+OCMS's main connection to a repository is through OpenContent.  We use its RESTful API to interact with the content server.
 
 ### Installing OC in Alfresco
 See [this page in the OpenContent wiki](https://github.com/tsgrp/OpenContent/wiki/Building-OpenContent-as-an-Alfresco-Subsystem) for information on how to build OC as an Alfresco Subsystem.
