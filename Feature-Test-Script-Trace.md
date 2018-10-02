@@ -63,6 +63,7 @@ Combine PDF | advancedCombineToPdfSpec.js
 Complete Wizard Approval Route | completeWizardApprovalRouteSpec.js
 Complete Wizard Review Route | _Basic Action_
 Complete Task | completeTaskSpec.js
+Copy Text | copytextSpec.js
 Create Doc from Template | createDocFromTemplateSpec.js
 Create Contentless Object | createContentlessObjectSpec.js
 Create Folder | createFolderSpec.js 
@@ -120,6 +121,7 @@ Unlock Document |
 View All Documents | viewAllDocumentsSpec.js
 View Document Audit | viewAuditEventsSpec.js 
 View/Edit Properties | viewPropertiesSpec.js
+View Folder Terms | viewFolderTermsSpec.js
 View Locations | viewLocationsSpec.js
 View Renditions | viewRenditionsSpec.js
 View Versions | viewVersionsSpec.js
@@ -134,6 +136,7 @@ Inbox | inboxSpec.js
 Active Wizard Inbox | inboxSpec.js
 Recent Objects | recentObjectsSpec.js
 Dashboard tabs | dashboardSpec.js
+Reporting Dashlet | reportingDashletSpec.js
 
 ### User Preferences
 Feature | Test Script
@@ -154,8 +157,10 @@ Note: currently, only features added in Sept 2015 and after are listed here.
 Feature | Test Script
 --- | ---
 Attach Document from Folder | attachDocsControlSpec.js
-Create PDF with Adobe Template | 
+Create PDF with Adobe Template | _Basic Action_
+Create PDF with Word Mail Merge Template | _Basic Action_
 Form Micro States | wizardWorkflowSpec.js
+Generic Jobs | N/A
 Launch Form From Folder | activeFormRouterSpec.js
 Preview Attached Image | N/A
 Streamline Mode | activeFormRouterSpec.js
