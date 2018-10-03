@@ -166,6 +166,12 @@ Project level configurations can be overridden in the project folder.  Simply mi
 $OCMS_HOME$/project/PROJECTNAME/hpi-wrapper/hpi/src/main/resources
 ```
 
+To override properties at the environment level, place the appropriate files here:
+
+```
+$OCMS_HOME$/project/PROJECTNAME/env/ENVNAME/hpi-wrapper/hpi/src/main/resources
+```
+
 OCMS handles environment settings through the use of `env.json` files. The file should be named with the convention `COMPUTERNAME.json` and be placed in:
     
     $OCMS_HOME/project/PROJECTNAME/env/COMPUTERNAME
