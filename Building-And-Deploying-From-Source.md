@@ -172,6 +172,8 @@ To override properties at the environment level, place the appropriate files her
 $OCMS_HOME$/project/PROJECTNAME/env/ENVNAME/hpi-wrapper/hpi/src/main/resources
 ```
 
+In general, we recommend that the `hpi.properties` be overridden at the project level for project specific items, and the `hpi-overrides.properties` file be overridden at the environment level for environment specific overrides.  Only the overridden properties need to be included here.
+
 OCMS handles environment settings through the use of `env.json` files. The file should be named with the convention `COMPUTERNAME.json` and be placed in:
     
     $OCMS_HOME/project/PROJECTNAME/env/COMPUTERNAME
