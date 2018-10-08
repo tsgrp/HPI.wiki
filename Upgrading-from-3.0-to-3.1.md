@@ -16,4 +16,4 @@ In OCMS 3.1, we updated supporting documents to include a timestamp ISO in the o
 Run the script located in `setup\alfresco\upgrade\setPSISupportingDocsTitleToObjectName.js` prior to users creating any supporting documents in OCMS 3.1+
 
 #### Documentum & Hadoop
-Scripts are TBD.  In the meantime, keeping the relationship set to `name` is the only option
+Scripts are TBD.  In the meantime, manually update the title, write a scritp, or keep the relationship set to `name`
