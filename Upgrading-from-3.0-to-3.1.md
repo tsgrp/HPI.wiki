@@ -5,7 +5,7 @@ Note - this is a working document as 3.1 is still in development.
 See below - update the relationship to display the `title` attribute rather than the `name`
 
 ## Action Configurations
-TBD
+Send Notification - 3.1 added the ability to choose Stage or Wizard mode for notifications.  Go into your config and view the send notification action for each applicable Stage config.  Choose the mode appropriately - if the notification is on an AW Form object (AW PSI), choose Wizard.  Otherwise, choose Stage.  Note that you must save the config either way (it defaults to Stage).
 
 ## Repository Updates
 
