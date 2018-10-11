@@ -180,7 +180,7 @@ Set Rendition (Request re-render) | 2.5 | No | Yes | N/A | Not Tested
 Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No | Not Tested
 Signature <sup>13</sup> | 2.5 | Yes | Yes | No | Yes
 Soft Delete Document | 3.0 | No | No | N/A | Yes
-Split PDF | 2.4 | No (close - just needs relationships set up) | Yes | N/A | No (config issue?)
+Split PDF | 2.4 | No (close - just needs relationships set up see [1210](https://github.com/tsgrp/HPI/issues/1210)) | Yes | N/A | No (config issue?)
 Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Start Workflow | 2.1 | Yes | Yes | N/A | Yes
