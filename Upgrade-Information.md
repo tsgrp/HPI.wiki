@@ -14,16 +14,16 @@ For all upgrades you must verify all configurations with the latest HPI admin.  
 For all HPI upgrades for Documentum, you must install the new hpi DAR project unless directed by the version specific information below.
 
 ## Version Specific Information
-[[Upgrading from 2.1 to 2.2]]
-
-[[Upgrading from 2.2 to 2.3]]
-
-[[Upgrading from 2.3 to 2.4]]
-
-[[Upgrading from 2.4 to 2.5]]
-
-[[Upgrading from 2.5 to 3.0]]
+[[Upgrading from 3.1 to 3.2]]
 
 [[Upgrading from 3.0 to 3.1]]
 
-[[Upgrading from 3.1 to 3.2]]
+[[Upgrading from 2.5 to 3.0]]
+
+[[Upgrading from 2.4 to 2.5]]
+
+[[Upgrading from 2.3 to 2.4]]
+
+[[Upgrading from 2.2 to 2.3]]
+
+[[Upgrading from 2.1 to 2.2]]
