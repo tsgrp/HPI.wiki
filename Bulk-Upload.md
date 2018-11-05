@@ -31,6 +31,15 @@ The Bulk Upload action also provides additional functionality out-of-the-box. Th
 * Parsing MSG files for attachments (and recursively parsing attached MSG files)
 * Gmail Inbox ingestion - **must be enabled in the admin**
 
+### Extension Whitelist
+By default, any file type is allowed and will be uploaded to the repository.  However, for some systems that want to prevent some file types from being allowed, the `White List Document Types` box allows an administrator to specify which types to allow.  Simply comma separate any allowed extensions.  All other file types will be rejected by Bulk Upload.
+
+Example whitelist:
+
+```
+pdf,jpeg,jpg,png,gif,doc,docx,docm,msg,potm,potx,ppsm,ppsx,ppt,pptx,pub,xls,xlsx,xlsb,xlsm,xltm,xltx,xltx,xps,html,mp3,mp4,txt,xml,json,eml
+```
+
 ### Set as new version
 
 Enable this configuration to allow users to set an uploaded doc as a new minor version of an existing document in the folder instead of creating a new document in the folder.
