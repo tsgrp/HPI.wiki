@@ -69,9 +69,6 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
   * Results Per Page?
   * Pagination?
   * Visible columns and their orders?
-* Does Save and re-populate last filter used work?
-  * Going from one search to another?
-  * Going from search to stage and back?
 
 ## Standard Table View in Search
 * When going from tableview or thumbnail view, does the Standardize table set the results per page to the defaulted config option?
@@ -162,9 +159,6 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
   * Results Per Page
   * Pagination
   * Visible columns and their orders
-* Does Save and re-populate last filter used work?
-  * Going from one search to another?
-  * Going from search to stage and back?
 
 ## Advanced Combine To PDF
 * Does pagination work correctly?
