@@ -63,7 +63,7 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
 * Can you alter what is shown in the table correctly? (Choosing columns to display, force fit, Reorder the columns, etc)
 * Does resizing the window properly adjust the table?
 * Can you select all or multiple rows and the indicator updates to the number of docs selected?
-* Do selected documents remain selected when switching between tableview and thumbnnail view?
+* Do selected documents remain selected when switching between tableview and thumbnail view?
 * When resetting table view do the following go back to their defaults?
   * Filtering?
   * Results Per Page?
@@ -156,7 +156,7 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
   * Making the window small with force fit on and then turning it off and making the window big again causes weird pagination issues
 * Does resizing the window properly adjust the table?
 * Can you select all or multiple rows and the indicator updates to the number of docs selected?
-* Do selected documents remain selected when switching between tableview and thumbnnail view?
+* Do selected documents remain selected when switching between tableview and thumbnail view?
 * When resetting table view do the following go back to their defaults?
   * Filtering
   * Results Per Page
