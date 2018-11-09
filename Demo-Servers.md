@@ -36,7 +36,7 @@ After your demo is complete, change the HPI app ID back to `default`.  Note that
 Alternatively, you can copy `/hpi` to a separate `/myclient-demo` webapp.  If you go this route, you'll also need to modify a few items:
 
 - In `assets\require-{hash}.js`
-  - Uppdate the app id by searching for `{appId:"` and change the value from `default` to whatever your new application ID is
+  - Uppdate the app id by searching for `{appId:"` (release2) or `"appId": "` (edge2) and change the value from `default` to whatever your new application ID is
   - Update the `"root"` property (look about 50 chars back from the appId) to modify the root URL to whatever you copied the hpi wabapp to (`myclient-demo` in the case above)
 - In `/WEB-INF/jsp/index.jsp`
   - Update the base URL in the `<base>` tag as well as in the `CKEDITOR_BASEPATH`
