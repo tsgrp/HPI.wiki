@@ -36,7 +36,7 @@ Path | Permissions | Notes
 Make sure your tomcat server is shut down. You must import existing configurations from `{hpiTrunk}/demo-setup/solr/configs` by copying all folders and files within this file path to `{tomcatHome}/configs` directory. When <a href="https://github.com/tsgrp/OpenContent/wiki/Building-OpenContent">building OpenContent</a> make sure you define where to locate these configurations.
 
 ## Setup Transformation Engine
-See [[Configuring Auto-Renditioning and Transformations for HPI]]
+See [[Configuring Auto-Renditioning and Transformations for OCMS]]
 
 ## Configure HPI
 See the [[OCMS Administration Guide]] for more information.
