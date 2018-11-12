@@ -47,7 +47,7 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Multiple User Communities]]
 
-[[Configuring Auto-Renditioning and Transformations for HPI]]
+[[Configuring Auto-Renditioning and Transformations for OCMS]]
 
 [[Running HPI on an Apache HTTP Server]]
 
