@@ -103,7 +103,7 @@ After installing OpenContent and OCMS, follow these steps to get started using O
 1. Follow the HPI Configuration instructions above and visit the [[Administration Guide]].
 
 ## Transformation Engine Setup
-OCMS works best when documents are auto-renditioned to PDF upon creation or versioning.  See [[Configuring Auto-Renditioning and Transformations for HPI]] for more information on setting up auto-renditioning.
+OCMS works best when documents are auto-renditioned to PDF upon creation or versioning.  See [[Configuring Auto-Renditioning and Transformations for OCMS]] for more information on setting up auto-renditioning.
 
 ## Solr Installation
 
