@@ -149,7 +149,6 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
   * Facet filtering
   * Predefined Views
 * Can you alter what is shown in the table correctly? (Choosing columns to display, force fit, Reorder the columns, etc)
-  * Adding too many columns causes the values in certain rows to become blank (issue already)
   * Making the window small with force fit on and then turning it off and making the window big again causes weird pagination issues
 * Does resizing the window properly adjust the table?
 * Can you select all or multiple rows and the indicator updates to the number of docs selected?
