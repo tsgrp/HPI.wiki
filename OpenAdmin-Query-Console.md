@@ -110,5 +110,78 @@ WHERE
     AND props.node_id = n.id
 ```
 
+## Alfresco Query Translation
+Alfresco uses IDs to represent nodes types, aspects, properties, etc. in the database. These numbers will be different on each instance of Alfresco, which can cause crafting SQL queries difficult. The above queries do extra table joins to get around this, but this can slow queries down significantly. To get around this OpenContent provides an endpoint to fill these numbers using Alfresco's internal caches.
+
+For example, this query with placeholders:
+```sql
+SELECT node.store_id, node.uuid FROM alf_node node
+JOIN alf_node_aspects aspects ON aspects.node_id = node.id
+JOIN alf_node_properties props on props.node_id = node.id
+JOIN alf_content_data cd on (cd.id <> 0 AND cd.id = props.long_value)
+AND node.store_id = @store@workspace://SpacesStore@store@
+AND aspects.qname_id = @qname@cm:titled@qname@
+AND node.type_qname_id = @qname@cm:content@qname@
+AND props.qname_id = @qname@cm:content@qname@
+AND cd.content_mimetype_id IN (
+    @mimetype@text/xml@mimetype@,
+	@mimetype@video/quicktime@mimetype@,
+	@mimetype@image/tiff@mimetype@,
+	@mimetype@application/rtf@mimetype@,
+	@mimetype@text/html@mimetype@,
+	@mimetype@image/bmp@mimetype@,
+	@mimetype@image/gif@mimetype@,
+	@mimetype@application/vnd.ms-xpsdocument@mimetype@,
+	@mimetype@image/png@mimetype@,
+	@mimetype@application/pdf@mimetype@,
+	@mimetype@text/plain@mimetype@,
+	@mimetype@image/jpeg@mimetype@,
+	@mimetype@message/rfc822@mimetype@,
+	@mimetype@application/vnd.openxmlformats-officedocument.wordprocessingml.document@mimetype@,
+	@mimetype@application/msword@mimetype@
+)```
+
+Would be translated and returned as:
+```sql
+    SELECT
+        node.store_id,
+        node.uuid 
+    FROM
+        alf_node node 
+    JOIN
+        alf_node_aspects aspects 
+            ON aspects.node_id = node.id 
+    JOIN
+        alf_node_properties props 
+            on props.node_id = node.id 
+    JOIN
+        alf_content_data cd 
+            on (
+                cd.id <> 0 
+                AND cd.id = props.long_value
+            ) 
+            AND node.store_id = 6 
+            AND aspects.qname_id = 30 
+            AND node.type_qname_id = 51 
+            AND props.qname_id = 51 
+            AND cd.content_mimetype_id IN (
+                1,
+            -1,
+            -1,
+            -1,
+            3,
+            -1,
+            -1,
+            -1,
+            8,
+            9,
+            2,
+            7,
+            -1,
+            -1,
+            13 )
+```
+
+These numbers will change based on the instance you run it on. You can then take this query and use it in the Query Console or anywhere else.
 
 Further examples are available on the following page: https://blog.dbi-services.com/alfresco-some-useful-database-queries/
