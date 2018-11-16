@@ -139,7 +139,8 @@ AND cd.content_mimetype_id IN (
 	@mimetype@message/rfc822@mimetype@,
 	@mimetype@application/vnd.openxmlformats-officedocument.wordprocessingml.document@mimetype@,
 	@mimetype@application/msword@mimetype@
-)```
+)
+```
 
 Would be translated and returned as:
 ```sql
