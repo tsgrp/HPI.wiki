@@ -109,6 +109,7 @@ WHERE
     AND props.qname_id = q.id 
     AND props.node_id = n.id
 ```
+Further examples are available on the following page: https://blog.dbi-services.com/alfresco-some-useful-database-queries/
 
 ## Alfresco Query Translation
 Alfresco uses IDs to represent nodes, types, aspects, properties, etc. in the database. These numbers will be different on each instance of Alfresco, which can cause crafting SQL queries to be difficult. The above queries do extra table joins to get around this, but this can slow queries down significantly. To get around this OpenContent provides an endpoint to fill these numbers using Alfresco's internal caches.
@@ -184,5 +185,3 @@ Would be translated and returned as:
 ```
 
 These numbers will change based on the instance you run it on. You can then take this query and use it in the Query Console or anywhere else.
-
-Further examples are available on the following page: https://blog.dbi-services.com/alfresco-some-useful-database-queries/
