@@ -88,3 +88,4 @@ AllowEncodedSlashes On
 **Additional Application Components**
 - Hadoop / HBase (see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for version information)
 - Apache Solr 5.x - typically installed to the same application server as OpenContent, but can be separate/clustered for large environments
+- If using Tomcat 8+, enable `relaxedQueryChars` and `relaxedPathChars` for the following characters - < > [ ] ^ ` { | }. This is required for Active Wizard utilizing builds of HBase. For more info see https://stackoverflow.com/a/50377112
