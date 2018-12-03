@@ -34,7 +34,7 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
 * Does Sorting work?
   * If in a timezone other than what is configured in HPI, does sorting rerender dates/times to the correct values?
 * Does sorting persist when switching from thumbnail view to table view?
-* Does Right clicking cause a context menu to popup?
+* Does Right clicking cause a context menu to pop up?
   * Does it correctly bring up group actions vs single doc actions
 * Does the actions drop down disappear when no docs are selected?
   * Show single doc actions when one doc is selected?
@@ -81,7 +81,7 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
     * Columns
     * Pagination
     * Selected documents
-* Does Right clicking popup a context menu?
+* Does Right clicking pop up a context menu?
   * Does it correctly bring up group actions vs single doc actions?
 * Does the actions drop down disappear when no docs are selected?
   * Show single doc actions when one doc is selected?
@@ -105,7 +105,7 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
     * Columns
     * Pagination
     * Selected documents
-* Does Right clicking popup a context menu?
+* Does Right clicking pop up a context menu?
   * Does it correctly bring up group actions vs single doc actions?
 * Does the actions drop down disappear when no docs are selected?
   * Show single doc actions when one doc is selected?
@@ -122,7 +122,7 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
 * Does sorting work?
   * If in a timezone other than what is configured in HPI, does sorting rerender dates/times to the correct values?
 * Does sorting persist when switching from thumbnail view to table view?
-* Does right clicking cause a context menu to popup?
+* Does right clicking cause a context menu to pop up?
   * Does it correctly bring up group actions vs single doc actions?
 * Does the actions drop down disappear when no docs are selected?
   * Show single doc actions when one doc is selected?
