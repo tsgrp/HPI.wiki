@@ -117,6 +117,8 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[TSG Communication with Slack]]
 
+[[Getting Started at TSG]]
+
 [[TSG HTML Standards]]
 -- Read me before writing html
 
