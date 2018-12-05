@@ -33,7 +33,7 @@ Here are some resources for the main JavaScript and CSS frameworks we use. Again
 - jQuery.Deferred
   - http://www.html5rocks.com/en/tutorials/async/deferred/
 - Jasmine
-  - http://jasmine.github.io/1.3/introduction.html
+  - https://jasmine.github.io/2.0/introduction.html
   - http://modernweb.com/2013/04/08/backbone-jasmine/
 
 https://www.codecademy.com is another good site for general programming learning.
