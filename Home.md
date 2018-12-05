@@ -140,9 +140,9 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Running Unit Tests]]
 
-[TSG Utils](https://git.tsgrp.com/skovacinski/TSGUtils)
-
 [[Automated System Tests]]
+
+[TSG Utils](https://git.tsgrp.com/skovacinski/TSGUtils)
 
 [[Search Results View Testing Scenarios]]
 
