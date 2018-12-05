@@ -14,7 +14,7 @@ Path | ACL | Notes
 /hpi/default | hpi_user_acl | OCMS 3.0+ adds the application ID folder for configs and user preferences.
 /hpi/default/configs | hpi_admin_acl | 
 /hpi/default/user | hpi_user_acl | 
-/hpi/Templates | hpi_admin_acl | OCMS 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
+/hpi/ocmsTemplates | hpi_admin_acl | OCMS 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
 
 ### Alfresco
 The initial HPI folder structure can be automatically created via a webscript.  See the official [installation guide](https://github.com/tsgrp/hpi/wiki/Installation-guide#hpi-1) for instructions.
@@ -27,9 +27,9 @@ Path | Permissions | Notes
 /hpi/default | Inherit permissions | OCMS 3.0+ adds the application ID folder for configs and user preferences.
 /hpi/default/configs | Do not inherit permissions.  EVERYONE - Consumer, hpi_administrators - Coordinator | 
 /hpi/default/user | Do not inherit permissions.  EVERYONE - Coordinator | 
-/hpi/data-merge-templates | Inherit Permissions | Only needed if using the Contract Management solution or HPI Data Merge functionality.
+/hpi/data-merge-templates | Inherit Permissions | Only needed if using the Contract Management solution or HPI Data Merge functionality with HotDocs.
 /hpi/docuSignData | Do not inherit Permissions - EVERYONE - Contributor, hpi_administrators - Coordinator
-/hpi/Templates | Do not inherit permissions.  EVERYONE - Consumer, hpi_administrators - Coordinator | OCMS 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
+/hpi/ocmsTemplates | Do not inherit permissions.  EVERYONE - Consumer, hpi_administrators - Coordinator | OCMS 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
 
 **Solr**
 
