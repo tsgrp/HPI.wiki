@@ -37,3 +37,8 @@ Here are some resources for the main JavaScript and CSS frameworks we use. Again
   - https://modernweb.com/backbone-jasmine/
 
 https://www.codecademy.com is another good site for general programming learning.
+
+You can also sign up at [CodeWars](https://codewars.com) to help build programming skills.
+
+### Source Control Tools
+<STEVE - text here>
