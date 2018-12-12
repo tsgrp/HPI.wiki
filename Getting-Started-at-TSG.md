@@ -41,4 +41,8 @@ https://www.codecademy.com is another good site for general programming learning
 You can also sign up at [CodeWars](https://codewars.com) to help build programming skills.
 
 ### Source Control Tools
-<STEVE - text here>
+Here at TSG we use two tools for version control:
+- SVN
+  - https://tortoisesvn.net/docs/release/TortoiseSVN_en/index.html
+- Git
+  - https://git-scm.com/docs/gittutorial
