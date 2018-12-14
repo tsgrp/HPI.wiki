@@ -36,9 +36,9 @@ Here are some resources for the main JavaScript and CSS frameworks we use. Again
   - https://jasmine.github.io/2.0/introduction.html
   - https://modernweb.com/backbone-jasmine/
 
-https://www.codecademy.com is another good site for general programming learning.
-
-You can also sign up at [CodeWars](https://codewars.com) to help build programming skills.
+### General Programming Skills
+- https://www.codecademy.com - general programming learning
+- https://codewars.com - build programming skills
 
 ### Source Control Tools
 Here at TSG we use two tools for version control:
