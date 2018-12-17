@@ -1,7 +1,7 @@
 # OCMS Installation Guide
 This document explains how to install OCMS.  This guide assumes that OCMS has already been built for the target environment.  See the the [[Building and Deploying From Source]] guide for more information on how to build OCMS.  TSG typically performs this task for our clients.
 
-Before beginning installation, please verify the [[Installation Requirements]].  If you are using an Apache web server, be sure to follow [these configuration updates](https://github.com/tsgrp/HPI/wiki/Installation-Requirements#apache-configuration-updates-for-alfresco).
+Before beginning installation, please verify the [[Installation Requirements]].
 
 ## Documentum Installation
 
@@ -152,47 +152,4 @@ In the above example, OCMS would be configured to access OpenContent at `http://
 For more information on how to setup the above with Apache, see [[Front Tomcat with Apache for HPI]].
 
 ## UTF-8 Encoding
-
-By default, Apache Tomcat doesn't support UTF-8 characters for languages other than English. To enable support, the web.xml and server.xml files need to be modified in the deployed Tomcat:
-
-__${tomcat.home}/conf/web.xml__
-
-Un-comment the setCharacterEncodingFilter and its mapping in web.xml
-
-```xml
-  <!-- ================== Built In Filter Definitions ===================== -->
-
-
-  <!-- A filter that sets character encoding that is used to decode -->
-  <!-- parameters in a POST request -->
-    <filter>
-        <filter-name>setCharacterEncodingFilter</filter-name>
-        <filter-class>org.apache.catalina.filters.SetCharacterEncodingFilter</filter-class>
-        <init-param>
-            <param-name>encoding</param-name>
-            <param-value>UTF-8</param-value>
-        </init-param>
-    </filter>
-
-  <!-- ==================== Built In Filter Mappings ====================== -->
-
-  <!-- The mapping for the Set Character Encoding Filter -->
-    <filter-mapping>
-        <filter-name>setCharacterEncodingFilter</filter-name>
-        <url-pattern>/*</url-pattern>
-    </filter-mapping>
-```
-
-__${tomcat.home}/conf/server.xml__
-
-Enable UTF-8 support for GET requests by adding ```URIEncoding="UTF-8"``` to the Tomcat connector.
-
-```xml
-    <Connector port="8080" protocol="HTTP/1.1"
-               connectionTimeout="20000"
-               redirectPort="8443"
-               URIEncoding="UTF-8" />
-    <!-- A "Connector" using the shared thread pool-->
-```
-
-Restart Tomcat and all requests from OCMS are now UTF-8 encoded.
+Section Moved: https://github.com/tsgrp/HPI/wiki/Installation-Requirements#utf-8-encoding
