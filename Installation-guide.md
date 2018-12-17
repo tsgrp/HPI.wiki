@@ -139,17 +139,7 @@ In general, you will have to:
 1. Configure dashlets, picklists, etc.
 
 ## Same Origin Policy
-Note that OCMS must be exposed on the same port as OpenContent.  In other words, if the user access OCMS using  `http://myserver:8080/hpi`, then OCMS must make Ajax requests to OpenContent at: `http://myserver:8080/OpenContent`.  This is due to the [Same Origin Policy](http://en.wikipedia.org/wiki/Same_origin_policy).  The easiest way to set this up is to install OCMS and OpenContent to the same application server.  However, you could also deploy to different application servers but proxy all OCMS and OpenContent requests through a web server such as Apache.  For example:
-
-* Install OCMS on `http://myserver1:8080/hpi`
-* Install OpenContent on `http://myserver2:9090/OpenContent`
-* Setup Apache to route:
-  * `http://myserver3/hpi` routes to `http://myserver1:8080/hpi` 
-  * `http://myserver3/OpenContent` routes to `http://myserver2:9090/OpenContent`
-
-In the above example, OCMS would be configured to access OpenContent at `http://myserver3/OpenContent`.  Now, to the browser all communication is on the same protocol, server, and port so the Same Origin Policy is upheld.
-
-For more information on how to setup the above with Apache, see [[Front Tomcat with Apache for HPI]].
+Section Moved: https://github.com/tsgrp/HPI/wiki/Installation-Requirements#same-origin-policy
 
 ## UTF-8 Encoding
 Section Moved: https://github.com/tsgrp/HPI/wiki/Installation-Requirements#utf-8-encoding
