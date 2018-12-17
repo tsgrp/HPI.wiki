@@ -23,7 +23,7 @@ The following web browsers are supported:
 The following sections discuss requirements for each of the major OCMS application categories:
 
 ## Application and Web Server Requirements
-Note - the following settings assume Apache HTTPD and Tomcat.  Appropriate settings may be needed for other application and web servers.
+Note - the following settings assume Apache HTTP and Tomcat.  Appropriate settings may be needed for other application and web servers.
 
 ### Encoded Slashes
 OCMS has some routes that are formatted like the following:
