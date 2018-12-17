@@ -22,19 +22,10 @@ The following web browsers are supported:
 
 The following sections discuss requirements for each of the major OCMS application categories:
 
-## OCMS for Alfresco
+## Application and Web Server Requirements
+Note - the following settings assume Apache HTTPD and Tomcat.  Appropriate settings may be needed for other application and web servers.
 
-**Additional Application Components**
-- Alfresco Enterprise (see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for version information)
-- OpenAnnotate (WAR) - required if using OpenAnnotate for document annotations
-- Active Wizard admin (WAR) - required if using Active Wizard for forms and workflow
-
-**Notes**
-- OpenContent Services is deployed as an Alfresco subsystem rather than a separate WAR file.
-- TSG recommends installing OCMS, OpenAnnotate, and AW admin to a separate application server (not on the Alfresco tomcat).
-- Alfresco can have high memory requirements for Solr. Review Alfresco sizing guides for your Alfresco version to ensure enough memory is allocated. See http://docs.alfresco.com/4.1/concepts/solrnodes-memory.html for 4.1.
-
-### Additional Configurations for Alfresco
+### Encoded Slashes
 OCMS has some routes that are formatted like the following:
 ```
 /hpi/{ocms-module}/{object-id}
@@ -52,6 +43,76 @@ To work around the issue on Apache, add the following configuration to the `http
 ```
 AllowEncodedSlashes On
 ```
+
+### UTF-8 Encoding
+
+By default, Apache Tomcat doesn't support UTF-8 characters for languages other than English. To enable support, the web.xml and server.xml files need to be modified in the deployed Tomcat:
+
+__${tomcat.home}/conf/web.xml__
+
+Un-comment the setCharacterEncodingFilter and its mapping in web.xml
+
+```xml
+  <!-- ================== Built In Filter Definitions ===================== -->
+
+
+  <!-- A filter that sets character encoding that is used to decode -->
+  <!-- parameters in a POST request -->
+    <filter>
+        <filter-name>setCharacterEncodingFilter</filter-name>
+        <filter-class>org.apache.catalina.filters.SetCharacterEncodingFilter</filter-class>
+        <init-param>
+            <param-name>encoding</param-name>
+            <param-value>UTF-8</param-value>
+        </init-param>
+    </filter>
+
+  <!-- ==================== Built In Filter Mappings ====================== -->
+
+  <!-- The mapping for the Set Character Encoding Filter -->
+    <filter-mapping>
+        <filter-name>setCharacterEncodingFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+```
+
+__${tomcat.home}/conf/server.xml__
+
+Enable UTF-8 support for GET requests by adding ```URIEncoding="UTF-8"``` to the Tomcat connector.
+
+```xml
+    <Connector port="8080" protocol="HTTP/1.1"
+               connectionTimeout="20000"
+               redirectPort="8443"
+               URIEncoding="UTF-8" />
+    <!-- A "Connector" using the shared thread pool-->
+```
+
+Restart Tomcat for changes to take effect.
+
+### Encoded Path and Query Characters
+When running on Tomcat 8+, the `relaxedQueryChars` and `relaxedPathChars` parameters are required on the 8080 connector:
+
+```xml
+    <Connector port="8080" protocol="HTTP/1.1"
+               connectionTimeout="20000"
+               redirectPort="8443"
+               URIEncoding="UTF-8"
+               relaxedQueryChars="[]|"
+               relaxedPathChars="[]|" />
+```
+
+## OCMS for Alfresco
+
+**Additional Application Components**
+- Alfresco Enterprise (see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for version information)
+- OpenAnnotate (WAR) - required if using OpenAnnotate for document annotations
+- Active Wizard admin (WAR) - required if using Active Wizard for forms and workflow
+
+**Notes**
+- OpenContent Services is deployed as an Alfresco subsystem rather than a separate WAR file.
+- TSG recommends installing OCMS, OpenAnnotate, and AW admin to a separate application server (not on the Alfresco tomcat).
+- Alfresco can have high memory requirements for Solr. Review Alfresco sizing guides for your Alfresco version to ensure enough memory is allocated. See http://docs.alfresco.com/4.1/concepts/solrnodes-memory.html for 4.1.
 
 ## OCMS for Documentum
 **Additional Application Components**
