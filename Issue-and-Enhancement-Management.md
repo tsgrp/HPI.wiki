@@ -18,7 +18,7 @@ We manage item priority based on the assigned milestone.  Milestones will either
 
 Milestone Name | Meaning
 --- | ---
-OCMS ${versionNumber} | Items that should be implemented in the given release.  Once a release is complete, no items should have that milestone.
+OCMS ${versionNumber} | Items that should be implemented in the given release.  Once a release is complete, no items should have that milestone.  All items in the current milestone should be assigned to someone.  This person may not be necessarily the developer that implements the fix or enhancement.
 OCMS ${majorVersionNum}.x | Items that are are not top priority, but may be fixed as part of the current release.  If the items is not completed by the end of the current release, the item will be moved to Upon Client Request.
 Upon Client Request | Items that will be added when requested as part of a client project or by TSG.
 
@@ -50,6 +50,7 @@ When adding an item, be sure to supply the following:
   - Use a tool like [ScreenHunter](http://www.wisdom-soft.com/products/screenhunter_free.htm) to capture pictures.  You don't even need a file.  Just have ScreenHunter capture the image to your clipboard.  Then just position your cursor in the description and `ctrl+v` to paste in the image.
   -  Use a tool like [LICEcap](http://www.cockos.com/licecap/) to easily create an animated GIF.
 - Add a **milestone** based on the Item Priority section above
+  - If adding an item for the current milestone, the item must be assigned to somebody.
 - Add one or more **labels** based on the Item Labels section above.  At a minimum, items should be tagged as either `issue` or `enhancement`.
 
 ## Client Names
