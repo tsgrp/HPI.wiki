@@ -54,5 +54,5 @@ Have a button next to each result to view it in 'dual screen' mode with the curr
 Set the number of results visible on loading of the relation, if there are more than this, a user must click to see them. 
 ### Expand With Folder Tags
 When a subfolder expands, sort its contents using [folder tags](https://github.com/tsgrp/hpi/wiki/Related-Objects#wiki-folder-tags).
-###Export Doc
+### Export Doc
 Show an icon next to document objects to download them directly without having to navigate to the document in the stage. Defaults to false.
