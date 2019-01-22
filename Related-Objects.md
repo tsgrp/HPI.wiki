@@ -35,6 +35,9 @@ If you want to change the folder tags attribute from the default attribute, edit
 * The 'Folder' must be configured to be a container in the OTC.  This defaults to false for all types as of Dec 2013, so you must be sure to update it to true.
 * In Alfresco, you must add hpi:folderTaggable as a mandatory aspect on your type.
 
+### External Relation
+This configuration should be used when a relation is stored in an external service. It requires the development of a custom OpenContent endpoint. The current implementation assumes that the endpoint configured is an endpoint in OpenContent that returns an array of OpenContentObjects. The custom OpenContent endpoint makes a call to one or more external services and uses information from the response to determine which respository objects to display.
+
 ## Options
 
 ### Enable Auto Expand
