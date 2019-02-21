@@ -28,8 +28,8 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
            Include conf/extra/httpd-vhosts.conf
            LoadModule proxy_module modules/mod_proxy.so
            LoadModule proxy_ajp_module modules/mod_proxy_ajp.so
-           LoadModule rewrite_module modules/mod_rewrite.so
            LoadModule proxy_http_module modules/mod_proxy_http.so
+           LoadModule rewrite_module modules/mod_rewrite.so
            LoadModule deflate_module modules/mod_deflate.so   #optional - only needed if you plan on using the gzip flate stuff below
 
 
