@@ -10,6 +10,7 @@ Search Results View is a core HPI module that is used in Search, View All Docume
 * ANY Slick Grid files
 
 NOTE: Copy the scenarios into a separate document and check them off as you go. This prevents overlooking any tests
+
 **NOTE: TEST IN IE**
 # List of Scenarios
 ## Collections
