@@ -4,12 +4,11 @@ Each location that wants to output a performance log needs to first build up a `
 * `docCount` - an integer that indicates how many documents are associated with the logged event. Defaults to 0.
 * `browser` - a string that indicates what browser is being used. If this is not set in the `PerformanceLog` object, OpenContent will try to retrieve the browser from the ticket. If the browser still cannot be determined, it will be logged out as `N/A`.
 * `objectId` - the objectId of a specific document associated with the performance log. Used in combination with `keys`.
-* `keys` - a list of names of the properties that OpenContent should try to pull off the OpenContent object whose id is the `objectId` passed in. Only the values of these properties will be output in the log. If the user already has the value of the property in OCMS, use `events` instead.
+* `user` - the username associated with the log. Will automatically be set to the logged in user.
 * `events` - a map of additional information about the logged event, such as `eventDuration` or `documentSize`. These will all appear in the log as `{key} {value}`. Anything that does not match the other 5 descriptions can and should be put into the events map.
 
 Without any additional information from the user, the performance log will also contain:
 * `timestamp` - the server output time of the log
-* `user` - the name of the user performing the action
 
 The `LogstashService.PerformanceLog` object should be sent through `LogstashService.sendMetrics()` for a configuration check and additional OCMS data that is needed before making the OpenContent call.
 
