@@ -10,7 +10,7 @@ In order to run OCMS 3.0+, the following need to be installed on your system:
 * Git (optional) - Allows you to pull github repos, which some node modules require. Also makes the installation of nodist easier. http://git-scm.com/download/win
 
 #### Installing Nodist and NodeJS
-Follow the DIY installation instructions here (https://github.com/marcelklehr/nodist) - note the git command will install it to the directory the command is run in). As of January 2018, the build is validated to work with NodeJS versions 7.x - 9.x (9.3 is latest, 8.9 is stable LTS). As of the time of this post, it is recommended to install the latest stable version (8.9). Make it your "global" node version.
+Follow the DIY installation instructions here (https://github.com/marcelklehr/nodist) - note the git command will install it to the directory the command is run in). As of April 2019, the build is validated to work with NodeJS versions 7.x - 10.x. As of the time of this post, it is recommended to install the latest stable LTS version (10.15.3 as of April 2019). Make it your "global" node version.
 
 * Run the installer
 * Test that you can run NPM by opening a command window, running the command `npm -v` and verifying that it outputs an installed version
