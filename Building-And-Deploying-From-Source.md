@@ -7,7 +7,7 @@ In order to run OCMS 3.0+, the following need to be installed on your system:
 * nvm - manages various releases of node.js (Linux/Mac)
 * Node Package Manager (NPM) - Manages node packages - typically installed when installing a version of NodeJS
 * Grunt.js - Task Runner for building, minifying, testing, etc - http://gruntjs.com
-* Git (optional) - Allows you to pull github repos, which some node modules require. Also makes the installation of nodist easier. http://git-scm.com/download/win
+* Git (required to build OpenAnnotateVideo) - Allows you to pull github repos, which some node modules require. Also makes the installation of nodist easier. http://git-scm.com/download/win
 
 #### Installing Nodist and NodeJS
 Follow the DIY installation instructions here (https://github.com/marcelklehr/nodist) - note the git command will install it to the directory the command is run in). As of April 2019, the build is validated to work with NodeJS versions 7.x - 10.x. As of the time of this post, it is recommended to install the latest stable LTS version (10.15.3 as of April 2019). Make it your "global" node version.
