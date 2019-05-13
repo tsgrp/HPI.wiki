@@ -8,7 +8,7 @@ This page details common OCMS features and the level of support for Documentum, 
 ## OCMS Feature Matrix
 
 ### Form Controls
-Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
+Feature | Version | Documentum | Alfresco | Solr | Hbase
 --- | --- | --- | --- | --- | ---
 AutoComplete | 2.1 | Yes | Yes | Yes | Yes
 Computed<sup>1</sup> | 2.1 | Yes | Yes | N/A | Yes
@@ -37,7 +37,7 @@ Notes:
 - <sup>4</sup> The Proximity Date field allows users to search on dates in proximity to today's date.  For example: dates within 2 weeks, or in the next 6 months.  This control is called ProximityDate*Search* to indicate this control type is only useful for search forms.
 
 ### OpenContent Search
-Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
+Feature | Version | Documentum | Alfresco | Solr | Hbase
 --- | --- | --- | --- | --- | ---
 Table View | 2.1 | Yes | Yes | Yes | Yes
 Grid View | 3.0 | No (need to integrate with thumbnail server) | Yes | No (need to create thumbnail service somehow) | No (need to create thumbnail service somehow)
@@ -89,7 +89,7 @@ Notes:
 
 ### OCMS Actions
 
-Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
+Feature | Version | Documentum | Alfresco | Solr | HBase
 --- | --- | --- | --- | --- | ---
 Acquire Workflow Task | 2.3 | Yes | Yes | No | Yes
 Add to Collection | 2.1 | Yes | Yes | No | Yes
@@ -149,6 +149,7 @@ Finish Indexing | 2.5 | No | Yes | N/A | No
 Generate Contract | 2.4 | No | Yes | No | No
 Get Document Link<sup>9</sup> | 2.5 | Yes | Yes | N/A | Yes
 Get Document Link - Shortlink Support | 3.0 | No | No | N/A | Yes
+Impact Assessment | 3.2 | No | Yes | N/A | Not Tested
 Lock Document | 2.5 | No | Yes | N/A | No
 Manage Relationships | 2.3 | Yes | Not Tested | N/A | Not Tested
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes
@@ -219,7 +220,7 @@ Notes:
 - <sup>14</sup> In a role based redact, the object is updated with the redacted content and the original is copied to a separate object as a child document.  The redact to a copy action is the opposite - the redacted content is a new object as a child of the original document.
 
 ### OpenContent Dashboard
-Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
+Feature | Version | Documentum | Alfresco | Solr | Hbase
 --- | --- | --- | --- | --- | ---
 Saved Search (Admin) | 2.1 | Yes | Yes | Yes | Yes
 Inbox | 2.1 | Yes | Yes | N/A | Yes
@@ -231,7 +232,7 @@ Reporting Dashlet | 3.1 | Yes | Yes | Not Tested | Not Tested
 ### OCMS User Preferences
 A central location for managing user preferences
 
-Feature | Version | Documentum | Alfresco | Lucene/Solr | Hbase
+Feature | Version | Documentum | Alfresco | Solr | Hbase
 --- | --- | --- | --- | --- | ---
 Manage Saved Searches | 2.4 | Yes | Yes | N/A | Yes
 Clear Table View Column Preferences | 2.4 | Yes | Yes | Not Tested | Yes
@@ -269,7 +270,7 @@ Task Reminder Emails | 2.5 | Not Tested | Yes | Not Tested
 To Be Read Workflow | 2.5 | Not Tested | Yes | Not Tested
 
 ### Other General OCMS Features
-Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
+Feature | Version | Documentum | Alfresco | Solr | HBase
 --- | --- | --- | --- | --- | ---
 Add or Update OC License | 3.0 | Yes | Yes | Yes | Yes
 Attribute Driven Security | 2.5 | No | No | No | Yes
@@ -293,7 +294,7 @@ Notes:
 - <sup>1</sup> Both Documentum and Alfresco provide encryption at rest, hence it's not applicable for us to re-invent the wheel.
 
 ### Other Search Features
-Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
+Feature | Version | Documentum | Alfresco | Solr | HBase
 --- | --- | --- | --- | --- | ---
 Admin Search tool | 2.5 | Yes | Yes | Yes | Yes
 Admin Search Tool - Passthrough SQL Query | 3.0 | No | Yes | N/A | N/A
@@ -309,7 +310,7 @@ Notes:
 - <sup>1</sup> - Query restrictions allow the administrator to add additional criteria to the search based on the trac, type being searched on, and the user's group.  For example, if the user is in group_a, tack on criteria to make sure only documents with attribute `site` set to 'Chicago'.
 
 ### Other Stage Features
-Feature | Version | Documentum | Alfresco | Lucene/Solr | HBase
+Feature | Version | Documentum | Alfresco | Solr | HBase
 --- | --- | --- | --- | --- | ---
 MSG Email Processing Upon Import - [see here](https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | Yes
 Tag Tracking Folders | 2.4 | No | Yes | N/A | No
