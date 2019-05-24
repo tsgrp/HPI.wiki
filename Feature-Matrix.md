@@ -145,7 +145,7 @@ Download Document | 2.1 | Yes | Yes | Yes | Yes
 Export Folder | 2.2 | Yes | Yes | No | Yes
 Export Form Data | 2.3 | Yes | Yes | No | Yes
 Export Search Results to Excel | 2.1 | Yes | Yes | Yes | Yes
-Export Search Results to PDF | 3.2 | Yes | ??? | Yes 
+Export Search Results to PDF | 3.2 | Yes | [No](https://github.com/tsgrp/HPI/issues/1891) | Not Tested | Yes
 Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes
 Finish Indexing | 2.5 | No | Yes | N/A | No
 Generate Contract | 2.4 | No | Yes | No | No
