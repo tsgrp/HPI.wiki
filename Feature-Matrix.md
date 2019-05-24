@@ -166,8 +166,9 @@ Property Integrity Check | 2.4 | Yes | Yes | N/A | Yes
 Power Promote Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Redact Document (Permanent) | 2.3 | Yes | Yes | N/A | Yes
-Redact Document (Role Based) <sup>14</sup> | 2.3 | No | Yes | N/A | No
-Redact to a Copy <sup>14</sup> | 3.0 | Yes | Not Tested | N/A | Not Tested
+Redact to a Copy <sup>14</sup> | 3.0 | Yes | Yes | N/A | Not Tested
+Redact Documents (From Search - Permanent or Copy) | 3.2 | Not Tested | Yes | N/A | Not Tested
+Redact Folder Documents (Permanent or Copy) | 3.2 | Not Tested | Yes | N/A | Not Tested
 Remove From Collection | 2.1 | Yes | Yes | No | Yes
 Required Documents / Tags | 2.5 | Yes | Yes | N/A | Yes
 Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
