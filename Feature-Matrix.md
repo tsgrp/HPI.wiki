@@ -128,7 +128,7 @@ Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Task | 2.5 | Yes | Yes | N/A | Yes
 Compare Documents (With WS Compare) | 3.2 | Yes | Yes | Yes | Yes
-Controlled Print | 3.2 | Yes | No | N/A | Yes
+Controlled Print | 3.2 | Yes | No | N/A | No
 Copy Text (Table View Only) | 3.1 | Yes | Yes | Yes | Yes
 Create Contentless Object | 2.5 | Not Tested | Not Tested | N/A | Yes
 Create Doc from Template | 2.4 | Yes | Yes | N/A | Not Tested 
