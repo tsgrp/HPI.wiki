@@ -75,6 +75,7 @@ Query-based Relationships | 2.2 | Yes | Yes | Yes
 Relation-based Relationships | 2.1 | Yes | Yes | Yes
 Show Annotated PDF | 2.1 | Yes | Yes | Yes
 View All Documents | 2.2 | Yes | Yes | Yes
+View All Documents - Configure Query | 3.2 | Not Tested | Yes | Not Tested
 Doc Viewer - PDF.js | 2.3 | Yes | Yes | Yes
 Doc Viewer - OpenAnnotate | 2.5 | Yes | Yes | Yes
 Doc Viewer - OpenAnnotateVideo | 3.0 | No | Yes | No
@@ -136,14 +137,15 @@ Create Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Delegate Workflow Task | 2.3 | Yes | Yes | N/A | Yes
 Delegate Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Delete Document(s) | 2.1 | Yes | Yes | No | Yes
+Delete Document(s) | 2.1 | Yes | Yes | Yes (3.2) | Yes
 Document Notes<sup>8</sup> | 2.1 | Yes | Yes (2.4) | No | Yes
 Document Notes Security | 2.4 | No | Yes | No | No
 Download As Zip | 2.1 | Yes | Yes | Yes | Yes
 Download Document | 2.1 | Yes | Yes | Yes | Yes
 Export Folder | 2.2 | Yes | Yes | No | Yes
 Export Form Data | 2.3 | Yes | Yes | No | Yes
-Export Search Results | 2.1 | Yes | Yes | Yes | Yes
+Export Search Results to Excel | 2.1 | Yes | Yes | Yes | Yes
+Export Search Results to PDF | 3.2 | Yes | ??? | Yes 
 Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes
 Finish Indexing | 2.5 | No | Yes | N/A | No
 Generate Contract | 2.4 | No | Yes | No | No
@@ -228,6 +230,7 @@ Active Wizard Inbox | 2.1 | Yes | No | N/A | Yes
 Recent Objects | 2.2 | Yes | Yes | Not Tested | Yes
 Dashboard tabs | 3.0 | Yes | Yes | Yes | Yes
 Reporting Dashlet | 3.1 | Yes | Yes | Not Tested | Not Tested
+IFrame Dashlet | 3.2 | Yes | Yes | Yes | Yes
 
 ### OCMS User Preferences
 A central location for managing user preferences
@@ -249,8 +252,8 @@ The indexer can be launched from a saved search dashlet.  The interface side of 
 Feature | Version | Documentum | Alfresco | Hbase
 --- | --- | --- | --- | ---
 OCMS Indexer | 2.5 | Yes | Yes | Yes
-OCMS Indexer - Support for Multiple Document Types | 3.0 | Not Tested | Yes | Not Tested
-
+Support for Multiple Document Types | 3.0 | Not Tested | Yes | Not Tested
+Double Click to Add Value - Text and Date fields | 3.2 | Not Tested | Yes | Not Tested
 
 ### Active Wizard Module Features
 Note: currently, only features added in Sept 2015 and after are listed here.
@@ -261,6 +264,7 @@ Attach Document from Folder | 2.5 | Not Tested | Yes | Not Tested
 Chain Versioning Module for Alfresco | 3.0 | N/A | Yes | N/A
 Create PDF with Adobe Template | 2.5 | Yes | Yes | Yes
 Create PDF with Word Mail Merge Template | 3.1 | Yes | Yes | Not Tested
+Date Comparison Validation | 3.2 | Yes | Yes | Not Tested
 Form Micro States | 2.4 | Yes | Yes | Yes
 Generic Jobs | 3.1 | Not Tested | Not Tested | Yes
 Launch Form From Folder | 2.5 | Not Tested | Yes | Not Tested
