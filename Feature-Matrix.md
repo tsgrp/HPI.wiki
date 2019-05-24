@@ -98,6 +98,7 @@ Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No | Yes
 Annotate | 2.1 | Yes | Yes | No | Yes
 Bulk Delete Attribute | 2.5 | Not Tested | Yes | N/A | Not Tested
 Bulk Properties | 2.1 | Yes | Yes | N/A | Yes
+Bulk Properties - Auto validation | 3.2 | Yes | Yes | N/A | Yes
 Bulk Upload <sup>2</sup>| 2.2 | Yes | Yes | N/A | Yes
 Bulk Upload - Box Integration | 3.0 | Yes | Yes | N/A | Yes
 Bulk Upload - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A | Not Tested
@@ -126,6 +127,7 @@ Combine PDF - Generate PDF Renditions | 3.0 | Not Tested | Yes | N/A | Not Teste
 Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
 Complete Task | 2.5 | Yes | Yes | N/A | Yes
+Compare Documents (With WS Compare) | 3.2 | Yes | Yes | Yes | Yes
 Copy Text (Table View Only) | 3.1 | Yes | Yes | Yes | Yes
 Create Contentless Object | 2.5 | Not Tested | Not Tested | N/A | Yes
 Create Doc from Template | 2.4 | Yes | Yes | N/A | Not Tested 
@@ -158,6 +160,7 @@ Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested
 Merge Folders (Service only, no UI) | 3.0 | No | Yes | N/A | No
 Move Document | 2.4 | Yes | Yes | N/A | No
+Move Documents | 3.2 | Yes | Not Tested | N/A | No
 Obsolete Document | 2.3 | No | Yes | No | Yes
 Open in New Tab | 3.0 | Yes | Yes | Yes | Yes
 Periodic Review | 2.3 | No | Yes | No | Yes
