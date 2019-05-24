@@ -159,6 +159,7 @@ Manage Relationships | 2.3 | Yes | Not Tested | N/A | Not Tested
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested
 Merge Folders (Service only, no UI) | 3.0 | No | Yes | N/A | No
+Merge Videos | 3.2 | Not Tested | Yes | N/A | Not Tested
 Move Document | 2.4 | Yes | Yes | N/A | No
 Move Documents | 3.2 | Yes | Not Tested | N/A | No
 Obsolete Document | 2.3 | No | Yes | No | Yes
