@@ -60,9 +60,11 @@ Checkout | _Basic Action_
 Checkout to Cloud Service | checkoutToCloudService.js
 Close Wizard Form | _Basic Action_
 Combine PDF | advancedCombineToPdfSpec.js
+Compare Documents | compareDocumentsSpec.js
 Complete Wizard Approval Route | completeWizardApprovalRouteSpec.js
 Complete Wizard Review Route | _Basic Action_
 Complete Task | completeTaskSpec.js
+Controlled Print | controlledPrintSpec.js
 Copy Text | copytextSpec.js
 Create Doc from Template | createDocFromTemplateSpec.js
 Create Contentless Object | createContentlessObjectSpec.js
@@ -78,7 +80,8 @@ Download As Zip | downloadAsZipSpec.js
 Download Document | downloadDocumentSpec.js
 Export Folder | exportFolderSpec.js
 Export Form Data | exportFormSpec.js
-Export Search Results | _Basic Action_
+Export Search Results to PDF | _Basic Action_
+Export Search Results to Excel | _Basic Action_
 Finish Indexing | 
 Folder Notes | folderNotesSpec.js
 Get Document Link | getDocumentLinkSpec.js
