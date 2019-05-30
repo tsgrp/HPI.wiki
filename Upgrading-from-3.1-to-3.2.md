@@ -11,4 +11,4 @@ Note that dashlet order is now based on the order of the dashlets in the "Enable
 After upgrading to 3.2, the configurations for "Launch In New Window" that are located in the "DocViewer" module configuration may not be working correctly for previous OpenAnnotate launch configurations. It is recommended to save this configuration again to validate the configs once again.
 
 ## Repository Updates
-TBD
+None, other than latest model deployment (Ex: DAR, AMP)
