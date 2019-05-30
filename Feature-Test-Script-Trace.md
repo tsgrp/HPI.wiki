@@ -85,12 +85,15 @@ Export Search Results to Excel | _Basic Action_
 Finish Indexing | 
 Folder Notes | folderNotesSpec.js
 Get Document Link | getDocumentLinkSpec.js
+Impact Assessment | impactAssessmentSpec.js
 Lock Document | lockServiceSpec.js
 Manage Relationships | 
 Manage Workflow Doc Relationships | 
 Mail Merge Doc | mailMergeFieldsSpec.js
 Merge Folders | (N/A - no UI as of v3.0)
+Merge Videos | 
 Move Document | moveDocumentSpec.js
+Move Documents | movedocumentsSpec.js
 Obsolete Document | obsoleteDocumentSpec.js
 Open in New Tab | openNewTabSpec.js
 Periodic Review | performPeriodicReviewSpec.js
@@ -101,11 +104,11 @@ Power Promote (From Collection) | powerPromoteSpec.js
 Reassign Wizard Workflow Task | reassignWizardWorkflowTaskSpec.js 
 Redact Document (Permanent) | _Basic Action_
 Redact Document to a Copy | redactedAsCopySpec.js
+Redact Documents from search or folder | _Basic Action_
 Remove From Collection | _Basic Action_
 Remove Relationship | N/A - feature not yet implemented in HPI 2.1+
 Resume (Edit) Form | _Basic Action_
 Required Documents | bulkUploadSpec.js
-Run Impact Assessment | N/A - feature not yet implemented in HPI 2.1+ 
 Send Email | sendEmailSpec.js
 Send Notification - Document | sendNotificationSpec.js
 Send Notification - Folder | sendNotificationSpec.js
