@@ -9,7 +9,7 @@ Tableview | searchResultsSpec, tableViewSpec.js
 Gridview | searchResultsSpec.js
 Search Facets | facetSearchSpec.js
 Cascading Attributes | formSupportSpec.js
-Full Text Search | 
+Full Text Search | searchsidebarSpec.js
 User Saved Search | savedSearchSpec.js
 Public Saved Search | savedSearchSpec.js
 Search on all versions | advancedSearchSpec.js
@@ -155,7 +155,7 @@ Execute Saved Search and Return Excel Results | userPreferencesSpec.js
 ### Indexer
 Feature | Test Script
 --- | ---
-Indexer | 
+Indexer | indexerSpec.js
 
 ### Active Wizard Module Features
 Note: currently, only features added in Sept 2015 and after are listed here.
