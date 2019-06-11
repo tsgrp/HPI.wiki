@@ -9,4 +9,11 @@ Note that dashlet order is now based on the order of the dashlets in the "Enable
 After upgrading to 3.2, the configurations for "Launch In New Window" that are located in the "DocViewer" module configuration may not be working correctly for previous OpenAnnotate launch configurations. It is recommended to save this configuration again to validate the configs once again.
 
 ## Repository Updates
-None, other than latest model deployment (Ex: DAR, AMP)
+Other than latest model deployment (Ex: DAR, AMP):
+
+### Alfresco shared properties
+In the 3.2 release, move the root directory for shared properties to:
+
+```
+tomcat\shared\classes\alfresco\module\com.tsgrp.opencontent
+```
