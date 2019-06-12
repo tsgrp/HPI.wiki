@@ -3,6 +3,8 @@ This document explains how to install OCMS.  This guide assumes that OCMS has al
 
 Before beginning installation, please verify the [[Installation Requirements]].
 
+The OpenContent installation guide has instructions on how to set up the license file.  For direct instructions [see here.](https://github.com/tsgrp/OpenContent/wiki/Installation-guide#license-file)
+
 ## Documentum Installation
 
 ### OpenContent
