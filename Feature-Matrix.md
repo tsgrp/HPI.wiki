@@ -8,20 +8,20 @@ This page details common OCMS features and the level of support for Documentum, 
 ## OCMS Feature Matrix
 
 ### Form Controls
-Feature | Version | Documentum | Alfresco | Solr | Hbase
---- | --- | --- | --- | --- | ---
-AutoComplete | 2.1 | Yes | Yes | Yes | Yes
-Computed<sup>1</sup> | 2.1 | Yes | Yes | N/A | Yes
-Checkbox | 2.1 | Yes | Yes | Yes | Yes
-DateBox<sup>2</sup> | 2.1 | Yes | Yes | Yes | Yes
-DatetimeBox | 2.3 | Yes | Yes | Yes | Yes
-Dropdown | 2.1 | Yes | Yes | Yes | Yes
-NumericRangeSearch | 2.5 | No | Yes | No | No
-ProximityDateSearch<sup>4</sup> | 2.4 | Yes | Yes | Yes | Yes
-Radio Button | 2.1 | Yes | Yes | Yes | Yes
-Textarea | 2.3 | Yes | Yes | Yes | Yes
-Textarea List<sup>3</sup> | 2.3 | Yes | Not Tested | Not Tested | Not Tested
-Textbox | 2.1 | Yes | Yes | Yes | Yes
+Feature | Version | Documentum | Alfresco | Solr | Hbase | DynamoDB
+--- | --- | --- | --- | --- | --- | ---
+AutoComplete | 2.1 | Yes | Yes | Yes | Yes | Yes
+Computed<sup>1</sup> | 2.1 | Yes | Yes | N/A | Yes | Yes
+Checkbox | 2.1 | Yes | Yes | Yes | Yes | Yes
+DateBox<sup>2</sup> | 2.1 | Yes | Yes | Yes | Yes | Yes
+DatetimeBox | 2.3 | Yes | Yes | Yes | Yes | Yes
+Dropdown | 2.1 | Yes | Yes | Yes | Yes | Yes
+NumericRangeSearch | 2.5 | No | Yes | No | No | No
+ProximityDateSearch<sup>4</sup> | 2.4 | Yes | Yes | Yes | Yes | Yes
+Radio Button | 2.1 | Yes | Yes | Yes | Yes | Yes
+Textarea | 2.3 | Yes | Yes | Yes | Yes | Yes
+Textarea List<sup>3</sup> | 2.3 | Yes | Not Tested | Not Tested | Not Tested | Not Tested
+Textbox | 2.1 | Yes | Yes | Yes | Yes | Yes
 
 Notes:
 - All fields can have Rules applied to them.  Rules are as follows:
@@ -40,7 +40,7 @@ Notes:
 Feature | Version | Documentum | Alfresco | Solr | Hbase
 --- | --- | --- | --- | --- | ---
 Table View | 2.1 | Yes | Yes | Yes | Yes
-Grid View | 3.0 | No (need to integrate with thumbnail server) | Yes | No (need to create thumbnail service somehow) | No (need to create thumbnail service somehow)
+Thumbnail View | 3.0 | No (need to integrate with thumbnail server) | Yes | No (need to create thumbnail service) | No (need to create thumbnail service)
 Search Facets | 2.4 | Yes (2.4) | Yes | Yes (2.4) | Yes (2.5)
 Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2) | Yes, via JDBC picklist impl (2.5)
 Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes | Yes | Yes
