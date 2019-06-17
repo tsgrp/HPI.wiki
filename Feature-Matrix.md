@@ -227,25 +227,25 @@ Notes:
 - <sup>14</sup> In a role based redact, the object is updated with the redacted content and the original is copied to a separate object as a child document.  The redact to a copy action is the opposite - the redacted content is a new object as a child of the original document.
 
 ### OpenContent Dashboard
-Feature | Version | Documentum | Alfresco | Solr | Hbase
---- | --- | --- | --- | --- | ---
-Saved Search (Admin) | 2.1 | Yes | Yes | Yes | Yes
-Inbox | 2.1 | Yes | Yes | N/A | Yes
-Active Wizard Inbox | 2.1 | Yes | No | N/A | Yes
-Recent Objects | 2.2 | Yes | Yes | Not Tested | Yes
-Dashboard tabs | 3.0 | Yes | Yes | Yes | Yes
-Reporting Dashlet | 3.1 | Yes | Yes | Not Tested | Not Tested
-IFrame Dashlet | 3.2 | Yes | Yes | Yes | Yes
+Feature | Version | Documentum | Alfresco | Solr | Hbase | Dynamo
+--- | --- | --- | --- | --- | --- | ---
+Saved Search (Admin) | 2.1 | Yes | Yes | Yes | Yes | Yes
+Inbox | 2.1 | Yes | Yes | N/A | Yes | Yes?
+Active Wizard Inbox | 2.1 | Yes | No | N/A | Yes | No
+Recent Objects | 2.2 | Yes | Yes | Not Tested | Yes | Yes
+Dashboard tabs | 3.0 | Yes | Yes | Yes | Yes | Yes
+Reporting Dashlet | 3.1 | Yes | Yes | Not Tested | Not Tested | Not Tested
+IFrame Dashlet | 3.2 | Yes | Yes | Yes | Yes | Yes
 
 ### OCMS User Preferences
 A central location for managing user preferences
 
-Feature | Version | Documentum | Alfresco | Solr | Hbase
---- | --- | --- | --- | --- | ---
-Manage Saved Searches | 2.4 | Yes | Yes | N/A | Yes
-Clear Table View Column Preferences | 2.4 | Yes | Yes | Not Tested | Yes
-Clear Dashlet Order Preferences | 2.4 | Yes | Yes | N/A | Yes
-Execute Saved Search and Return Excel Results | 2.5 | Yes | Yes | Not Tested | Yes
+Feature | Version | Documentum | Alfresco | Solr | Hbase | Dynamo
+--- | --- | --- | --- | --- | --- | --
+Manage Saved Searches | 2.4 | Yes | Yes | N/A | Yes | Yes
+Clear Table View Column Preferences | 2.4 | Yes | Yes | Not Tested | Yes | Yes
+Clear Dashlet Order Preferences | 2.4 | Yes | Yes | N/A | Yes | Yes
+Execute Saved Search and Return Excel Results | 2.5 | Yes | Yes | Not Tested | Yes | Not Tested
 
 ### OCMS Indexer
 The indexer can be launched from a saved search dashlet.  The interface side of the indexer simply allows the user to quickly edit document properties.  The typical client requirements involve pieces outside of OCMS.  For example:
@@ -254,82 +254,82 @@ The indexer can be launched from a saved search dashlet.  The interface side of 
 1. Once the properties are set, is the document moved?  This is typically handed in a TBO (Documentum) or in Behaviors (Alfresco, Ex: TSG's autofile AMP).
 1. How is the document removed from the queue?  This can be handled by OCMS form config (ex: a hidden attribute) or by TBOs/Behaviors.
 
-Feature | Version | Documentum | Alfresco | Hbase
---- | --- | --- | --- | ---
-OCMS Indexer | 2.5 | Yes | Yes | Yes
-Support for Multiple Document Types | 3.0 | Not Tested | Yes | Not Tested
-Double Click to Add Value - Text and Date fields | 3.2 | Not Tested | Yes | Not Tested
+Feature | Version | Documentum | Alfresco | Hbase | Dynamo
+--- | --- | --- | --- | --- | ---
+OCMS Indexer | 2.5 | Yes | Yes | Yes | ???
+Support for Multiple Document Types | 3.0 | Not Tested | Yes | Not Tested | Not Tested
+Double Click to Add Value - Text and Date fields | 3.2 | Not Tested | Yes | Not Tested | Not Tested
 
 ### Active Wizard Module Features
 Note: currently, only features added in Sept 2015 and after are listed here.
 
-Feature | Version | Documentum | Alfresco | Hbase
---- | --- | --- | --- | ---
-Attach Document from Folder | 2.5 | Not Tested | Yes | Not Tested
-Chain Versioning Module for Alfresco | 3.0 | N/A | Yes | N/A
-Create PDF with Adobe Template | 2.5 | Yes | Yes | Yes
-Create PDF with Word Mail Merge Template | 3.1 | Yes | Yes | Not Tested
-Date Comparison Validation | 3.2 | Yes | Yes | Not Tested
-Form Micro States | 2.4 | Yes | Yes | Yes
-Generic Jobs | 3.1 | Not Tested | Not Tested | Yes
-Launch Form From Folder | 2.5 | Not Tested | Yes | Not Tested
-Preview Attached Image | 2.5 | Yes | Yes | Yes
-Streamline Mode | 2.5 | Yes | Yes | Yes
-Task Reminder Emails | 2.5 | Not Tested | Yes | Not Tested
-To Be Read Workflow | 2.5 | Not Tested | Yes | Not Tested
+Feature | Version | Documentum | Alfresco | Hbase | Dynamo
+--- | --- | --- | --- | --- | ---
+Attach Document from Folder | 2.5 | Not Tested | Yes | Not Tested | No
+Chain Versioning Module for Alfresco | 3.0 | N/A | Yes | N/A | No
+Create PDF with Adobe Template | 2.5 | Yes | Yes | Yes | No
+Create PDF with Word Mail Merge Template | 3.1 | Yes | Yes | Not Tested | No
+Date Comparison Validation | 3.2 | Yes | Yes | Not Tested | No
+Form Micro States | 2.4 | Yes | Yes | Yes | No
+Generic Jobs | 3.1 | Not Tested | Not Tested | Yes | No
+Launch Form From Folder | 2.5 | Not Tested | Yes | Not Tested | No
+Preview Attached Image | 2.5 | Yes | Yes | Yes | No
+Streamline Mode | 2.5 | Yes | Yes | Yes | No
+Task Reminder Emails | 2.5 | Not Tested | Yes | Not Tested | No
+To Be Read Workflow | 2.5 | Not Tested | Yes | Not Tested | No
 
 ### Other General OCMS Features
-Feature | Version | Documentum | Alfresco | Solr | HBase
---- | --- | --- | --- | --- | ---
-Add or Update OC License | 3.0 | Yes | Yes | Yes | Yes
-Attribute Driven Security | 2.5 | No | No | No | Yes
-Attribute Encryption at Rest<sup>1</sup> | 2.5 | N/A (vendor supported) | N/A (vendor supported) | No | Yes
-Config Archiver | 3.0 | Yes | Yes | No | Yes
-Custom Header Links | 2.4 | Yes | Yes | Yes | Yes
-Custom Header Link Icons | 2.5 | Yes | Yes | Yes | Yes
-External Form Validation | 2.5 | Not Tested | Yes | Not Tested | Not Tested
-Group Admin | 2.4 | No | No | No | Yes
-HotDocs Integration | 2.4 | Not Tested | Yes | N/A | Not Tested
-Non-Mandatory Aspects | 3.0 | No | Yes | N/A | N/A
-Picklist - Simple (Admin defined adhoc) | 2.4 | Yes | Yes | Yes | Yes
-Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | Yes (via JDBC) | Yes (via JDBC)
-Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)| Yes (need to write endpoint code)
-Picklist - Data Dictionary | 2.1 | No | Yes | No | No
-Tour (Search) | 2.5 | Yes | Yes | Yes | Yes
-Tour (Stage) | 2.5 | Yes | Yes | Yes | Yes
-Trac Security | 2.5 | Yes | Yes | N/A | Yes
+Feature | Version | Documentum | Alfresco | Solr | HBase | Dynamo
+--- | --- | --- | --- | --- | --- | --
+Add or Update OC License | 3.0 | Yes | Yes | Yes | Yes | Yes
+Attribute Driven Security | 2.5 | No | No | No | Yes | No
+Attribute Encryption at Rest<sup>1</sup> | 2.5 | N/A (vendor supported) | N/A (vendor supported) | No | Yes | ??? (Ask Christine)
+Config Archiver | 3.0 | Yes | Yes | No | Yes | Yes
+Custom Header Links | 2.4 | Yes | Yes | Yes | Yes | Yes
+Custom Header Link Icons | 2.5 | Yes | Yes | Yes | Yes | Yes
+External Form Validation | 2.5 | Not Tested | Yes | Not Tested | Not Tested | Not Tested
+Group Admin | 2.4 | No | No | No | Yes | No
+HotDocs Integration | 2.4 | Not Tested | Yes | N/A | Not Tested | Not Tested
+Non-Mandatory Aspects | 3.0 | No | Yes | N/A | N/A | N/A
+Picklist - Simple (Admin defined adhoc) | 2.4 | Yes | Yes | Yes | Yes | Yes
+Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | Yes (via JDBC) | Yes (via JDBC) | No?
+Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)| Yes (need to write endpoint code) | Yes (need to write endpoint code)?
+Picklist - Data Dictionary | 2.1 | No | Yes | No | No | No
+Tour (Search) | 2.5 | Yes | Yes | Yes | Yes | Yes
+Tour (Stage) | 2.5 | Yes | Yes | Yes | Yes | Yes
+Trac Security | 2.5 | Yes | Yes | N/A | Yes | Yes
 
 Notes:
 - <sup>1</sup> Both Documentum and Alfresco provide encryption at rest, hence it's not applicable for us to re-invent the wheel.
 
 ### Other Search Features
-Feature | Version | Documentum | Alfresco | Solr | HBase
---- | --- | --- | --- | --- | ---
-Admin Search tool | 2.5 | Yes | Yes | Yes | Yes
-Admin Search Tool - Passthrough SQL Query | 3.0 | No | Yes | N/A | N/A
-Admin Search Tool - Direct SQL | 3.0 | No | Yes | N/A | N/A
-Client Side Faceting | 2.4 | Yes | Yes | Yes | Yes
-Configurable Search Result Indicator Icons | 2.5 | Yes | Yes | Yes | Yes
-OpenAnnotate Auto-Search | 2.5 | Yes | Yes | Yes | Yes
-Query Restrictions<sup>1</sup> | 2.5 | Yes (3.0) | Yes | No | No
-CMIS Query Implementation | 3.0 | No | Yes | N/A | N/A
+Feature | Version | Documentum | Alfresco | Solr | HBase | Dynamo
+--- | --- | --- | --- | --- | --- | ---
+Admin Search tool | 2.5 | Yes | Yes | Yes | Yes | Not Tested?
+Admin Search Tool - Passthrough SQL Query | 3.0 | No | Yes | N/A | N/A | N/A
+Admin Search Tool - Direct SQL | 3.0 | No | Yes | N/A | N/A | N/A
+Client Side Faceting | 2.4 | Yes | Yes | Yes | Yes | Yes
+Configurable Search Result Indicator Icons | 2.5 | Yes | Yes | Yes | Yes | Yes
+OpenAnnotate Auto-Search | 2.5 | Yes | Yes | Yes | Yes | Yes
+Query Restrictions<sup>1</sup> | 2.5 | Yes (3.0) | Yes | No | No | No
+CMIS Query Implementation | 3.0 | No | Yes | N/A | N/A | N/A
 
 
 Notes:
 - <sup>1</sup> - Query restrictions allow the administrator to add additional criteria to the search based on the trac, type being searched on, and the user's group.  For example, if the user is in group_a, tack on criteria to make sure only documents with attribute `site` set to 'Chicago'.
 
 ### Other Stage Features
-Feature | Version | Documentum | Alfresco | Solr | HBase
---- | --- | --- | --- | --- | ---
-MSG Email Processing Upon Import - [see here](https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | Yes
-Tag Tracking Folders | 2.4 | No | Yes | N/A | No
+Feature | Version | Documentum | Alfresco | Solr | HBase | Dynamo
+--- | --- | --- | --- | --- | --- | ---
+MSG Email Processing Upon Import - [see here](https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | Yes | Yes?
+Tag Tracking Folders | 2.4 | No | Yes | N/A | No | No
 
 ### Other Non-Active Wizard Activiti Workflow Features
-Feature | Version | Documentum | Alfresco | HBase
---- | --- | --- | --- | ---
-Process non-active wizard tasks in OCMS for any Activiti template | 2.5 | Yes | Yes | Yes
-Send task emails | 2.5 | Yes | Yes | Yes
-Send workflow finished or aborted email | 2.5 | Yes | Yes | Yes
+Feature | Version | Documentum | Alfresco | HBase | Dynamo
+--- | --- | --- | --- | --- | ---
+Process non-active wizard tasks in OCMS for any Activiti template | 2.5 | Yes | Yes | Yes | Yes?
+Send task emails | 2.5 | Yes | Yes | Yes | Yes?
+Send workflow finished or aborted email | 2.5 | Yes | Yes | Yes | Yes?
 
 ### Localization
 Localization support was added in v2.4.  OCMS Admin is English only, but does have some localizations. The following languages have been added:
