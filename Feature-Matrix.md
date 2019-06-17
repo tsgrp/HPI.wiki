@@ -67,23 +67,23 @@ Notes:
 - Items here are for features of the stage that are not OpenContent Actions.  See below for OC Action support.
 - The Stage is not supported for 'Consumer Portal' implementations against Lucene/Solr
 
-Feature | Version | Documentum | Alfresco | HBase
---- | --- | --- | --- | ---
-Export Native Content | 2.2 | Yes | Yes | Yes
-Folder Tags | 2.1 | Yes | Yes (2.2) | Yes
-Query-based Relationships | 2.2 | Yes | Yes | Yes
-Relation-based Relationships | 2.1 | Yes | Yes | Yes
-Show Annotated PDF | 2.1 | Yes | Yes | Yes
-View All Documents | 2.2 | Yes | Yes | Yes
-View All Documents - Configure Query | 3.2 | Not Tested | Yes | Not Tested
-Doc Viewer - PDF.js | 2.3 | Yes | Yes | Yes
-Doc Viewer - OpenAnnotate | 2.5 | Yes | Yes | Yes
-Doc Viewer - OpenAnnotateVideo | 3.0 | No | Yes | No
-Doc Viewer - Video.js | 2.3 | Yes | Yes | Yes
-Doc Viewer - Image Viewer | 2.3 | Yes | Yes | Yes
-Doc Viewer - Image View with manipulation controls | 2.5 | Yes | Yes | Yes
-Doc Viewer - HTML Viewer | 2.3 | Yes | Yes | Yes
-View Doc from Link<sup>1</sup> | 2.5 | Yes | Yes | Yes
+Feature | Version | Documentum | Alfresco | HBase | Dynamo
+--- | --- | --- | --- | --- | --
+Export Native Content | 2.2 | Yes | Yes | Yes | Yes
+Folder Tags | 2.1 | Yes | Yes (2.2) | Yes | Yes
+Query-based Relationships | 2.2 | Yes | Yes | Yes | Yes
+Relation-based Relationships | 2.1 | Yes | Yes | Yes | Yes?
+Show Annotated PDF | 2.1 | Yes | Yes | Yes | Yes
+View All Documents | 2.2 | Yes | Yes | Yes | Yes
+View All Documents - Configure Query | 3.2 | Not Tested | Yes | Not Tested | Not Tested
+Doc Viewer - PDF.js | 2.3 | Yes | Yes | Yes | Yes
+Doc Viewer - OpenAnnotate | 2.5 | Yes | Yes | Yes | Yes
+Doc Viewer - OpenAnnotateVideo | 3.0 | No | Yes | No | Yes?
+Doc Viewer - Video.js | 2.3 | Yes | Yes | Yes | Yes
+Doc Viewer - Image Viewer | 2.3 | Yes | Yes | Yes | Yes
+Doc Viewer - Image View with manipulation controls | 2.5 | Yes | Yes | Yes | Yes
+Doc Viewer - HTML Viewer | 2.3 | Yes | Yes | Yes | Yes
+View Doc from Link<sup>1</sup> | 2.5 | Yes | Yes | Yes | Yes
 
 Notes:
 - <sup>1</sup> HPI has always had the ability to view documents using a stage link, but this feature was added to stream a document back directly outside of the HPI stage.
