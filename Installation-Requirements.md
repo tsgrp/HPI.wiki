@@ -3,7 +3,7 @@ The server setup required to run OCMS vary based on client needs as well as the 
 **Application Components for Every Installation**
 - OCMS - web application
 - OpenContent Services - web services layer.  See the [OpenContent Services Install Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide) for information specific to OpenContent Services.
-- Java Application server - required to run OpenContent Services and potentially OCMS, OpenAnnotate, and Active Wizard Admin.  TSG recommends Apache Tomcat 7.x or above.
+- Java Application server - required to run OpenContent Services and potentially OCMS, OpenAnnotate, and Active Wizard Admin.  TSG recommends Apache Tomcat 8.x or above.
 
 **Server Requirements**
 - Both physical and virtual servers are acceptable.  TSG clients have used Windows, Linux and UNIX servers in production successfully.
@@ -11,7 +11,7 @@ The server setup required to run OCMS vary based on client needs as well as the 
 - Application servers can be load balanced for performance as well as HA/DR, however *sticky sessions* are required.  In other words, if a user accesses OCMS on Server A, that instance must communicate with the same OpenContent Services for the entire session.
 - OCMS can be installed as a Java web application (WAR) or as a JavaScript application on the web server.  If Single Sign-On (SSO) is required, then OCMS must be installed as a WAR to a Java application server.
 - As always, the more RAM the better.  TSG typically recommends a minimum of 2GB of heap on the application server.  At least 4GB is preferable.
-- When runing Java 7 or lower, OpenContent Services requires 256MB of PermGen space in the heap.  See the [OpenContent Memory Requirements](https://github.com/tsgrp/OpenContent/wiki/Installation-guide#memory-requirements) page.
+- When running older versions of OPenContent Services on Java 7 or lower, OC requires 256MB of PermGen space in the heap.  See the [OpenContent Memory Requirements](https://github.com/tsgrp/OpenContent/wiki/Installation-guide#memory-requirements) page.
 
 **Client Requirements**
 
