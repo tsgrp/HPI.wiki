@@ -86,131 +86,130 @@ Doc Viewer - HTML Viewer | 2.3 | Yes | Yes | Yes | Yes
 View Doc from Link<sup>1</sup> | 2.5 | Yes | Yes | Yes | Yes
 
 Notes:
-- <sup>1</sup> HPI has always had the ability to view documents using a stage link, but this feature was added to stream a document back directly outside of the HPI stage.
+- <sup>1</sup> OCMS has always had the ability to view documents using a stage link, but this feature was added to stream a document back directly outside of the stage.
 
 ### OCMS Actions
 
-Feature | Version | Documentum | Alfresco | Solr | HBase
---- | --- | --- | --- | --- | ---
-Acquire Workflow Task | 2.3 | Yes | Yes | No | Yes
-Add to Collection | 2.1 | Yes | Yes | No | Yes
-Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No | Yes
-Annotate | 2.1 | Yes | Yes | No | Yes
-Bulk Delete Attribute | 2.5 | Not Tested | Yes | N/A | Not Tested
-Bulk Properties | 2.1 | Yes | Yes | N/A | Yes
-Bulk Properties - Auto validation | 3.2 | Yes | Yes | N/A | Yes
-Bulk Upload <sup>2</sup>| 2.2 | Yes | Yes | N/A | Yes
-Bulk Upload - Box Integration | 3.0 | Yes | Yes | N/A | Yes
-Bulk Upload - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A | Not Tested
-Bulk Upload - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A | Not Tested
-Bulk Upload - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A | Not Tested
-Bulk Upload - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A | No
-Bulk Upload - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A | Not Tested
-Bulk Upload - Extension Whitelist | 3.1 | Yes | Yes | N/A | Yes
-Bulk Upload - Heads Up Indexing | 2.4 | Yes (only PDFs) <sup>10</sup>| Yes | N/A | Yes (only PDFs) <sup>10</sup>
-Bulk Upload - Lookup Similar Objects | 2.5 | Not Tested | Yes | N/A | Not Tested
-Bulk Upload - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A | Not Tested
-Bulk Upload - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Yes | N/A | Yes
-Bulk Upload - Process Required Tags | 2.5 | Yes | Yes | N/A | Yes
-Cancel Checkout | 2.1 | Yes | Yes | No | Yes
-Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Change Collection Visibility | 2.1 | Yes | Yes | No | Yes
-Checkin | 2.1 | Yes | Yes | N/A | Yes
-Checkin From Cloud Service <sup>11</sup> | 2.5 - OneDrive 3.0, - Google | OneDrive Only | Yes | N/A | Not Tested
-Checkout | 2.1 | Yes | Yes | N/A | Yes
-Checkout to Cloud Service <sup>11</sup> | 2.5 - OneDrive, 3.0 - Google | OneDrive Only | Yes | N/A | Not Tested
-Close Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A | Yes
-Combine PDF - save to repo | 2.5 | Yes | Yes | N/A | Yes
-Combine PDF - Generate PDF Renditions | 3.0 | Not Tested | Yes | N/A | Not Tested
-Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Complete Task | 2.5 | Yes | Yes | N/A | Yes
-Compare Documents (With WS Compare) | 3.2 | Yes | Yes | Yes | Yes
-Controlled Print | 3.2 | Yes | No | N/A | No
-Copy Text (Table View Only) | 3.1 | Yes | Yes | Yes | Yes
-Create Contentless Object | 2.5 | Not Tested | Not Tested | N/A | Yes
-Create Doc from Template | 2.4 | Yes | Yes | N/A | Not Tested 
-Create Folder | 2.1 | Yes | Yes | No | Yes
-Create Folder (Bulk from Spreadsheet) | 2.4 | Not Tested | Yes | N/A | Not Tested
-Create Folder (No Context) | 2.1 | Yes | Yes | No | Yes
-Create Related Form <sup>1</sup> | 2.1 | No | Yes | No | No
-Create Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Delegate Workflow Task | 2.3 | Yes | Yes | N/A | Yes
-Delegate Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Delete Document(s) | 2.1 | Yes | Yes | Yes (3.2) | Yes
-Document Notes<sup>8</sup> | 2.1 | Yes | Yes (2.4) | No | Yes
-Document Notes Security | 2.4 | No | Yes | No | No
-Download As Zip | 2.1 | Yes | Yes | Yes | Yes
-Download Document | 2.1 | Yes | Yes | Yes | Yes
-Export Folder | 2.2 | Yes | Yes | No | Yes
-Export Form Data | 2.3 | Yes | Yes | No | Yes
-Export Search Results to Excel | 2.1 | Yes | Yes | Yes | Yes
-Export Search Results to PDF | 3.2 | Yes | [No](https://github.com/tsgrp/HPI/issues/1891) | Not Tested | Yes
-Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes
-Finish Indexing | 2.5 | No | Yes | N/A | No
-Generate Contract | 2.4 | No | Yes | No | No
-Get Document Link<sup>9</sup> | 2.5 | Yes | Yes | N/A | Yes
-Get Document Link - Shortlink Support | 3.0 | No | No | N/A | Yes
-Impact Assessment | 3.2 | No | Yes | N/A | Not Tested
-Lock Document | 2.5 | No | Yes | N/A | No
-Manage Relationships | 2.3 | Yes | Not Tested | N/A | Not Tested
-Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes
-Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested
-Merge Folders (Service only, no UI) | 3.0 | No | Yes | N/A | No
-Merge Videos | 3.2 | Not Tested | Yes | N/A | Not Tested
-Move Document | 2.4 | Yes | Yes | N/A | No
-Move Documents | 3.2 | Yes | Not Tested | N/A | No
-Obsolete Document | 2.3 | No | Yes | No | Yes
-Open in New Tab | 3.0 | Yes | Yes | Yes | Yes
-Periodic Review | 2.3 | No | Yes | No | Yes
-Promote / Demote Doc (Bulk) | 2.3 | Yes | Yes | N/A | Yes
-Property Integrity Check | 2.4 | Yes | Yes | N/A | Yes
-Power Promote Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Redact Document (Permanent) | 2.3 | Yes | Yes | N/A | Yes
-Redact to a Copy <sup>14</sup> | 3.0 | Yes | Yes | N/A | Not Tested
-Redact Documents (From Search - Permanent or Copy) | 3.2 | Not Tested | Yes | N/A | Not Tested
-Redact Folder Documents (Permanent or Copy) | 3.2 | Not Tested | Yes | N/A | Not Tested
-Remove From Collection | 2.1 | Yes | Yes | No | Yes
-Required Documents / Tags | 2.5 | Yes | Yes | N/A | Yes
-Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Run Impact Assessment <sup>1</sup> | 2.0 | No | Worked only in HPI 2.0.  Has not been ported to 2.1+ | No | No
-Send Email | 2.1 | Yes | Yes (2.2) | No | Yes
-Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A | Yes
-Send Email - Email Templates | 3.0 | Yes | Not Tested | N/A | Not Tested
-Send Notification - Document | 2.1 | Yes | Yes | No | Yes
-Send to Docusign | 2.4 | Yes (return not yet implemented) | Yes | N/A | Yes (return not yet implemented)
-Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Yes
-Set Rendition (Request re-render) | 2.5 | No | Yes | N/A | Not Tested
-Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No | Not Tested
-Signature <sup>13</sup> | 2.5 | Yes | Yes | No | Yes
-Soft Delete Document | 3.0 | No | No | N/A | Yes
-Split PDF | 2.4 | No (See [1210](https://github.com/tsgrp/HPI/issues/1210)) | Yes | N/A | No (config issue?)
-Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
-Start Workflow | 2.1 | Yes | Yes | N/A | Yes
-Upload New Version<sup>4</sup> | 2.1 | Yes | Yes | N/A | Yes
-Upload Image as New Version<sup>12</sup> | 2.5 | Yes (3.0) | Yes | N/A | Yes (3.0)
-Unlock Document | 2.5 | No | Yes | N/A | No
-Unaquire Workflow Task<sup>7</sup> | 2.4 | Not Tested | Yes | N/A | Not Tested
-View All Documents | 2.2 | Yes | Yes | N/A | Yes
-View Document Audit | 2.3 (beta) | Yes | Yes (ocAudit Application only) | N/A | Yes
-View/Edit Properties | 2.1 | Yes | Yes | Yes (view) No (edit) | Yes
-View Folder Terms | 3.1 | Not Tested | Yes | N/A | Not Tested
-View Locations | 2.4 | Yes | Yes | N/A | Yes
-View Renditions | 2.4 | Yes | Yes | N/A | Yes
-View Versions | 2.1 | Yes | Yes | N/A | Yes
-View Versions - Compare Versions with Workshare Compare | 2.4 | Yes | Yes | N/A | Yes
-View Versions - Revert to Previous Version | 3.0 | Not Tested | Yes | N/A | Not Tested
-View Wizard Audit Events <sup>1</sup> | 2.2 | Yes | Yes | N/A | Yes
-View Wizard Workflow Status <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes
+Feature | Version | Documentum | Alfresco | Solr | HBase | Dynamo
+--- | --- | --- | --- | --- | --- | --
+Acquire Workflow Task | 2.3 | Yes | Yes | No | Yes | Yes?
+Add to Collection | 2.1 | Yes | Yes | No | Yes | Yes?
+Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No | Yes | Yes?
+Annotate | 2.1 | Yes | Yes | No | Yes | Yes
+Bulk Delete Attribute | 2.5 | Not Tested | Yes | N/A | Not Tested | Not Tested
+Bulk Properties | 2.1 | Yes | Yes | N/A | Yes | Yes
+Bulk Properties - Auto validation | 3.2 | Yes | Yes | N/A | Yes | Yes
+Bulk Upload <sup>2</sup>| 2.2 | Yes | Yes | N/A | Yes | Yes
+Bulk Upload - Box Integration | 3.0 | Yes | Yes | N/A | Yes | Yes
+Bulk Upload - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A | Not Tested | Not Tested
+Bulk Upload - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A | Not Tested | Not Tested
+Bulk Upload - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A | Not Tested | Not Tested
+Bulk Upload - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A | No | No
+Bulk Upload - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A | Not Tested | Not Tested
+Bulk Upload - Extension Whitelist | 3.1 | Yes | Yes | N/A | Yes | Yes
+Bulk Upload - Heads Up Indexing | 2.4 | Yes (only PDFs) <sup>10</sup>| Yes | N/A | Yes | Yes
+Bulk Upload - Lookup Similar Objects | 2.5 | Not Tested | Yes | N/A | Not Tested | Not Tested
+Bulk Upload - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A | Not Tested | Not Tested
+Bulk Upload - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Yes | N/A | Yes | Yes
+Bulk Upload - Process Required Tags | 2.5 | Yes | Yes | N/A | Yes | Yes
+Cancel Checkout | 2.1 | Yes | Yes | No | Yes | Yes
+Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Change Collection Visibility | 2.1 | Yes | Yes | No | Yes | Yes?
+Checkin | 2.1 | Yes | Yes | N/A | Yes | Yes?
+Checkin From Cloud Service <sup>11</sup> | 2.5 - OneDrive 3.0, - Google | OneDrive Only | Yes | N/A | Not Tested | Not Tested
+Checkout | 2.1 | Yes | Yes | N/A | Yes | Yes?
+Checkout to Cloud Service <sup>11</sup> | 2.5 - OneDrive, 3.0 - Google | OneDrive Only | Yes | N/A | Not Tested | Not Tested
+Close Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A | Yes | Yes
+Combine PDF - save to repo | 2.5 | Yes | Yes | N/A | Yes | Yes
+Combine PDF - Generate PDF Renditions | 3.0 | Not Tested | Yes | N/A | Not Tested | Not Tested
+Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Complete Task | 2.5 | Yes | Yes | N/A | Yes | Yes?
+Compare Documents (With WS Compare) | 3.2 | Yes | Yes | Yes | Yes | Yes
+Controlled Print | 3.2 | Yes | No | N/A | No | No
+Copy Text (Table View Only) | 3.1 | Yes | Yes | Yes | Yes | Yes
+Create Contentless Object | 2.5 | Not Tested | Not Tested | N/A | Yes | Yes
+Create Doc from Template | 2.4 | Yes | Yes | N/A | Not Tested | Not Tested
+Create Folder | 2.1 | Yes | Yes | No | Yes | Yes
+Create Folder (Bulk from Spreadsheet) | 2.4 | Not Tested | Yes | N/A | Not Tested | NOt Tested
+Create Folder (No Context) | 2.1 | Yes | Yes | No | Yes | Yes
+Create Related Form <sup>1</sup> | 2.1 | No | Yes | No | No | No
+Create Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Delegate Workflow Task | 2.3 | Yes | Yes | N/A | Yes | Yes?
+Delegate Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Delete Document(s) | 2.1 | Yes | Yes | Yes (3.2) | Yes | Yes
+Document Notes<sup>8</sup> | 2.1 | Yes | Yes (2.4) | No | Yes | Yes
+Document Notes Security | 2.4 | No | Yes | No | No | No
+Download As Zip | 2.1 | Yes | Yes | Yes | Yes | Yes
+Download Document | 2.1 | Yes | Yes | Yes | Yes | Yes
+Export Folder | 2.2 | Yes | Yes | No | Yes | Yes
+Export Form Data | 2.3 | Yes | Yes | No | Yes | No
+Export Search Results to Excel | 2.1 | Yes | Yes | Yes | Yes | Yes
+Export Search Results to PDF | 3.2 | Yes | Yes | Not Tested | Yes | Yes
+Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes | Yes
+Finish Indexing | 2.5 | No | Yes | N/A | No | No
+Generate Contract | 2.4 | No | Yes | No | No | No
+Get Document Link<sup>9</sup> | 2.5 | Yes | Yes | N/A | Yes | Yes
+Get Document Link - Shortlink Support | 3.0 | No | No | N/A | Yes | No
+Impact Assessment | 3.2 | No | Yes | N/A | Not Tested | Not Tested
+Lock Document | 2.5 | No | Yes | N/A | No | No
+Manage Relationships | 2.3 | Yes | Not Tested | N/A | Not Tested | Not Tested
+Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes | No
+Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested | NOt Tested
+Merge Folders (Service only, no UI) | 3.0 | No | Yes | N/A | No | No
+Merge Videos | 3.2 | Not Tested | Yes | N/A | Not Tested | Not Tested
+Move Document | 2.4 | Yes | Yes | N/A | No | No
+Move Documents | 3.2 | Yes | Not Tested | N/A | No | No
+Obsolete Document | 2.3 | No | Yes | No | Yes | No
+Open in New Tab | 3.0 | Yes | Yes | Yes | Yes | Yes
+Periodic Review | 2.3 | No | Yes | No | Yes | No
+Promote / Demote Doc (Bulk) | 2.3 | Yes | Yes | N/A | Yes | No
+Property Integrity Check | 2.4 | Yes | Yes | N/A | Yes | Yes
+Power Promote Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Redact Document (Permanent) | 2.3 | Yes | Yes | N/A | Yes | Yes
+Redact to a Copy <sup>14</sup> | 3.0 | Yes | Yes | N/A | Not Tested | Not Tested
+Redact Documents (From Search - Permanent or Copy) | 3.2 | Not Tested | Yes | N/A | Not Tested | Not Tested
+Redact Folder Documents (Permanent or Copy) | 3.2 | Not Tested | Yes | N/A | Not Tested | Not Tested
+Remove From Collection | 2.1 | Yes | Yes | No | Yes | Yes?
+Required Documents / Tags | 2.5 | Yes | Yes | N/A | Yes | Yes
+Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Send Email | 2.1 | Yes | Yes (2.2) | No | Yes | Yes
+Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A | Yes | Yes
+Send Email - Email Templates | 3.0 | Yes | Yes | N/A | Yes | Yes
+Send Notification - Document | 2.1 | Yes | Yes | No | Yes | Yes?
+Send to Docusign | 2.4 | Yes (return not yet implemented) | Yes | N/A | Yes (return not yet implemented) | Yes (return not yet implemented)
+Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Yes | Yes
+Set Rendition (Request re-render) | 2.5 | No | Yes | N/A | Not Tested | Not Tested
+Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No | Not Tested | Not Tested
+Signature <sup>13</sup> | 2.5 | Yes | Yes | No | Yes | Yes
+Soft Delete Document | 3.0 | No | No | N/A | Yes | No
+Split PDF | 2.4 | No (See [1210](https://github.com/tsgrp/HPI/issues/1210)) | Yes | N/A | No (config issue?) | Not Tested
+Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Start Workflow | 2.1 | Yes | Yes | N/A | Yes | Yes?
+Upload New Version<sup>4</sup> | 2.1 | Yes | Yes | N/A | Yes | No?
+Upload Image as New Version<sup>12</sup> | 2.5 | Yes (3.0) | Yes | N/A | Yes (3.0) | Not Tested
+Unlock Document | 2.5 | No | Yes | N/A | No | No
+Unaquire Workflow Task<sup>7</sup> | 2.4 | Not Tested | Yes | N/A | Not Tested | ???
+View All Documents | 2.2 | Yes | Yes | N/A | Yes | Yes
+View Document Audit | 2.3 (beta) | Yes | Yes (ocAudit Application only) | N/A | Yes | ???
+View/Edit Properties | 2.1 | Yes | Yes | Yes (view) No (edit) | Yes | Yes
+View Folder Terms | 3.1 | Not Tested | Yes | N/A | Not Tested | Not Tested
+View Locations | 2.4 | Yes | Yes | N/A | Yes | ???
+View Renditions | 2.4 | Yes | Yes | N/A | Yes | Yes?
+View Versions | 2.1 | Yes | Yes | N/A | Yes | Yes?
+View Versions - Compare Versions with Workshare Compare | 2.4 | Yes | Yes | N/A | Yes | Yes?
+View Versions - Revert to Previous Version | 3.0 | Not Tested | Yes | N/A | Not Tested | Not Tested
+View Wizard Audit Events <sup>1</sup> | 2.2 | Yes | Yes | N/A | Yes | No
+View Wizard Workflow Status <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 
 Notes:
-- <sup>1</sup> These tasks are Active Wizard or TSG Compliance Solution specific.  Lucene/Solr support of AW would be a major effort.  Hadoop support is planned for 2.4.
+- <sup>1</sup> These tasks are Active Wizard or TSG Compliance Solution specific.  Lucene/Solr support of AW would be a major effort.  Hadoop support was added in v2.4.
 - <sup>2</sup> Bulk Upload action replaces the old Add Documents action.
 - <sup>3</sup> These are experimental actions that are not fully developed.
 - <sup>4</sup> Action is deprecated and will be removed.
