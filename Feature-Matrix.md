@@ -8,7 +8,7 @@ This page details common OCMS features and the level of support for Documentum, 
 ## OCMS Feature Matrix
 
 ### Form Controls
-Feature | Version | Documentum | Alfresco | Solr | Hbase | DynamoDB
+Feature | Version | Documentum | Alfresco | Solr | Hbase | Dynamo
 --- | --- | --- | --- | --- | --- | ---
 AutoComplete | 2.1 | Yes | Yes | Yes | Yes | Yes
 Computed<sup>1</sup> | 2.1 | Yes | Yes | N/A | Yes | Yes
