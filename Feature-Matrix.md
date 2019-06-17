@@ -37,25 +37,25 @@ Notes:
 - <sup>4</sup> The Proximity Date field allows users to search on dates in proximity to today's date.  For example: dates within 2 weeks, or in the next 6 months.  This control is called ProximityDate*Search* to indicate this control type is only useful for search forms.
 
 ### OpenContent Search
-Feature | Version | Documentum | Alfresco | Solr | Hbase
---- | --- | --- | --- | --- | ---
-Table View | 2.1 | Yes | Yes | Yes | Yes
-Thumbnail View | 3.0 | No (need to integrate with thumbnail server) | Yes | No (need to create thumbnail service) | No (need to create thumbnail service)
-Search Facets | 2.4 | Yes (2.4) | Yes | Yes (2.4) | Yes (2.5)
-Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2) | Yes, via JDBC picklist impl (2.5)
-Full Text Search | 2.1 | Yes (searches full text, object_name and title) | Yes | Yes | Yes
-User Saved Search | 2.1 | Yes | Yes | Yes (2.5) | Yes
-Public Saved Search | 2.5 | Yes | Yes | Yes (2.5) | Yes
-Search on all versions | 2.1 | Yes | No<sup>1</sup> | N/A | Yes
-Limit Search Results | 2.2 | Yes | Yes | Yes (2.3) | Yes
-Advanced Search<sup>2</sup> | 2.4 | Yes | Yes | Not Tested | Not Tested
-Composite Type Searching | 2.5 | Not Tested | Yes | Not Tested | Not Tested
-Search Case Sensitive Mode | 3.0 | Yes | Yes | N/A | N/A
-Revert Columns to Admin Defaults<sup>3</sup> | 3.0 | Yes | Yes | Yes | Yes
-Revert Columns to Standard View<sup>4</sup> | 3.0 | Yes | Yes | Yes | Yes
+Feature | Version | Documentum | Alfresco | Solr | Hbase | Dynamo
+--- | --- | --- | --- | --- | --- | ---
+Table View | 2.1 | Yes | Yes | Yes | Yes | Yes
+Thumbnail View | 3.0 | No (need to integrate with thumbnail server) | Yes | No (need to create thumbnail service) | No (need to create thumbnail service) | No (need to create thumbnail service)
+Search Facets | 2.4 | Yes (2.4) | Yes | Yes (2.4) | Yes (2.5) | Yes
+Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2) | Yes, via JDBC picklist impl (2.5) | Not Tested
+Full Text Search | 2.1 | Yes | Yes | Yes | Yes | Yes
+User Saved Search | 2.1 | Yes | Yes | Yes (2.5) | Yes | Yes
+Public Saved Search | 2.5 | Yes | Yes | Yes (2.5) | Yes | Yes
+Search on all versions | 2.1 | Yes | No<sup>1</sup> | N/A | Yes | Yes?
+Limit Search Results | 2.2 | Yes | Yes | Yes (2.3) | Yes | Yes?
+Advanced Search<sup>2</sup> | 2.4 | Yes | Yes | Not Tested | Not Tested | ???
+Composite Type Searching | 2.5 | Not Tested | Yes | Not Tested | Not Tested | Not Tested
+Search Case Sensitive Mode | 3.0 | Yes | Yes | N/A | N/A | N/A
+Revert Columns to Admin Defaults<sup>3</sup> | 3.0 | Yes | Yes | Yes | Yes | Yes
+Revert Columns to Standard View<sup>4</sup> | 3.0 | Yes | Yes | Yes | Yes | Yes
 
 Notes:
-- <sup>1</sup> Although we have not implemented searching on all document versions for Alfresco, this is not an issue for the Compliance Solution module in the Active Wizard.  This is because every major version is a new node in the repository.  See [[TSG Compliance Solution]] for more information.
+- <sup>1</sup> Although we have not implemented searching on all document versions for Alfresco, this is not an issue for the TSG Compliance Solution.  This due to the Chain Versionable module, in which every version is a new node in the repository.  See [[TSG Compliance Solution]] for more information.
 - <sup>2</sup>The Advanced Search module allows users to search on attributes and choose whether the values are AND'ed or OR'd.  
 - <sup>3</sup> This option reverts the user's column preferences to the admin default settings.
 - <sup>4</sup> This option _temporarily_ shows columns in the admin default settings, but does not alter the user's preferences.
