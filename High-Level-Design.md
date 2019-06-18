@@ -12,8 +12,10 @@ OCMS is a JavaScript application based on Backbone.js and jQuery that runs in a 
 - [OpenAnnotateVideo](https://github.com/tsgrp/OpenAnnotateVideo)
 - [Active Wizard](https://github.com/tsgrp/ActiveWizard) 
 
+The client tier communicates to with OpenContent Services on the server tier via the REST web services API.
+
 ### Server Tier
-OCMS Communicates with OpenContent Services via Ajax requests within the browser.  OpenContent processes the request against the configured repository and then returns the appropriate result.  Most of the time, the result is JSON data, but can sometimes be other data (ex: viewing a document sends the document's content).
+Upon receiving the REST request from OCMS, OpenContent processes it against the configured repository and then returns the appropriate result.  Most of the time, the result is JSON data, but can sometimes be other data (ex: viewing a document sends the document's content).
 
 ## Client Environment
 OCMS does not require any other browser plugins such as Java or Flash.  See the [[Installation Requirements]] for more information.
