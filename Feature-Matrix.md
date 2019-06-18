@@ -46,9 +46,9 @@ Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2) | Yes, via JDBC picklis
 Full Text Search | 2.1 | Yes | Yes | Yes | Yes | Yes
 User Saved Search | 2.1 | Yes | Yes | Yes (2.5) | Yes | Yes
 Public Saved Search | 2.5 | Yes | Yes | Yes (2.5) | Yes | Yes
-Search on all versions | 2.1 | Yes | No<sup>1</sup> | N/A | Yes | Yes?
-Limit Search Results | 2.2 | Yes | Yes | Yes (2.3) | Yes | Yes?
-Advanced Search<sup>2</sup> | 2.4 | Yes | Yes | Not Tested | Not Tested | ???
+Search on all versions | 2.1 | Yes | No<sup>1</sup> | N/A | Yes | No
+Limit Search Results | 2.2 | Yes | Yes | Yes (2.3) | Yes | Not Tested
+Advanced Search<sup>2</sup> | 2.4 | Yes | Yes | Not Tested | Not Tested | Not Tested
 Composite Type Searching | 2.5 | Not Tested | Yes | Not Tested | Not Tested | Not Tested
 Search Case Sensitive Mode | 3.0 | Yes | Yes | N/A | N/A | N/A
 Revert Columns to Admin Defaults<sup>3</sup> | 3.0 | Yes | Yes | Yes | Yes | Yes
@@ -72,13 +72,13 @@ Feature | Version | Documentum | Alfresco | HBase | Dynamo
 Export Native Content | 2.2 | Yes | Yes | Yes | Yes
 Folder Tags | 2.1 | Yes | Yes (2.2) | Yes | Yes
 Query-based Relationships | 2.2 | Yes | Yes | Yes | Yes
-Relation-based Relationships | 2.1 | Yes | Yes | Yes | Yes?
+Relation-based Relationships | 2.1 | Yes | Yes | Yes | No
 Show Annotated PDF | 2.1 | Yes | Yes | Yes | Yes
 View All Documents | 2.2 | Yes | Yes | Yes | Yes
 View All Documents - Configure Query | 3.2 | Not Tested | Yes | Not Tested | Not Tested
 Doc Viewer - PDF.js | 2.3 | Yes | Yes | Yes | Yes
 Doc Viewer - OpenAnnotate | 2.5 | Yes | Yes | Yes | Yes
-Doc Viewer - OpenAnnotateVideo | 3.0 | No | Yes | No | Yes?
+Doc Viewer - OpenAnnotateVideo | 3.0 | Not Tested | Yes | Not Tested | Yes
 Doc Viewer - Video.js | 2.3 | Yes | Yes | Yes | Yes
 Doc Viewer - Image Viewer | 2.3 | Yes | Yes | Yes | Yes
 Doc Viewer - Image View with manipulation controls | 2.5 | Yes | Yes | Yes | Yes
@@ -92,9 +92,9 @@ Notes:
 
 Feature | Version | Documentum | Alfresco | Solr | HBase | Dynamo
 --- | --- | --- | --- | --- | --- | --
-Acquire Workflow Task | 2.3 | Yes | Yes | No | Yes | Yes?
-Add to Collection | 2.1 | Yes | Yes | No | Yes | Yes?
-Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No | Yes | Yes?
+Acquire Workflow Task | 2.3 | Yes | Yes | No | Yes | Not Tested
+Add to Collection | 2.1 | Yes | Yes | No | Yes | Not Tested
+Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No | Yes | Not Tested
 Annotate | 2.1 | Yes | Yes | No | Yes | Yes
 Bulk Delete Attribute | 2.5 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Bulk Properties | 2.1 | Yes | Yes | N/A | Yes | Yes
@@ -112,21 +112,21 @@ Bulk Upload - Lookup Similar Objects | 2.5 | Not Tested | Yes | N/A | Not Tested
 Bulk Upload - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A | Not Tested | Not Tested
 Bulk Upload - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Yes | N/A | Yes | Yes
 Bulk Upload - Process Required Tags | 2.5 | Yes | Yes | N/A | Yes | Yes
-Cancel Checkout | 2.1 | Yes | Yes | No | Yes | Yes
+Cancel Checkout | 2.1 | Yes | Yes | No | Yes | No<sup>15</sup>
 Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
-Change Collection Visibility | 2.1 | Yes | Yes | No | Yes | Yes?
-Checkin | 2.1 | Yes | Yes | N/A | Yes | Yes?
-Checkin From Cloud Service <sup>11</sup> | 2.5 - OneDrive 3.0, - Google | OneDrive Only | Yes | N/A | Not Tested | Not Tested
-Checkout | 2.1 | Yes | Yes | N/A | Yes | Yes?
-Checkout to Cloud Service <sup>11</sup> | 2.5 - OneDrive, 3.0 - Google | OneDrive Only | Yes | N/A | Not Tested | Not Tested
+Change Collection Visibility | 2.1 | Yes | Yes | No | Yes | No
+Checkin | 2.1 | Yes | Yes | N/A | Yes | No<sup>15</sup>
+Checkin From Cloud Service <sup>11</sup> | 2.5 - OneDrive 3.0, - Google | OneDrive Only | Yes | N/A | Not Tested | No<sup>15</sup>
+Checkout | 2.1 | Yes | Yes | N/A | Yes | No<sup>15</sup>
+Checkout to Cloud Service <sup>11</sup> | 2.5 - OneDrive, 3.0 - Google | OneDrive Only | Yes | N/A | Not Tested | No<sup>15</sup>
 Close Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Combine PDF (Advanced) <sup>5</sup> | 2.2 | Yes | Yes | N/A | Yes | Yes
 Combine PDF - save to repo | 2.5 | Yes | Yes | N/A | Yes | Yes
 Combine PDF - Generate PDF Renditions | 3.0 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Complete Wizard Approval Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
-Complete Task | 2.5 | Yes | Yes | N/A | Yes | Yes?
+Complete Task | 2.5 | Yes | Yes | N/A | Yes | Not Tested
 Compare Documents (With WS Compare) | 3.2 | Yes | Yes | Yes | Yes | Yes
 Controlled Print | 3.2 | Yes | No | N/A | No | No
 Copy Text (Table View Only) | 3.1 | Yes | Yes | Yes | Yes | Yes
@@ -138,7 +138,7 @@ Create Folder (No Context) | 2.1 | Yes | Yes | No | Yes | Yes
 Create Related Form <sup>1</sup> | 2.1 | No | Yes | No | No | No
 Create Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
-Delegate Workflow Task | 2.3 | Yes | Yes | N/A | Yes | Yes?
+Delegate Workflow Task | 2.3 | Yes | Yes | N/A | Yes | Not Tested
 Delegate Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Delete Document(s) | 2.1 | Yes | Yes | Yes (3.2) | Yes | Yes
 Document Notes<sup>8</sup> | 2.1 | Yes | Yes (2.4) | No | Yes | Yes
@@ -174,13 +174,13 @@ Redact Document (Permanent) | 2.3 | Yes | Yes | N/A | Yes | Yes
 Redact to a Copy <sup>14</sup> | 3.0 | Yes | Yes | N/A | Not Tested | Not Tested
 Redact Documents (From Search - Permanent or Copy) | 3.2 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Redact Folder Documents (Permanent or Copy) | 3.2 | Not Tested | Yes | N/A | Not Tested | Not Tested
-Remove From Collection | 2.1 | Yes | Yes | No | Yes | Yes?
+Remove From Collection | 2.1 | Yes | Yes | No | Yes | Not Tested
 Required Documents / Tags | 2.5 | Yes | Yes | N/A | Yes | Yes
 Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Send Email | 2.1 | Yes | Yes (2.2) | No | Yes | Yes
 Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A | Yes | Yes
 Send Email - Email Templates | 3.0 | Yes | Yes | N/A | Yes | Yes
-Send Notification - Document | 2.1 | Yes | Yes | No | Yes | Yes?
+Send Notification - Document | 2.1 | Yes | Yes | No | Yes | Not Tested
 Send to Docusign | 2.4 | Yes (return not yet implemented) | Yes | N/A | Yes (return not yet implemented) | Yes (return not yet implemented)
 Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Yes | Yes
@@ -191,19 +191,19 @@ Soft Delete Document | 3.0 | No | No | N/A | Yes | No
 Split PDF | 2.4 | No (See [1210](https://github.com/tsgrp/HPI/issues/1210)) | Yes | N/A | No (config issue?) | Not Tested
 Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
-Start Workflow | 2.1 | Yes | Yes | N/A | Yes | Yes?
-Upload New Version<sup>4</sup> | 2.1 | Yes | Yes | N/A | Yes | No?
+Start Workflow | 2.1 | Yes | Yes | N/A | Yes | Not Tested
+Upload New Version<sup>4</sup> | 2.1 | Yes | Yes | N/A | Yes | No
 Upload Image as New Version<sup>12</sup> | 2.5 | Yes (3.0) | Yes | N/A | Yes (3.0) | Not Tested
 Unlock Document | 2.5 | No | Yes | N/A | No | No
-Unaquire Workflow Task<sup>7</sup> | 2.4 | Not Tested | Yes | N/A | Not Tested | ???
+Unaquire Workflow Task<sup>7</sup> | 2.4 | Not Tested | Yes | N/A | Not Tested | Not Tested
 View All Documents | 2.2 | Yes | Yes | N/A | Yes | Yes
-View Document Audit | 2.3 (beta) | Yes | Yes (ocAudit Application only) | N/A | Yes | ???
+View Document Audit | 2.3 | Yes | Yes (ocAudit Application only) | N/A | Yes | Not Tested
 View/Edit Properties | 2.1 | Yes | Yes | Yes (view) No (edit) | Yes | Yes
 View Folder Terms | 3.1 | Not Tested | Yes | N/A | Not Tested | Not Tested
-View Locations | 2.4 | Yes | Yes | N/A | Yes | ???
-View Renditions | 2.4 | Yes | Yes | N/A | Yes | Yes?
-View Versions | 2.1 | Yes | Yes | N/A | Yes | Yes?
-View Versions - Compare Versions with Workshare Compare | 2.4 | Yes | Yes | N/A | Yes | Yes?
+View Locations | 2.4 | Yes | Yes | N/A | Yes | No
+View Renditions | 2.4 | Yes | Yes | N/A | Yes | Yes
+View Versions | 2.1 | Yes | Yes | N/A | Yes | No
+View Versions - Compare Versions with Workshare Compare | 2.4 | Yes | Yes | N/A | Yes | No<sup>15</sup>
 View Versions - Revert to Previous Version | 3.0 | Not Tested | Yes | N/A | Not Tested | Not Tested
 View Wizard Audit Events <sup>1</sup> | 2.2 | Yes | Yes | N/A | Yes | No
 View Wizard Workflow Status <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
@@ -225,12 +225,13 @@ Notes:
 - <sup>12</sup> This action is used by the image viewer to save a manipulated image back to the repo as a new version.
 - <sup>13</sup> This action is used by OpenAnnotate's signature mode.  This action only works if the document has a PDF rendition.
 - <sup>14</sup> In a role based redact, the object is updated with the redacted content and the original is copied to a separate object as a child document.  The redact to a copy action is the opposite - the redacted content is a new object as a child of the original document.
+- <sup>15</sup> The DynamoDB implementation does not yet support document versions.  Once this is added, these actions should all work since the underlying code is repository agnostic.
 
 ### OpenContent Dashboard
 Feature | Version | Documentum | Alfresco | Solr | Hbase | Dynamo
 --- | --- | --- | --- | --- | --- | ---
 Saved Search (Admin) | 2.1 | Yes | Yes | Yes | Yes | Yes
-Inbox | 2.1 | Yes | Yes | N/A | Yes | Yes?
+Inbox | 2.1 | Yes | Yes | N/A | Yes | Not Tested
 Active Wizard Inbox | 2.1 | Yes | No | N/A | Yes | No
 Recent Objects | 2.2 | Yes | Yes | Not Tested | Yes | Yes
 Dashboard tabs | 3.0 | Yes | Yes | Yes | Yes | Yes
@@ -256,7 +257,7 @@ The indexer can be launched from a saved search dashlet.  The interface side of 
 
 Feature | Version | Documentum | Alfresco | Hbase | Dynamo
 --- | --- | --- | --- | --- | ---
-OCMS Indexer | 2.5 | Yes | Yes | Yes | ???
+OCMS Indexer | 2.5 | Yes | Yes | Yes | Not Tested
 Support for Multiple Document Types | 3.0 | Not Tested | Yes | Not Tested | Not Tested
 Double Click to Add Value - Text and Date fields | 3.2 | Not Tested | Yes | Not Tested | Not Tested
 
@@ -283,7 +284,7 @@ Feature | Version | Documentum | Alfresco | Solr | HBase | Dynamo
 --- | --- | --- | --- | --- | --- | --
 Add or Update OC License | 3.0 | Yes | Yes | Yes | Yes | Yes
 Attribute Driven Security | 2.5 | No | No | No | Yes | No
-Attribute Encryption at Rest<sup>1</sup> | 2.5 | N/A (vendor supported) | N/A (vendor supported) | No | Yes | ??? (Ask Christine)
+Attribute Encryption at Rest<sup>1</sup> | 2.5 | N/A (vendor supported) | N/A (vendor supported) | No | Yes | N/A (vendor supported)
 Config Archiver | 3.0 | Yes | Yes | No | Yes | Yes
 Custom Header Links | 2.4 | Yes | Yes | Yes | Yes | Yes
 Custom Header Link Icons | 2.5 | Yes | Yes | Yes | Yes | Yes
@@ -292,8 +293,8 @@ Group Admin | 2.4 | No | No | No | Yes | No
 HotDocs Integration | 2.4 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Non-Mandatory Aspects | 3.0 | No | Yes | N/A | N/A | N/A
 Picklist - Simple (Admin defined adhoc) | 2.4 | Yes | Yes | Yes | Yes | Yes
-Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | Yes (via JDBC) | Yes (via JDBC) | No?
-Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)| Yes (need to write endpoint code) | Yes (need to write endpoint code)?
+Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | Yes (via JDBC) | Yes (via JDBC) | Not Tested
+Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)| Yes (need to write endpoint code) | Yes (need to write endpoint code)
 Picklist - Data Dictionary | 2.1 | No | Yes | No | No | No
 Tour (Search) | 2.5 | Yes | Yes | Yes | Yes | Yes
 Tour (Stage) | 2.5 | Yes | Yes | Yes | Yes | Yes
@@ -305,7 +306,7 @@ Notes:
 ### Other Search Features
 Feature | Version | Documentum | Alfresco | Solr | HBase | Dynamo
 --- | --- | --- | --- | --- | --- | ---
-Admin Search tool | 2.5 | Yes | Yes | Yes | Yes | Not Tested?
+Admin Search tool | 2.5 | Yes | Yes | Yes | Yes | Not Tested
 Admin Search Tool - Passthrough SQL Query | 3.0 | No | Yes | N/A | N/A | N/A
 Admin Search Tool - Direct SQL | 3.0 | No | Yes | N/A | N/A | N/A
 Client Side Faceting | 2.4 | Yes | Yes | Yes | Yes | Yes
@@ -321,15 +322,15 @@ Notes:
 ### Other Stage Features
 Feature | Version | Documentum | Alfresco | Solr | HBase | Dynamo
 --- | --- | --- | --- | --- | --- | ---
-MSG Email Processing Upon Import - [see here](https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | Yes | Yes?
+MSG Email Processing Upon Import - [see here](https://github.com/tsgrp/hpi/wiki/Processing-Outlook-MSG-Files) | 2.1 | Yes | Yes (2.2) | N/A | Yes | Not Tested
 Tag Tracking Folders | 2.4 | No | Yes | N/A | No | No
 
 ### Other Non-Active Wizard Activiti Workflow Features
 Feature | Version | Documentum | Alfresco | HBase | Dynamo
 --- | --- | --- | --- | --- | ---
-Process non-active wizard tasks in OCMS for any Activiti template | 2.5 | Yes | Yes | Yes | Yes?
-Send task emails | 2.5 | Yes | Yes | Yes | Yes?
-Send workflow finished or aborted email | 2.5 | Yes | Yes | Yes | Yes?
+Process non-active wizard tasks in OCMS for any Activiti template | 2.5 | Yes | Yes | Yes | Not Tested
+Send task emails | 2.5 | Yes | Yes | Yes | Not Tested
+Send workflow finished or aborted email | 2.5 | Yes | Yes | Yes | Not Tested
 
 ### Localization
 Localization support was added in v2.4.  OCMS Admin is English only, but does have some localizations. The following languages have been added:
