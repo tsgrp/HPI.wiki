@@ -3,19 +3,23 @@ TSG's OpenContent Management Suite (OCMS)  is a user-facing application that con
 
 ## Technology and Architecture
 
-![High Level Design](https://raw.githubusercontent.com/tsgrp/HPI/master/wiki-images/ocms-hl-arch-3.0.png)
+![High Level Design](https://raw.githubusercontent.com/tsgrp/HPI/master/wiki-images/ocms-hl-arch-3.2.png)
 
 ### Client Tier
-OCMS is a JavaScript application based on Backbone.js and jQuery that runs in a web browser.  Front end styling is relies on Twitter Bootstrap.  The [Active Wizard](https://github.com/tsgrp/ActiveWizard) exists as a module within OCMS. 
+OCMS is a JavaScript application based on Backbone.js and jQuery that runs in a web browser.  Front end styling is relies on Twitter Bootstrap.  OCMS also integrates a number of other TSG products:
+
+- [OpenAnnotate](https://github.com/tsgrp/OpenAnnotate) (Can also be deployed standalone, outside of OCMS)
+- [OpenAnnotateVideo](https://github.com/tsgrp/OpenAnnotateVideo)
+- [Active Wizard](https://github.com/tsgrp/ActiveWizard) 
 
 ### Server Tier
-OCMS Communicates with OpenContent Services via Ajax requests within the browser.  OpenContent processes the request against the configured repository and then returns the appropriate result.  Most of the time, the result is JSON data, but can sometimes be other data (ex: viewing a document sends the document's contents).
+OCMS Communicates with OpenContent Services via Ajax requests within the browser.  OpenContent processes the request against the configured repository and then returns the appropriate result.  Most of the time, the result is JSON data, but can sometimes be other data (ex: viewing a document sends the document's content).
 
 ## Client Environment
 OCMS does not require any other browser plugins such as Java or Flash.  See the [[Installation Requirements]] for more information.
 
 ## Server Environment
-OCMS can be run in a number of ways on the server.
+OCMS can be run in a number of ways on the server:
 
 ### Application Server
 OCMS can be deployed as an `hpi.war` file and then run on any J2EE compliant application server.  This includes servers like Apache Tomcat and Oracle WebLogic.  If Single Sign-on (SSO) is being used, you must run on an Application Server.
