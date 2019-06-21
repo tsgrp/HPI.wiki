@@ -63,7 +63,7 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Installing SSL]]
 
-### HPI Features
+### OCMS Features
 
 [[Picklists]]
 
@@ -109,7 +109,9 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Workflow Form Configuration]]
 
-## HPI Developer Documentation
+[[Controlled Print]]
+
+## Developer Documentation
 
 [README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
 
