@@ -26,3 +26,13 @@ Create an autonumber object to hold the next controlled print number.  This obje
 Note - as of the 3.2 release, other repositories are supported upon client request.
 
 ## OCMS Configuration
+
+- OTC: Add the Controlled Print Audit object type
+- Form Config: Add a form to create a controlled print audit object.  This is up to your project, but here are some example settings:
+  - Controlled Print Reference Number (required) - typically a freeform textbox since this value is usually generated in another system
+  - Controlled Print Requestor (required) - could be a picklist or freeform textbox
+  - Print Comments (optional) - ask the user to comment on the print reason
+- Search Config: Add the controlled print action to the group actions section of your target type to controlled print
+  - Choose the audit form you configured in the prior step
+  - Enter the appropriate folder paths based on the folders set up in the repository
+- Trac Config (optional) - add a new trac to give (certain?) users the ability to search and view controlled print audit events.  See Release1 and Edge1 environments for an example. 
