@@ -10,7 +10,7 @@ Ensure that the latest dar is deployed to the target repository.  The following 
 - `ocms_ctrl_print_audit`
 
 ### Folders
-Two repository folders are required.  Set permissions such that any user that can execute a controlled print has write access to these folders.  
+Two repository folders are required:
 
 - **Temp folder** - temporarily stores the combined PDF in the repository.
   - Example location: `/hpi/Controlled Print/Temp`
