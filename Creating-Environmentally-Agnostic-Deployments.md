@@ -23,6 +23,27 @@ Some notes:
 1. If you are using OpenAnnotate, the OpenAnnotate URL must be located on the same server and port as HPI.  If this is not the case, then at the current time (Jan 2017), you must generate a new war file per environment.  It is recommended to run HPI and OA on the same server and port.
 1. If you are building against Documentum, by default OC will attempt to connect to the Data Dictionary repository.  This is most likely what you want, so if that's the case, HPI does not need to specify a repository to connect to. 
 
+### An externally configurable `hpi.war`
+The purpose of this is to configure properties (like the ones above) externally (on the tomcat) so that you can easily move the hpi.war across environments without having to modify environment specific properties on the war itself. In order to do this, you must:
+
+1. Create a file hpi-overrides.properties in your tomcat's shared/classes folder (from the properties setup above) and add values for each of the properties that we are injecting.
+       * If you don't have the shared/classes folder in your tomcat, create it. Take a look at [the External Properties wiki](https://github.com/tsgrp/OpenContent/wiki/External-Properties) on how to set this up. 
+
+Somethings to note: 
+1. All URLs in your overrides file should be relative to the base url. For example, openAnnotateURL should be `openAnnotateURL=/OpenAnnotate`, not `openAnnotateURL=myEnv:8080/OpenAnnotate`. If a fully qualified URL is needed, it will create it for you and strip out any chars that aren't digits, words or `/`. Therefore if you have a `:` it will sanitize it. Below is an example hpi-overrides.properties file. 
+```
+appRoot=/hpi/
+
+shareUrl=/share
+
+serviceUrlRoot=/alfresco/OpenContent
+
+openAnnotateURL=/OpenAnnotate
+
+openAnnotateVideoURL=/OpenAnnotateVideo
+```
+2. If you have hpi-overrides.properties in your OpenContent webapp classpath, it will take priority over the one in shared/classes directory in tomcat. 
+
 ## OpenContent
 See: https://github.com/tsgrp/OpenContent/wiki/External-Properties
 
