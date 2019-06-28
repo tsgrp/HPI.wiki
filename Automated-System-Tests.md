@@ -3,29 +3,32 @@ OCMS utilizes a tool called [Ranorex](http://www.ranorex.com/) for automated sys
 ## Automated System Test Setup
 
 ### Test Cases
-The following test cases exist (As of July 2018) in OCMS's system test case suite:
+The following test cases exist (As of June 2019) in OCMS's system test case suite.
 
 Test Case | Chrome | Firefox | IE11
 --- | --- | --- | ---
-Config Archiver | X | -- | --
-Login and Logout | X | X | X
-Dashboard | X | X | X
 Collections | X | X | X
-Create Folder and Add Docs | X | X | X
-View and Edit Properties | X | X | X
-Search | X | X | X
 Combine PDF | X | X | X
+Config Archiver | X | -- | --
+Create Folder and Add Docs | X | X | X
+Dashboard | X | X | X
 Edit Document | X | X | X
-Folder Notes | X | X | X
-Send Email | X | X | X
 Export Folder | X | X | X
+Folder Notes | X | X | X
+Login and Logout | X | X | X
+OpenAnnotate | X | X | X
+Search | X | X | X
+Send Email | X | X | X
+Simple Workflow | X | X | X
+View and Edit Properties | X | X | X
 
 **Notes** 
 
-Search Test Case Includes
-- Full Text Search
-- Attribute Search
-- Saved Search
+- Currently Firefox testing is disabled until Ranorex can be upgraded.  Newer versions of FireFox are not compatible with our version of Ranorex
+- Search Test Case Includes
+  - Full Text Search
+  - Attribute Search
+  - Saved Search
 
 ### Test Schedule
 All tests run once a week.
