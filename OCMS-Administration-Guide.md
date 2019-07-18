@@ -7,7 +7,7 @@ Login to OCMS as an Administrator.  Navigate to the admin and visit the followin
 Upon entering the admin, you will automatically be taken to this config.  Fill out the sections as directed.  Be sure to configure `hpi_administrators` as an allowed group to the OCMS Admin.  Other groups can be added as well depending on your security settings.
 
 ### Object Type Config
-Add all types that will be used in OCMS.  Configure labels and other settings as needed.  Types must be added to the Object Type config before continuing. 
+Add all types that will be used in OCMS.  Configure labels, filters, and more as needed.  Types must be added to the Object Type config before continuing. 
 
 **Notes:**
 
@@ -15,6 +15,9 @@ Add all types that will be used in OCMS.  Configure labels and other settings as
 - Be sure to configure any container types as having `Container` set to `true`.  Common types that require this setting:
   - Any folder types
   - Active Wizard Page Set Instance (Form Instance) object and any subtypes
+- Available filters include User Display Name, Date, Date Time, Time, Content Size, Mimetype, and Picklist.
+  - Date and Date Time filters will honor the application config date format.
+  - Picklist filtered values will utilize a single picklist named "OTCFilterPicklist" to filter the value. If the value is not found in the picklist, displays the original value. See https://github.com/tsgrp/HPI/issues/1904 for more information.
 
 ### Other single-file configs
 The following config sections are only set up once per OCMS installation.  Navigate to the following tabs to configure:
