@@ -17,7 +17,7 @@ Add all types that will be used in OCMS.  Configure labels, filters, and more as
   - Active Wizard Page Set Instance (Form Instance) object and any subtypes
 - Available filters include User Display Name, Date, Date Time, Time, Content Size, Mimetype, and Picklist.
   - Date and Date Time filters will honor the application config date format.
-  - Picklist filtered values will utilize a single picklist named "OTCFilterPicklist" to filter the value. If the value is not found in the picklist, displays the original value. See https://github.com/tsgrp/HPI/issues/1904 for more information.
+  - Picklist filtered values will utilize a single picklist named "OTCFilterPicklist" to filter the value. If the value is not found in the picklist, displays the original value. For example, if you configure the "Picklist" filter on the "objectTypeReadOnly" property, you would be able to format "dm_document" as Document or "tsg:qualityDocument" as "Quality Document" for the end user to see when they are searching, viewing properties, etc. See https://github.com/tsgrp/HPI/issues/1904 for more information.
 
 ### Other single-file configs
 The following config sections are only set up once per OCMS installation.  Navigate to the following tabs to configure:
