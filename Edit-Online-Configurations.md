@@ -1,8 +1,22 @@
-HPI has the capability to edit documents online leveraging either the Google Drive or Microsoft OneDrive cloud solutions. In order to enable this functionality, you must have the **checkoutToCloudService** and **checkinFromCloudService** document actions configured in your trac's DocViewer stage actions.
+OCMS has the capability to edit documents online leveraging either the Google Drive or Microsoft OneDrive cloud solutions. In order to enable this functionality, you must have the **checkoutToCloudService** and **checkinFromCloudService** document actions configured in your trac's DocViewer stage actions.
 
 The configs for these actions will require you to specify either Google Drive or OneDrive as your cloud solution of choice.
 
-Once your cloud solution has been chosen, the following steps must be completed in order to integrate your selected cloud solution with HPI:
+Once your cloud solution has been chosen, the following steps must be completed in order to integrate your selected cloud solution with OCMS:
+
+## Microsoft OneDrive
+1. Navigate to the [Azure Portal](https://portal.azure.com) and login.
+1. Search for `App registrations`
+1. Create a new App Registration
+1. Select the Authentication section
+    - Set up Redirect url(s) (example: https://my.organization.com/ocms/dummy/path).
+      - Note that for development, a redirect URL starting with `http://localhost` is acceptable.  All other URLs must start with `https://`.
+      - For TSG's demo application, all demo environments are configured as well as `http://localhost:8080/ocms/dummy/path`
+    - Under 'Implicit grant', ensure the `Access tokens` is checked
+1. Select the API Permissions section.  Ensure the following permissions are granted:
+    - Microsoft Graph: Files.ReadWrite, Files.ReadWrite.All, User.Read
+    - Admin Consent Required - no for all
+1. After saving all changes, navigate back to the Overview page and copy the `Application (client) ID`.  This will be needed in the OCMS admin (see below).
 
 ## Google Drive
 
@@ -37,6 +51,13 @@ Reference: https://developers.google.com/identity/protocols/OAuth2UserAgent
 * Lastly, select the cancelCheckout action from the list of available action, choose Google Drive as the Cloud Service and input the Client ID in to the GoogleDrive Client ID field.
 * Save the config.
 
-## Microsoft OneDrive
+## Configure Action in OCMS
+### (CheckoutToCloudService, CheckinFromCloudService, CancelCheckout)
+1. Select the action.
+1. In the `Edit Online With` slider, choose "Office Online" or "Google Drive"
+1. For Office online, Enter the Client ID and the Redirect URL from the newly registered Application.
+    - Set 'Give Edit Ability' Slider depending on whether you want Share Permissions in OneDrive to be automatically sent to any users with Write Permission on that Document.
+    - If Give Edit Ability Slider is set to true, there will be another slider setting whether to send an email to all users with Write permission on the document any time it is checked out to OneDrive. If set to false, the document will simply show up in those users' Shared Folder on OneDrive.
+1. For Google Drive, enter the Application ID and choose "Alfresco".  Other repositories can be supported upon client request.
+1. Click Save Config.
 
-Refer to: https://github.com/tsgrp/HPI/wiki/Edit-in-OneDrive-Action-Setup
