@@ -1,4 +1,11 @@
-There has been a new route within OCMS that an external application can hit that will auto-launch a contextless action. With actions like Bulk Upload, you are able to pre-select the object type and auto fill properties that are passed in the URL. 
+There has been a new route within OCMS that an external application can hit that will auto-launch a contextless action. With actions like Bulk Upload, you are able to pre-select the object type and auto fill properties that are passed in the URL.
+
+## Recommendations for configuring this Bulk Upload Contextless Action
+In admin, you can configure the modal to do a number of things. 
+It is recommended that your modal is configured like the following: 
+* modalSize: Extra Large - this way when your action pops up, it takes up the whole thing
+* keyboard: Disallow - this way you cannot hit the esc key and close out of the modal
+* modalBackdrop: Static - this way you cannot click outside the modal to close the modal 
 
 ## Setting up the syntax of the URL 
 To access the header action, the url must look like so: `{applicationRootURL}/ocms/contextlessAction/{actionId}`
@@ -22,11 +29,6 @@ Depending on the browser, the amount of characters in a URL are limited. Therefo
 * Internet Explorer: 2047 chars
 * Chrome: ~7500 chars
 
-### Recommendations for configuring this Bulk Upload Contextless Action
-In admin, you can configure the modal to do a number of things. 
-It is recommended that your modal is configured like the following: 
-* modalSize: Extra Large - this way when your action pops up, it takes up the whole thing
-* keyboard: Disallow - this way you cannot hit the esc key and close out of the modal
-* modalBackdrop: Static - this way you cannot click outside the modal to close the modal
+
 
  
