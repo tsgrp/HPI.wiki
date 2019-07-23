@@ -24,13 +24,13 @@ Reference: https://developers.google.com/identity/protocols/OAuth2UserAgent
 
 1. Create a Google Project:
 
-* Access the following link: https://console.developers.google.com/apis/library 
+* Access the following link: https://console.developers.google.com/apis/dashboard
 * If not already, sign-in to your Google Drive account associated with your HPI application.
 * Click on 'Select a Project' and create a new project from the menu that appears.
 
 2. Enable Drive within your newly created Google Project:
 
-* Navigate back to the Google API Library: https://console.developers.google.com/apis/library
+* Navigate back to the Google API Library
 * From the list of Google APIs, choose 'Google Drive API.'
 * Click 'Enable' on the menu screen that appears.
 
