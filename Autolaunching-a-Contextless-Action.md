@@ -1,28 +1,29 @@
-There has been a new route within OCMS that an external application can hit that will auto-launch a contextless action. With actions like Bulk Upload, you are able to pre-select the object type and auto fill properties that are passed in the URL.
+OCMS has a route that allows an external application to auto-launch any contextless action configured for the application.  
 
 ## Recommendations for configuring this Bulk Upload Contextless Action
 In admin, you can configure the modal to do a number of things. 
 It is recommended that your modal is configured like the following: 
-* modalSize: Extra Large - this way when your action pops up, it takes up the whole thing
-* keyboard: Disallow - this way you cannot hit the esc key and close out of the modal
-* modalBackdrop: Static - this way you cannot click outside the modal to close the modal 
+* modalSize: Extra Large - this configuration allows the modal to use up most of the page
+* keyboard: Disallow - this configuration prevents the modal from being closed with the ESC key
+* modalBackdrop: Static - this configuration prevents clicking outside the modal and closing it
 
 ## Setting up the syntax of the URL 
-To access the header action, the url must look like so: `{applicationRootURL}/ocms/contextlessAction/{actionId}`
+To access the header action, the url must look like this: `{applicationRootURL}/{applicationRoot}/contextlessAction/{actionId}`
 
 ## Info on using Autolaunch specifically for Bulk Upload
 ### URL Format
 
-* To launch the action:` {applicationRootURL}/ocms/contextlessAction/BulkUpload`
-* To preselect the object type:  `{applicationRootURL}/ocms/contextlessAction/BulkUpload?objectType={objectTypeId}`
+* To launch the action:` {applicationRootURL}/{applicationRoot}/contextlessAction/BulkUpload`
+* To preselect the object type:  `{applicationRootURL}/{applicationRoot}/contextlessAction/BulkUpload?objectType={objectTypeId}`
 * To configure properties: 
 
 `{applicationRootURL}/ocms/contextlessAction/BulkUpload?oc_property[]={propertyIdToConfigure}~:~{propertyValue}`
 
-If your value has multiple tags, continue to add values beginning with ~:~. For example: 
-`oc_property[]=folderTags~:~tag1~:~tag2`
+If your property has multiple values, continue to add values beginning with ~:~.
+e.g. `oc_property[]={propertyIdToConfigure}~:~{propertyValue}~:~{anotherPropertyValue}`
+
 In order to continue to add multiple properties, place an & at the end of your last property and start again. 
-e.g. `oc_property[]={propertyIdToConfigure}~:~{propertyValue}&oc_property[]={aSecondPropertyIdToConfigure}~:~{aSecondPropertyValue}`and so on...
+e.g. `oc_property[]={propertyIdToConfigure}~:~{propertyValue}~:~{anotherPropertyValue}&oc_property[]={secondPropertyIdToConfigure}~:~{secondPropertyValue}`and so on...
 
 #### Some examples
 1. Picking the object type and one oc_property:`http://localhost:9000/ocms/contextlessAction/bulkUpload?objectType=engDemo_drawing&oc_property[]=objectName~:~docname`
