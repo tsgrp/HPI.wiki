@@ -17,6 +17,7 @@ Export Folder | X | X | X
 Folder Notes | X | X | X
 Login and Logout | X | X | X
 OpenAnnotate | X | X | X
+OpenAnnotateVideo | X | X | X 
 Search | X | X | X
 Send Email | X | X | X
 Simple Workflow | X | X | X
