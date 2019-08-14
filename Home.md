@@ -111,6 +111,8 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Controlled Print]]
 
+[[Send to Kira]]
+
 ## Developer Documentation
 
 [README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
