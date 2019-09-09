@@ -13,9 +13,9 @@ At a high level, you will need to:
 1. Install the ocms.war to your Application Server (Ex: Apache Tomcat)
 1. Ensure that a Proxy is set up to account for the [Same Origin Policy](https://github.com/tsgrp/HPI/wiki/Installation-Requirements#same-origin-policy).  This is needed if OCMS and OC are deployed to different application servers.
 1. Optionally install other supporting war files.  For example: OpenAnnotate.war, OpenAnnotateVideo.war, WizardAdmin.war.
-    - [OpenAnnotate Installation Guide](https://github.com/tsgrp/OpenAnnotate/wiki/Installation-Guide)
+    - OpenAnnotate [Installation Guide](https://github.com/tsgrp/OpenAnnotate/wiki/Installation-Guide)
     - OAV - simple war deployment
-    - Active Wizard Components [Installation Guide](https://github.com/tsgrp/ActiveWizard/wiki/Installation-guide)
+    - Active Wizard [Installation Guide](https://github.com/tsgrp/ActiveWizard/wiki/Installation-guide)
 1. Add at least one user to the administrator group.  Login as this user and configure OCMS.  Optionally log in to the WizardAdmin application to configure AW forms.
 
 ### OCMS Deployment
