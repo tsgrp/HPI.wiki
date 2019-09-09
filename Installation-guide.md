@@ -5,7 +5,7 @@ Before beginning installation, please verify the [[Installation Requirements]].
 
 The OpenContent installation guide has instructions on how to set up the license file.  For direct instructions [see here.](https://github.com/tsgrp/OpenContent/wiki/Installation-guide#license-file)
 
-At a high level, you will need to:
+To install OCMS you will need to:
 
 1. Install OpenContent either as an AMP (Alfresco) or a WAR (any other platform).
     - See the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide)
@@ -16,7 +16,7 @@ At a high level, you will need to:
     - OpenAnnotate [Installation Guide](https://github.com/tsgrp/OpenAnnotate/wiki/Installation-Guide)
     - OAV - simple war deployment
     - Active Wizard [Installation Guide](https://github.com/tsgrp/ActiveWizard/wiki/Installation-guide)
-1. Add at least one user to the administrator group.  Login as this user and configure OCMS.  Optionally log in to the WizardAdmin application to configure AW forms.
+1. Add at least one user to the `hpi_administrators` group.  Login as this user and configure OCMS.  Optionally insure a user exists in the `wizard_administrators` group and log in to the WizardAdmin application to configure AW forms.
 
 ### OCMS Deployment
 OCMS can be deployed as a WAR file to a Java Application Server, or can be deployed to a web server such as Apache.  For Apache Tomcat, simply drop the war file in the `${catalina.home}/webapps` folder.  For information on how to deploy OCMS to a web server, see: https://github.com/tsgrp/hpi/wiki/Running-HPI-on-an-Apache-HTTP-Server.
@@ -40,7 +40,7 @@ OCMS works best when documents are auto-renditioned to PDF upon creation or vers
 ### Repository Setup
 The HPI DAR must be installed to the repository that OpenContent will be connecting to.  Note that you must use Composer 7.1 or above to perform the install.  Either the eclipse or headless versions of Composer can be used.  
 
-After the hpi.dar is installed, ensure that there is at least one user in the `hpi_administrators` group.  Login to OCMS with a user in this group to get started configuring OCMS for your environment.
+Run the following script to create the necessary cabinets and folders for OCMS: `setup\documentum\create_config_folders.dql`.  This script can be obtained in the product code repository.
 
 By default, OCMS does direct OpenContent to limit search results to 1000.This may cause undefined behavior if the steps below are not followed :
 
@@ -71,15 +71,12 @@ By default OCMS will limit any search results coming back to a 1000 documents. T
 ## Alfresco Installation
 
 ### Repository Setup
-After installing OpenContent and OCMS, follow these steps to get started using OCMS:
+After installing OpenContent and OCMS, run the setup script to create the root configuration folder and necessary subfolders.
 
-1. Create the /hpi root folder and associated subfolders.  Run the setup script by opening a browser window and going to the URL below.  Enter admin credentials to execute the script:
-  * Alfresco 5.x: `http://${alf-tomcat-server}:${alf-tomcat-port}/alfresco/s/hpi/setup`
-  * Alfresco 4.x: `http://${alf-tomcat-server}:${alf-tomcat-port}/alfresco/service/hpi/setup`
-1. Login to Alfresco Share as an administrator.  Add at least one user to the `hpi_administrators` group.
-1. Navigate to `http://{alfresco-server}:{alfresco-port}/ocms` and log into OCMS as an hpi_administrator
-1. Follow the Configuration instructions above and visit the [[Administration Guide]].
+Open a browser window and navigate to the URL below.  Enter admin credentials to execute the script:
 
+  - Alfresco 5.x: `http://${alf-tomcat-server}:${alf-tomcat-port}/alfresco/s/hpi/setup`
+  - Alfresco 4.x: `http://${alf-tomcat-server}:${alf-tomcat-port}/alfresco/service/hpi/setup`
 
 ## Solr Installation
 
