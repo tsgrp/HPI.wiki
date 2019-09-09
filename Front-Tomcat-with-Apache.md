@@ -19,6 +19,7 @@ Install Apache to `C:\Apache\Apache2.4` (change to your desired version as appro
    - It should default to something like `ServerRoot "c:/Apache24"`
    - Change the ServerRoot to where you extracted Apache
    - There are 3-4 other places this same property pointing to c:/Apache24 will need to be updated
+- If you would like to install as a service, consult the Readme.txt file that comes with the installation.
 
 ## Connect Apache Web Server to Alfresco Tomcat
 Note, remember to replace `${apache.home}` in all steps below with the Apache installation home folder from your installation.
