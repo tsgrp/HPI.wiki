@@ -1,9 +1,9 @@
-Use the Instructions below to front HPI/OpenAnnotate/ActiveWizard installed on a webserver such as Tomcat with Apache.  This page assumes you're on the TSG network.  For a client environment, appropriate server values should be used.  
+Use the Instructions below to front OCMS/OpenAnnotate/ActiveWizard installed on a webserver such as Tomcat with Apache.  This page assumes you're on the TSG network.  For a client environment, appropriate server values should be used.  
 
-This page also assumes that you're deploying HPI with the following setup:
+This page also assumes that you're deploying OCMS with the following setup:
 
 - Tomcat port 8080 - alfresco.war, share.war
-- Tomcat port 9090 - hpi.war, OpenAnnotate.war, WizardAdmin.war
+- Tomcat port 9090 - ocms.war, OpenAnnotate.war, WizardAdmin.war
 
 ## Install Apache
 ### *Nix
@@ -52,9 +52,9 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 	    LimitRequestFieldSize 65536
 	    ProxyIOBufferSize 65536
 
-	    #Optional - these two lines redirect the root URL (/) to /hpi.
+	    #Optional - these two lines redirect the root URL (/) to /ocms.
 	    RewriteEngine on
-	    RewriteRule ^/$ /hpi [PT]
+	    RewriteRule ^/$ /ocms [PT]
 	
 	    <Directory />
 	        Options All
@@ -95,7 +95,7 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 	    # ProxyPass /alfresco http://${your-server-name}:8080/alfresco
 
 	    #Proxy all requests at the root to the Tomcat that actually has the application in question ex: 
-            #   /hpi
+            #   /ocms
             #   /OpenAnnotate
             #   /WizardAdmin
             #   /OpenContent [Documentum/Hadoop/Solr only]) 
@@ -105,12 +105,12 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
     </VirtualHost>
 ```
 
-4. Test by hitting http://${your-server-name} and http://${your-server-name}/hpi
+4. Test by hitting http://${your-server-name} and http://${your-server-name}/ocms
 
 ## Non-Alfresco setup
 If you are not using Alfresco as an ECM, the above settings are a little simpler.  For example, for Documentum or HBase, you would have one tomcat (say, port 8080) that hosts:
 
-- hpi.war
+- ocms.war
 - OpenContent.war
 - OpenAnnotate.war
 - WizardAdmin.war
