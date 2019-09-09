@@ -115,7 +115,7 @@ Note that OCMS must be exposed on the same port as OpenContent.  In other words,
 
 In the above example, OCMS would be configured to access OpenContent at `http://myserver3/OpenContent`.  Now, to the browser all communication is on the same protocol, server, and port so the Same Origin Policy is upheld.
 
-For more information on how to setup the above with Apache, see [[Front Tomcat with Apache for HPI]].
+For more information on how to setup the above with Apache, see [[Front Tomcat with Apache]].
 
 ## OCMS for Alfresco
 
