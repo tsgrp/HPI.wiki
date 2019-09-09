@@ -19,7 +19,7 @@ Path | ACL | Notes
 /hpi/ocmsTemplates | hpi_admin_acl | OCMS 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
 
 ### Alfresco
-The initial HPI folder structure can be automatically created via a webscript.  See the official [installation guide](https://github.com/tsgrp/hpi/wiki/Installation-guide#hpi-1) for instructions.
+The initial HPI folder structure can be automatically created via a webscript.  See the official [installation guide](https://github.com/tsgrp/hpi/wiki/Installation-guide#repository-setup-1) for instructions.
 
 For reference, the folder structure should look like:
 
