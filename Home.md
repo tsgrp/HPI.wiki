@@ -53,7 +53,7 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Handling the Same Origin Policy]]
 
-[[Front Tomcat with Apache for HPI]]
+[[Front Tomcat with Apache]]
 
 [[Limiting User's Trac Access]]
 
