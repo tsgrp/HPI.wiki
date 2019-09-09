@@ -6,7 +6,9 @@ Note - this page assumes the default application ID of `default`.  [See this pag
 
 ### Documentum
 
-Nothing to do - if you've installed the HPI dar, the folders and permissions are already setup at /hpi.  For reference, the folder structure should look like:
+Create the initial folder structure by following [instructions here](https://github.com/tsgrp/HPI/wiki/Installation-guide#repository-setup)  
+
+After running the script, the folder structure should look like:
 
 Path | ACL | Notes
 --- | --- | ---
