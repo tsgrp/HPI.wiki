@@ -213,6 +213,12 @@ Here are two examples OC picklist using Solr:
 ```
 The second uses a special 'distinct' query that returns all distinct values for a given attribute.
 
+We can also add static values to these picklists and then the results of the query will be added on the list. 
+For example:
+```xml
+<entry key="tags" value="Banana;Apple;query|$onTrac_s$ AND objectType_s:Document|sitlaTags_ss" />
+```
+In the above example - the first two elements are static and then the results of the query will be added on to the static list. 
 ## WebService Picklist
 WebService picklists get their values by making a GET request to a URL.  For example, this could be an Alfresco webscript, and OpenContent endpoint, or anything else.  The web service should return a JSON string containing the picklist items. HPI will interpret the keys as the item labels, and the value as the item values.  An example JSON could be:
 
