@@ -39,7 +39,7 @@ pagingInfo.pageSize = (_.isUndefined(pagingInfo.pageSizep) || pagingInfo.pageSiz
 
 This is classic "fixing the symptom and not the problem." Instead of critically looking at the line and asking WHY, why is pageSizep undefined (which is obvious), we just slap an undefined check on it and move along.
 
-I really just wanted to write this up to show how easily bad code can 1) get copied around and 2) get even worse. So when you are copying code, look at the code you are copying, it's going to have your name on the blame in the SVN. And when fixing a problem, look at the code and ask WHY the problem is happening first before just making the error no longer occur with a if check.
+I really just wanted to write this up to show how easily bad code can 1) get copied around and 2) get even worse. So when you are copying code, look at the code you are copying, it's going to have your name on the blame in the SVN. And when fixing a problem, look at the code and ask WHY the problem is happening first before just making the error no longer occur with an if check.
 
 # The Case Against Knockout
 #### By: Max Stein
