@@ -1,5 +1,3 @@
-# Making and Uploading Mail Merge Templates
-
 ## Setting Up the Mail Merge Template
 1. Start by opening a blank Excel sheet and title the columns with different fields which will be the values we populate on the form.
    * Think of these merge fields (the official name) as keys that we will fill out values on the form and populate the document with.
