@@ -30,5 +30,5 @@ Previously the structure was:
    ]
 }
 ```
-A script will need to be created to convert a client's old phone book to the new version
+A script will need to be created to convert client's old phone book to the new version
 
