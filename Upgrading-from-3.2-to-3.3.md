@@ -2,7 +2,9 @@
 TBD
 
 ## Repository Updates
-Address Book JSON structure changed. Address book now has the structure:
+
+### Address Book JSON Changed
+Address book now has the structure:
 ```
 {
    "phoneContactBook":
@@ -21,4 +23,3 @@ Address Book JSON structure changed. Address book now has the structure:
 ```
 The previous structure consisted of only the contacts JSON. A script will need to be created to convert a client's old phone book to the new version
 
-***
