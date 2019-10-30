@@ -30,5 +30,9 @@ Previously the structure was:
    ]
 }
 ```
-A script will need to be created to convert client's old phone book to the new version
+There are three ways to handle this for an upgraded OCMS system:
+
+1. Delete all existing Addressbook objects
+1. Update OCMS to automatically upgrade an address book as it comes across objects in the old format
+1. Create a script to be created to convert client's old phone book to the new version
 
