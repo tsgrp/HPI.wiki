@@ -102,9 +102,9 @@ When doing demos involving permanent redactions, delete the documents after you'
 ### Rolling Migration from External System
 The alfresco project has the ability to mock out a rolling migration from an external system. To demonstrate this feature, the user will fill out a static html page that will find or create the specified claim in the repository, and migrate a handful of medical claim documents, tagging them appropriately upon ingestion. Follow these steps to recreate the demo:
 
-1. Open the file at "C:\dev\trunks\OCMS\demo-setup\alfresco\claims-form\insurance-claims-form.html"
-1.a. Optionally change the logo displayed on the form 
-1.b. Fill out the form with the properties that will be displayed on the claim folder (and propagated to the migrated claim documents)
-2. Upon form submission, you will be redirected to the '/ocms/claim' route. This will find or create a claim folder with the specified information, and kick off the rolling migration.
+1. Open the file at `{OCMS_trunk}\demo-setup\alfresco\claims-form\insurance-claims-form.html`
+    - Optionally change the logo displayed on the form 
+    - Fill out the form with the properties that will be displayed on the claim folder (and propagated to the migrated claim documents)
+2. Upon form submission, you will be redirected to the `/ocms/claim` route. This will find or create a claim folder with the specified information, and kick off the rolling migration.
 3. The rolling migration will move documents in the directory specified by the OC property `insurance.documents.rootFolder`. Documents in this folder will be processed alphabetically and tagged according to the values defined by the OC property `insurance.documents.tags`.
 4. Once the folder creation and migration resolve, you will be taken to the new folder's properties and the documents will be visible via VAD.
