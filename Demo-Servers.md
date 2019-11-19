@@ -98,7 +98,7 @@ When doing demos involving permanent redactions, delete the documents after you'
   - Set the project number to something unique.
   - The resulting folder will be named with the above three attributes.  If your combo isn't unique the create folder process will fail. 
 
-**Insurance Solution**
+##Insurance Solution
 ### Rolling Migration from External System
 The alfresco project has the ability to mock out a rolling migration from an external system. To demonstrate this feature, the user will fill out a static html page that will find or create the specified claim in the repository, and migrate a handful of medical claim documents, tagging them appropriately upon ingestion. Follow these steps to recreate the demo:
 
