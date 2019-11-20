@@ -12,7 +12,7 @@ In order to run OCMS 3.0+, the following need to be installed on your system:
 If you wish to run OCMS on a server other than the Grunt development server, for instance Apache Tomcat, please follow the instructions at (https://github.com/tsgrp/HPI/wiki/Installation-Requirements#application-and-web-server-requirements) after building the WAR.
 
 #### Installing Nodist and NodeJS
-Follow the DIY installation instructions here (https://github.com/marcelklehr/nodist) - note the git command will install it to the directory the command is run in). As of April 2019, the build is validated to work with NodeJS versions 7.x - 10.x. As of the time of this post, it is recommended to install the latest stable LTS version (10.15.3 as of April 2019). Make it your "global" node version.
+Follow the DIY installation instructions here (https://github.com/marcelklehr/nodist) - note the git command will install it to the directory the command is run in). As of November 2019, the build is validated to work with NodeJS versions 7.x - 11.x and npm versions 4.x - 6.9.x. As of the time of this post, it is recommended to install the latest stable LTS version (10.15.3 as of April 2019). Make it your "global" node version.
 
 * Run the installer
 * Test that you can run NPM by opening a command window, running the command `npm -v` and verifying that it outputs an installed version
