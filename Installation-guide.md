@@ -42,12 +42,6 @@ The HPI DAR must be installed to the repository that OpenContent will be connect
 
 Run the following script to create the necessary cabinets and folders for OCMS: `setup\documentum\create_config_folders.dql`.  This script can be obtained in the product code repository.
 
-By default, OCMS does direct OpenContent to limit search results to 1000.This may cause undefined behavior if the steps below are not followed :
-
-1. On the content server, edit the `${DOCUMENTUM}/dba/config/${repository.name}/server.ini` file
-1. Set the following value: `return_top_results_row_based=false`
-1. Restart the docbase and content server
-
 ### Folder Security
 If possible, set up the repository to use Folder Security. This can be accomplished in DA with the following steps:
 
@@ -66,7 +60,7 @@ UPDATE dm_sysobject (all) objects SET acl_domain = (SELECT owner_name FROM dm_ac
 ```
 
 #### Search Results Limiting
-By default OCMS will limit any search results coming back to a 1000 documents. To change this, a Admin must go to the Search Config tab, select the trac they wish to change, and alter the 'Limit Search Results to` field. For Documentum or Alfresco users, please take a look at this page: [Limit Search Results](https://github.com/tsgrp/HPI/wiki/Limit-Search-Results) 
+By default OCMS will limit any search results coming back to a 1000 documents. To change this, an Admin must go to the Search Config tab, select the trac they wish to change, and alter the 'Limit Search Results to` field. For Documentum or Alfresco users, please take a look at this page: [Limit Search Results](https://github.com/tsgrp/HPI/wiki/Limit-Search-Results) 
 
 ## Alfresco Installation
 
