@@ -59,7 +59,7 @@ If User or Type security is required, then run the following query on the docbas
 UPDATE dm_sysobject (all) objects SET acl_domain = (SELECT owner_name FROM dm_acl WHERE object_name = 'hpi_admin_acl') SET acl_name = 'hpi_admin_acl' WHERE FOLDER('/hpi/default/configs', DESCEND);
 ```
 
-#### Search Results Limiting
+### Search Results Limiting
 By default OCMS will limit any search results coming back to a 1000 documents. To change this, an Admin must go to the Search Config tab, select the trac they wish to change, and alter the 'Limit Search Results to` field. For Documentum or Alfresco users, please take a look at this page: [Limit Search Results](https://github.com/tsgrp/HPI/wiki/Limit-Search-Results) 
 
 ## Alfresco Installation
