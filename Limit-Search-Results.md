@@ -7,8 +7,8 @@ When querying Documentum with a `RETURN_TOP(X)` hint in the query, the content s
 1. Set the following value: `return_top_results_row_based=false`
 1. Restart the docbase and content server
 
-## Alfresco, 
+## Alfresco
 Alfresco has it's own search results limit.  So, for example if Alfresco is limiting search results to 1,000 and OCMS Admin sets the value to 2,000, only 1,000 results max will be returned.
 
-## Hbase, Solr
+## Hbase, Dynamo, Solr
 OpenContent will return the number of results indicated in the Limit Search Results setting in OCMS Admin.
