@@ -48,7 +48,7 @@ If you want the coverage to run everytime, in karma.conf:
 - add to "reporters" array a string called 'coverage'
 Then run your node server and trigger execution of unit tests. Now look in your HPI folder. There should be a folder "coverage". Inside the "coverage" folder should be another folder (named after the browser that your tests ran against). Open the folder and within, manually open the "index.html" file in your browser. Tada you have coverage reports.
 
-##Troubleshooting
+## Troubleshooting
 
 ### General
 1. The first thing to try is bouncing your hpi server.
