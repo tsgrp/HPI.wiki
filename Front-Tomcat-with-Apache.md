@@ -14,7 +14,7 @@ Obtain binaries from https://www.apachelounge.com/download/
 
 Install Apache to `C:\Apache\Apache2.4` (change to your desired version as appropriate).  This is referred to as `${apache.home}` below.
 
-- Navigate to `${apache.home}` and open up `httpd.conf`
+- Navigate to `${apache.home}\conf` and open up `httpd.conf`
 - Find the line that has ServerRoot on it  
    - It should default to something like `ServerRoot "c:/Apache24"`
    - Change the ServerRoot to where you extracted Apache
