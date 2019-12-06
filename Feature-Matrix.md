@@ -46,7 +46,7 @@ Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2) | Yes, via JDBC picklis
 Full Text Search | 2.1 | Yes | Yes | Yes | Yes | Yes
 User Saved Search | 2.1 | Yes | Yes | Yes (2.5) | Yes | Yes
 Public Saved Search | 2.5 | Yes | Yes | Yes (2.5) | Yes | Yes
-Search on all versions<sup>1</sup> | 2.1 | Yes | No<sup>1</sup> | N/A | Yes | No
+Search on all versions<sup>1</sup> | 2.1 | Yes | Yes (see note) | N/A | Yes | No
 Limit Search Results | 2.2 | Yes | Yes | Yes (2.3) | Yes | Not Tested
 Advanced Search<sup>1</sup> | 2.4 | Yes | Yes | Not Tested | Not Tested | Not Tested
 Composite Type Searching | 2.5 | Not Tested | Yes | Not Tested | Not Tested | Not Tested
