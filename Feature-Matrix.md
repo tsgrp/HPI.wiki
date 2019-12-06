@@ -145,6 +145,7 @@ Document Notes<sup>8</sup> | 2.1 | Yes | Yes (2.4) | No | Yes | Yes
 Document Notes Security | 2.4 | No | Yes | No | No | No
 Download As Zip | 2.1 | Yes | Yes | Yes | Yes | Yes
 Download Document | 2.1 | Yes | Yes | Yes | Yes | Yes
+Download Related Objects | 3.3 | Yes | Yes | N/A | Not Tested | Not Tested
 Export Folder | 2.2 | Yes | Yes | No | Yes | Yes
 Export Form Data | 2.3 | Yes | Yes | No | Yes | No
 Export Search Results to Excel | 2.1 | Yes | Yes | Yes | Yes | Yes
@@ -182,6 +183,7 @@ Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A | Yes | Yes
 Send Email - Email Templates | 3.0 | Yes | Yes | N/A | Yes | Yes
 Send Notification - Document | 2.1 | Yes | Yes | No | Yes | Not Tested
 Send to Docusign | 2.4 | Yes (return not yet implemented) | Yes | N/A | Yes (return not yet implemented) | Yes (return not yet implemented)
+Send to Kira | 3.3 | Not Tested | Yes | Not Tested | Not Tested | Not Tested
 Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Yes | Yes
 Set Rendition (Request re-render) | 2.5 | No | Yes | N/A | Not Tested | Not Tested
