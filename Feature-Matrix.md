@@ -93,6 +93,7 @@ Notes:
 Feature | Version | Documentum | Alfresco | Solr | HBase | Dynamo
 --- | --- | --- | --- | --- | --- | --
 Acquire Workflow Task | 2.3 | Yes | Yes | No | Yes | Not Tested
+Acquire Wizard Workflow Task<sup>17</sup> | 3.3 | Yes | Yes | N/A | Yes | Not Tested
 Add to Collection | 2.1 | Yes | Yes | No | Yes | Not Tested
 Add to Collection (Doc Viewer) | 2.1 | Yes | Yes | No | Yes | Not Tested
 Annotate | 2.1 | Yes | Yes | No | Yes | Yes
@@ -154,11 +155,13 @@ Export Search Results to PDF | 3.2 | Yes | Yes | Not Tested | Yes | Yes
 Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes | Yes
 Finish Indexing | 2.5 | No | Yes | N/A | No | No
 Generate Contract | 2.4 | No | Yes | No | No | No
+Generate AW Form Approval Report | 3.3 | Yes | ??? | N/A | ??? | ???
 Get Document Link<sup>9</sup> | 2.5 | Yes | Yes | N/A | Yes | Yes
 Get Document Link - Shortlink Support | 3.0 | No | No | N/A | Yes | No
 Impact Assessment | 3.2 | No | Yes | N/A | Not Tested | Not Tested
 Lock Document | 2.5 | No | Yes | N/A | No | No
 Make Major Version<sup>16</sup> | 3.3 | Not Tested | Not Tested | N/A | Yes | Not Tested
+Manage Ad-Hoc AW Supporting Docs | 3.3 | Yes | No | N/A | No | No
 Manage Relationships | 2.3 | Yes | Not Tested | N/A | Not Tested | Not Tested
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes | No
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested | NOt Tested
@@ -180,6 +183,8 @@ Redact Documents (From Search - Permanent or Copy) | 3.2 | Not Tested | Yes | N/
 Redact Folder Documents (Permanent or Copy) | 3.2 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Remove From Collection | 2.1 | Yes | Yes | No | Yes | Not Tested
 Required Documents / Tags | 2.5 | Yes | Yes | N/A | Yes | Yes
+Reset Approved AW Form to Draft | 3.3 | Yes | ??? | N/A | ??? | ???
+Reset Approved Controlled Doc to Draft | 3.3 | Yes | ??? | N/A | ??? | ???
 Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Send Email | 2.1 | Yes | Yes (2.2) | No | Yes | Yes
 Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A | Yes | Yes
@@ -192,6 +197,7 @@ Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Yes | Yes
 Set Rendition (Request re-render) | 2.5 | No | Yes | N/A | Not Tested | Not Tested
 Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No | Not Tested | Not Tested
+Skip AW Workflow Activity | 3.3 | Yes | ??? | N/A | ??? | ???
 Signature <sup>13</sup> | 2.5 | Yes | Yes | No | Yes | Yes
 Soft Delete Document | 3.0 | No | No | N/A | Yes | Not Tested
 Soft Delete Document - Revert | 3.3 | No | No | N/A | Yes | Not Tested
@@ -234,6 +240,7 @@ Notes:
 - <sup>14</sup> In a role based redact, the object is updated with the redacted content and the original is copied to a separate object as a child document.  The redact to a copy action is the opposite - the redacted content is a new object as a child of the original document.
 - <sup>15</sup> The DynamoDB implementation does not yet support document versions.  Once this is added, these actions should all work since the underlying code is repository agnostic.
 - <sup>16</sup> The Make Major Version action is meant to be used for documents outside of the TSG Compliance Solution.  This action should _not_ be used for controlled/quality documents.
+- <sup>17</sup> Prior to OCMS 3.3, the regular Aquire Task action worked for both simple Activiti Workflows as well as Wizard approval workflows.  However, in the 3.3 release we needed to split this out into it's own action.
 
 ### OpenContent Jobs
 Note - all OpenContent Jobs are OC Actions that are automatically scheduled with Quartz.  Each implementation can control whether each job is enabled or not and it's schedule.
@@ -241,6 +248,10 @@ Note - all OpenContent Jobs are OC Actions that are automatically scheduled with
 OC Job | Version | Documentum | Alfresco | Solr | Hbase | Dynamo
 --- | --- | --- | --- |--- | --- | --- |
 Purge Workflows (Active and Archived) | 3.3 | Yes | Yes | N/A | Yes | Not Tested
+Close AW Forms | 3.3 | Yes | No | N/A | No | No
+Obsolete Controlled Doc | 3.3 | Yes | No (old script method still used) | N/A | No (old OC REST endpoint still used) | No
+Start Periodic Review | 3.3 | Yes | No (old script method still used) | N/A | No (old OC REST endpoint still used) | No
+Make Controlled Documents Effective | 3.3 | Yes | No (old script method still used) | N/A | No (old OC REST endpoint still used) | No
 
 ### OpenContent Dashboard
 Feature | Version | Documentum | Alfresco | Solr | Hbase | Dynamo
