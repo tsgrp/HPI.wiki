@@ -43,8 +43,6 @@ This is the current and latest version of the Wiki for the latest and greatest v
 ### Advanced Configuration
 [[Creating Environmentally Agnostic Deployments]]
 
-[[HPI and the Repository Connection]]
-
 [[Multiple User Communities]]
 
 [[Configuring Auto-Renditioning and Transformations for OCMS]]
