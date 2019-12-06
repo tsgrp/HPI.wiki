@@ -198,7 +198,7 @@ The following should be considered required reading for analysts and developers.
 
 [[HPI 2.1 Extension Examples]]
 
-### Developing HPI Actions and Conditions
+### Developing Actions and Conditions
 [[Intro To Actions]]
 
 [[Add configuration to your actions]]
