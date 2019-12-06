@@ -227,6 +227,13 @@ Notes:
 - <sup>14</sup> In a role based redact, the object is updated with the redacted content and the original is copied to a separate object as a child document.  The redact to a copy action is the opposite - the redacted content is a new object as a child of the original document.
 - <sup>15</sup> The DynamoDB implementation does not yet support document versions.  Once this is added, these actions should all work since the underlying code is repository agnostic.
 
+### OpenContent Jobs
+Note - all OpenContent Jobs are OC Actions that are automatically scheduled with Quartz.  Each implementation can control whether each job is enabled or not and it's schedule.
+
+OC Job | Version | Documentum | Alfresco | Solr | Hbase | Dynamo
+--- | --- | --- | --- |--- | --- | --- |
+Purge Workflows (Active and Archived) | 3.3 | Yes | Yes | N/A | Yes | Not Tested
+
 ### OpenContent Dashboard
 Feature | Version | Documentum | Alfresco | Solr | Hbase | Dynamo
 --- | --- | --- | --- | --- | --- | ---
