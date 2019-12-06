@@ -129,6 +129,7 @@ Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | N
 Complete Task | 2.5 | Yes | Yes | N/A | Yes | Not Tested
 Compare Documents (With WS Compare) | 3.2 | Yes | Yes | Yes | Yes | Yes
 Controlled Print | 3.2 | Yes | No | N/A | No | No
+Copy AW Form | 3.3 | Yes | ??? | N/A | ??? | ???
 Copy Text (Table View Only) | 3.1 | Yes | Yes | Yes | Yes | Yes
 Create Contentless Object | 2.5 | Not Tested | Not Tested | N/A | Yes | Yes
 Create Doc from Template | 2.4 | Yes | Yes | N/A | Not Tested | Not Tested
@@ -157,6 +158,7 @@ Get Document Link<sup>9</sup> | 2.5 | Yes | Yes | N/A | Yes | Yes
 Get Document Link - Shortlink Support | 3.0 | No | No | N/A | Yes | No
 Impact Assessment | 3.2 | No | Yes | N/A | Not Tested | Not Tested
 Lock Document | 2.5 | No | Yes | N/A | No | No
+Make Major Version<sup>16</sup> | 3.3 | Not Tested | Not Tested | N/A | Yes | Not Tested
 Manage Relationships | 2.3 | Yes | Not Tested | N/A | Not Tested | Not Tested
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes | No
 Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested | NOt Tested
@@ -169,6 +171,7 @@ Open in New Tab | 3.0 | Yes | Yes | Yes | Yes | Yes
 Periodic Review | 2.3 | No | Yes | No | Yes | No
 Promote / Demote Doc (Bulk) | 2.3 | Yes | Yes | N/A | Yes | No
 Property Integrity Check | 2.4 | Yes | Yes | N/A | Yes | Yes
+Prune PDF | 3.3 | ??? | Yes | N/A | Not Tested | Not Tested
 Power Promote Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Redact Document (Permanent) | 2.3 | Yes | Yes | N/A | Yes | Yes
@@ -184,12 +187,14 @@ Send Email - Email Templates | 3.0 | Yes | Yes | N/A | Yes | Yes
 Send Notification - Document | 2.1 | Yes | Yes | No | Yes | Not Tested
 Send to Docusign | 2.4 | Yes (return not yet implemented) | Yes | N/A | Yes (return not yet implemented) | Yes (return not yet implemented)
 Send to Kira | 3.3 | Not Tested | Yes | Not Tested | Not Tested | Not Tested
+Send SmartComm Message | 3.3 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Yes | Yes
 Set Rendition (Request re-render) | 2.5 | No | Yes | N/A | Not Tested | Not Tested
 Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No | Not Tested | Not Tested
 Signature <sup>13</sup> | 2.5 | Yes | Yes | No | Yes | Yes
-Soft Delete Document | 3.0 | No | No | N/A | Yes | No
+Soft Delete Document | 3.0 | No | No | N/A | Yes | Not Tested
+Soft Delete Document - Revert | 3.3 | No | No | N/A | Yes | Not Tested
 Split PDF | 2.4 | No (See [1210](https://github.com/tsgrp/HPI/issues/1210)) | Yes | N/A | No (config issue?) | Not Tested
 Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
@@ -228,6 +233,7 @@ Notes:
 - <sup>13</sup> This action is used by OpenAnnotate's signature mode.  This action only works if the document has a PDF rendition.
 - <sup>14</sup> In a role based redact, the object is updated with the redacted content and the original is copied to a separate object as a child document.  The redact to a copy action is the opposite - the redacted content is a new object as a child of the original document.
 - <sup>15</sup> The DynamoDB implementation does not yet support document versions.  Once this is added, these actions should all work since the underlying code is repository agnostic.
+- <sup>16</sup> The Make Major Version action is meant to be used for documents outside of the TSG Compliance Solution.  This action should _not_ be used for controlled/quality documents.
 
 ### OpenContent Jobs
 Note - all OpenContent Jobs are OC Actions that are automatically scheduled with Quartz.  Each implementation can control whether each job is enabled or not and it's schedule.
