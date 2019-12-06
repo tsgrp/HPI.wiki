@@ -46,16 +46,18 @@ Cascading Attributes | 2.1 | Yes | Yes (2.2) | Yes (2.2) | Yes, via JDBC picklis
 Full Text Search | 2.1 | Yes | Yes | Yes | Yes | Yes
 User Saved Search | 2.1 | Yes | Yes | Yes (2.5) | Yes | Yes
 Public Saved Search | 2.5 | Yes | Yes | Yes (2.5) | Yes | Yes
-Search on all versions | 2.1 | Yes | No<sup>1</sup> | N/A | Yes | No
+Search on all versions<sup>1</sup> | 2.1 | Yes | No<sup>1</sup> | N/A | Yes | No
 Limit Search Results | 2.2 | Yes | Yes | Yes (2.3) | Yes | Not Tested
-Advanced Search<sup>2</sup> | 2.4 | Yes | Yes | Not Tested | Not Tested | Not Tested
+Advanced Search<sup>1</sup> | 2.4 | Yes | Yes | Not Tested | Not Tested | Not Tested
 Composite Type Searching | 2.5 | Not Tested | Yes | Not Tested | Not Tested | Not Tested
 Search Case Sensitive Mode | 3.0 | Yes | Yes | N/A | N/A | N/A
 Revert Columns to Admin Defaults<sup>3</sup> | 3.0 | Yes | Yes | Yes | Yes | Yes
 Revert Columns to Standard View<sup>4</sup> | 3.0 | Yes | Yes | Yes | Yes | Yes
+Search Results Timing Data | 3.3 | Yes | Yes | Yes | Yes | Yes
+Mobile Results View | 3.3 | Yes | Yes | Yes | Yes | Yes
 
 Notes:
-- <sup>1</sup> Although we have not implemented searching on all document versions for Alfresco, this is not an issue for the TSG Compliance Solution.  This due to the Chain Versionable module, in which every version is a new node in the repository.  See [[TSG Compliance Solution]] for more information.
+- <sup>1</sup> Searching on all version is only available in Alfresco when using the Chain Versionable module.  See [[TSG Compliance Solution]] for more information.
 - <sup>2</sup>The Advanced Search module allows users to search on attributes and choose whether the values are AND'ed or OR'd.  
 - <sup>3</sup> This option reverts the user's column preferences to the admin default settings.
 - <sup>4</sup> This option _temporarily_ shows columns in the admin default settings, but does not alter the user's preferences.
