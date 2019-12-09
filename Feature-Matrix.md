@@ -136,7 +136,7 @@ Complete Wizard Review Route <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | N
 Complete Task | 2.5 | Yes | Yes | N/A | Yes | Not Tested
 Compare Documents (With WS Compare) | 3.2 | Yes | Yes | Yes | Yes | Yes
 Controlled Print | 3.2 | Yes | No | N/A | No | No
-Copy AW Form | 3.3 | Yes | ??? | N/A | ??? | ???
+Copy AW Form | 3.3 | Yes | Yes | N/A | Not Tested | Not Tested
 Copy Text (Table View Only) | 3.1 | Yes | Yes | Yes | Yes | Yes
 Create Contentless Object | 2.5 | Not Tested | Not Tested | N/A | Yes | Yes
 Create Doc from Template | 2.4 | Yes | Yes | N/A | Not Tested | Not Tested
@@ -163,7 +163,7 @@ Export Search Results to PDF | 3.2 | Yes | Yes | Not Tested | Yes | Yes
 Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes | Yes
 Finish Indexing | 2.5 | No | Yes | N/A | No | No
 Generate Contract | 2.4 | No | Yes | No | No | No
-Generate AW Form Approval Report | 3.3 | Yes | ??? | N/A | ??? | ???
+Generate AW Form Approval Report | 3.3 | Yes | Yes | N/A | Yes | Yes
 Get Document Link<sup>9</sup> | 2.5 | Yes | Yes | N/A | Yes | Yes
 Get Document Link - Shortlink Support | 3.0 | No | No | N/A | Yes | No
 Impact Assessment | 3.2 | No | Yes | N/A | Not Tested | Not Tested
