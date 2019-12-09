@@ -182,7 +182,7 @@ Open in New Tab | 3.0 | Yes | Yes | Yes | Yes | Yes
 Periodic Review | 2.3 | No | Yes | No | Yes | No
 Promote / Demote Doc (Bulk) | 2.3 | Yes | Yes | N/A | Yes | No
 Property Integrity Check | 2.4 | Yes | Yes | N/A | Yes | Yes
-Prune PDF | 3.3 | ??? | Yes | N/A | Not Tested | Not Tested
+Prune PDF | 3.3 | Yes | Yes | N/A | Not Tested | Not Tested
 Power Promote Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | N/A | Yes | No
 Reassign Wizard Workflow Task - Support for Future Approvers | 3.3 | Yes | [No](https://github.com/tsgrp/HPI/issues/1967) | N/A | Not Tested | No
