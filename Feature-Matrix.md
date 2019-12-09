@@ -73,6 +73,7 @@ Feature | Version | Documentum | Alfresco | HBase | Dynamo
 --- | --- | --- | --- | --- | --
 Export Native Content | 2.2 | Yes | Yes | Yes | Yes
 Folder Tags | 2.1 | Yes | Yes (2.2) | Yes | Yes
+Instantly Execute Action | 3.3 | Yes | Yes | Yes | Not Tested
 Query-based Relationships | 2.2 | Yes | Yes | Yes | Yes
 Relation-based Relationships | 2.1 | Yes | Yes | Yes | No
 Show Annotated PDF | 2.1 | Yes | Yes | Yes | Yes
@@ -85,6 +86,7 @@ Doc Viewer - Video.js | 2.3 | Yes | Yes | Yes | Yes
 Doc Viewer - Image Viewer | 2.3 | Yes | Yes | Yes | Yes
 Doc Viewer - Image View with manipulation controls | 2.5 | Yes | Yes | Yes | Yes
 Doc Viewer - HTML Viewer | 2.3 | Yes | Yes | Yes | Yes
+Doc Viewer - XML | 3.3 | Yes | Yes | Yes | Yes
 View Doc from Link<sup>1</sup> | 2.5 | Yes | Yes | Yes | Yes
 
 Notes:
@@ -108,6 +110,7 @@ Bulk Upload - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A | Not Te
 Bulk Upload - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A | Not Tested | Not Tested
 Bulk Upload - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A | Not Tested | Not Tested
 Bulk Upload - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A | No | No
+Bulk Upload - Direct from Mobile Upload | 3.3 | ??? | ??? | N/A | Yes | Not Tested
 Bulk Upload - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A | Not Tested | Not Tested
 Bulk Upload - Extension Whitelist | 3.1 | Yes | Yes | N/A | Yes | Yes
 Bulk Upload - Heads Up Indexing | 2.4 | Yes (only PDFs) <sup>10</sup>| Yes | N/A | Yes | Yes
@@ -115,6 +118,7 @@ Bulk Upload - Lookup Similar Objects | 2.5 | Not Tested | Yes | N/A | Not Tested
 Bulk Upload - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A | Not Tested | Not Tested
 Bulk Upload - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Yes | N/A | Yes | Yes
 Bulk Upload - Process Required Tags | 2.5 | Yes | Yes | N/A | Yes | Yes
+Bulk Upload | Extract Docs from Zip | 3.3 | Yes | Yes | N/A | Not Tested | Not Tested
 Cancel Checkout | 2.1 | Yes | Yes | No | Yes | No<sup>15</sup>
 Cancel Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Cancel Wizard Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
@@ -153,6 +157,7 @@ Download Document | 2.1 | Yes | Yes | Yes | Yes | Yes
 Download Related Objects | 3.3 | Yes | Yes | N/A | Not Tested | Not Tested
 Export Folder | 2.2 | Yes | Yes | No | Yes | Yes
 Export Form Data | 2.3 | Yes | Yes | No | Yes | No
+Export Related Objects to Zip | 3.3 | Yes | Yes | N/A | Not Tested | Not Tested
 Export Search Results to Excel | 2.1 | Yes | Yes | Yes | Yes | Yes
 Export Search Results to PDF | 3.2 | Yes | Yes | Not Tested | Yes | Yes
 Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes | Yes
@@ -203,7 +208,7 @@ Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Yes | Yes
 Set Rendition (Request re-render) | 2.5 | No | Yes | N/A | Not Tested | Not Tested
 Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No | Not Tested | Not Tested
-Skip AW Workflow Activity | 3.3 | Yes | ??? | N/A | ??? | ???
+Skip AW Workflow Role | 3.3 | Yes | ??? | N/A | ??? | ???
 Signature <sup>13</sup> | 2.5 | Yes | Yes | No | Yes | Yes
 Soft Delete Document | 3.0 | No | No | N/A | Yes | Not Tested
 Soft Delete Document - Revert | 3.3 | No | No | N/A | Yes | Not Tested
