@@ -144,6 +144,7 @@ Create Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Create Wizard Form (From Workflow Docs) <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Delegate Workflow Task | 2.3 | Yes | Yes | N/A | Yes | Not Tested
 Delegate Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Delegate Wizard Workflow Task - Dynamic Group to Search | 3.3 | Yes | Not Tested | N/A | Not Tested | Not Tested
 Delete Document(s) | 2.1 | Yes | Yes | Yes (3.2) | Yes | Yes
 Document Notes<sup>8</sup> | 2.1 | Yes | Yes (2.4) | No | Yes | Yes
 Document Notes Security | 2.4 | No | Yes | No | No | No
@@ -178,7 +179,9 @@ Promote / Demote Doc (Bulk) | 2.3 | Yes | Yes | N/A | Yes | No
 Property Integrity Check | 2.4 | Yes | Yes | N/A | Yes | Yes
 Prune PDF | 3.3 | ??? | Yes | N/A | Not Tested | Not Tested
 Power Promote Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
-Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Reassign Wizard Workflow Task <sup>1</sup> | 2.1 | Yes | Yes (2.2) | N/A | Yes | No
+Reassign Wizard Workflow Task - Support for Future Approvers | 3.3 | Yes | [No](https://github.com/tsgrp/HPI/issues/1967) | N/A | Not Tested | No
+Reassign Wizard Workflow Task - Dynamic Group to Search | 3.3 | Yes | Not Tested | N/A | Not Tested | Not Tested
 Redact Document (Permanent) | 2.3 | Yes | Yes | N/A | Yes | Yes
 Redact to a Copy <sup>14</sup> | 3.0 | Yes | Yes | N/A | Not Tested | Not Tested
 Redact Documents (From Search - Permanent or Copy) | 3.2 | Not Tested | Yes | N/A | Not Tested | Not Tested
@@ -191,6 +194,7 @@ Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Send Email | 2.1 | Yes | Yes (2.2) | No | Yes | Yes
 Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A | Yes | Yes
 Send Email - Email Templates | 3.0 | Yes | Yes | N/A | Yes | Yes
+Send Email - Token Replacement | 3.3 | Yes | Yes | N/A | Yes | Not Tested
 Send Notification - Document | 2.1 | Yes | Yes | No | Yes | Not Tested
 Send to Docusign | 2.4 | Yes (return not yet implemented) | Yes | N/A | Yes (return not yet implemented) | Yes (return not yet implemented)
 Send to Kira | 3.3 | Not Tested | Yes | Not Tested | Not Tested | Not Tested
@@ -250,7 +254,7 @@ Note - all OpenContent Jobs are OC Actions that are automatically scheduled with
 OC Job | Version | Documentum | Alfresco | Solr | Hbase | Dynamo
 --- | --- | --- | --- |--- | --- | --- |
 Purge Workflows (Active and Archived) | 3.3 | Yes | Yes | N/A | Yes | Not Tested
-Close AW Forms | 3.3 | Yes | No | N/A | No | No
+Close AW Forms | 3.3 | Yes | [No](https://github.com/tsgrp/HPI/issues/2004) | N/A | No | No
 Obsolete Controlled Doc | 3.3 | Yes | No (old script method still used) | N/A | No (old OC REST endpoint still used) | No
 Start Periodic Review | 3.3 | Yes | No (old script method still used) | N/A | No (old OC REST endpoint still used) | No
 Make Controlled Documents Effective | 3.3 | Yes | No (old script method still used) | N/A | No (old OC REST endpoint still used) | No
@@ -306,6 +310,7 @@ Preview Attached Image | 2.5 | Yes | Yes | Yes | No
 Streamline Mode | 2.5 | Yes | Yes | Yes | No
 Task Reminder Emails | 2.5 | Not Tested | Yes | Not Tested | No
 To Be Read Workflow | 2.5 | Not Tested | Yes | Not Tested | No
+Question Grouping | 3.3 | Yes | Yes | Not Tested | No
 
 ### Other General OCMS Features
 Feature | Version | Documentum | Alfresco | Solr | HBase | Dynamo
