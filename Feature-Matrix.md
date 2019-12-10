@@ -208,7 +208,7 @@ Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Set Rendition (From File Upload) | 2.3 | Yes | Yes | N/A | Yes | Yes
 Set Rendition (Request re-render) | 2.5 | No | Yes | N/A | Not Tested | Not Tested
 Simple Add Document <sup>4</sup> | 2.1 | Yes | Not Tested | No | Not Tested | Not Tested
-Skip AW Workflow Role | 3.3 | Yes | ??? | N/A | ??? | ???
+Skip AW Workflow Role | 3.3 | Yes | Yes | N/A | Not Tested | Not Tested
 Signature <sup>13</sup> | 2.5 | Yes | Yes | No | Yes | Yes
 Soft Delete Document | 3.0 | No | No | N/A | Yes | Not Tested
 Soft Delete Document - Revert | 3.3 | No | No | N/A | Yes | Not Tested
