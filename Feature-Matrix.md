@@ -110,7 +110,7 @@ Bulk Upload - Cloud Links Ingestion for Dropbox | 2.3 | Yes | Yes | N/A | Not Te
 Bulk Upload - Cloud Links Ingestion for Google Drive | 2.3 | Yes | Yes | N/A | Not Tested | Not Tested
 Bulk Upload - Cloud Links Ingestion for Microsoft OneDrive | 2.3 | Yes | Yes | N/A | Not Tested | Not Tested
 Bulk Upload - Drop Off Scanning (Cover Page Generation) | 2.2 | No - some issues will need to be addressed | Yes | N/A | No | No
-Bulk Upload - Direct from Mobile Upload | 3.3 | ??? | ??? | N/A | Yes | Not Tested
+Bulk Upload - Direct from Mobile Upload | 3.3 | Yes | Yes | N/A | Yes | Not Tested
 Bulk Upload - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A | Not Tested | Not Tested
 Bulk Upload - Extension Whitelist | 3.1 | Yes | Yes | N/A | Yes | Yes
 Bulk Upload - Heads Up Indexing | 2.4 | Yes (only PDFs) <sup>10</sup>| Yes | N/A | Yes | Yes
@@ -193,8 +193,8 @@ Redact Documents (From Search - Permanent or Copy) | 3.2 | Not Tested | Yes | N/
 Redact Folder Documents (Permanent or Copy) | 3.2 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Remove From Collection | 2.1 | Yes | Yes | No | Yes | Not Tested
 Required Documents / Tags | 2.5 | Yes | Yes | N/A | Yes | Yes
-Reset Approved AW Form to Draft | 3.3 | Yes | ??? | N/A | ??? | ???
-Reset Approved Controlled Doc to Draft | 3.3 | Yes | ??? | N/A | ??? | ???
+Reset Approved AW Form to Draft | 3.3 | Yes | ??? | N/A | Not Tested | No
+Reset Approved Controlled Doc to Draft | 3.3 | Yes | ??? | N/A | Not Tested | No
 Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Send Email | 2.1 | Yes | Yes (2.2) | No | Yes | Yes
 Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A | Yes | Yes
