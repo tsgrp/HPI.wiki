@@ -193,8 +193,8 @@ Redact Documents (From Search - Permanent or Copy) | 3.2 | Not Tested | Yes | N/
 Redact Folder Documents (Permanent or Copy) | 3.2 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Remove From Collection | 2.1 | Yes | Yes | No | Yes | Not Tested
 Required Documents / Tags | 2.5 | Yes | Yes | N/A | Yes | Yes
-Reset Approved AW Form to Draft | 3.3 | Yes | ??? | N/A | Not Tested | No
-Reset Approved Controlled Doc to Draft | 3.3 | Yes | ??? | N/A | Not Tested | No
+Reset Approved AW Form to Draft | 3.3 | Yes | ??? [No](https://github.com/tsgrp/HPI/issues/2012) | N/A | Not Tested | No
+Reset Approved Controlled Doc to Draft | 3.3 | Yes | ??? [No](https://github.com/tsgrp/HPI/issues/2012) | N/A | Not Tested | No
 Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Send Email | 2.1 | Yes | Yes (2.2) | No | Yes | Yes
 Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A | Yes | Yes
