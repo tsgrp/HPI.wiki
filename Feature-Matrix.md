@@ -164,6 +164,7 @@ Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes | Yes
 Finish Indexing | 2.5 | No | Yes | N/A | No | No
 Generate Contract | 2.4 | No | Yes | No | No | No
 Generate AW Form Approval Report | 3.3 | Yes | Yes | N/A | Yes | Yes
+Generate Smartcomm Letter | 3.3 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Get Document Link<sup>9</sup> | 2.5 | Yes | Yes | N/A | Yes | Yes
 Get Document Link - Shortlink Support | 3.0 | No | No | N/A | Yes | No
 Impact Assessment | 3.2 | No | Yes | N/A | Not Tested | Not Tested
