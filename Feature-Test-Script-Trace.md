@@ -37,12 +37,13 @@ Doc Viewer - OpenAnnotate | docviewerSpec.js
 Doc Viewer - OpenAnnotateVideo | docviewerSpec.js
 Doc Viewer - Image Viewer | docviewerSpec.js
 Doc Viewer - HTML Viewer | docviewerSpec.js
+Doc Viewer - XML | docviewerSpec.js
 View Doc from Link | docviewerSpec.js
 
 ### OpenContent Actions
 Feature | Test Script
 --- | ---
-Acquire Wizard Workflow Task | N/A - removed in HPI 2.4
+Acquire Wizard Workflow Task | _Basic Action_
 Acquire Workflow Task | _Basic Action_
 Add to Collection | _Basic Action_
 Add to Collection (Doc Viewer) | _Basic Action_
@@ -66,6 +67,7 @@ Complete Wizard Review Route | _Basic Action_
 Complete Task | completeTaskSpec.js
 Controlled Print | controlledPrintSpec.js
 Copy Text | copytextSpec.js
+Copy AW Form | copyformSpec.js
 Create Doc from Template | createDocFromTemplateSpec.js
 Create Contentless Object | createContentlessObjectSpec.js
 Create Folder | createFolderSpec.js 
@@ -78,6 +80,7 @@ Delete Document(s) | deleteDocumentSpec.js
 Document Notes | documentNotesSpec.js
 Download As Zip | downloadAsZipSpec.js
 Download Document | downloadDocumentSpec.js
+Download Related Objects | downloadRelatedObjectsSpec.js
 Export Folder | exportFolderSpec.js
 Export Form Data | exportFormSpec.js
 Export Search Results to PDF | _Basic Action_
