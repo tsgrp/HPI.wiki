@@ -157,7 +157,6 @@ Download Document | 2.1 | Yes | Yes | Yes | Yes | Yes
 Download Related Objects | 3.3 | Yes | Yes | N/A | Not Tested | Not Tested
 Export Folder | 2.2 | Yes | Yes | No | Yes | Yes
 Export Form Data | 2.3 | Yes | Yes | No | Yes | No
-Export Related Objects to Zip | 3.3 | Yes | Yes | N/A | Not Tested | Not Tested
 Export Search Results to Excel | 2.1 | Yes | Yes | Yes | Yes | Yes
 Export Search Results to PDF | 3.2 | Yes | Yes | Not Tested | Yes | Yes
 Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes | Yes
