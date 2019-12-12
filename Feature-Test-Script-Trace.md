@@ -87,6 +87,7 @@ Export Search Results to PDF | _Basic Action_
 Export Search Results to Excel | _Basic Action_
 Finish Indexing | 
 Folder Notes | folderNotesSpec.js
+Generate Form Approval Report | formapprovalreportSpec.js
 Get Document Link | getDocumentLinkSpec.js
 Impact Assessment | impactAssessmentSpec.js
 Lock Document | lockServiceSpec.js
