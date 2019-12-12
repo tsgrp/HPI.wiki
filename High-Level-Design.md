@@ -1,5 +1,5 @@
 ## Introduction
-TSG's OpenContent Management Suite (OCMS)  is a user-facing application that connects to an Enterprise Content Management (ECM) repository.  HPI communicates with [OpenContent Services](https://github.com/tsgrp/OpenContent) to execute all repository code.  In this way, OCMS does not know of the ECM implementation and can be run against multiple back-end repositories.
+TSG's OpenContent Management Suite (OCMS)  is a user-facing application that connects to an Enterprise Content Management (ECM) repository.  OCMS communicates with [OpenContent Services](https://github.com/tsgrp/OpenContent) to execute all repository code.  In this way, OCMS does not know of the ECM implementation and can be run against multiple back-end repositories.
 
 ## Technology and Architecture
 
@@ -24,7 +24,7 @@ OCMS does not require any other browser plugins such as Java or Flash.  See the 
 OCMS can be run in a number of ways on the server:
 
 ### Application Server
-OCMS can be deployed as an `hpi.war` file and then run on any J2EE compliant application server.  This includes servers like Apache Tomcat and Oracle WebLogic.  If Single Sign-on (SSO) is being used, you must run on an Application Server.
+OCMS can be deployed as an `ocms.war` file and then run on any J2EE compliant application server.  This includes servers like Apache Tomcat and Oracle WebLogic.  If Single Sign-on (SSO) is being used, you must run on an Application Server.
 
 ### Web Server
 OCMS can also be deployed to a webserver such as Apache or nginx.  As mentioned above, this is not an option if you have implemented SSO.
