@@ -85,7 +85,7 @@ Export Folder | exportFolderSpec.js
 Export Form Data | exportFormSpec.js
 Export Search Results to PDF | _Basic Action_
 Export Search Results to Excel | _Basic Action_
-Finish Indexing | 
+Finish Indexing | indexerrouterSpec.js
 Folder Notes | folderNotesSpec.js
 Generate Form Approval Report | formapprovalreportSpec.js
 Generate Smartcomm Letter | generateSmartcommLetterSpec.js
