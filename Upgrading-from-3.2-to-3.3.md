@@ -1,10 +1,10 @@
 ## OCMS Config Updates
 TBD
 
-## Content Templates
-Due to the updates related to Capture Templates, the object model around content templates was updated as part of the 3.3 release.  Prior to upgrading to 3.3, save any content templates from the repository locally, delete the templates in the repository and then re-create the templates after OCMS is upgraded with the 3.3 interface.
-
 ## Repository Updates
+
+### Content Templates
+Due to the updates related to Capture Templates, the object model around content templates was updated as part of the 3.3 release.  Prior to upgrading to 3.3, save any content templates from the repository locally, delete the templates in the repository and then re-create the templates after OCMS is upgraded with the 3.3 interface.
 
 ### Address Book JSON Changed
 Address book now has the structure:
