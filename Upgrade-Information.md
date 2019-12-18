@@ -10,6 +10,13 @@ For all upgrades you must verify all configurations with the latest OCMS admin. 
 1. Login to OCMS as an Administrator and visit all areas of the admin, verifying and updating configs as directed in the version specific information below. 
 1. Save all changes.
 
+Note - the above steps should be executed in non-production environments first.  If upgrading from OCMS 3.0 or above, use the Config Archiver tool in OCMS admin to backup, archive, and deploy configs between environments.  For example:
+
+1. Backup 3.x configs in the Dev environment
+1. Deploy the latest OCMS application(s) to the Dev environment, update/add configurations and test
+1. When satisfied, archive the configs and dev using the Config Archiver
+1. Deploy the latest OCMS application(s) to a higher level environment (ex: QA) and import configs archived in the previous step
+
 ### Documentum
 For all HPI upgrades for Documentum, you must install the new hpi DAR project unless directed by the version specific information below.
 
