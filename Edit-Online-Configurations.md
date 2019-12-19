@@ -25,7 +25,7 @@ Reference: https://developers.google.com/identity/protocols/OAuth2UserAgent
 1. Create a Google Project:
 
 * Access the following link: https://console.developers.google.com/apis/dashboard
-* If not already, sign-in to your Google Drive account associated with your HPI application.
+* If not already, sign-in to your Google Drive account associated with your OCMS application.
 * Click on 'Select a Project' and create a new project from the menu that appears.
 
 2. Enable Drive within your newly created Google Project:
@@ -39,12 +39,12 @@ Reference: https://developers.google.com/identity/protocols/OAuth2UserAgent
 * Click on the Credentials tab from the Google API Library home.
 * Click on 'Create Credentials' and select 'OAuth client ID' from the dropdown that appears.
 * Select 'Web Application' as the Application Type.
-* In the 'Authorized JavaScript Origin' sections that appears, input the domain origin of your HPI application.
+* In the 'Authorized JavaScript Origin' sections that appears, input the domain origin of your OCMS application.
 * Click 'Create' and Google should present you with a Client ID and Client Secret.
 
-4. Copy the Client ID in to HPI to authorize the application access to Google Drive:
+4. Copy the Client ID in to OCMS to authorize the application access to Google Drive:
 
-* Navigate to HPI Admin > Views > Stage > {YOUR TRAC} and select DocViewer from the Configure Stage Modules dropdown.
+* Navigate to OCMS Admin > Views > Stage > {YOUR TRAC} and select DocViewer from the Configure Stage Modules dropdown.
 * In the Available Actions section, select checkinFromCloudService and select 'Google Drive' as your cloud service to Edit online with.
 * Input the Client ID that you generated in the previous step in to the config for this action.
 * Once finished, select checkoutFromCloudService and input the Client ID in to the config for this action.
