@@ -1,5 +1,9 @@
 ## OCMS Config Updates
-OCMS 3.3 _should_ work with 3.2 configurations.  However, as with all releases, it's recommended that you backup your configs prior to the upgrade and visit all areas in the OCMS admin to verify and tweak configurations.  For production environments, it's recommended to perform the upgrade in a Dev/QA environment and then utilize the config archiver to move upgraded configs to higher environments.
+Most OCMS 3.3 _should_ work with 3.2 configurations.  However, as with all releases, it's recommended that you backup your configs prior to the upgrade and visit all areas in the OCMS admin to verify and tweak configurations.  For production environments, it's recommended to perform the upgrade in a Dev/QA environment and then utilize the config archiver to move upgraded configs to higher environments.
+
+Exception to the above:
+
+- **Create Folder Form Config** - The configuration to disallow duplicate folders has been made more configurable in the form itself rather than the old approach of a folder path lookup.  If you do nothing, duplicate folders will be allowed.  To prevent this, edit the applicable create folder forms to utilize the "Attribute is Unique" External Rule on the folder attribute that should be unique across all folders of that type.
 
 ## Repository Updates
 
