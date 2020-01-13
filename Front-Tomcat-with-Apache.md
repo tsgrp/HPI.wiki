@@ -104,8 +104,8 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
 
     </VirtualHost>
 ```
-
-4. Test by hitting http://${your-server-name} and http://${your-server-name}/ocms
+4. Go to `${apache.home}`/bin, open a command prompt, and run httpd.exe 
+5. Test by hitting http://${your-server-name} and http://${your-server-name}/ocms
 
 ## Non-Alfresco setup
 If you are not using Alfresco as an ECM, the above settings are a little simpler.  For example, for Documentum or HBase, you would have one tomcat (say, port 8080) that hosts:
