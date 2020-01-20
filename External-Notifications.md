@@ -27,6 +27,6 @@ Click on the submenu **_OAuth & Permissions_** under the **_Features_** menu. Yo
 OAuth scopes let you specify exactly how your app needs to access a Slack user's account. Different Slack API calls require different scope permissions. The scope permissions that you need to add are the following: `channels:read, chat:write:bot, users:read, users:read:email`. Once adding these, it will need you to reinstall your app.
 
 ### Step 7: Override the properties listed above
-Now that we have the bot user set up, you can now successfully override the properties to get Slack external notifications connected. 
+Now that we have the bot user set up, you can now successfully override the properties to get Slack external notifications connected. In your environment's overlay folder, find or create the override-placeholders.properties file. If you need more information about overlay folder in OC follow the steps in this link https://github.com/tsgrp/OpenContent/wiki/Building-OpenContent#configure-your-build-environment. Put the properties `send.external.notifications=true` and `slack.auth.token=xxxx-yourAuthToken`. Re-build OC and the slack external notification connection should be all set up!
 
 ## MS Teams Setup
