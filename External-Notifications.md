@@ -20,11 +20,11 @@ Find the submenu under **_Features_** called **_Bot Users_** and click on it. Th
 ### Step 4: Reinstall/Install the app
 If you have not installed the application, now would be a good time to do that to the particular workspace. You can do that by clicking on the **_Install App_** submenu under the **_Settings_** menu. It will also have you choose a channel for the bot to have permissions to post. This is a default channel the bot will post to if a channel is not specified within the post message API call.
 
-### Step 5: Grab the Bot User OAuth Access Token
-Click on the submenu **_OAuth & Permissions_** under the **_Features_** menu. You should be able to see a **_Bot User OAuth Access Token_**. This will be needed to override the `slack.auth.token` property value.
-
-### Step 6: Set up the app's scopes
+### Step 5: Set up the app's scopes
 OAuth scopes let you specify exactly how your app needs to access a Slack user's account. Different Slack API calls require different scope permissions. The scope permissions that you need to add are the following: `channels:read, chat:write:bot, users:read, users:read:email`. Once adding these, it will need you to reinstall your app.
+
+### Step 6: Grab the Bot User OAuth Access Token
+Click on the submenu **_OAuth & Permissions_** under the **_Features_** menu. You should be able to see a **_Bot User OAuth Access Token_**. This will be needed to override the `slack.auth.token` property value.
 
 ### Step 7: Override the properties listed above
 Now that we have the bot user set up, you can now successfully override the properties to get Slack external notifications connected. In your environment's overlay folder, find or create the override-placeholders.properties file. If you need more information about overlay folder in OC follow the steps in this link https://github.com/tsgrp/OpenContent/wiki/Building-OpenContent#configure-your-build-environment. Put the properties `send.external.notifications=true` and `slack.auth.token=xxxx-yourAuthToken`. Re-build OC and the slack external notification connection should be all set up!
