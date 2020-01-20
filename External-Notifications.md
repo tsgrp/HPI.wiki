@@ -9,7 +9,9 @@ send.external.notifications=true
 
 ## Slack Setup
 ### Step 1: Navigate to https://api.slack.com and sign in
-Click on the tab _Your Apps_ in the top right corner. If you have not created an app yet, then hit the _Create New App_ button. Give it a name and select the workspace where you want the application to live. 
+Click on the tab **_Your Apps_** in the top right corner. If you have not created an app yet, then hit the **_Create New App_** button. Give it a name and select the workspace where you want the application to live. 
+
+
 
 
 ## MS Teams Setup
