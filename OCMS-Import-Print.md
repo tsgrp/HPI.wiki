@@ -1,6 +1,4 @@
-Note - this is a new feature in the 3.4 release.  This page is under development.
-
-This feature gives users the ability to "print" to the OCMS repository.  In order to make this work, a printer must be set up on the user's machine to print to OCMS.  After printing to OCMS, the user can then utilize the normal Bulk Upload action to select prints to add to a folder/case in OCMS.
+This feature gives users the ability to print to the OCMS repository from any application.  In order to make this work, a printer must be accessible from the client machine to print to OCMS.  After printing to OCMS, the user can then utilize the normal Bulk Upload action to select prints to add to a folder/case in OCMS.
 
 ## Setup Notes
 
