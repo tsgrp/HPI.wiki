@@ -30,3 +30,15 @@ Click on the submenu **_OAuth & Permissions_** under the **_Features_** menu. Yo
 Now that we have the bot user set up, you can now successfully override the properties to get Slack external notifications connected. In your environment's overlay folder, find or create the override-placeholders.properties file. If you need more information about overlay folder in OC follow the steps in this link https://github.com/tsgrp/OpenContent/wiki/Building-OpenContent#configure-your-build-environment. Put the properties `send.external.notifications=true` and `slack.auth.token=xxxx-yourAuthToken`. Re-build OC and the slack external notification connection should be all set up!
 
 ## MS Teams Setup
+### Step 1: Navigate to https://portal.azure.com/ and sign in
+In the search bar, search for **_App Registrations_**. Click on the **_New registration_** plus button in the top left corner of the view.
+
+### Step 2: Register the application (API)
+Fill out the name field with whatever name you want to give this application. Then, fill out who can use this application or access this API. This will depend on use-cases, but typically should be restricted to Single tenant (the company org account EX: tsgrplab). Leave the Redirect URI empty, this will not be used for our external notification API.
+
+### Step 3: App Overview
+The **_Overview_** tab should showing right now. Some important variables to note here are the **Application (client) ID** and the **Directory (tenant) ID**. Take note of these two variables, they will be used below.
+
+### Step 4: API Permissions
+The **_Overview_** tab should showing right now. Some important variables to note here are the **Application (client) ID** and the **Directory (tenant) ID**. Take note of these two variables, they will be used below.
+
