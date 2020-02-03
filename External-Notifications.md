@@ -34,11 +34,45 @@ Now that we have the bot user set up, you can now successfully override the prop
 In the search bar, search for **_App Registrations_**. Click on the **_New registration_** plus button in the top left corner of the view.
 
 ### Step 2: Register the application (API)
-Fill out the name field with whatever name you want to give this application. Then, fill out who can use this application or access this API. This will depend on use-cases, but typically should be restricted to Single tenant (the company org account EX: tsgrplab). Leave the Redirect URI empty, this will not be used for our external notification API.
+* Fill out the name field with whatever name you want to give this application. 
+* Then, fill out who can use this application or access this API. This will depend on use-cases, but typically should be restricted to Single tenant (the company org account EX: tsgrplab). 
+* Leave the Redirect URI empty, this will not be used for our external notification API.
 
 ### Step 3: App Overview
 The **_Overview_** tab should showing right now. Some important variables to note here are the **Application (client) ID** and the **Directory (tenant) ID**. Take note of these two variables, they will be used below.
 
 ### Step 4: API Permissions
-The **_Overview_** tab should showing right now. Some important variables to note here are the **Application (client) ID** and the **Directory (tenant) ID**. Take note of these two variables, they will be used below.
+Navigate to the **_API permissions_** tab on the left menu bar. Click the plus button to **_Add a permission_**. These permissions are the access/scopes you are giving to this API. Good practice is to not give your API more permissions than it needs, these can be added/subtracted at anytime. Go ahead and add the following permissions: 
+
+* Chat.Read
+* Chat.ReadWrite
+* Group.Read.All
+* Group.ReadWrite.All
+* User.Read
+* User.Read.All
+* User.ReadBasic.All
+* User.ReadWrite
+* User.ReadWrite.All
+
+ ### Step 5: Grant/Request Admin Consent
+You may notice there are some permissions that need Admin Consent. These are the permissions of `Group.Read.All`, `Group.ReadWrite.All`, `User.Read.All`, `User.ReadWrite.All`. If you are not the admin, you will have to get them to grant these permissions. To grant the permissions, follow this documentation link: https://docs.microsoft.com/en-us/azure/active-directory/manage-apps/grant-admin-consent#grant-admin-consent-in-app-registrations
+
+ ### Step 6: Authentication
+Click on the **_Authentication_** tab on the left side menu. There are 2 different ways the following configurations can be filled out on this screen depending on if your azure account loads their new or old view for this section.
+
+1. The "new" experience, which should be loaded by default (this is Azure's update to some of these views). 
+     - Click on the Add a platform. It will ask you to add a redirect URI. We don't necessarily need one for this API, but it's a required field. So give it your application url root/homepage EX: http://localhost:8080. 
+     - Leave the Logout Url section blank
+     - Select the check-boxes for the **Access token** and **ID tokens** (this is very important because it lets the application generate a access token to be used within the API calls)
+     - Once that is created, scroll to the bottom of the page to the **_Advanced Settings_** header. Turn this on. We are not using re-direct URI's. That means we are grabbing tokens without user involvement/sign-in window.
+     - Click Save at the top to save all these changes. 
+
+2. The "old" experience. You can tell if you are on the old, if the button to the right of the Discard says _Switch to the new experience_. 
+     - Skip the Redirect URIs section and do not input a logout url. 
+     - Under the **_Implicit grant_** section, select the check-boxes for the **Access token** and **ID tokens** (this is very important because it lets the application generate a access token to be used within the API calls)
+     - Click Yes for the **_Default client type_** to treat application as a public client.
+     - Click save at the top to save all these changes.
+
+
+
 
