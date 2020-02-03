@@ -31,7 +31,7 @@ Now that we have the bot user set up, you can now successfully override the prop
 * In your environment's overlay folder, find or create the override-placeholders.properties file. 
 * If you need more information about overlay folder in OC follow the steps in this link https://github.com/tsgrp/OpenContent/wiki/Building-OpenContent#configure-your-build-environment. 
 * Put the properties `send.external.notifications=true` and `slack.auth.token=xxxx-yourAuthToken`. 
-* Re-build OC and the slack external notification connection should be all set up!
+* Re-build OC and the Slack external notification connection should be all set up!
 
 ## MS Teams Setup
 ### Step 1: Navigate to https://portal.azure.com/ and sign in
@@ -95,9 +95,11 @@ Now that we have the App set up, you can now successfully override the propertie
      - `teams.team.id= ` this is the group id for the Microsoft Teams team. Follow this article, but instead of tenant id in the article, grab the **GROUP ID** from the url they show you how to get. https://teams.handsontek.net/2019/04/09/how-to-get-microsoft-teams-tenant-id/
      - `teams.app.id=` this is the Application (client) ID from **Step 3**, https://github.com/tsgrp/HPI/wiki/External-Notifications#step-3-app-overview, in the **_Overview_** tab.
      - `teams.service.account.username=` this is the username from **Step 7**, https://github.com/tsgrp/HPI/wiki/External-Notifications#step-7-creation-of-a-service-account-user, for the service account user
-     - `teams.service.account.password=` this is the encrypted password surrounded by "@{}" from **Step 8**, 
+     - `teams.service.account.password=` this is the encrypted password surrounded by "@{}" from **Step 8**, https://github.com/tsgrp/HPI/wiki/External-Notifications#step-8-encrypt-the-service-account-users-password
+* Re-build OC and the Microsoft Teams external notification connection should be all set up!
 
-* Re-build OC and the slack external notification connection should be all set up!
-
- ### Microsoft Teams API Limitations
-Currently, the API calls utilized within this integration are limited and in beta. The API call to send a direct message is only supported for work/school accounts (https://docs.microsoft.com/en-us/graph/api/chat-post-messages?view=graph-rest-beta&tabs=http) and is of the permission type delegated. The "Delegated" permission type defines a on-behalf-of-user permission. Essentially a user can only send a direct message to another user within the team (https://docs.microsoft.com/en-us/azure/active-directory/develop/developer-glossary#permissions). In the future, we hope this expands to include the "Application" permission type. The "Application" permission type would allow our application to direct message a user directly, without having to create a Service Account User that will be shown below.
+ ### Microsoft Graph API Limitations (https://docs.microsoft.com/en-us/graph/overview?view=graph-rest-beta)
+* Currently, the API calls utilized within this integration are limited and in beta. 
+* The API call to send a direct message is only supported for work/school accounts (https://docs.microsoft.com/en-us/graph/api/chat-post-messages?view=graph-rest-beta&tabs=http) and is of the permission type delegated. 
+     - The "Delegated" permission type defines a on-behalf-of-user permission. Essentially a user can only send a direct message to another user within the team (https://docs.microsoft.com/en-us/azure/active-directory/develop/developer-glossary#permissions). 
+     - In the future, we hope this expands to include the "Application" permission type. The "Application" permission type would allow our application to direct message a user directly, without having to create a Service Account User that will be shown below.
