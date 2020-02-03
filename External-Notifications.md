@@ -93,8 +93,8 @@ Now that we have the App set up, you can now successfully override the propertie
 * If you need more information about overlay folder in OC follow the steps in this link https://github.com/tsgrp/OpenContent/wiki/Building-OpenContent#configure-your-build-environment. 
 * Put the following properties in this file: 
      - `teams.team.id= ` this is the group id for the Microsoft Teams team. Follow this article, but instead of tenant id in the article, grab the **GROUP ID** from the url they show you how to get. https://teams.handsontek.net/2019/04/09/how-to-get-microsoft-teams-tenant-id/
-     - `teams.app.id=` this is the Application (client) ID from **Step 3**,  in the **_Overview_** tab.
-     - `teams.service.account.username=` this is the username from **Step 7** for the service account user
+     - `teams.app.id=` this is the Application (client) ID from **Step 3**, https://github.com/tsgrp/HPI/wiki/External-Notifications#step-3-app-overview, in the **_Overview_** tab.
+     - `teams.service.account.username=` this is the username from **Step 7**,  for the service account user
      - `teams.service.account.password=` this is the encrypted password surrounded by "@{}" from **Step 8**
 
 * Re-build OC and the slack external notification connection should be all set up!
