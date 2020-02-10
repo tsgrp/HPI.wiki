@@ -187,6 +187,30 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
   * The Column Picker
 * Does resizing the window properly adjust the table?
 * Does the SearchControlResults properly display the number of results available?
+## Database Tableview
+* The select all / select none search result control is not visible.
+* Clicking on the rows does not highlight them. Rows cannot be selected.
+* Does sorting work?
+  * Make sure the view is configured to allow sorting, make sure to try to sort all columns.
+* When right-clicking a context menu should not appear.
+  * Does it correctly bring up group actions vs single doc actions?
+* The action search result control is never visible?
+* Filtering facets do not appear?
+* Prevented from switching to thumbnail view (the to switch button does not appear)?
+* Does pagination work correctly?
+  * Make sure to test all cases with multiple pages
+  * Next?
+  * Prev?
+  * Go to page?
+  * Make sure to test all pagination controls with at least 3 pages
+* Does check all and uncheck all work?
+* Does the SearchControlResults properly display the number of results available?
+  * With text filtering?
+* Altering what is shown
+  * prevented from reordering the columns?
+  * prevented from right clicking to adjust what columns are visible?
+  * prevented from toggling forcefit and async resize?
+* Does resizing the window properly adjust the table?
 
 ## Actions
 Do the following actions work as expected in Collections, Search, and View All Documents?
