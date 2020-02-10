@@ -2,13 +2,21 @@ After a database has been successfully setup (refer to [Derby DB Setup](https://
 
 # Setup a Separate SuggestR Tomcat
 
-To run SuggestR, a separate Tomcat is needed. Download Tomcat 8+, then go to `[TOMCAT_HOME]/conf` and open `server.xml`. There should be three tags in there that refer to ports: `Server port="8005"`, `Connector port="8080"`, and `Connector port="8009"`. Change all of these ports to use something other than the Tomcat that is running OpenContent, OCMS, etc. Note the port that `8080` is changed to.
+To run SuggestR, a separate Tomcat is needed. Download Tomcat 8+, then go to `[TOMCAT_HOME]/conf` and open `server.xml`. There should be three tags in there that refer to ports:
+* `Server port="8005"`
+* `Connector port="8080"`
+* `Connector port="8009"`
+
+Change all of these ports to use something other than the Tomcat that is running OpenContent, OCMS, etc. Note the port that `8080` is changed to.
+
+# Downloading SuggestR from Git
+
+After you are given the Git link by someone, clone the repo to somewhere that is easily accessible.
 
 # SuggestR Configuration
 
-1. After you are given the Git link by someone, clone the repo to somewhere that is easily accessible.
-2. Go to the `[SUGGESTR_GIT_REPO_HOME]/src/main/resources` folder. Open the `application.yml` file within this folder. The `port:` under `server:` should be the SuggestR Tomcat port from the section above.
-3. In the same file, ensure the `datasource` information is the same as the information when Derby DB started or the other DB that is setup.
+1. Go to the `[SUGGESTR_GIT_REPO_HOME]/src/main/resources` folder. Open the `application.yml` file within this folder. The `port:` under `server:` should be the SuggestR Tomcat port from the section above.
+2. In the same file, ensure the `datasource` information is the same as the information when Derby DB started or the other DB that is setup.
 
 ## Building SuggestR
 
