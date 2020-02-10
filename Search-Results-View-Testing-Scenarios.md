@@ -188,6 +188,7 @@ NOTE: Copy the scenarios into a separate document and check them off as you go. 
 * Does resizing the window properly adjust the table?
 * Does the SearchControlResults properly display the number of results available?
 ## Database Tableview
+_May not be able to test._
 * The select all / select none search result control is not visible.
 * Clicking on the rows does not highlight them. Rows cannot be selected.
 * Does sorting work?
