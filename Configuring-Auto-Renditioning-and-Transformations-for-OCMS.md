@@ -96,6 +96,8 @@ In this setup, documents are sent to be renditioned by wiring up the "AsyncRendi
 
 ### OpenMigrate for Renditioning
 
+Using OpenMigrate for renditioning is recommended in high volume environments or when multiple rendition engines are required.  For example, use Adlib for PDF renditioning and other tools for video/audio/image/thumbnails, etc.
+
 In this setup, documents are sent to be renditioned by wiring up the "AsyncRenditionQueueEvent" when documents are created and updated. When the event is triggered, a message is sent to a JMS Queue (ActiveMQ) with the ID of the document and the PATH to where the native content is located on the SAN/NAS/Object Store (S3/Azure Blob). The responsibility of the event is solely to queue an item into ActiveMQ if it matches the MimeTypeFilter configured.
 
 ##### Configuration
