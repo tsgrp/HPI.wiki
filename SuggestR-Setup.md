@@ -11,7 +11,11 @@ Change all of these ports to use something other than the Tomcat that is running
 
 # Downloading SuggestR from Git
 
-After you are given the Git link by someone, clone the repo to somewhere that is easily accessible.
+After you are given the Git link by someone, login to Git. To download SuggestR:
+1. Click the `Clone` button near the top right. Copy the link that is in the text box `Clone With HTTPS` (the link ends in `.git`).
+2. Open up a CMD prompt in the location that the SuggestR code will go or put the full path in the command below.
+3. Run this command to clone the repository:
+`git clone [GIT_LINK] [/PATH/BRANCH_NAME]`
 
 # SuggestR Configuration
 
