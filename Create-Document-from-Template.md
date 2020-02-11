@@ -7,14 +7,14 @@ Enable this feature in the [Bulk Upload Action Configuration](https://github.com
 
 ## Repository Requirements
 
-In order to use this functionality there must be documents in the repository that have the Object Type: `hpiTemplate`. These objects must have a the attribute: `hpiTargetType` and it's value must be the **OC Name** of an Object Type configured in HPI.
+In order to use this functionality there must be documents in the repository that have the Object Type: `tsgTemplate`. These objects must have a the attribute: `hpiTargetType` and it's value must be the **OC Name** of an Object Type configured in HPI.
 
 ## Creating and Managing Templates
 First, ensure that the template type is configured in OCMS and available to create in the repository:
 
 1. Go to the HPI Admin and select the "Object Type" tab
-1. Add the Object Type `hpiTemplate`
-1. Add the `hpiTemplate` Object Type to a form that is used for a [Bulk Upload Action](https://github.com/tsgrp/hpi/wiki/Bulk-Upload) (be sure to add the attribute `hpiTargetType` and make it a reqired attribute)
+1. Add the Object Type `tsgTemplate`
+1. Add the `tsgTemplate` Object Type to a form that is used for a [Bulk Upload Action](https://github.com/tsgrp/hpi/wiki/Bulk-Upload) (be sure to add the attribute `hpiTargetType` and make it a reqired attribute)
 
 Next, navigate to a folder where you would like to place templates.  For example, this could be `/hpi/default/ocmsTemplates`, but doesn't have to be. **NOTE:** The security on this folder will determine who can create and manage templates.  Then, simply upload templates to the repository:
 
@@ -25,7 +25,7 @@ Next, navigate to a folder where you would like to place templates.  For example
 
 ## Usage
 
-Once there are objects of type `hpiTemplate` in the repository a user can use this functionality while using the [Bulk Upload Action](https://github.com/tsgrp/hpi/wiki/Bulk-Upload). 
+Once there are objects of type `tsgTemplate` in the repository a user can use this functionality while using the [Bulk Upload Action](https://github.com/tsgrp/hpi/wiki/Bulk-Upload). 
 
 1. Click the [Bulk Upload Action](https://github.com/tsgrp/hpi/wiki/Bulk-Upload)
 1. Click the **"Create Document from Template"** button in the lower right corner of the action
