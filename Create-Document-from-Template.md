@@ -6,12 +6,12 @@ Enable this feature in the [Bulk Upload Action Configuration](https://github.com
 
 ## Repository Requirements
 
-In order to use this functionality there must be documents in the repository that have the Object Type: `tsgTemplate`. These objects must have a the attribute: `tsgTargetType` value must be set to the **OC Name** of an Object Type configured in HPI.  Additionally, the `tsgTemplateType` attribute must be set to the value "Content".
+In order to use this functionality there must be documents in the repository that have the Object Type: `tsgTemplate`. These objects must have a the attribute: `tsgTargetType` value must be set to the **OC Name** of an Object Type configured in OCMS.  Additionally, the `tsgTemplateType` attribute must be set to the value "Content".
 
 ## Creating and Managing Templates
 First, ensure that the template type is configured in OCMS and available to create in the repository:
 
-1. Go to the HPI Admin and select the "Object Type" tab
+1. Go to the OCMS Admin and select the "Object Type" tab
 1. Add the Object Type `tsgTemplate`
 1. Add the `tsgTemplate` Object Type to a form that is used for a [Bulk Upload Action](https://github.com/tsgrp/hpi/wiki/Bulk-Upload).  Ensure that the form sets the attribute `tsgTargetType` as well as `tsgTemplateType` make these required attributes.  Since the template type can only be one value, this is typically done with a picklist or a default read-only value on the form field.
 
@@ -20,7 +20,7 @@ Next, navigate to a folder where you would like to place templates.  For example
 1. Execute the Bulk Upload action with the desired templates
   * Set the Object Type to the TSG Template Type
   * Set the object name to the template name.  This is what users will see when creating a document from a template.
-  * Set the `hpiTargetType` attribute on each template being uploaded. (This must be the **OC Name** of an Object Type configured in HPI)
+  * Set the `tsgTargetType` attribute on each template being uploaded. (This must be the **OC Name** of an Object Type configured in OCMS)
   * Ensure the `tsgTemplateType` is set to the value "Content" (either through admin default or a picklist depending on setup)
 
 ## Usage
