@@ -66,3 +66,50 @@ No updates to HPI or OpenContent are necessary.
 
 1. Install DTS or ADTS
 1. Configure (A)DTS to automatically rendition your desired formats to PDF
+
+## HBase / DynamoDB
+There are currently three options for configuring renditioning in OpenContent on HBase/DynamoDB:
+
+### No Renditioning
+
+In this setup, no documents will be renditioned. Common use cases for this would be for a repository that only deals with PDFs or documents that are already natively viewable in a browser like PNG/JPG files.
+
+##### Configuration
+
+- Remove all "AsyncRenditionQueueEvent" beans from your project-bean-config.xml to ensure that nothing triggers transformation requests.
+- Remove any imports of Adlib beans and remove Adlib from your build.gradle to ensure that it isn't being included in your war.
+
+
+### OpenContent "Internal" Renditioning
+
+In this setup, documents are sent to be renditioned by wiring up the "AsyncRenditionQueueEvent" when documents are created and updated. All configurations for doing the transformation work are triggered by wiring up one or more "Transformer" (See Transformer.java) implementations. The most common and supported Transformer implementation is the AdlibTransformer, and can be wired up by configuring the following:
+
+##### Configuration
+
+- `hbase.internal.transformation=true` - configuring this in a properties file tells OpenContent to defer all calls to whichever configured "Transformer" beans have been configured.
+
+- AsyncRenditionQueueEvent - ensure that these Events are configured when a document is CREATED and UPDATED.
+
+- Ensure that you have imports of the Adlib transformation beans `<import resource="classpath:@configBase@transformation-adlib-bean-config.xml" />`
+
+- Ensure that you are building the adlib module in your build.gradle `":4.transformAdlib"`
+
+### OpenMigrate for Renditioning
+
+In this setup, documents are sent to be renditioned by wiring up the "AsyncRenditionQueueEvent" when documents are created and updated. When the event is triggered, a message is sent to a JMS Queue (ActiveMQ) with the ID of the document and the PATH to where the native content is located on the SAN/NAS/Object Store (S3/Azure Blob). The responsibility of the event is solely to queue an item into ActiveMQ if it matches the MimeTypeFilter configured.
+
+##### Configuration
+
+- `hbase.internal.transformation=false` - configuring this in a properties file tells OpenContent to send all rendition requests to ActiveMQ
+
+- `queue.task.url=failover:(tcp://omservername1:61616)` - configuring the ActiveMQ connection information to where the MQ is running (typically a list of more than one server for DR/Continuity)
+
+- AsyncRenditionQueueEvent - ensure that these Events are configured when a document is CREATED and UPDATED.
+
+- Ensure that you do NOT have imports of the Adlib transformation beans `<import resource="classpath:@configBase@transformation-adlib-bean-config.xml" />`
+
+- Ensure that you are NOT building the adlib module in your build.gradle `":4.transformAdlib"`
+
+
+
+- See https://github.com/tsgrp/OpenMigrate/wiki for steps on configuring OpenMigrate
