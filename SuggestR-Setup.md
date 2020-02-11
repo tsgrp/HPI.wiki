@@ -28,3 +28,7 @@ After you are given the Git link by someone, login to Git. To download SuggestR:
 2. In this file, set the `tomcatHome=` variable to the Tomcat SuggestR is on.
 3. On the same level as the computer build properties files, run the command `gradle clean bootWar` which will build and deploy the war to the Tomcat.
 4. Startup the Tomcat.
+
+# OpenContent Configuration
+
+The only configuration property that needs to be set is `suggestr.url.root=http://[HOST]:[PORT]/SuggestR`. Where the port needs to be the one that `8080` was changed to when the separate SuggestR Tomcat was setup.
