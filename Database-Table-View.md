@@ -14,8 +14,8 @@ Add `2.jdbc` to the list of projects to include in the war in the `build.gradle`
 ```
 jdbc.caller.dbDriver=com.microsoft.sqlserver.jdbc.SQLServerDriver
 jdbc.caller.dbUrl=jdbc:sqlserver://mypersonalserver
-jdbc.caller.dbUser=DBUser01 _(this user should have read only access to the database)_
-jdbc.caller.dbPassword=password _(the database password should be encrypted using format @{encrypted_password})_
+jdbc.caller.dbUser=DBUser01 #this user should have read only access to the database
+jdbc.caller.dbPassword=password #the database password should be encrypted using format @{encrypted_password}
 
 jdbc.caller.storedProcedure.name=procGetExpiredDocuments
 jdbc.caller.storedProcedure.resultsKey=#result-set-1
