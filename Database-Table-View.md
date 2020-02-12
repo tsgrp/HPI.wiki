@@ -36,7 +36,7 @@ Reference the `JdbcCaller` class for the property names and values to inject. Us
    </map>
 </property>
 ```
-Add the bean, being sure to inject the driver, database url, username, and password to the datasource.
+Add the following bean, being sure to inject the driver, database url, username, and password to the datasource.
 ```
 <bean id="JdbcCallerDataSource" class="org.apache.commons.dbcp.BasicDataSource">
     <property name="driverClassName">
