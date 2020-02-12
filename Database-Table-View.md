@@ -1,16 +1,19 @@
 ## Overview
-The purpose of this feature is to allow the user run a select query on a database and return the results in a visually appealing way. The OCMS side of the action handles how the data represented in the result table and if we are passing user id information in the query. The OC side handles connecting to the database, referencing the query or stored procedure, and structure in the response body in a way OCMS expects it to be.
+The purpose of this feature is to display query results from a database in OCMS in a simple manner. The OCMS side of the action handles how the returned by the query is represented and if we are passing user id information in the query. The OC side handles connecting to the database, referencing the query or stored procedure, and structuring the response body in a way OCMS expects it to be.
 
 ## Configurations
 ### OC
-To get this action working:
-1. The 2.jdbc module needs to be included in your project build
+To configure this action:
+1. The `2.jdbc` module needs to be included in your project build
 2. Properties need to be set
-3. The properties need to be injected into the JDBCCaller class
+3. The properties need to be injected into the ``JDBCCaller`` class
 4. The action bean needs to be created
 
 #### JDBC Module
-Add `2.jdbc` to the list of project to include in the war in the `build.gradle` file. In the project placeholder properties, reference the `jdbc-default.properties` for the property names and more information on each. Be sure to encrypt sensitive information. In the `project-bean-config` add the bean `<bean id="JdbcCaller" class="com.tsgrp.opencontent.jdbc.action.JdbcCaller" init-method="init"></bean>`. Reference this class for the property names and values to inject. Use format:
+Add `2.jdbc` to the list of projects to include in the war in the `build.gradle` file. In the project placeholder properties, reference the `jdbc-default.properties` for the property names and more information on each. Be sure to encrypt sensitive information. In the `project-bean-config` add the following bean: 
+`<bean id="JdbcCaller" class="com.tsgrp.opencontent.jdbc.action.JdbcCaller" init-method="init"></bean>`. 
+
+Reference the `JdbcCaller` class for the property names and values to inject. Use the following format:
 ```
 <property name="storedProcedureName">
     <value>${jdbc.caller.storedProcedure.name}</value>
@@ -19,7 +22,7 @@ Add `2.jdbc` to the list of project to include in the war in the `build.gradle` 
 Add the bean `<bean id="JdbcCallerDataSource" class="org.apache.commons.dbcp.BasicDataSource"></bean>`. Be sure to inject the driver, database url, username, and password to this class.
 
 #### Action Configuration
-Reference [Actions](https://github.com/tsgrp/OpenContent/wiki/Actions) for information on how to wire up an action for OCMS. In our case the class will be the `MockActionExecutor`. This bean should be located in an `action-bean-config` file for this project or the `project-bean-config`.
+Reference [Actions](https://github.com/tsgrp/OpenContent/wiki/Actions) for information on how to wire up an action for OCMS. The Database Table View action will utilize the `MockActionExecutor`. This bean should be located in an `action-bean-config` file for this project or the `project-bean-config`.
 
 ### OCMS
 #### Setting Up Your Column Picklist
