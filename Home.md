@@ -115,6 +115,8 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[OCMS Import Print]]
 
+[Database Table View](https://github.com/tsgrp/HPI/wiki/Database-Table-View)
+
 ### Capture 2.0
 [[Derby DB Setup]]
 
