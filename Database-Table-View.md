@@ -10,7 +10,18 @@ To configure this action:
 4. The action bean needs to be created
 
 #### JDBC Module
-Add `2.jdbc` to the list of projects to include in the war in the `build.gradle` file. In the project placeholder properties, reference the `jdbc-default.properties` for the property names and more information on each. Be sure to encrypt sensitive information. In the `project-bean-config` add the following bean: 
+Add `2.jdbc` to the list of projects to include in the war in the `build.gradle` file. In the project placeholder properties, reference the `jdbc-default.properties` for the property names and more information on each. Be sure to encrypt sensitive information. Here is a sample configuration. This configuration will result in user `DBUser01` querying a database at url `jdbc:sqlserver://mypersonalserver` using stored procedure `procGetExpiredDocuments`. `jdbc.caller.storedProcedure.resultsKey` is the key on the results map where the desired data lives.
+```
+jdbc.caller.dbDriver=com.microsoft.sqlserver.jdbc.SQLServerDriver
+jdbc.caller.dbUrl=jdbc:sqlserver://mypersonalserver
+jdbc.caller.dbUser=DBUser01 _(this user should have read only access to the database)_
+jdbc.caller.dbPassword=password _(the database password should be encrypted using format @{encrypted_password})_
+
+jdbc.caller.storedProcedure.name=procGetExpiredDocuments
+jdbc.caller.storedProcedure.resultsKey=#result-set-1
+jdbc.caller.storedProcedure.using=true
+```
+In the `project-bean-config` add the following bean: 
 `<bean id="JdbcCaller" class="com.tsgrp.opencontent.jdbc.action.JdbcCaller" init-method="init"></bean>`. 
 
 Reference the `JdbcCaller` class for the property names and values to inject. Use the following format:
@@ -18,11 +29,17 @@ Reference the `JdbcCaller` class for the property names and values to inject. Us
 <property name="storedProcedureName">
     <value>${jdbc.caller.storedProcedure.name}</value>
 </property>
+<property name="storedProcedureArgs">
+    <map>
+	<entry key="numberOfResults" value="100"/>
+        <entry key="resultsOlderThan" value="1581542935"/>
+   </map>
+</property>
 ```
 Add the bean `<bean id="JdbcCallerDataSource" class="org.apache.commons.dbcp.BasicDataSource"></bean>`. Be sure to inject the driver, database url, username, and password to this class.
 
 #### Action Configuration
-Reference [Actions](https://github.com/tsgrp/OpenContent/wiki/Actions) for information on how to wire up an action for OCMS. The Database Table View action will utilize the `MockActionExecutor`. This bean should be located in an `action-bean-config` file for this project or the `project-bean-config`.
+Reference [Actions](https://github.com/tsgrp/OpenContent/wiki/Actions) for information on how to wire up an action for OCMS. The Database Table View action will utilize the `MockActionExecutor`. This bean should be located in the `project-bean-config`.
 
 ### OCMS
 #### Setting Up Your Column Picklist
