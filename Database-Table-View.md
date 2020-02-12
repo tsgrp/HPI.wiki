@@ -1,0 +1,2 @@
+## Overview
+The purpose of this action is to allow the user run a select query on a database and return the results in a visually appealing way. The OCMS side of the action handles how the data represented in the result table and if we are passing user id information in the query. The OC side handles connecting to the database, referencing the query or stored procedure, and structure in the response body in a way OCMS expects it to be.
