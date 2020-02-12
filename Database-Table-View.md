@@ -55,7 +55,7 @@ Add the following bean, being sure to inject the driver, database url, username,
 ```
 
 #### Action Configuration
-Reference [Actions](https://github.com/tsgrp/OpenContent/wiki/Actions) for information on how to wire up an action for OCMS. The Database Table View action will utilize the `MockActionExecutor`. This bean should be located in the `project-action-bean-config`.
+Reference [Actions](https://github.com/tsgrp/OpenContent/wiki/Actions) for information on how to wire up an action for OCMS. The Database Table View action will utilize the `MockActionExecutor`. This bean should be located in the `project-action-bean-config` or the `project-bean-config` depending on your project.
 
 ### OCMS
 #### Setting Up Your Column Picklist
