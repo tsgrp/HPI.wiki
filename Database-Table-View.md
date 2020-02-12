@@ -1,2 +1,34 @@
 ## Overview
-The purpose of this action is to allow the user run a select query on a database and return the results in a visually appealing way. The OCMS side of the action handles how the data represented in the result table and if we are passing user id information in the query. The OC side handles connecting to the database, referencing the query or stored procedure, and structure in the response body in a way OCMS expects it to be.
+The purpose of this feature is to allow the user run a select query on a database and return the results in a visually appealing way. The OCMS side of the action handles how the data represented in the result table and if we are passing user id information in the query. The OC side handles connecting to the database, referencing the query or stored procedure, and structure in the response body in a way OCMS expects it to be.
+
+## Configurations
+### OC
+To get this action working:
+1. The 2.jdbc module needs to be included in your project build
+2. Properties need to be set
+3. The properties need to be injected into the JDBCCaller class
+4. The action bean needs to be created
+
+#### JDBC Module
+Add `2.jdbc` to the list of project to include in the war in the `build.gradle` file. In the project placeholder properties, reference the `jdbc-default.properties` for the property names and more information on each. Be sure to encrypt sensitive information. In the `project-bean-config` add the bean `<bean id="JdbcCaller" class="com.tsgrp.opencontent.jdbc.action.JdbcCaller" init-method="init"></bean>`. Reference this class for the property names and values to inject. Use format:
+```
+<property name="storedProcedureName">
+    <value>${jdbc.caller.storedProcedure.name}</value>
+</property>
+```
+Add the bean `<bean id="JdbcCallerDataSource" class="org.apache.commons.dbcp.BasicDataSource"></bean>`. Be sure to inject the driver, database url, username, and password to this class.
+
+#### Action Configuration
+Reference [Actions](https://github.com/tsgrp/OpenContent/wiki/Actions) for information on how to wire up an action for OCMS. In our case the class will be the `MockActionExecutor`. This bean should be located in an `action-bean-config` file for this project or the `project-bean-config`.
+
+### OCMS
+#### Setting Up Your Column Picklist
+This action requires a column picklist to help populate the result table. Go into `Application Setup->Picklists` and create a new simple picklist with your desired name. The labels of the picklist should match the display name of the columns you want to be visible in the results table. The values should match the column names used in the raw database results. For example:
+```
+Label:         Value:
+User           User_FullName
+Name of File   DocID
+Request Date   Request_Timestamp
+```
+#### Setting Up Your Action
+Navigate to the trac you used for this action. In folder actions, select `databaseTableView` from the available actions drop down. Change the handler to `Right Side (Stage Only)`. Below in `Advanced Properties`, head to the `Table Column Configuration` section. Use the switch to toggle a users ability to sort the results then select the picklist you created previously using the dropdown. Next in the `Query Configurations`, if your query needs a user id, turn on that feature and populate the `User Id Parameter Name` form with the required value. Be sure to save your configuration. Head to stage with a folder under the configured trac and give your action a test run.
