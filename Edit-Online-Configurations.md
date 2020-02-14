@@ -12,7 +12,7 @@ Once your cloud solution has been chosen, the following steps must be completed 
     - Set up Redirect url(s) (example: https://my.organization.com/ocms/dummy/path).
       - Note that for development, a redirect URL starting with `http://localhost` is acceptable.  All other URLs must start with `https://`.
       - For TSG's demo application, all demo environments are configured as well as `http://localhost:8080/ocms/dummy/path`
-    - Under 'Implicit grant', ensure the `Access tokens` is checked
+    - Under 'Implicit grant', ensure the `Access tokens` and `ID tokens` checkboxes are checked
 1. Select the API Permissions section.  Ensure the following permissions are granted:
     - Microsoft Graph: Files.ReadWrite, Files.ReadWrite.All, User.Read
     - Admin Consent Required - no for all
