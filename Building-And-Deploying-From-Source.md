@@ -84,10 +84,12 @@ Note that a build may only be DEV or RELEASE, not both. The intention is for bot
 * `--unminified` - use if you want to build a release build but do not want to minify the requireJS. Defaults to "false".
 * `--noisy` - use if you want to output detailed logs. This is a first step to debugging build issues.
 * `--verbose` - use if you want to output VERY detailed logs. This is a second step to debugging build issues. This is the native Grunt verbose option.
+* `--oaContext` - string specifying the OpenAnnotate service URL base. Overrides project/env configuration if supplied. Defaults to "/OpenAnnotate".
+* `--oaPort` - string specifying the tomcat port OpenAnnotate is running on to provide a proxy. Overrides project/env configuration if supplied. Defaults to empty string. Proxy is started only when oaPort has a value, either by grunt option or project/env configuration.
 
 #### Example Build Commands
 
-`grunt server --project=hpi-demo-alf --env=myenvname --includeTests` - this command runs a hpi-demo-alf project on a node server which watches for changes to both the code and test folders. Runs unit test suite every time after rebuilding.
+`grunt server --project=hpi-demo-alf --env=sample-grunt-server --includeTests` - this command runs a hpi-demo-alf project on a node server which watches for changes to both the code and test folders. Runs unit test suite every time after rebuilding.
 
 `grunt tomcat --project=myclientname --env=myclienttestbox --release` - this command builds the myclientname project for the myclienttestbox environment and produces a `hpi.war` asset with minified, uglified hpi-requireJS code with source maps.
 
