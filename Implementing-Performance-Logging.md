@@ -36,7 +36,7 @@ The **path** value tells logstash where to find the pre-existing log file you wi
 Setting the **start_position** to beginning tells logstash to read the file from the top rather than starting at the bottom and waiting for new logs to be generated which is the default. 
 Setting **sincedb_path** to "NUL" ensures that the pointer tracking the current position in the tracked file is ignored since we don't want logstash dealing with file positions from a previous run and we want to ensure it ingests the file from the beginning each time we start the service. 
 
-Once these configurations are updated you will want to start(or stop and restart) the logstash service. You can do this on the command line from the logstash bin folder by running the command _**logstash.bat --f logstash.conf --debug**_. The --debug flag is optional but can be very useful in order to see any errors that may happen due to your logstash configurations. 
+Once these configurations are updated you will want to start(or stop and restart) the logstash service. You can do this on the command line from the logstash bin folder by running the command _**logstash.bat -f logstash.conf --debug**_. The --debug flag is optional but can be very useful in order to see any errors that may happen due to your logstash configurations. 
 
 # Update Logstash Index 
 If the logs that you want to visualize don't show their data correctly in the Kibana Discover tab, that means they do not match the same pattern as an existing log and so they are not getting indexed correctly. In the logstash.conf file (found in Logstash/bin), add a new filter match `message` in filter -> grok -> match. Within the message, each value you want to pull from the log should take the form `%{pattern:name}`
