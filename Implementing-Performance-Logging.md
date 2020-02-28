@@ -25,7 +25,6 @@ However, you may come across a use case where logs that have already been genera
     input {
          file {
              path => "C:/{Your_file_path}/preExisting.log"
-             mode => "read"
              start_position => "beginning"
              sincedb_path => "NUL"
          }
