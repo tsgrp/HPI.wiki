@@ -21,6 +21,8 @@ Note - the above steps should be executed in non-production environments first. 
 For all HPI upgrades for Documentum, you must install the new hpi DAR project unless directed by the version specific information below.
 
 ## Version Specific Information
+[[Upgrading from 3.3 to 3.4]]
+
 [[Upgrading from 3.2 to 3.3]]
 
 [[Upgrading from 3.1 to 3.2]]
