@@ -5,26 +5,19 @@ When building OCMS as a WAR file, the war file is environmentally agnostic by de
 
 ```json
 {
-	"context": "/alfresco",
-	"restServiceContext": "/OpenContent",
-	"configOverride": {
-		"config": {
-			"app": {
-				"root": "/hpi/"
-			}
-		}
-	}
+	"ocContext": "/alfresco",
+	"restServiceContext": "/OpenContent"
 }
 ```
 
 Some notes:
 
 1. DO NOT set the `host` and `port` properties.  These are only needed for development when running through grunt.  If you are creating separate environments simply to update these two properties for `hpi.war` builds, you are wasting time.  Just ignore them!
-1. If you are using OpenAnnotate, the OpenAnnotate URL must be located on the same server and port as HPI.  If this is not the case, then at the current time (Jan 2017), you must generate a new war file per environment.  It is recommended to run HPI and OA on the same server and port.
-1. If you are building against Documentum, by default OC will attempt to connect to the Data Dictionary repository.  This is most likely what you want, so if that's the case, HPI does not need to specify a repository to connect to. 
+1. If you are using OpenAnnotate, the OpenAnnotate URL must be located on the same server and port as OCMS.  If this is not the case, then at the current time (Jan 2017), you must generate a new war file per environment.  It is recommended to run OCMS and OA on the same server and port.
+1. If you are building against Documentum, by default OC will attempt to connect to the Data Dictionary repository.  This is most likely what you want, so if that's the case, OCMS does not need to specify a repository to connect to. 
 
-### An externally configurable `hpi.war`
-The purpose of this is to configure properties (like the ones above) externally (on the tomcat) so that you can easily move the hpi.war across environments without having to modify environment specific properties on the war itself. In order to do this, you must:
+### An externally configurable `ocms.war`
+The purpose of this is to configure properties (like the ones above) externally (on the tomcat) so that you can easily move the ocms.war across environments without having to modify environment specific properties on the war itself. In order to do this, you must:
 
 1. Create a file hpi-overrides.properties in your tomcat's shared/classes folder (from the properties setup above) and add values for each of the properties that we are injecting.
        * If you don't have the shared/classes folder in your tomcat, create it. Take a look at [the External Properties wiki](https://github.com/tsgrp/OpenContent/wiki/External-Properties) on how to set this up. 
@@ -32,7 +25,7 @@ The purpose of this is to configure properties (like the ones above) externally 
 Somethings to note: 
 1. All URLs in your overrides file should be relative to the base url. For example, openAnnotateURL should be `openAnnotateURL=/OpenAnnotate`, not `openAnnotateURL=myEnv:8080/OpenAnnotate`. If a fully qualified URL is needed, it will create it for you and strip out any chars that aren't digits, words or `/`. Therefore if you have a `:` it will sanitize it. Below is an example hpi-overrides.properties file. 
 ```
-appRoot=/hpi/
+appRoot=/ocms/
 
 shareUrl=/share
 
