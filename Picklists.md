@@ -209,7 +209,7 @@ In the above setup there are two parts:
 Here are two examples OC picklist using Solr:
 ```xml
 <entry key="uid" value="query|aw_pageSetName_s:&quot;Change Request&quot;|aw_uid_s" />
-<entry key="hospiraFormName" value="distinctattribute|cm_name_s|$query$*|Change Request" />
+<entry key="formName" value="distinctattribute|cm_name_s|$query$*|Change Request" />
 ```
 The second uses a special 'distinct' query that returns all distinct values for a given attribute.
 
