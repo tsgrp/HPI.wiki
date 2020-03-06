@@ -9,13 +9,13 @@ Exception to the above:
 To use Notifications with OCMS 3.4, you must follow these steps:
 
 1. Configure a Worfklow Form for sending a notification.  For example:
-  - Form Name: `sendNotification`
-  - Attrs:
-    - `bpm_assignees` - User Assignees - Autocomplete, repeating
-    - `bpm_groupAssignee` - Group Assignees - Autocomplete, repeating
-    - `bpm_workflowDueDate` - Due Date - Date, single, optional
-    - `bpm_comment` - Comments - Textarea, single, optional
-  - Additionally any other attributes can be added in an ad-hoc manner.  Example: `notification_type`, etc
+    - Form Name: `sendNotification`
+    - Attrs:
+      - `bpm_assignees` - User Assignees - Autocomplete, repeating
+      - `bpm_groupAssignee` - Group Assignees - Autocomplete, repeating
+      - `bpm_workflowDueDate` - Due Date - Date, single, optional
+      - `bpm_comment` - Comments - Textarea, single, optional
+    - Additionally any other attributes can be added in an ad-hoc manner.  Example: `notification_type`, etc
 1. Set the workflow form created in the previous step as the Start Form for the HPI Notification workflow.
 1. Configure the form created in step 1 for each Send Notification action.
 
