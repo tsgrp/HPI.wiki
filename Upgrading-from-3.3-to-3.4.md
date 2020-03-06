@@ -1,4 +1,4 @@
-## OCMS Config Updates
+1. 1. 1. 1. ## OCMS Config Updates
 Most OCMS 3.4 _should_ work with 3.3 configurations.  However, as with all releases, it's recommended that you backup your configs prior to the upgrade and visit all areas in the OCMS admin to verify and tweak configurations.  For production environments, it's recommended to perform the upgrade in a Dev/QA environment and then utilize the config archiver to move upgraded configs to higher environments.
 
 Exception to the above:
@@ -16,8 +16,8 @@ To use Notifications with OCMS 3.4, you must follow these steps:
       - `bpm_workflowDueDate` - Due Date - Date, single, optional
       - `bpm_comment` - Comments - Textarea, single, optional
     - Additionally any other attributes can be added in an ad-hoc manner.  Example: `notification_type`, etc
-1. Set the workflow form created in the previous step as the Start Form for the HPI Notification workflow.
-1. Configure the form created in step 1 for each Send Notification action.
+2. Set the workflow form created in the previous step as the Start Form for the HPI Notification workflow.
+3. Configure the form created in step 1 for each Send Notification action.
 
 ## Repository Updates
 TBD
