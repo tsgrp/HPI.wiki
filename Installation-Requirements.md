@@ -98,8 +98,8 @@ When running on Tomcat 8+, the `relaxedQueryChars` and `relaxedPathChars` parame
                connectionTimeout="20000"
                redirectPort="8443"
                URIEncoding="UTF-8"
-               relaxedQueryChars="[]|"
-               relaxedPathChars="[]|" />
+               relaxedQueryChars="{}[]|"
+               relaxedPathChars="{}[]|" />
 ```
 
 You may need to add this to catalina.properties in your tomcat/conf folder depending on your tomcat version: ```tomcat.util.http.parser.HttpParser.requestTargetAllow=|{}```
