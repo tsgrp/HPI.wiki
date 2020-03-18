@@ -105,6 +105,9 @@ Select the types that this trac will use.  This configuration is used so that OC
 
 If you would like to limit what users have access to each trac, [see this](https://github.com/tsgrp/hpi/wiki/Limiting-User's-Trac-Access).
 
+### Activiti Workflow Config
+See the [[Activiti Workflow Config]] page for more information
+
 ## OCMS 2.1
 Login to OCMS as an `hpi_administrator`.  Navigate to the admin and:
 
