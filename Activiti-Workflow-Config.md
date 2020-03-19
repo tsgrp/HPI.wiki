@@ -6,6 +6,8 @@ Before adding your workflow to OCMS, you must create the BPMN template using Act
 * AMP Deployment (Alfresco) - `.bpmn` file should end up in `alfresco\WEB-INF\classes\alfresco\module\com.tsgrp.opencontent\workflow`
 * WAR Deployment (Non-Alfresco) - `.bpmn` file should end up in `OpenContent/WEB-INF/classes`
 
+Make sure to also add the .bpmn entries into the appropriate OC configuration XML file. Typically these are located in either `hpi-activiti-bean-config.xml` or `wizard-bean-config.xml`. Which file is included may differ based on your particular OC build.
+
 Upon startup, when any new Activiti Templates are recognized on the classpath, Activiti will auto-deploy the template.  Note that upon subsequent startups of OpenContent, the templates are _not_ redeployed.  If you would like to update a template, you must set the following property in OC (typically in external properties):
 
 ```properties
