@@ -1,0 +1,2 @@
+## Overview
+This new feature allows the user to perform an additional search inside view all documents to reduce the number of results that come back. Specifically this feature was intended for when a folder returns more results than the result limit. Performing an additional refined search narrows down the results so all relevant data is returned that otherwise could be missing from the initial query.
