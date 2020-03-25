@@ -33,7 +33,7 @@ Path | Permissions | Notes
 /hpi/docuSignData | Do not inherit Permissions - EVERYONE - Contributor, hpi_administrators - Coordinator
 /hpi/default/ocmsTemplates | Do not inherit permissions.  EVERYONE - Consumer, hpi_administrators - Coordinator | OCMS 2.4+.  Houses capture templates and mail merge templates. Content templates use this location for convenience only; content templates can live anywhere in the repository.
 
-###Solr
+### Solr
 
 Make sure your tomcat server is shut down. You must import existing configurations from `{hpiTrunk}/demo-setup/solr/configs` by copying all folders and files within this file path to `{tomcatHome}/configs` directory. When <a href="https://github.com/tsgrp/OpenContent/wiki/Building-OpenContent">building OpenContent</a> make sure you define where to locate these configurations.
 
