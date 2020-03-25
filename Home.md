@@ -117,6 +117,8 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [Database Table View](https://github.com/tsgrp/HPI/wiki/Database-Table-View)
 
+[Refined Search in View All Documents](https://github.com/tsgrp/HPI/wiki/Refined-Search-in-View-All-Documents)
+
 ### Capture 2.0
 [[Derby DB Setup]]
 
