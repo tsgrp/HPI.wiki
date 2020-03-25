@@ -16,7 +16,7 @@ Path | ACL | Notes
 /hpi/default | hpi_user_acl | OCMS 3.0+ adds the application ID folder for configs and user preferences.
 /hpi/default/configs | hpi_admin_acl | 
 /hpi/default/user | hpi_user_acl | 
-/hpi/ocmsTemplates | hpi_admin_acl | OCMS 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
+/hpi/default/ocmsTemplates | hpi_admin_acl | OCMS 2.4+.  Houses capture templates and mail merge templates. Content templates use this location for convenience only; content templates can live anywhere in the repository.
 
 ### Alfresco
 The initial HPI folder structure can be automatically created via a webscript.  See the official [installation guide](https://github.com/tsgrp/hpi/wiki/Installation-guide#repository-setup-1) for instructions.
