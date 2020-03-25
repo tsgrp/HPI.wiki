@@ -31,7 +31,7 @@ Path | Permissions | Notes
 /hpi/default/user | Do not inherit permissions.  EVERYONE - Coordinator | 
 /hpi/data-merge-templates | Inherit Permissions | Only needed if using the Contract Management solution or HPI Data Merge functionality with HotDocs.
 /hpi/docuSignData | Do not inherit Permissions - EVERYONE - Contributor, hpi_administrators - Coordinator
-/hpi/ocmsTemplates | Do not inherit permissions.  EVERYONE - Consumer, hpi_administrators - Coordinator | OCMS 2.4+.  This is for convenience only.  Templates can live anywhere in the repository.
+/hpi/default/ocmsTemplates | Do not inherit permissions.  EVERYONE - Consumer, hpi_administrators - Coordinator | OCMS 2.4+.  Houses capture templates and mail merge templates. Content templates use this location for convenience only; content templates can live anywhere in the repository.
 
 **Solr**
 
