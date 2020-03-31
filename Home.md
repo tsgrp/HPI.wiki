@@ -119,6 +119,8 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [Refined Search in View All Documents](https://github.com/tsgrp/HPI/wiki/Refined-Search-in-View-All-Documents)
 
+[Doc Info View](https://github.com/tsgrp/HPI/wiki/Doc-Info-View)
+
 ### Capture 2.0
 [[Derby DB Setup]]
 
