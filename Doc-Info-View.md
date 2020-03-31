@@ -4,7 +4,7 @@ The purpose of this feature is to display an additional informational pane that 
 ## Configurations
 ### OCMS
 #### Setting Up Your Action
-In the OCMS Admin, navigate to `Views->Stage` and select the trac you would like to configure. In `Configure Stage Modules`, select `DocViewer` and find the Document Info section switch. By default, this view is turned off. When enabled, there are three switches: `Display Attributes`, `Additional Restrictions`, and `Display Associations`. 
+In the OCMS Admin, navigate to `Views->Stage` and select the trac you would like to configure. In `Configure Stage Modules`, select `DocViewer` and find the `Doc Info` section switch. By default, this view is turned off. When enabled, there are three switches: `Display Attributes`, `Additional Restrictions`, and `Display Associations`. 
 
 To display document attributes of a specific object type, enable the `Display Attributes` view and select an object type from the dropdown. This Object Type will be used as the first possible set of restrictions when determining whether to display the Document Info Pane for a document. The available attributes list will show all attributes configured through the `Object Type` config in `Application Setup`. Select which attributes you would like to be displayed by moving the attributes to `Selected Attributes`.
 
