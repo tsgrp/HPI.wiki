@@ -11,12 +11,12 @@ The server setup required to run OCMS vary based on client needs as well as the 
 - Application servers can be load balanced for performance as well as HA/DR, however *sticky sessions* are required.  In other words, if a user accesses OCMS on Server A, that instance must communicate with the same OpenContent Services for the entire session.
 - OCMS can be installed as a Java web application (WAR) or as a JavaScript application on the web server.  If Single Sign-On (SSO) is required, then OCMS must be installed as a WAR to a Java application server.
 - As always, the more RAM the better.  TSG typically recommends a minimum of 4GB of heap on the application server.  At least 8GB is preferable.
-- When running older versions of OPenContent Services on Java 7 or lower, OC requires 256MB of PermGen space in the heap.  See the [OpenContent Memory Requirements](https://github.com/tsgrp/OpenContent/wiki/Installation-guide#memory-requirements) page.
+- When running older versions of OpenContent Services on Java 7 or lower, OC requires 256MB of PermGen space in the heap.  See the [OpenContent Memory Requirements](https://github.com/tsgrp/OpenContent/wiki/Installation-guide#memory-requirements) page.
 
 **Client Requirements**
 
 The following web browsers are supported:
-- Internet Explorer 11 and above.  IE9 and IE10 are no longer supported by Microsoft, but can be used for OCMS clients if desired.  Additional project time may be needed for application tweaks to support old IE versions.
+- Internet Explorer 11 and above.  Additional project time may be needed for application tweaks to support old IE versions.
 - Chrome (any recent version)
 - Firefox (any recent version)
 
