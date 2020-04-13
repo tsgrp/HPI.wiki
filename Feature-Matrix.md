@@ -269,7 +269,7 @@ Feature | Version | Documentum | Alfresco | Solr | Hbase | Dynamo
 --- | --- | --- | --- | --- | --- | ---
 Saved Search (Admin) | 2.1 | Yes | Yes | Yes | Yes | Yes
 Inbox | 2.1 | Yes | Yes | N/A | Yes | Not Tested
-Active Wizard Inbox | 2.1 | Yes | No | N/A | Yes | No
+Active Wizard Inbox | 2.1 | Yes | Yes | N/A | Yes | No
 Recent Objects | 2.2 | Yes | Yes | Not Tested | Yes | Yes
 Dashboard tabs | 3.0 | Yes | Yes | Yes | Yes | Yes
 Reporting Dashlet | 3.1 | Yes | Yes | Not Tested | Not Tested | Not Tested
