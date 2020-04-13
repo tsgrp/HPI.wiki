@@ -309,7 +309,7 @@ Create PDF with Adobe Template | 2.5 | Yes | Yes | Yes | No
 Create PDF with Word Mail Merge Template | 3.1 | Yes | Yes | Not Tested | No
 Date Comparison Validation | 3.2 | Yes | Yes | Not Tested | No
 Form Micro States | 2.4 | Yes | Yes | Yes | No
-Generic Jobs | 3.1 | Not Tested | Not Tested | Yes | No
+Generic Jobs | 3.1 | Yes | Not Tested | Yes | No
 Launch Form From Folder | 2.5 | Not Tested | Yes | Not Tested | No
 Preview Attached Image | 2.5 | Yes | Yes | Yes | No
 Streamline Mode | 2.5 | Yes | Yes | Yes | No
