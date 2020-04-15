@@ -189,7 +189,7 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Gruntfile and Build Process Development]]
 
-
+[Excluding files from OCMS on build](https://github.com/tsgrp/HPI/wiki/Excluding-files-from-OCMS-on-build)
 ### Design Patterns
 The following should be considered required reading for analysts and developers. 
 
