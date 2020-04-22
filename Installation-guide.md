@@ -69,7 +69,7 @@ After installing OpenContent and OCMS, run the setup script to create the root c
 
 Open a browser window and navigate to the URL below.  Enter admin credentials to execute the script:
 
-  - Alfresco 5.x: `http://${alf-tomcat-server}:${alf-tomcat-port}/alfresco/s/hpi/setup`
+  - Alfresco 5.x and above: `http://${alf-tomcat-server}:${alf-tomcat-port}/alfresco/s/hpi/setup`
   - Alfresco 4.x: `http://${alf-tomcat-server}:${alf-tomcat-port}/alfresco/service/hpi/setup`
 
 ## Solr Installation
