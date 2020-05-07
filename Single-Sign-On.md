@@ -54,7 +54,7 @@ openAnnotateVideoURL=
 
 ### SAML settings
 
-**3rd Party SAML Setup**
+**Identity Provider (IdP) SAML Setup**
 
 SSO, Recipient, Destination URLs: `http://<domain>/ocms/saml/SSO`
 
