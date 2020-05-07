@@ -62,7 +62,8 @@ Audience: `http://<domain>/ocms/saml/metadata`
 
 **HPI Properties**
 ```bash
-clientAuthenticationKey=17861aa1-ee05-418d-9bf6-2232c3e3489a
+#A UUID should be generated for the clientAuthenticationKey
+clientAuthenticationKey=<UUID>
 enableSSO=true
 samlSSO=true
 ssoEndpoint=/authentication/getSessionForUser
@@ -72,6 +73,14 @@ entityBaseURL=http://<domain>/ocms
 #The metadata file that you want to use (This file should live at TOMCAT_HOME/shared/classes/)
 metadata.file=metadata.xml
 ```
+**OpenContent**
+
+In your opencontent-override-placeholders.properties set your client authentication key to the same string as the one set in OCMS:
+
+```bash
+client.authentication.key=<UUID>
+```
+
 **If using SSL or a Load Balancer**
 replace your `contextProvider` bean with the following
 ```
@@ -316,14 +325,6 @@ You will need to create a hpi-security-context.xml and place it in TOMCAT_HOME/s
 </beans>
 
 ```
-**OpenContent**
-
-Set your client authentication key to the same string as the one set in OCMS:
-
-```bash
-client.authentication.key=17861aa1-ee05-418d-9bf6-2232c3e3489a
-```
-
 ### LDAP settings
 
 **HPI Properties**
