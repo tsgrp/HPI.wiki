@@ -104,6 +104,17 @@ When running OpenContent on Tomcat 8+, the `relaxedQueryChars` and `relaxedPathC
 
 You may need to add this to catalina.properties in your tomcat/conf folder depending on your tomcat version: ```tomcat.util.http.parser.HttpParser.requestTargetAllow=|{}```
 
+### Increasing Tomcat Request Header Size
+When running OAT on Tomcat, the `maxHttpHeaderSize` parameter are may be required on the tomcat connector. If using OAT with overlays, you could see a 414 Error, increasing the max http header size can solve this issue. 
+
+```server.xml
+    <Connector port="8080" maxHttpHeaderSize="65536"  
+               protocol="HTTP/1.1"
+               connectionTimeout="20000"
+               redirectPort="8443"
+               URIEncoding="UTF-8"/>
+```
+
 ### Same Origin Policy
 Note that OCMS must be exposed on the same port as OpenContent.  In other words, if the user access OCMS using  `http://myserver:8080/hpi`, then OCMS must make Ajax requests to OpenContent at: `http://myserver:8080/OpenContent`.  This is due to the [Same Origin Policy](http://en.wikipedia.org/wiki/Same_origin_policy).  The easiest way to set this up is to install OCMS and OpenContent to the same application server.  However, you could also deploy to different application servers but proxy all OCMS and OpenContent requests through a web server such as Apache.  For example:
 
