@@ -75,10 +75,11 @@ metadata.file=metadata.xml
 ```
 **OpenContent**
 
-In your opencontent-override-placeholders.properties set your client authentication key to the same string as the one set in OCMS:
+In your opencontent-override-placeholders.properties set your client authentication key to the same string as the one set in OCMS and enableSSO:
 
 ```bash
 client.authentication.key=<UUID>
+sso.enabled=true
 ```
 
 **If using SSL or a Load Balancer**
