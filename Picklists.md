@@ -165,7 +165,7 @@ For example, say we change the above datalist to be a cascading list from a 'reg
 In the above query, the $ prefixed tokens should refer to the `OC Name` of the attribute you're cascading from.
 
 #### Users in Group Picklists
-Alfresco does not provide an easy way to query for users in a group.  So, a `usersInGroup` picklist was created to provide this ability.  The syntax is simple:
+A `usersInGroup` picklist was created to allow querying users in a given Alfresco group.  The syntax is simple:
 
 `usersInGroup|groupName|query|format`
 
