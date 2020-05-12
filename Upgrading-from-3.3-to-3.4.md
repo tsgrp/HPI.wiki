@@ -20,4 +20,12 @@ To use Notifications with OCMS 3.4, you must follow these steps:
 3. Configure the form created in step 1 for each Send Notification action.
 
 ## Repository Updates
-TBD
+
+### Templates Location
+Prior to this release, the `ocmsTemplates` folder lived under `/hpi`.  As part of the 3.4 release, this folder should be moved to `/hpi/default`. 
+
+### Controlled Documents (Alfresco only)
+The Controlled documents model now contains the `af:autofiled` aspect as mandatory.  Prior to installing the latest OpenContent AMP, all documents should have that aspect applied.  This can be done via the JavaScript console in share.
+
+### Controlled Documents Effectivity Job (Documentum only)
+The Effectivity Job was moved to an OC job in this release.  The old `tsg_makeDocsEffective` dm_job can be disabled as of this release.
