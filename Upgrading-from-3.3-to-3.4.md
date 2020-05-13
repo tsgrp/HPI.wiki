@@ -3,7 +3,7 @@ OCMS 3.4 actions should work with 3.3 configurations.  However, as with all rele
 
 
 ### Send Notification Updates
-Notifications are now sent using a Workflow Form to provide better flexibility as to what fields are included in the notification.  Additionally, viewing notifications can now be configured as a dashlet in addition to the header modal.  See below for more information.  To use Notifications with OCMS 3.4, you must [follow these steps](https://github.com/tsgrp/HPI/wiki/Notifications#configuring-notifications) to configure the send notification action. 
+Notifications are now sent using an Ad-Hoc Form to provide better flexibility as to what fields are included in the notification.  Additionally, viewing notifications can now be configured as a dashlet in addition to the header modal.  See below for more information.  To use Notifications with OCMS 3.4, you must [follow these steps](https://github.com/tsgrp/HPI/wiki/Notifications#configuring-notifications) to configure the send notification action. 
 
 ## Repository Updates
 
