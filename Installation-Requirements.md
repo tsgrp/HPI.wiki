@@ -105,7 +105,7 @@ When running OpenContent on Tomcat 8+, the `relaxedQueryChars` and `relaxedPathC
 You may need to add this to catalina.properties in your tomcat/conf folder depending on your tomcat version: ```tomcat.util.http.parser.HttpParser.requestTargetAllow=|{}```
 
 ### Increasing Tomcat Request Header Size
-When running OAT on Tomcat, the `maxHttpHeaderSize` parameter are may be required on the tomcat connector. If using OAT with overlays, you could see a 414 Error, increasing the max http header size can solve this issue. 
+When running Alfresco Enterprise Viewer's transformation server (AEVT / OAT) on Tomcat, the `maxHttpHeaderSize` parameter are may be required on the tomcat connector. If using AEVT / OAT with overlays, you could see a 414 Error, increasing the max http header size can solve this issue.  Note that this change should be made to the Tomcat running AEVT / OAT.
 
 ```server.xml
     <Connector port="8080" maxHttpHeaderSize="65536"  
