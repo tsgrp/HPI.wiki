@@ -44,6 +44,8 @@ To work around the issue on Apache, add the following configuration to the `http
 AllowEncodedSlashes On
 ```
 
+Please note the Apache Tomcat that OCMS is running on may also require the ALLOW_ENCODED_SLASH property setting as well.
+
 ### UTF-8 Encoding
 
 By default, Apache Tomcat doesn't support UTF-8 characters for languages other than English. To enable support, the web.xml and server.xml files need to be modified in the deployed Tomcat:
