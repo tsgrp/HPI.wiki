@@ -72,26 +72,13 @@ entityId=http://<domain>/hpi/saml/metadata
 entityBaseURL=http://<domain>/ocms
 #The metadata file that you want to use (This file should live at TOMCAT_HOME/shared/classes/)
 metadata.file=metadata.xml
-```
-**OpenContent**
-
-In your opencontent-override-placeholders.properties set your client authentication key to the same string as the one set in OCMS and enableSSO:
-
-```bash
-client.authentication.key=<UUID>
-sso.enabled=true
-```
-
-**If using SSL or a Load Balancer**
-replace your `contextProvider` bean with the following
-```
-<bean id="contextProvider" class="org.springframework.security.saml.context.SAMLContextProviderLB">
-     <property name="scheme" value="${scheme}"/>
-     <property name="serverName" value="${serverName}"/>
-     <property name="serverPort" value="${serverPort}"/>
-     <property name="includeServerPortInRequestURL" value="${includeServerPortInRequestURL}"/>
-     <property name="contextPath" value="${contextPath}"/>
-</bean>
+# SAML Context for load balanced/proxied environments
+# Properties should define how OCMS is accessed via LB/proxy
+scheme=http
+serverName=localhost
+serverPort=80
+includeServerPortInRequestURL=false
+contextPath=/ocms
 ```
 **hpi-security-context-override.xml**
 You will need to create a hpi-security-context.xml and place it in TOMCAT_HOME/shared/classes/. This file will contain the beans and settings for your SAML configuration. Below is an example of what this file could look like
@@ -325,6 +312,15 @@ You will need to create a hpi-security-context.xml and place it in TOMCAT_HOME/s
 
 </beans>
 
+```
+
+**OpenContent**
+
+In your opencontent-override-placeholders.properties set your client authentication key to the same string as the one set in OCMS and enableSSO:
+
+```bash
+client.authentication.key=<UUID>
+sso.enabled=true
 ```
 ### LDAP settings
 
