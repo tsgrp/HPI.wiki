@@ -21,7 +21,7 @@ As an integrated solution, the Content Accelerator does not require the replacem
 `claimNumber=[claim number of folder to fetch]`  
 **Optional:**  
 Additional parameters can be passed. These parameter will be set folder or if one exists, the matching parameters will be updated on the claim folder. All properties on the claim folder are valid parameters, below are two samples.  
-`status=[the status of the document]`  
+`status=[the status of the claim]`  
 `claimantName=[the name of the claimant]`  
 * **Data Parameters**  
 None  
@@ -33,3 +33,4 @@ None
 https://edge2.tsgrp.com/ocms/claim?claimNumber=111111   
 https://edge2.tsgrp.com/ocms/claim?claimNumber=111111&status=Open&claimantName=Aaron Brown&policyNumber=999  
 ```
+    * Expected Result - claim folder assigned to claim number 111111 is created and the user is routed to that folder. Upon sending the second request the claim now has a status of Open, claimant name is set to Aaron Brown and the policy number is 999.   
