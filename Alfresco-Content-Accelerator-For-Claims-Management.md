@@ -11,4 +11,23 @@ As an integrated solution, the Content Accelerator does not require the replacem
 ## Integrations
 
 ### REST API
-
+**Get or Create Claim Folder**  
+* **URL**  
+`/claim`  
+* **Method**  
+`GET`  
+* **Url Parameters**  
+**Required:**  
+`claimNumber=[claim number of folder to fetch]`  
+**Optional:**  
+Additional parameters can be passed. These parameter will be set folder or if one exists, the matching parameters will be updated on the claim folder. All properties on the claim folder are valid parameters.  
+`status=[the status of the document]`  
+`claimantName=[the name of the claimant]`  
+* **Data Parameters**  
+None  
+* **Success Response**  
+    * **Code** 200  
+    * User will be routed to claim folder within the Content Accelerator  
+* **Sample Call**  
+`https://edge2.tsgrp.com/ocms/claim?claimNumber=111111`   
+`https://edge2.tsgrp.com/ocms/claim?claimNumber=111111&status=Open&claimantName=Aaron Brown&policyNumber=999`  
