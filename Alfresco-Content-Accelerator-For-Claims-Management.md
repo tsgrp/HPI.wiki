@@ -11,7 +11,7 @@ As an integrated solution, the Content Accelerator does not require the replacem
 ## Integrations
 
 ### REST API
-**Navigate to and/or Create/Update Claim Folder**  
+**Create/Update a Claim Folder and Navigate to the Claim**  
 * **URL**  
 `/claim`  
 * **Method**  
@@ -31,5 +31,5 @@ None
 * **Sample Call**  
 Expected Result - claim folder created/updated for claim number 111111 and the user is routed to that folder. The claim folder has its attributes set to whatever values are passed in.
 ```   
-https://edge2.tsgrp.com/ocms/claim?claimNumber=111111&claimOwner=Joe Claimant&lossDate=5/15/2020
+https://edge2.tsgrp.com/ocms/claim?claimNumber=111111&claimOwner=Joe%20Claimant&lossDate=5/15/2020
 ``` 
