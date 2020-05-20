@@ -31,5 +31,8 @@ None
 * **Sample Call**  
 Expected Result - claim folder created/updated for claim number 111111 and the user is routed to that folder. The claim folder has its attributes set to whatever values are passed in.
 ```   
-https://domain.com/ocms/claim?claimNumber=111111&claimOwner=Joe%20Claimant&lossDate=5/15/2020
+https://domain.com/ocms/claim?claimNumber=111111&claimOwner=Joe%20Claimant&lossDate=2020-05-15
 ``` 
+
+* Notes
+    * Dates should be passed in in the following format: YYYY-MM-DD
