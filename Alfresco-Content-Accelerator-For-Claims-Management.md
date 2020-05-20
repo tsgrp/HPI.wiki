@@ -11,26 +11,25 @@ As an integrated solution, the Content Accelerator does not require the replacem
 ## Integrations
 
 ### REST API
-**Get or Create Claim Folder**  
+**Navigate to and/or Create/Update Claim Folder**  
 * **URL**  
 `/claim`  
 * **Method**  
 `GET`  
 * **Url Parameters**  
 **Required:**  
-`claimNumber=[claim number of folder to fetch]`  
+`claimNumber=[claim number of folder to fetch/create/update]`  
 **Optional:**  
-Additional parameters can be passed. These parameter will be set folder or if one exists, the matching parameters will be updated on the claim folder. All properties on the claim folder are valid parameters, below are two samples.  
-`status=[the status of the claim]`  
-`claimantName=[the name of the claimant]`  
+Additional parameters can be passed. These parameter will be set on the claim folder if one exists, the matching parameters will be updated on the claim folder. All properties on the claim folder are valid parameters, below are two samples.  
+`lossDate=[the Date of Loss]`  
+`claimOwner=[the name of the claimant]`  
 * **Data Parameters**  
 None  
 * **Success Response**  
     * **Code:** 200  
     * User will be routed to claim folder within the Content Accelerator  
 * **Sample Call**  
-Expected Result - claim folder assigned to claim number 111111 is created and the user is routed to that folder. Upon sending the second request the claim now has a status of Open, claimant name is set to Aaron Brown and the policy number is 999.  
-``` 
-https://edge2.tsgrp.com/ocms/claim?claimNumber=111111   
-https://edge2.tsgrp.com/ocms/claim?claimNumber=111111&status=Open&claimantName=Aaron Brown&policyNumber=999  
+Expected Result - claim folder created/updated for claim number 111111 and the user is routed to that folder. The claim folder has its attributes set to whatever values are passed in.
+```   
+https://edge2.tsgrp.com/ocms/claim?claimNumber=111111&claimOwner=Joe Claimant&lossDate=5/15/2020
 ``` 
