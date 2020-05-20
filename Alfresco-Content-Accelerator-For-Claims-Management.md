@@ -29,8 +29,8 @@ None
     * **Code:** 200  
     * User will be routed to claim folder within the Content Accelerator  
 * **Sample Call**  
+Expected Result - claim folder assigned to claim number 111111 is created and the user is routed to that folder. Upon sending the second request the claim now has a status of Open, claimant name is set to Aaron Brown and the policy number is 999.  
 ``` 
 https://edge2.tsgrp.com/ocms/claim?claimNumber=111111   
 https://edge2.tsgrp.com/ocms/claim?claimNumber=111111&status=Open&claimantName=Aaron Brown&policyNumber=999  
-```
-    * Expected Result - claim folder assigned to claim number 111111 is created and the user is routed to that folder. Upon sending the second request the claim now has a status of Open, claimant name is set to Aaron Brown and the policy number is 999.   
+``` 
