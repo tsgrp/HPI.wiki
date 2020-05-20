@@ -26,8 +26,10 @@ Additional parameters can be passed. These parameter will be set folder or if on
 * **Data Parameters**  
 None  
 * **Success Response**  
-    * **Code** 200  
+    * **Code:** 200  
     * User will be routed to claim folder within the Content Accelerator  
 * **Sample Call**  
-`https://edge2.tsgrp.com/ocms/claim?claimNumber=111111`   
-`https://edge2.tsgrp.com/ocms/claim?claimNumber=111111&status=Open&claimantName=Aaron Brown&policyNumber=999`  
+``` 
+https://edge2.tsgrp.com/ocms/claim?claimNumber=111111   
+https://edge2.tsgrp.com/ocms/claim?claimNumber=111111&status=Open&claimantName=Aaron Brown&policyNumber=999  
+```
