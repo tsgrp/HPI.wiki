@@ -33,6 +33,11 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Quick Search Guide]]
 
+## Content Accelerators
+[[Alfresco Content Accelerator for Claims Management]]
+
+[[Alfresco Content Accelerator for Policy and Procedure]]
+
 ### Continuous Integration
 [[Continuous Integration]]
 
