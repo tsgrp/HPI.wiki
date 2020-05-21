@@ -30,8 +30,9 @@ None
     * User will be routed to claim folder within the Content Accelerator  
 * **Sample Call**  
 Expected Result - claim folder created/updated for claim number 111111 and the user is routed to that folder. The claim folder has its attributes set to whatever values are passed in.
-```   
-https://domain.com/ocms/claim?claimNumber=111111&claimOwner=Joe%20Claimant&lossDate=2020-05-15&participants[]=Joe%20Claimant&participants[]=Slipping%20Jimmy
+
+> https://domain.com/ocms/claim?claimNumber=8005882300&claimOwner=Joe%20Claimant&lossDate=2020-05-15&participants[]=Joe%20Claimant&participants[]=Slipping%20Jimmy&policyNumber=8675309
+
 
 * All Fields Available
     * claimNumber
