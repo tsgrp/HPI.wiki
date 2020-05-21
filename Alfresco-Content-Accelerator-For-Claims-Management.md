@@ -31,15 +31,14 @@ None
 * **Sample Call**  
 Expected Result - claim folder created/updated for claim number 111111 and the user is routed to that folder. The claim folder has its attributes set to whatever values are passed in.
 ```   
-https://domain.com/ocms/claim?claimNumber=111111&claimOwner=Joe%20Claimant&lossDate=2020-05-15
-``` 
+https://domain.com/ocms/claim?claimNumber=111111&claimOwner=Joe%20Claimant&lossDate=2020-05-15&participants[]=Joe%20Claimant&participants[]=Slipping%20Jimmy
 
 * All Fields Available
     * claimNumber
     * claimOwner
     * policyNumber
     * insuredName
-    * participants
+    * participants[]  (Note, this is a repeating field, so must be passed in as an array, each time the key should be repeated)
     * lossDate
     * reportDate
     * closeDate
