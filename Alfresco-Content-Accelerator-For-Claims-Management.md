@@ -34,5 +34,15 @@ Expected Result - claim folder created/updated for claim number 111111 and the u
 https://domain.com/ocms/claim?claimNumber=111111&claimOwner=Joe%20Claimant&lossDate=2020-05-15
 ``` 
 
+* All Fields Available
+    * claimNumber
+    * claimOwner
+    * policyNumber
+    * insuredName
+    * participants
+    * lossDate
+    * reportDate
+    * closeDate
+
 * Notes
     * Dates should be passed in in the following format: YYYY-MM-DD
