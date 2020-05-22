@@ -10,9 +10,6 @@ The Alfresco Content Accelerator for Policy and Procedure Management helps compa
 ## Typical Configuration Points
 While the Content Accelerator administration console provides powerful UI-based configurations, sometimes back end configurations are desired.  Typical configuration points include:
 
-### Override Server Properties
-TBD - describe how to override OC props, beans, as well as module-context
-
 ### Extend Quality Document Type
 TBD - describe steps needed to have a quality document subtype participate in the ootb security/lifecycle
 
