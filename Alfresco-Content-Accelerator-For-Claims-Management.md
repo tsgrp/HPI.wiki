@@ -1,12 +1,8 @@
-The Alfresco Content Accelerator for Claims Management allows companies to extend their current data-driven claim systems with robust and efficient claims management. Available for large or small insurance carriers and other claims management needs (Workers Compensation, Disability Claims, Rental Car Claims....), the solution provides for: 
-
-* Allows for claims to be processed quicker for better customer retention. 
-* Supports Modernization efforts for IT efficiency including movement to the cloud. 
-* Allows for centralization of multiple systems into a digital claim file view for one source of truth 
-* Through efficiency, allows for businesses to reduce their number of claims adjusters. 
-* Enables faster and easier ways to share information between employees and third parties with advanced document manipulation, annotation and redaction capabilities. 
+The Alfresco Content Accelerator for Claims Management allows companies to extend their current data-driven claim systems with robust and efficient claims management.
 
 As an integrated solution, the Content Accelerator does not require the replacement of existing data systems, only extensions to “electronic file enable” the claim systems saving a huge amount of rework for data processing and document processing if combined in a single effort. Data such as insured name, policy number and claim number can be passed to the solution when electronic file system is first accessed, saving critical data entry time, effort and reducing errors. 
+
+The below integration point can be used from Guidewire, Duck Creek, Salesforce, or any custom system to allow for integration from these systems to create a claim and launch users directly into the claim folder. A typical integration involves generating a URL link on the existing interface that can be put into an iframe or launch a new tab/window that takes the user directly into the claim folder. It will commonly pass in some key metadata from the claims data system to populate and update the claim info each time it is launched.
 
 ## Integrations
 
