@@ -46,3 +46,4 @@ Expected Result - claim folder created/updated for claim number 111111 and the u
 
 * Notes
     * Dates should be passed in in the following format: YYYY-MM-DD
+    * Custom fields in your object model that extend the "claimDocument" can also be passed in. Example: customModel:myCustomAttribute would be passed in as `&myCustomAttribute=MyValue`
