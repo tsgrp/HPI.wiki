@@ -5,6 +5,14 @@ OCMS 3.4 actions should work with 3.3 configurations.  However, as with all rele
 ### Send Notification Updates
 Notifications are now sent using an Ad-Hoc Form to provide better flexibility as to what fields are included in the notification.  Additionally, viewing notifications can now be configured as a dashlet in addition to the header modal.  See below for more information.  To use Notifications with OCMS 3.4, you must [follow these steps](https://github.com/tsgrp/HPI/wiki/Notifications#configuring-notifications) to configure the send notification action. 
 
+As part of these updates, the workflow template changed slightly.  The easiest way to get the updates is to restart OC once with the following property set in your external properties _after_ deploying the 3.4 OpenContent:
+
+```properties
+activiti.template.force.redeploy=true
+```
+
+After restarting OC with the above setting, remove it from your external properties to prevent subsequent unnecessary template redeployments.
+
 ## Repository Updates
 
 ### Templates Location
