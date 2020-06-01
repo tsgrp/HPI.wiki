@@ -224,7 +224,6 @@ Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes |
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Start Wizard Review Workflow <sup>1</sup> - Group Support | 2.1 | Yes | No | No | Not Tested | No
 Start Workflow | 2.1 | Yes | Yes | N/A | Yes | Not Tested
-Transcribe Document | 3.4 | 
 Upload New Version<sup>4</sup> | 2.1 | Yes | Yes | N/A | Yes | No
 Upload Image as New Version<sup>12</sup> | 2.5 | Yes (3.0) | Yes | N/A | Yes (3.0) | Not Tested
 Unlock Document | 2.5 | No | Yes | N/A | No | No
