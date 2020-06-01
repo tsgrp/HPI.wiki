@@ -71,6 +71,7 @@ Notes:
 
 Feature | Version | Documentum | Alfresco | HBase | Dynamo
 --- | --- | --- | --- | --- | --
+Execute Search in Folder | 3.4 | Not Tested | Yes | Not Tested | Not Tested
 Export Native Content | 2.2 | Yes | Yes | Yes | Yes
 Folder Tags | 2.1 | Yes | Yes (2.2) | Yes | Yes
 Instantly Execute Action | 3.3 | Yes | Yes | Yes | Not Tested
@@ -87,6 +88,7 @@ Doc Viewer - Image Viewer | 2.3 | Yes | Yes | Yes | Yes
 Doc Viewer - Image View with manipulation controls | 2.5 | Yes | Yes | Yes | Yes
 Doc Viewer - HTML Viewer | 2.3 | Yes | Yes | Yes | Yes
 Doc Viewer - XML | 3.3 | Yes | Yes | Yes | Yes
+Doc Viewer Properties Pane | 3.4 | Yes | Yes | Yes | Yes
 View Doc from Link<sup>1</sup> | 2.5 | Yes | Yes | Yes | Yes
 
 Notes:
@@ -114,6 +116,7 @@ Bulk Upload - Direct from Mobile Upload | 3.3 | Yes | Yes | N/A | Yes | Not Test
 Bulk Upload - Email Ingestion from Gmail | 2.4 | Yes | Yes | N/A | Not Tested | Not Tested
 Bulk Upload - Extension Whitelist | 3.1 | Yes | Yes | N/A | Yes | Yes
 Bulk Upload - Heads Up Indexing | 2.4 | Yes (only PDFs) <sup>10</sup>| Yes | N/A | Yes | Yes
+Bulk Upload - Import from Print | 3.4 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Bulk Upload - Lookup Similar Objects | 2.5 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Bulk Upload - Make Document New Version as Existing Doc | 2.4 | Yes | Not Tested | N/A | Not Tested | Not Tested
 Bulk Upload - OpenCapture Integration<sup>6</sup> | 2.2 | Yes | Yes | N/A | Yes | Yes
@@ -141,7 +144,7 @@ Copy Text (Table View Only) | 3.1 | Yes | Yes | Yes | Yes | Yes
 Create Contentless Object | 2.5 | Not Tested | Not Tested | N/A | Yes | Yes
 Create Doc from Template | 2.4 | Yes | Yes | N/A | Not Tested | Not Tested
 Create Folder | 2.1 | Yes | Yes | No | Yes | Yes
-Create Folder (Bulk from Spreadsheet) | 2.4 | Not Tested | Yes | N/A | Not Tested | NOt Tested
+Create Folder (Bulk from Spreadsheet) | 2.4 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Create Folder (No Context) | 2.1 | Yes | Yes | No | Yes | Yes
 Create Related Form <sup>1</sup> | 2.1 | No | Yes | No | No | No
 Create Wizard Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
@@ -170,16 +173,17 @@ Impact Assessment | 3.2 | No | Yes | N/A | Not Tested | Not Tested
 Lock Document | 2.5 | No | Yes | N/A | No | No
 Make Major Version<sup>16</sup> | 3.3 | Not Tested | Not Tested | N/A | Yes | Not Tested
 Manage Ad-Hoc AW Supporting Docs | 3.3 | Yes | No | N/A | No | No
+Manage Legal Hold | 3.4 | No | No | N/A | Yes | No
 Manage Relationships | 2.3 | Yes | Not Tested | N/A | Not Tested | Not Tested
 Manage Workflow Doc Relationships <sup>1</sup> | 2.3 | Yes | Yes | No | Yes | No
-Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested | NOt Tested
+Mail Merge Doc | 2.3 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Merge Folders (Service only, no UI) | 3.0 | No | Yes | N/A | No | No
 Merge Videos | 3.2 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Move Document | 2.4 | Yes | Yes | N/A | No | No
 Move Documents | 3.2 | Yes | Not Tested | N/A | No | No
-Obsolete Document | 2.3 | No | Yes | No | Yes | No
+Obsolete Document | 2.3 | Yes (3.4) | Yes | No | Yes | No
 Open in New Tab | 3.0 | Yes | Yes | Yes | Yes | Yes
-Periodic Review | 2.3 | No | Yes | No | Yes | No
+Periodic Review | 2.3 | Yes (3.4) | Yes | No | Yes | No
 Promote / Demote Doc (Bulk) | 2.3 | Yes | Yes | N/A | Yes | No
 Property Integrity Check | 2.4 | Yes | Yes | N/A | Yes | Yes
 Prune PDF | 3.3 | Yes | Yes | N/A | Not Tested | Not Tested
@@ -192,16 +196,19 @@ Redact to a Copy <sup>14</sup> | 3.0 | Yes | Yes | N/A | Not Tested | Not Tested
 Redact Documents (From Search - Permanent or Copy) | 3.2 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Redact Folder Documents (Permanent or Copy) | 3.2 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Remove From Collection | 2.1 | Yes | Yes | No | Yes | Not Tested
+Remove From Container | 3.4 | No | Yes | N/A | No | No
 Required Documents / Tags | 2.5 | Yes | Yes | N/A | Yes | Yes
 Reset Approved AW Form to Draft | 3.3 | Yes | [No](https://github.com/tsgrp/HPI/issues/2012) | N/A | Not Tested | No
 Reset Approved Controlled Doc to Draft | 3.3 | Yes | [No](https://github.com/tsgrp/HPI/issues/2012) | N/A | Not Tested | No
 Resume (Edit) Form <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Send Combined PDF Email | 3.4 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Send Email | 2.1 | Yes | Yes (2.2) | No | Yes | Yes
 Send Email chained with Folder Note | 2.2 | Yes | Yes | N/A | Yes | Yes
 Send Email - Email Templates | 3.0 | Yes | Yes | N/A | Yes | Yes
 Send Email - Token Replacement | 3.3 | Yes | Yes | N/A | Yes | Not Tested
 Send Notification - Document | 2.1 | Yes | Yes | No | Yes | Not Tested
 Send to Docusign | 2.4 | Yes (return not yet implemented) | Yes | N/A | Yes (return not yet implemented) | Yes (return not yet implemented)
+Send to JMS Queue | 3.4 | Not Tested | Yes | Not Tested | Not Tested | Not Tested
 Send to Kira | 3.3 | Not Tested | Yes | Not Tested | Not Tested | Not Tested
 Send SmartComm Message | 3.3 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Set Effective Dates <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
@@ -215,7 +222,9 @@ Soft Delete Document - Revert | 3.3 | No | No | N/A | Yes | Not Tested
 Split PDF | 2.4 | No (See [1210](https://github.com/tsgrp/HPI/issues/1210)) | Yes | N/A | No (config issue?) | Not Tested
 Start Wizard Approval Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
 Start Wizard Review Workflow <sup>1</sup> | 2.1 | Yes | Yes (2.2) | No | Yes | No
+Start Wizard Review Workflow <sup>1</sup> - Group Support | 2.1 | Yes | No | No | Not Tested | No
 Start Workflow | 2.1 | Yes | Yes | N/A | Yes | Not Tested
+Transcribe Document | 3.4 | 
 Upload New Version<sup>4</sup> | 2.1 | Yes | Yes | N/A | Yes | No
 Upload Image as New Version<sup>12</sup> | 2.5 | Yes (3.0) | Yes | N/A | Yes (3.0) | Not Tested
 Unlock Document | 2.5 | No | Yes | N/A | No | No
@@ -260,9 +269,9 @@ OC Job | Version | Documentum | Alfresco | Solr | Hbase | Dynamo
 --- | --- | --- | --- |--- | --- | --- |
 Purge Workflows (Active and Archived) | 3.3 | Yes | Yes | N/A | Yes | Not Tested
 Close AW Forms | 3.3 | Yes | [No](https://github.com/tsgrp/HPI/issues/2004) | N/A | No | No
-Obsolete Controlled Doc | 3.3 | Yes | No (old script method still used) | N/A | No (old OC REST endpoint still used) | No
-Start Periodic Review | 3.3 | Yes | No (old script method still used) | N/A | No (old OC REST endpoint still used) | No
-Make Controlled Documents Effective | 3.3 | Yes | No (old script method still used) | N/A | No (old OC REST endpoint still used) | No
+Obsolete Controlled Doc | 3.3 | Yes | No (Alfresco Java-based Job instead) | N/A | Yes (3.4) | No
+Start Periodic Review | 3.3 | Yes | No (Alfresco Java-based Job instead) | N/A | Yes (3.4) | No
+Make Controlled Documents Effective | 3.3 | Yes | No (Alfresco Java-based Job instead) | N/A | Yes (3.4) | No
 
 ### OpenContent Dashboard
 Feature | Version | Documentum | Alfresco | Solr | Hbase | Dynamo
@@ -274,6 +283,7 @@ Recent Objects | 2.2 | Yes | Yes | Not Tested | Yes | Yes
 Dashboard tabs | 3.0 | Yes | Yes | Yes | Yes | Yes
 Reporting Dashlet | 3.1 | Yes | Yes | Not Tested | Not Tested | Not Tested
 IFrame Dashlet | 3.2 | Yes | Yes | Yes | Yes | Yes
+User Controlled Dashlet Visibility | 3.4 | Yes | Yes | Yes | Yes | Yes
 
 ### OCMS User Preferences
 A central location for managing user preferences
@@ -334,9 +344,12 @@ Picklist - Simple (Admin defined adhoc) | 2.4 | Yes | Yes | Yes | Yes | Yes
 Picklist - OpenContent | 2.1 | Yes (via DQL) | Yes (via Lucene or Data Lists) | Yes (via JDBC) | Yes (via JDBC) | Not Tested
 Picklist - Web Service | 2.1 | Yes (need to write endpoint code) | Yes (need to write endpoint code) | Yes (need to write endpoint code)| Yes (need to write endpoint code) | Yes (need to write endpoint code)
 Picklist - Data Dictionary | 2.1 | No | Yes | No | No | No
+SAML SSO Integration | 3.4 | No | Yes | Not Tested | No | No | No
 Tour (Search) | 2.5 | Yes | Yes | Yes | Yes | Yes
 Tour (Stage) | 2.5 | Yes | Yes | Yes | Yes | Yes
 Trac Security | 2.5 | Yes | Yes | N/A | Yes | Yes
+Workflow Notifications - Slack | 3.4 | Not Tested | Yes | N/A | Not Tested | Not Tested
+Workflow Notifications - MS Teams | 3.4 | Not Tested | Yes | N/A | Not Tested | Not Tested
 
 Notes:
 - <sup>1</sup> Both Documentum and Alfresco provide encryption at rest, hence it's not applicable for us to re-invent the wheel.
