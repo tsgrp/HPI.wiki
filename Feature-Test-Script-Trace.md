@@ -26,6 +26,7 @@ Note, as with the Feature Matrix, the items listed here are in the OCMS stage, b
 Feature | Test Script
 --- | ---
 Export Native Content | downloadDocumentSpec.js, folderTreeSpec.js
+Execute Search in Folder | viewalldocumentsSpec.js
 Folder Tags | folderTreeSpec.js
 Query-based Relationships | folderTreeSpec.js
 Relation-based Relationships | folderTreeSpec.js
@@ -38,6 +39,7 @@ Doc Viewer - OpenAnnotateVideo | docviewerSpec.js
 Doc Viewer - Image Viewer | docviewerSpec.js
 Doc Viewer - HTML Viewer | docviewerSpec.js
 Doc Viewer - XML | docviewerSpec.js
+Doc Viewer - Info Pane | docviewerSpec.js
 View Doc from Link | docviewerSpec.js
 
 ### OpenContent Actions
@@ -95,6 +97,7 @@ Lock Document | lockServiceSpec.js
 Mail Merge Doc | mailMergeFieldsSpec.js
 Make Major Version | makemajorversionSpec.js
 Manage Ad-Hoc Supporting Docs | manageadhocdocumentsSpec.js
+Manage Legal Hold | managelegalholdSpec.js
 Manage Relationships | managerelationsSpec.js
 Manage Workflow Doc Relationships | 
 Merge Folders | (N/A - no UI as of v3.0)
@@ -116,14 +119,17 @@ Redact Documents from search or folder | _Basic Action_
 Reset Approved Form to Draft | resettodraftSpec.js
 Reset Approved Doc to Draft | resettodraftSpec.js
 Remove From Collection | _Basic Action_
+Remove From Container | removefromcontainerSpec.js
 Remove Relationship | N/A - feature not yet implemented in HPI 2.1+
 Resume (Edit) Form | _Basic Action_
 Required Documents | bulkUploadSpec.js
+Send Combined PDF Email | advancedcombinetopdfsendemailSpec.js
 Send Email | sendEmailSpec.js
 Send Notification - Document | sendNotificationSpec.js
 Send Notification - Folder | sendNotificationSpec.js
 Send Smartcomm Message | sendSmartCommSpec.js
 Send to Docusign | sendToDocusignSpec.js
+Send to JMS Queue | sendToJmsSpec.js
 Send to Kira | sendToKiraSpec.js
 Set Effective Dates | setEffectiveDateSpec.js
 Set Effective Dates (From Collection) | setEffectiveDateSpec.js
