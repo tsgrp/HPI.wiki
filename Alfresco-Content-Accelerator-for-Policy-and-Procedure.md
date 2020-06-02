@@ -7,6 +7,9 @@
 * How to update security
 * 
 
+---------------------------------
+---------------------------------
+
 #These types will have previous minor versions superseded upon "Approval" (list types in "OCName" format)
 #Otherwise, documents will supersede on "Effective"
 wizard.lifecycle.docTypes.supersedeOnApproval=
