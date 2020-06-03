@@ -11,7 +11,7 @@ The Alfresco Content Accelerator for Policy and Procedure Management helps compa
 While the Content Accelerator administration console provides powerful UI-based configurations, sometimes back end configurations are desired.  Typical configuration points include:
 
 ### Update the Change Request Form and Workflow
-TBD - high level description of how to change the form and workflow config
+Form and workflow updates are made in the WizardAdmin application.  See the ACA Administration guide for more information.
 
 ### Extend Quality Document Type
 TBD - describe steps needed to have a quality document subtype participate in the ootb security/lifecycle
