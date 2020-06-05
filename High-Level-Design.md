@@ -3,7 +3,7 @@ TSG's OpenContent Management Suite (OCMS)  is a user-facing application that con
 
 ## Technology and Architecture
 
-![High Level Design](https://raw.githubusercontent.com/tsgrp/HPI/master/wiki-images/ocms-hl-arch-3.2.png)
+![High Level Design](https://raw.githubusercontent.com/tsgrp/HPI/master/wiki-images/ocms-hl-arch-3.4.png)
 
 ### Client Tier
 OCMS is a JavaScript application based on Backbone.js and jQuery that runs in a web browser.  Front end styling is relies on Twitter Bootstrap.  OCMS also integrates a number of other TSG products:
