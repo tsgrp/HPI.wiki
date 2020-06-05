@@ -8,8 +8,8 @@ TSG's OpenContent Management Suite (OCMS)  is a user-facing application that con
 ### Client Tier
 OCMS is a JavaScript application based on Backbone.js and jQuery that runs in a web browser.  Front end styling is relies on Twitter Bootstrap.  OCMS also integrates a number of other TSG products:
 
-- [Alfresco Enterprise Viewer](https://github.com/tsgrp/OpenAnnotate) (Can also be deployed standalone, outside of OCMS)
-- [Alfresco Enterprise viewer Video](https://github.com/tsgrp/OpenAnnotateVideo)
+- [Alfresco Enterprise Viewer](https://github.com/tsgrp/OpenAnnotate) (Previously OpenAnnotate, can also be deployed standalone, outside of OCMS)
+- [Alfresco Enterprise viewer Video](https://github.com/tsgrp/OpenAnnotateVideo) (Previously OpenAnnotate Video)
 - [Active Wizard](https://github.com/tsgrp/ActiveWizard) 
 
 The client tier communicates to with OpenContent Services on the server tier via the REST web services API.
