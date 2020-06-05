@@ -32,7 +32,7 @@ Form and workflow updates are made in the WizardAdmin application.  See the ACA 
 <bean id="pnp-sample-extension-project.dictionaryBootstrap" parent="dictionaryModelBootstrap" depends-on="dictionaryBootstrap,com.tsgrp.openContent.dictionaryBootstrap">
 ```
 
-
+For an example of this, see the following sample project: https://github.com/tsgrp/Alfresco-Utilities/tree/master/sample-projects/acme-pnp-extension-sample
 
 ### Modify Default Security Settings
 TBD - describe how to create a new permission model (ex: `awPermissionModel.xml` - better to override or just create new?) and apply permission definitions (`awPermissionConfig.xml` - this one will definitely have to be an override, but confirm with Dan)
