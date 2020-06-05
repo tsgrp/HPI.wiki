@@ -14,7 +14,25 @@ While the Content Accelerator administration console provides powerful UI-based 
 Form and workflow updates are made in the WizardAdmin application.  See the ACA Administration guide for more information.
 
 ### Extend Quality Document Type
-TBD - describe steps needed to have a quality document subtype participate in the ootb security/lifecycle
+
+1. Extend the `aw:qualityDocument` type in your object model.
+
+```
+<type name="acme:document">
+  <title>Sample Document Type</title>
+  <parent>aw:qualityDocument</parent>
+</type>
+```
+
+1. You'll need to import the `aw` namespace - `<import uri="http://www.activewizard.com/model/content/1.0" prefix="aw" />` 
+
+1. Update your dictionary import bean to depend on the `com.tsgrp.openContent.dictionaryBootstrap` bean, eg below:
+
+```
+<bean id="pnp-sample-extension-project.dictionaryBootstrap" parent="dictionaryModelBootstrap" depends-on="dictionaryBootstrap,com.tsgrp.openContent.dictionaryBootstrap">
+```
+
+
 
 ### Modify Default Security Settings
 TBD - describe how to create a new permission model (ex: `awPermissionModel.xml` - better to override or just create new?) and apply permission definitions (`awPermissionConfig.xml` - this one will definitely have to be an override, but confirm with Dan)
