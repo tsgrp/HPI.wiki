@@ -33,7 +33,8 @@ In a custom Alfresco AMP, define your custom Alfresco object model, then do the 
 1. Update your dictionary import bean to depend on the `com.tsgrp.openContent.dictionaryBootstrap` bean, eg below:
 
 ```
-<bean id="pnp-sample-extension-project.dictionaryBootstrap" parent="dictionaryModelBootstrap" depends-on="dictionaryBootstrap,com.tsgrp.openContent.dictionaryBootstrap">
+<bean id="pnp-sample-extension-project.dictionaryBootstrap" parent="dictionaryModelBootstrap"
+ depends-on="dictionaryBootstrap,com.tsgrp.openContent.dictionaryBootstrap">
 ```
 For an example of the above steps fully implemented for the `acme:document` object type, see the following sample project: https://github.com/tsgrp/Alfresco-Utilities/tree/master/sample-projects/acme-pnp-extension-sample
 
