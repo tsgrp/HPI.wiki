@@ -15,6 +15,10 @@ Form and workflow updates are made in the WizardAdmin application.  See the ACA 
 
 ### Extend Quality Document Type
 
+The default Quality Document object type is the out-of-the-box available controlled document type. If you wish to add additional properties or aspects to your Policy and Procedure solution, you can extend the quality document type using the following steps.
+
+In a custom Alfresco AMP, define your custom Alfresco object model, then do the following:
+
 1. Extend the `aw:qualityDocument` type in your object model.
 
 ```
@@ -31,8 +35,8 @@ Form and workflow updates are made in the WizardAdmin application.  See the ACA 
 ```
 <bean id="pnp-sample-extension-project.dictionaryBootstrap" parent="dictionaryModelBootstrap" depends-on="dictionaryBootstrap,com.tsgrp.openContent.dictionaryBootstrap">
 ```
-
-For an example of this, see the following sample project: https://github.com/tsgrp/Alfresco-Utilities/tree/master/sample-projects/acme-pnp-extension-sample
+For an example of the above steps fully implemented for the `acme:document` object type, see the following sample project: https://github.com/tsgrp/Alfresco-Utilities/tree/master/sample-projects/acme-pnp-extension-sample
 
 ### Modify Default Security Settings
-TBD - describe how to create a new permission model (ex: `awPermissionModel.xml` - better to override or just create new?) and apply permission definitions (`awPermissionConfig.xml` - this one will definitely have to be an override, but confirm with Dan)
+
+The Policy and Procedure solution includes a dynamic security model that allows documents to be secured independently based on lifecycle state. To override the existing security settings, 
