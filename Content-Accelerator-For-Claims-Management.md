@@ -1,4 +1,4 @@
-OpenContent Management Suite Content Accelerator for Claims Management allows companies to extend their current data-driven claim systems with robust and efficient claims document management.
+The Content Accelerator for Claims Management allows companies to extend their current data-driven claim systems with robust and efficient claims document management.
 
 As an integrated solution, the Claims Management Accelerator does not require the replacement of existing data systems, only extensions to “electronic file enable” the claim systems saving a huge amount of rework for data processing and document processing if combined in a single effort. Data such as insured name, policy number and claim number can be passed to the solution when electronic file system is first accessed, saving critical data entry time, effort and reducing errors. 
 
