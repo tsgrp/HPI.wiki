@@ -191,6 +191,7 @@ You will need to create a hpi-security-context.xml and place it in TOMCAT_HOME/s
                         <bean class="org.springframework.security.saml.metadata.ExtendedMetadata">
                         </bean>
                     </constructor-arg>
+                    <property name="metadataTrustCheck" value="false"/>
                 </bean>
             </list>
         </constructor-arg>
