@@ -109,6 +109,7 @@ You will need to create a hpi-security-context.xml and place it in TOMCAT_HOME/s
             <security:filter-chain pattern="/saml/SSO/**" filters="samlWebSSOProcessingFilter"/>
             <security:filter-chain pattern="/saml/SSOHoK/**" filters="samlWebSSOHoKProcessingFilter"/>
         </security:filter-chain-map>
+        <property name="firewall" ref="httpFirewall"/>
     </bean>
 
     <!-- Handler deciding where to redirect user after successful login -->
