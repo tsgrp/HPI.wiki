@@ -161,6 +161,7 @@ Customized permission setting
     <!-- does NOT give wizard_contributors any access -->
     <entry key="GROUP_acme_superseded_viewers" value="controlled_doc_superseded" />
 </util:map>
+```
 
 A full reference of the permission sets granted can be found at this link: TODO add
 
