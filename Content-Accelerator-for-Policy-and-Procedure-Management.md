@@ -53,51 +53,49 @@ For the three steps above, see the below for example configuration:
 
 ```
 <!-- Behaviour to applied to Quality Documents in order to update aspects, tsg:status, and remove minor versions upon promotion. -->
-	<bean id="tsgQualityDocBehaviours"	class="com.tsgrp.alfresco.behaviour.TSGQualityDocumentBehaviors"	init-method="init" depends-on="com.tsgrp.openContent.dictionaryBootstrap">
-		<property name="policyComponent" ref="policyComponent" />
-		<property name="serviceRegistry" ref="ServiceRegistry" />
-		<property name="behaviorFilter" ref="policyBehaviourFilter" />
-		<property name="newTSGControlledDocPermissionAspect" value="{http://www.tsgrp.com/model/tsg/1.0}qualityDraft" />
-		<property name="controlledDocOwnerName" value="admin" />
-		<property name="namespacePrefixResolver">
-			<ref bean="namespaceService" />
-		</property>
-		<property name="validDoctypesForTSGVersionControl">
-			<list>
-				<value>aw:psi</value>
-				<value>aw:controlledDocument</value>
-				<value>aw:qualityDocument</value>
-                <value>acme:document</value>
-			</list>
-		</property>
-	</bean>
+<bean id="tsgQualityDocBehaviours"	class="com.tsgrp.alfresco.behaviour.TSGQualityDocumentBehaviors"	init-method="init" depends-on="com.tsgrp.openContent.dictionaryBootstrap">
+    <property name="policyComponent" ref="policyComponent" />
+    <property name="serviceRegistry" ref="ServiceRegistry" />
+    <property name="behaviorFilter" ref="policyBehaviourFilter" />
+    <property name="newTSGControlledDocPermissionAspect" value="{http://www.tsgrp.com/model/tsg/1.0}qualityDraft" />
+    <property name="controlledDocOwnerName" value="admin" />
+    <property name="namespacePrefixResolver">
+        <ref bean="namespaceService" />
+    </property>
+    <property name="validDoctypesForTSGVersionControl">
+        <list>
+            <value>aw:psi</value>
+            <value>aw:controlledDocument</value>
+            <value>aw:qualityDocument</value>
+            <value>acme:document</value>
+        </list>
+    </property>
+</bean>
 
-	<!-- Contains the version policy and related necessary behaviors to control document versioning schema -->
-	<bean id="tsgControlledDocVersionPolicies"	class="com.tsgrp.alfresco.behaviour.ControlledDocumentVersionPolicy"	init-method="init" depends-on="com.tsgrp.openContent.dictionaryBootstrap">
-		<property name="policyComponent" ref="policyComponent" />
-		<property name="serviceRegistry" ref="ServiceRegistry" />
-		<property name="behaviorFilter" ref="policyBehaviourFilter" />
-		<property name="namespacePrefixResolver">
-			<ref bean="namespaceService" />
-		</property>
-		<property name="validDoctypesForTSGVersionControl">
-			<list>
-				<value>aw:psi</value>
-				<value>aw:qualityDocument</value>
-				<value>aw:controlledDocument</value>
-                <value>acme:document</value>
-			</list>
-		</property>
-	</bean>
+<!-- Contains the version policy and related necessary behaviors to control document versioning schema -->
+<bean id="tsgControlledDocVersionPolicies"	class="com.tsgrp.alfresco.behaviour.ControlledDocumentVersionPolicy"	init-method="init" depends-on="com.tsgrp.openContent.dictionaryBootstrap">
+    <property name="policyComponent" ref="policyComponent" />
+    <property name="serviceRegistry" ref="ServiceRegistry" />
+    <property name="behaviorFilter" ref="policyBehaviourFilter" />
+    <property name="namespacePrefixResolver">
+        <ref bean="namespaceService" />
+    </property>
+    <property name="validDoctypesForTSGVersionControl">
+        <list>
+            <value>aw:psi</value>
+            <value>aw:qualityDocument</value>
+            <value>aw:controlledDocument</value>
+            <value>acme:document</value>
+        </list>
+    </property>
+</bean>
 
-
-
-    <util:map id="permissionsModel">
-        <entry key="aw:qualityDocument" 		                    value-ref="permissions_aw_quality_document"/>
-        <entry key="aw:controlledDocument"		                    value-ref="permissions_aw_controlled_document"/>
-        <entry key="aw:psi" 					                    value-ref="permissions_aw_psi"/>
-        <entry key="acme:document"                                  value-ref="permissions_aw_quality_document"/>
-    </util:map>
+<util:map id="permissionsModel">
+    <entry key="aw:qualityDocument" 		                    value-ref="permissions_aw_quality_document"/>
+    <entry key="aw:controlledDocument"		                    value-ref="permissions_aw_controlled_document"/>
+    <entry key="aw:psi" 					                    value-ref="permissions_aw_psi"/>
+    <entry key="acme:document"                                  value-ref="permissions_aw_quality_document"/>
+</util:map>
 ```
 
 ### Modify Default Security Settings
