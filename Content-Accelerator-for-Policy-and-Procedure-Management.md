@@ -21,7 +21,7 @@ In a custom Alfresco AMP, define your custom Alfresco object model, then do the 
 
 1. Extend the `aw:qualityDocument` type in your object model.
 
-```
+```xml
 <type name="acme:document">
   <title>Sample Document Type</title>
   <parent>aw:qualityDocument</parent>
@@ -34,7 +34,7 @@ You can define whatever additional properties, aspects, associations etc that yo
 
 2. Update your dictionary import bean to depend on the `com.tsgrp.openContent.dictionaryBootstrap` bean, eg below:
 
-```
+```xml
 <bean id="pnp-sample-extension-project.dictionaryBootstrap" parent="dictionaryModelBootstrap"
  depends-on="dictionaryBootstrap,com.tsgrp.openContent.dictionaryBootstrap">
 ```
@@ -51,7 +51,7 @@ In addition to the above steps in your custom AMP, you'll need to configure the 
 
 For the three steps above, see the below for example configuration:
 
-```
+```xml
 <!-- Behaviour to applied to Quality Documents in order to update aspects, tsg:status, and remove minor versions upon promotion. -->
 <bean id="tsgQualityDocBehaviours"	class="com.tsgrp.alfresco.behaviour.TSGQualityDocumentBehaviors"	init-method="init" depends-on="com.tsgrp.openContent.dictionaryBootstrap">
     <property name="policyComponent" ref="policyComponent" />
@@ -104,7 +104,7 @@ The Policy and Procedure solution includes a dynamic security model that allows 
 
 1. Update the `permissionsModel` bean with a new value ref for the `acme:document` type (eg `permissions_acme_document` in the below example)
 
-```
+```xml
 <util:map id="permissionsModel">
     <entry key="aw:qualityDocument"     value-ref="permissions_aw_quality_document"/>
     <entry key="aw:controlledDocument"  value-ref="permissions_aw_controlled_document"/>
@@ -116,7 +116,8 @@ The Policy and Procedure solution includes a dynamic security model that allows 
 2. Create a `permissions_acme_document` bean and update its value refs to point to new permission sets, as needed. If we only need to update the Superseded permissions, for instance, see the below example.
 
 Original permission set:
-```
+
+```xml
 <util:map id="permissions_acme_document">
     <!-- quality doc security -->
     <entry key="${wizard.lifecycle.repoNames.qualityDraftDocState}"             value-ref="controlledDocDraftPermissions" />
@@ -131,7 +132,8 @@ Original permission set:
 ```
 
 Updated permission set
-```
+
+```xml
 <util:map id="permissions_acme_document">
     <!-- quality doc security -->
     <entry key="${wizard.lifecycle.repoNames.qualityDraftDocState}"             value-ref="controlledDocDraftPermissions" />
@@ -148,7 +150,8 @@ Updated permission set
 3. Lastly define the new custom permission. 
 
 Original permission setting
-```
+
+```xml
 <util:map id="controlledDocSupersededPermissions">
     <entry key="GROUP_wizard_administrators" value="controlled_doc_superseded" />
     <!-- does NOT give wizard_contributors any access -->
@@ -156,7 +159,8 @@ Original permission setting
 ```
 
 Customized permission setting
-```
+
+```xml
 <util:map id="acmeCustomSupersededPermissions">
     <entry key="GROUP_wizard_administrators" value="controlled_doc_superseded" />
     <!-- does NOT give wizard_contributors any access -->
