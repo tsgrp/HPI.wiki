@@ -100,4 +100,71 @@ For the three steps above, see the below for example configuration:
 
 ### Modify Default Security Settings
 
-The Policy and Procedure solution includes a dynamic security model that allows documents to be secured independently based on lifecycle state. To override the existing security settings, 
+The Policy and Procedure solution includes a dynamic security model that allows documents to be secured independently based on lifecycle state. To override the existing security settings, override the following beans in the `opencontent-override-module-context.xml`. This example extends the above `acme:document` example of a custom object type extending the `tsg:qualityDocument` object type, so please follow those steps above first.
+
+1. Update the `permissionsModel` bean with a new value ref for the `acme:document` type (eg `permissions_acme_document` in the below example)
+
+```
+<util:map id="permissionsModel">
+    <entry key="aw:qualityDocument"     value-ref="permissions_aw_quality_document"/>
+    <entry key="aw:controlledDocument"  value-ref="permissions_aw_controlled_document"/>
+    <entry key="aw:psi"                 value-ref="permissions_aw_psi"/>
+    <entry key="acme:document"          value-ref="permissions_acme_document"/>
+</util:map>
+```
+1. Create a `permissions_acme_document` bean and update its value refs to point to new permission sets, as needed. If we only need to update the Superseded permissions, for instance, see the below example.
+
+Original permission set:
+```
+<util:map id="permissions_acme_document">
+    <!-- quality doc security -->
+    <entry key="${wizard.lifecycle.repoNames.qualityDraftDocState}"             value-ref="controlledDocDraftPermissions" />
+    <entry key="${wizard.lifecycle.repoNames.qualityInReviewDocState}"          value-ref="controlledDocInReviewPermissions" />
+    <entry key="${wizard.lifecycle.repoNames.qualityPendingApprovalDocState}"   value-ref="controlledDocPendingApprovalPermissions" />
+    <entry key="${wizard.lifecycle.repoNames.qualityApprovedDocState}"          value-ref="controlledDocApprovedPermissions" />
+    <entry key="${wizard.lifecycle.repoNames.qualityEffectiveDocState}"         value-ref="controlledDocEffectivePermissions" />
+    <entry key="${wizard.lifecycle.repoNames.qualitySupersededDocState}"        value-ref="controlledDocSupersededPermissions" />
+    <entry key="${wizard.lifecycle.repoNames.qualityObsoleteDocState}"          value-ref="controlledDocObsoletePermissions" />
+    <entry key="{http://www.tsgrp.com/model/openannotate/1.0}unredacted"        value-ref="unredactedPermissions" />
+</util:map>
+```
+
+Updated permission set
+```
+<util:map id="permissions_acme_document">
+    <!-- quality doc security -->
+    <entry key="${wizard.lifecycle.repoNames.qualityDraftDocState}"             value-ref="controlledDocDraftPermissions" />
+    <entry key="${wizard.lifecycle.repoNames.qualityInReviewDocState}"          value-ref="controlledDocInReviewPermissions" />
+    <entry key="${wizard.lifecycle.repoNames.qualityPendingApprovalDocState}"   value-ref="controlledDocPendingApprovalPermissions" />
+    <entry key="${wizard.lifecycle.repoNames.qualityApprovedDocState}"          value-ref="controlledDocApprovedPermissions" />
+    <entry key="${wizard.lifecycle.repoNames.qualityEffectiveDocState}"         value-ref="controlledDocEffectivePermissions" />
+    <entry key="${wizard.lifecycle.repoNames.qualitySupersededDocState}"        value-ref="acmeCustomSupersededPermissions" />
+    <entry key="${wizard.lifecycle.repoNames.qualityObsoleteDocState}"          value-ref="controlledDocObsoletePermissions" />
+    <entry key="{http://www.tsgrp.com/model/openannotate/1.0}unredacted"        value-ref="unredactedPermissions" />
+</util:map>
+```
+
+1. Lastly define the new custom permission. 
+
+Original permission setting
+```
+<util:map id="controlledDocSupersededPermissions">
+    <entry key="GROUP_wizard_administrators" value="controlled_doc_superseded" />
+    <!-- does NOT give wizard_contributors any access -->
+</util:map>
+```
+
+Customized permission setting
+```
+<util:map id="acmeCustomSupersededPermissions">
+    <entry key="GROUP_wizard_administrators" value="controlled_doc_superseded" />
+    <!-- does NOT give wizard_contributors any access -->
+    <entry key="GROUP_acme_superseded_viewers" value="controlled_doc_superseded" />
+</util:map>
+
+A full reference of the permission sets granted can be found at this link: TODO add
+
+If you wish to define your own custom permissionSets and permissionGroups, please see this page for more information: https://docs.alfresco.com/6.2/references/dev-extension-points-permissions.html
+
+Once a custom permissionSet is defined and enabled via your custom AMP, it can be referenced in the customized ACA permission configuration.
+```
