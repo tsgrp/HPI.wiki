@@ -32,7 +32,7 @@ You can define whatever additional properties, aspects, associations etc that yo
 
 1. You'll need to import the `aw` namespace - `<import uri="http://www.activewizard.com/model/content/1.0" prefix="aw" />` 
 
-1. Update your dictionary import bean to depend on the `com.tsgrp.openContent.dictionaryBootstrap` bean, eg below:
+2. Update your dictionary import bean to depend on the `com.tsgrp.openContent.dictionaryBootstrap` bean, eg below:
 
 ```
 <bean id="pnp-sample-extension-project.dictionaryBootstrap" parent="dictionaryModelBootstrap"
@@ -43,11 +43,11 @@ For an example of the above steps fully implemented for the `acme:document` obje
 
 In addition to the above steps in your custom AMP, you'll need to configure the `opencontent-override-module-context.xml` to recognize your new custom type.
 
-1. Define the `tsgQualityDocBehaviours`, `tsgControlledDocVersionPolicies`, and `permissionsModel` beans in the `opencontent-override-module-context.xml`.
+3. Define the `tsgQualityDocBehaviours`, `tsgControlledDocVersionPolicies`, and `permissionsModel` beans in the `opencontent-override-module-context.xml`.
 
-1. Add the `acme:document` object type to the `validDoctypesForTSGVersionControl` property lists for the first three beans.
+4. Add the `acme:document` object type to the `validDoctypesForTSGVersionControl` property lists for the first three beans.
 
-1. Add the `acme:document` object type to the `permissionsModel` bean.
+5. Add the `acme:document` object type to the `permissionsModel` bean.
 
 For the three steps above, see the below for example configuration:
 
@@ -112,7 +112,8 @@ The Policy and Procedure solution includes a dynamic security model that allows 
     <entry key="acme:document"          value-ref="permissions_acme_document"/>
 </util:map>
 ```
-1. Create a `permissions_acme_document` bean and update its value refs to point to new permission sets, as needed. If we only need to update the Superseded permissions, for instance, see the below example.
+
+2. Create a `permissions_acme_document` bean and update its value refs to point to new permission sets, as needed. If we only need to update the Superseded permissions, for instance, see the below example.
 
 Original permission set:
 ```
@@ -144,7 +145,7 @@ Updated permission set
 </util:map>
 ```
 
-1. Lastly define the new custom permission. 
+3. Lastly define the new custom permission. 
 
 Original permission setting
 ```
