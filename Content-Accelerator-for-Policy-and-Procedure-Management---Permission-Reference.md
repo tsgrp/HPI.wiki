@@ -1,5 +1,6 @@
 ocPermissionDefinitions.xml
-```
+
+```xml
 <permissions>
 
 	<!-- Namespaces used in type references -->
@@ -189,7 +190,7 @@ ocPermissionDefinitions.xml
 </permissions>
 ```
 
-```
+```xml
 <util:map id="permissionsModel">
     <entry key="aw:qualityDocument"     value-ref="permissions_aw_quality_document"/>
     <entry key="aw:controlledDocument"  value-ref="permissions_aw_controlled_document"/>
