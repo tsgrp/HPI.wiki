@@ -6,7 +6,7 @@ Most OCMS 3.5 actions should work with 3.4 configurations.  However, as with all
 ### Send Notification Updates
 Sned Notification were overhauled to provide a more robust experience and will need to be reconfigured to work correctly.
 
-**Ad Hoc Form**
+1. **Ad Hoc Form**
 
 Notifications are now sent with information setup in an Ad Hoc Form. The form can have any type of attributes configured, but there are five named attributes that are associated to the Notification action
 
@@ -17,3 +17,11 @@ Notifications are now sent with information setup in an Ad Hoc Form. The form ca
 * bpm_comment - TextArea configured with WYSIWYG option
 
 Note: Only bpm_assignees and bpm_groupAssignee are required for notification to work. However, the notification interface will still show columns for bpm_notificationType, bpm_workflowDueDate and bpm_comment.
+
+2. **Workflow Config**
+
+In the Workflow Config section of the Admin, select the HPI Notification workflow. Add the Ad Hoc form configured above as both the Start Form and View Notification.
+
+3. **Action Config**
+
+In the sendNotification Action Config, there will be an option "Select Form to Display". Select the Ad Hoc form created in step one.
