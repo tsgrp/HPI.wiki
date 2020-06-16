@@ -163,7 +163,7 @@ Customized permission setting
 </util:map>
 ```
 
-A full reference of the permission sets granted can be found at this link: TODO add
+A full reference of the permission sets granted can be found at this link: [Permission Reference](https://github.com/tsgrp/HPI/wiki/Content-Accelerator-for-Policy-and-Procedure-Management---Permission-Reference)
 
 If you wish to define your own custom permissionSets and permissionGroups, please see this page for more information: https://docs.alfresco.com/6.2/references/dev-extension-points-permissions.html
 
