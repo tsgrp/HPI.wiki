@@ -8,8 +8,6 @@ Please note that as of May 2015, the Send to DocuSign action should work for any
 
 ## Setup OpenContent 
 1. Override the applicable applicable docusign properties (see below) in a `project-placeholders.properties` or `override-placeholders.properties` file in OC for your project.  See the `hpi-edge-alf` project for an example.
-1. Alfresco only - Place a copy of the `universal-defaults`, `project-placeholders` and `override-placeholders` (if necessary) properties files in `{project or overlay}\classes\alfresco\module\com.tsgrp.opencontent`
-  * This is needed so that the Alfresco Job can access the properties as well since the job is on a separate Spring Context.  Note that this may be resolved in future versions of OC.
 1. Alfresco Only - Setup module-context.xml to configure the job (See below)
 
 ## Setup the Repository
