@@ -106,7 +106,7 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Email Cloud Service Upload]]
 
-[[HPI Integration with DocuSign]]
+[[Integration with DocuSign]]
 
 [[Limit Search Results]]
 
