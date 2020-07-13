@@ -31,25 +31,7 @@ TBD - Documentum support for pulling in completed DocuSign items is not yet avai
 * `docusign.completed.version.policy` - When a document is completed in docusign, it is versioned in the repository.  This property controls whether the version is a major or minor version.  Note that for TSG Controlled Documents, versioning is not possible.  If a controlled document is sent out for DocuSign, the PDF rendition is replaced in the repository when DocuSign completes it's process.  The object is *not* versioned in the repository.
 
 ## Module-Context Updates
-In order for the Retrieve job to run in Alfresco, make the following updates to your project's `module-context.xml`:
-
-### Read in OC property files
-Ensure the following bean reads in `universal-defaults` and `project-placeholders`.  For example:
-```xml
-<bean class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
-	<property name="order" value="1" />
-	<property name="locations">
-		<list>
-			<value>classpath:wizard-alfresco-defaults.properties</value>
-			<value>classpath:universal-defaults.properties</value>
-			<value>classpath:project-placeholders.properties</value>
-		</list>
-	</property>
-	<!-- Allow other PropertyPlaceholderConfigurer to run as well -->
-	<property name="ignoreUnresolvablePlaceholders" value="true" />
-</bean>
-
-```
+In order for the Retrieve job to run in Alfresco, make the following updates to your project's `module-context.xml` or the external `opencontent-override-module-context.xml`:
 
 ### Ensure that the DocuSign retrieve job is configured
 
@@ -75,6 +57,22 @@ Ensure the following bean reads in `universal-defaults` and `project-placeholder
 	<property name="scheduler" ref="schedulerFactory" />
 	<!-- Run every hour -->
 	<property name="cronExpression" value="0 0 * * * ?"/>
+</bean>
+```
+
+### Ensure that the job is scheduled to run
+Ensure that the `tsgSchedulerAccessor` bean has the docusign retrieve job configured in the `triggers` list.  Remember to make sure that the `opencontent-override-module-context` file outside the amp isn't undoing changes you make to the `module-context`
+
+```xml
+<bean id="tsgSchedulerAccessor" class="org.springframework.scheduling.quartz.SchedulerAccessorBean">
+    <property name="scheduler" ref="schedulerFactory"/>
+    <property name="triggers">
+        <list>
+            <ref bean="hpi-docusign-retrieve-trigger"/>
+            <ref bean="index-queue-document-unlock-reset-trigger"/>
+            <ref bean="indexer-temp-cleanup-trigger"/>
+        </list>
+    </property>
 </bean>
 ```
 
