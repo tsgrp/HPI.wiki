@@ -7,7 +7,7 @@ Please note that as of May 2015, the Send to DocuSign action should work for any
 1. Click Add Integrator Key button to add an integrator key
 
 ## Setup OpenContent 
-1. Override the applicable applicable docusign properties (see below) in a `project-placeholders.properties` or `override-placeholders.properties` file in OC for your project.  See the `hpi-edge-alf` project for an example.
+1. Override the applicable applicable docusign properties (see below) in a `project-placeholders.properties`, `override-placeholders.properties` or `opencontent-override-placeholders.properties` properties file as appropriate in OC for your project.  See the `hpi-edge-alf` project for an example.  Note that in most circumstances, the external overrides properties file is the correct spot.
 1. Alfresco Only - Setup module-context.xml to configure the job (See below)
 
 ## Setup the Repository
