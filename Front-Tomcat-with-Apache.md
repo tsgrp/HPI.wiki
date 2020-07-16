@@ -30,6 +30,9 @@ Note, remember to replace `${apache.home}` in all steps below with the Apache in
            LoadModule proxy_ajp_module modules/mod_proxy_ajp.so
            LoadModule proxy_http_module modules/mod_proxy_http.so
            LoadModule rewrite_module modules/mod_rewrite.so
+           LoadModule access_compat_module modules/mod_access_compat.so
+           LoadModule authz_host_module modules/mod_authz_host.so
+           LoadModule filter_module modules/mod_filter.so
            LoadModule deflate_module modules/mod_deflate.so   #optional - only needed if you plan on using the gzip flate stuff below
 
 
