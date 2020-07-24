@@ -64,7 +64,7 @@ In order for the Retrieve job to run in Alfresco, make the following updates to 
 <!-- Retrieve Content from Docusign Job -->
 	<bean id="hpi-docusign-retrieve-trigger" class="org.springframework.scheduling.quartz.CronTriggerFactoryBean">
 		<!-- Run every hour -->
-		<property name="cronExpression" value="0/30 0 0 ? * * *"/>
+		<property name="cronExpression" value="0 0 * * * ?"/>
 		<property name="jobDetail">
 			<bean id="com.tsgrp.opencontent.alfresco.job.retrieveDocusignContentJob"
 				  class="org.springframework.scheduling.quartz.JobDetailFactoryBean">
