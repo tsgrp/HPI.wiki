@@ -34,7 +34,7 @@ TBD - Documentum support for pulling in completed DocuSign items is not yet avai
 In order for the Retrieve job to run in Alfresco, make the following updates to your project's `module-context.xml` or the external `opencontent-override-module-context.xml`:
 
 ### Ensure that the DocuSign retrieve job is configured
-
+#### Alfresco 5.x ####
 ```xml
 <!-- Retrieve Content from Docusign Job -->
 <bean id="hpi-docusign-retrieve-job" class="org.alfresco.util.CronTriggerBean">
@@ -59,7 +59,32 @@ In order for the Retrieve job to run in Alfresco, make the following updates to 
 	<property name="cronExpression" value="0 0 * * * ?"/>
 </bean>
 ```
-
+#### Alfresco 6.x ####
+```
+<!-- Retrieve Content from Docusign Job -->
+	<bean id="hpi-docusign-retrieve-trigger" class="org.springframework.scheduling.quartz.CronTriggerFactoryBean">
+		<!-- Run every hour -->
+		<property name="cronExpression" value="0/30 0 0 ? * * *"/>
+		<property name="jobDetail">
+			<bean id="com.tsgrp.opencontent.alfresco.job.retrieveDocusignContentJob"
+				  class="org.springframework.scheduling.quartz.JobDetailFactoryBean">
+				<property name="jobClass" value="com.tsgrp.opencontent.alfresco.job.RetrieveDocusignContentJob"/>
+				<property name="jobDataAsMap">
+					<map>
+						<entry key="serviceRegistry" value-ref="ServiceRegistry"/>
+						<entry key="version" value="${docusign.completed.version.policy}"/>
+						<entry key="docuSignUsername" value="${docusign.username}"/>
+						<entry key="docuSignPassword" value="${docusign.password}"/>
+						<entry key="integratorKey" value="${docusign.integratorKey}"/>
+						<entry key="docuSignLoginURL" value="${docusign.login.url}"/>
+						<entry key="dataPath" value="${docusign.hpi.dataPath}"/>
+						<entry key="folderNotesEnabled" value="${docusign.folderNotesEnabled}"/>
+					</map>
+				</property>
+			</bean>
+		</property>
+	</bean>
+```
 ### Ensure that the job is scheduled to run
 Ensure that the `tsgSchedulerAccessor` bean has the docusign retrieve job configured in the `triggers` list.  Remember to make sure that the `opencontent-override-module-context` file outside the amp isn't undoing changes you make to the `module-context`
 
