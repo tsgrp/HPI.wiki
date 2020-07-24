@@ -1,0 +1,35 @@
+This page contains notes for recent releases of the Alfresco Content Accelerator or ACA (previously the OpenContent Management Suite or OCMS).  Note that the OCMS to ACA name change occurred as part of the 3.4 release.
+
+# Resources
+Release notes below will reference the following resources:
+
+- Issues and Enhancements list: https://github.com/tsgrp/hpi/issues
+- Feature Matrix: https://github.com/tsgrp/hpi/wiki/Feature-Matrix
+
+# Releases
+
+## 3.4.1
+Note - this release is only officially supported for the Policy and Procedure Content Accelerator.
+
+## 3.4
+
+## 3.3
+
+## 3.2
+
+## 3.1
+
+## 3.0
+
+## 2.5
+
+## 2.4
+
+## 2.3
+
+## 2.2
+
+## 2.1
+
+- Issues and enhancements fixed: https://github.com/tsgrp/hpi/issues?q=is%3Aissue+milestone%3A2.1+is%3Aclosed
+- [Feature Matrix](https://github.com/tsgrp/hpi/wiki/Feature-Matrix) Items listed for 2.1 release.
