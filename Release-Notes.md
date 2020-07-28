@@ -28,7 +28,6 @@ Note - this release is only officially supported for the Policy and Procedure Co
 - Doc Viewer Properties Pane
 - Bulk Upload - Import from Print - Allows the user to print from any application to ACA / OCMS
 - Controlled Documents - Obsolete and Periodic Review support on Documentum
-- 
 
 ### Full Update List
 - Issues and enhancements closed: https://github.com/tsgrp/hpi/issues?q=is%3Aissue+milestone%3A3.4+is%3Aclosed
