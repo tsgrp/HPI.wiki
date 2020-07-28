@@ -383,15 +383,21 @@ Send task emails | 2.5 | Yes | Yes | Yes | Not Tested
 Send workflow finished or aborted email | 2.5 | Yes | Yes | Yes | Not Tested
 
 ### Localization
-Localization support was added in v2.4.  OCMS Admin is English only, but does have some localizations. The following languages have been added:
+Localization support was added in v2.4.  The following languages are officially supported:
 
 Language | Version
 --- | ---
 English | 2.1
-French | 2.4
-German | 2.5
-Italian | 3.0
-Spanish | 2.5
+Dutch | 3.4
+French | 3.4
+German | 3.4
+Italian | 3.4
+Spanish | 3.4
+
+Unsupported machine-translated localizations:
+
+Language | Version
+--- | ---
 Japanese | 2.5
 
 ### Removed Actions and Features
