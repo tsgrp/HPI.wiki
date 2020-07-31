@@ -84,17 +84,18 @@ Note - this release is only officially supported for the Policy and Procedure Co
 ## 3.0
 
 ### Notable Enhancements
-- Search Results - Thumbnail view
-- Doc Viewer - AEV Video (previously OpenAnnotate Video) support
-- Bulk Upload - Integration with Box
-- Checkout / Checkin from Cloud Service - Support for Google Drive
-- Send Email - Templates
-- Dashboard - Tabbed layout
-- Alfresco Chain Versionable AMP Support for Controlled Documents
-- Config Archiver
-- Non-Mandatory Aspect Support (Alfresco)
 
-### Notable Issues Resolved
+Enhancement | Short Description | More Information
+--- | --- | ---
+Search Results Thumbnail view | View thumbnail previews of search results
+AEV Video (previously OpenAnnotate Video) support | View and annotate videos | [related blog article](https://www.tsgrp.com/2017/11/20/alfresco-or-documentum-openannotate-support-for-video-annotations/)
+Bulk Upload - Integration with Box | Utilize Box as a source for content in the Bulk Upload action | 
+Checkout / Checkin from Cloud Service - Support for Google Drive | Edit documents directly in Google Docs | 
+Send Email - Templates | Set up email templates for users to streamline the email creation process | 
+Dashboard - Tabbed layout | Arrange dashlets by tabs to organize and speed up the dashboard | 
+Alfresco Chain Versionable AMP Support for Controlled Documents | Versioning and Security improvements for Alfresco | [related blog article](https://www.tsgrp.com/2017/08/14/alfresco-versioning-how-to-make-it-better-with-the-tsg-chain-version-module/)
+Config Archiver | Utility to archive and upload OCMS configurations | 
+Non-Mandatory Aspect Support (Alfresco) | Support for applying a non-mandatory aspect to an object type | 
 
 ### Full Update List
 - Issues and enhancements closed: https://github.com/tsgrp/hpi/issues?q=is%3Aissue+milestone%3A3.0+is%3Aclosed
