@@ -21,6 +21,10 @@ Note - this release is only officially supported for the Policy and Procedure Co
 ## 3.4
 
 ### Notable Enhancements
+
+Enhancement | Short Description | More Information
+--- | --- | ---
+
 - User Controlled Dashlet Visibility
 - Workflow Notifications in Slack
 - Workflow Notifications in MS Teams
