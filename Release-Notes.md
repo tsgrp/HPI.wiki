@@ -24,14 +24,15 @@ Note - this release is only officially supported for the Policy and Procedure Co
 
 Enhancement | Short Description | More Information
 --- | --- | ---
-
-- User Controlled Dashlet Visibility
-- Workflow Notifications in Slack
-- Workflow Notifications in MS Teams
-- Execute Search within Folder
-- Doc Viewer Properties Pane
-- Bulk Upload - Import from Print - Allows the user to print from any application to ACA / OCMS
-- Controlled Documents - Obsolete and Periodic Review support on Documentum
+Alfresco Content Accelerator for Claims Management | Modern Claims Management with the Alfresco Content Accelerator | [web page](https://www.tsgrp.com/solutions/policy-and-claim-management/)
+Alfresco Content Accelerator for Policy and Procedure Management | Modern Policy and Procedure Management with the Alfresco Content Accelerator | [web page](https://www.tsgrp.com/solutions/compliance-for-regulated-industries/)
+Workflow Notifications in Slack | Send a Slack notification to users when receiving a workflow task | [blog article](https://www.tsgrp.com/2020/02/13/ocms-integration-with-slack/)
+Workflow Notifications in MS Teams | Send a Teams  notification to users when receiving a workflow task | [blog article](https://www.tsgrp.com/2020/02/26/ocms-integration-with-microsoft-teams/)
+Print to Repository | Allow users to print from any location and save the print as a PDF in the repository | [blog article](https://www.tsgrp.com/2020/01/13/print-to-repository-opencontent-print-driver-support/)
+User Controlled Dashlet Visibility | Users can show or hide certain dashlets based on administrative configuration | 
+Execute Search within Folder | Execute a respository search in a case folder.  This is useful in scenarios where there are more documents in the folder than are allowed to come back in the initial query.  For example, a folder may only display 2,000 total results.  This query allows the user to search across a claim folder that has 10,000 or more documents. | 
+Doc Viewer Properties Pane | Display additional document properties in the doc viewer pane based on configuration | 
+Obsolete and Periodic Review support on Documentum | The policy and Procedure solution on Documentum now contains Obsolete and Periodic Review functionality support | 
 
 ### Full Update List
 - Issues and enhancements closed: https://github.com/tsgrp/hpi/issues?q=is%3Aissue+milestone%3A3.4+is%3Aclosed
