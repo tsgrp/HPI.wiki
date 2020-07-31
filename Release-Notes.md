@@ -72,10 +72,13 @@ Note - this release is only officially supported for the Policy and Procedure Co
 [Release Blog Article](https://www.tsgrp.com/2018/11/07/opencontent-management-suite-fall-2018-release/)
 
 ### Notable Enhancements
-- Bulk Upload - Extension whitelist
-- View Folder Terms action
-- Reporting Dashlets
-- Create PDF from Word Mail Merge
+
+Enhancement | Short Description | More Information
+--- | --- | ---
+Bulk Upload - Extension whitelist | Restrict uploads to only certain file formats, rejecting others | 
+View Folder Terms Action | Analyze documents in a case folder for occurrences of certain terms | [blog article](https://www.tsgrp.com/2018/10/16/case-analytics-for-insurance/)
+Reporting Dashlets | Build report dashlets and visualize results with graphs | 
+Create PDF from Word Mail Merge | Allow the user to fill out a form and merge the data with a Word document Template | 
 
 ### Full Update List
 - Issues and enhancements closed: https://github.com/tsgrp/hpi/issues?q=is%3Aissue+milestone%3A3.1+is%3Aclosed
@@ -88,12 +91,12 @@ Note - this release is only officially supported for the Policy and Procedure Co
 Enhancement | Short Description | More Information
 --- | --- | ---
 Search Results Thumbnail view | View thumbnail previews of search results
-AEV Video (previously OpenAnnotate Video) support | View and annotate videos | [related blog article](https://www.tsgrp.com/2017/11/20/alfresco-or-documentum-openannotate-support-for-video-annotations/)
+AEV Video (previously OpenAnnotate Video) support | View and annotate videos | [blog article](https://www.tsgrp.com/2017/11/20/alfresco-or-documentum-openannotate-support-for-video-annotations/)
 Bulk Upload - Integration with Box | Utilize Box as a source for content in the Bulk Upload action | 
 Checkout / Checkin from Cloud Service - Support for Google Drive | Edit documents directly in Google Docs | 
 Send Email - Templates | Set up email templates for users to streamline the email creation process | 
 Dashboard - Tabbed layout | Arrange dashlets by tabs to organize and speed up the dashboard | 
-Alfresco Chain Versionable AMP Support for Controlled Documents | Versioning and Security improvements for Alfresco | [related blog article](https://www.tsgrp.com/2017/08/14/alfresco-versioning-how-to-make-it-better-with-the-tsg-chain-version-module/)
+Alfresco Chain Versionable AMP Support for Controlled Documents | Versioning and Security improvements for Alfresco | [blog article](https://www.tsgrp.com/2017/08/14/alfresco-versioning-how-to-make-it-better-with-the-tsg-chain-version-module/)
 Config Archiver | Utility to archive and upload OCMS configurations | 
 Non-Mandatory Aspect Support (Alfresco) | Support for applying a non-mandatory aspect to an object type | 
 
