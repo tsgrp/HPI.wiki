@@ -37,18 +37,22 @@ Note - this release is only officially supported for the Policy and Procedure Co
 [Release Blog Article](https://www.tsgrp.com/2019/12/19/opencontent-management-suite-fall-2019-3-3-release/)
 
 ### Notable Enhancements
-- Search timing data visualization
-- Search Results - updated mobile view
-- XML Document Viewer
-- Bulk Upload - Extract Zip
-- Copy ActiveWizard Form action
-- Generate Active Wizard Form Approval Report action
-- Generate SmartCOMM Letter action
-- Send SmartCOMM Email Message Action
-- Manage Active Wizard Ad-Hoc Supporting Docs action
-- PrunePDF Action
-- Send Email action - support for token replacement
-- Active Wizard - question grouping support
+
+Enhancement | Short Description | More Information
+--- | --- | ---
+Capture 2.0 | Utilize machine learning to improve the document capture process | [blog article](https://www.tsgrp.com/2019/12/12/capture-2-0-disrupting-legacy-capture-solutions-with-machine-learning/)
+SmartCOMM and Twilio Integration | Utilize SmartCOMM and Twilio to improve customer communication | [blog article](https://www.tsgrp.com/2019/10/30/introducing-smart-communications-ccm-capabilities-with-opencontent-case/)
+Kira Integration | Send documents to Kira for Machine Learning analysis | [blog article](https://www.tsgrp.com/2019/11/25/machine-learning-ecm-smarter-policy-management-with-kira-ocms/)
+Search timing data visualization | Report and visualize search results timing information | 
+Search Results - updated mobile view | Better mobile view for search results
+XML Document Viewer | View XML documents natively in the browser
+Bulk Upload - Extract Zip | When uploading a zip, automatically extract contents and relate them to the zip as children | 
+Copy ActiveWizard Form action | Copy an ActiveWizard form to a create a new form instance | 
+Generate Active Wizard Form Approval Report action | Generate an HTML approval report for an AW Form | 
+Manage Active Wizard Ad-Hoc Supporting Docs action | Add supporting documents in an ad-hoc manner, without editing the form | 
+PrunePDF Action | Split off pages of a PDF to a new document.  The split pages are removed from the original document, which is versioned | 
+Send Email action - support for token replacement | Place tokens in email templates to save the user from re-typing information.  For example, can automatically insert the claim ID, claimant name, etc. into a claims email | 
+Active Wizard - Question grouping support | Group questions together.  Example: Addresses - in a group together, city/state/zip on one line horizontally | 
 
 ### Full Update List
 - Issues and enhancements closed: https://github.com/tsgrp/hpi/issues?q=is%3Aissue+milestone%3A3.3+is%3Aclosed
@@ -58,10 +62,14 @@ Note - this release is only officially supported for the Policy and Procedure Co
 [Release Blog Article](https://www.tsgrp.com/2019/06/21/opencontent-management-suite-spring-2019-3-2-release/)
 
 ### Notable Enhancements
-- Compare Documents (with Workshare Compare integration)
-- Controlled Print
-- Generate Impact Assessment action
-- Redact Folder Documents (Bulk Redact)
+
+Enhancement | Short Description | More Information
+--- | --- | ---
+Support for DynamoDB | Utilize Amazon DynamoDB as the content repository | [11 Billion Document Benchmark](https://www.tsgrp.com/2019/05/13/dynamodb-amazon-web-services-11-billion-document-benchmark/)
+Compare Documents with Workshare Compare | Generate redline comparisons of documents as well as versions | [video](https://www.tsgrp.com/video/workshare-compare-for-more-efficient-review-and-approval-of-document-changes/)
+Controlled Print | Control and Audit the document printing process | [blog article](https://www.tsgrp.com/2018/07/17/controlled-printing/)
+Generate Impact Assessment action | Automatically generate a report of documents impacted by changing a given document | 
+Redact Folder Documents (Bulk Redact) | Redact text across all documents in a case folder or search  | [folder redact article](https://www.tsgrp.com/2018/10/16/redaction-for-aws-alfresco-documentum-and-hadoop-folder-case-redaction/) , [search redact article](https://www.tsgrp.com/2018/10/19/redaction-bulk-redaction-from-search-and-thoughts-for-gdpr/)
 
 ### Full Update List
 - Issues and enhancements closed: https://github.com/tsgrp/hpi/issues?q=is%3Aissue+milestone%3A3.2+is%3Aclosed
@@ -78,7 +86,7 @@ Enhancement | Short Description | More Information
 Bulk Upload - Extension whitelist | Restrict uploads to only certain file formats, rejecting others | 
 View Folder Terms Action | Analyze documents in a case folder for occurrences of certain terms | [blog article](https://www.tsgrp.com/2018/10/16/case-analytics-for-insurance/)
 Reporting Dashlets | Build report dashlets and visualize results with graphs | 
-Create PDF from Word Mail Merge | Allow the user to fill out a form and merge the data with a Word document Template | 
+Create PDF from Word Mail Merge | Allow the user to fill out a form and merge the data with a Word document Template | [blog article](https://www.tsgrp.com/2018/08/09/documentum-and-alfresco-automating-personalized-documents/)
 
 ### Full Update List
 - Issues and enhancements closed: https://github.com/tsgrp/hpi/issues?q=is%3Aissue+milestone%3A3.1+is%3Aclosed
