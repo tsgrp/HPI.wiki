@@ -164,6 +164,7 @@ Export Search Results to Excel | 2.1 | Yes | Yes | Yes | Yes | Yes
 Export Search Results to PDF | 3.2 | Yes | Yes | Not Tested | Yes | Yes
 Folder Notes | 2.1 | Yes | Yes (2.2) | No | Yes | Yes
 Finish Indexing | 2.5 | No | Yes | N/A | No | No
+Generate Attestation Report | 3.4.1 | Not Tested | Yes | N/A | Not Tested | No
 Generate Contract<sup>4</sup> | 2.4 | No | Yes | No | No | No
 Generate AW Form Approval Report | 3.3 | Yes | Yes | N/A | Yes | Yes
 Generate Smartcomm Letter | 3.3 | Not Tested | Yes | N/A | Not Tested | Not Tested
