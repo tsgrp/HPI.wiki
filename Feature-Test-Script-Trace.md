@@ -89,6 +89,7 @@ Export Search Results to PDF | _Basic Action_
 Export Search Results to Excel | _Basic Action_
 Finish Indexing | indexerrouterSpec.js
 Folder Notes | folderNotesSpec.js
+Generate Attestation Report | generateworkflowreportSpec.js
 Generate Form Approval Report | formapprovalreportSpec.js
 Generate Smartcomm Letter | generateSmartcommLetterSpec.js
 Get Document Link | getDocumentLinkSpec.js
@@ -211,6 +212,7 @@ Picklists - OpenContent | N/A
 Picklists - Web Service | N/A - Not available in HPI 2.2+
 Picklists - Data Dictionary | N/A - Not available in HPI 2.2+
 Picklists - JSON | N/A - Placeholder for HPI 2.4
+Template Admin | capturetemplateexistingSpec.js, capturetemplateuielementsSpec.js
 Tour (Search) | 
 Tour (Stage) |
 Trac Security | securitySpec.js
