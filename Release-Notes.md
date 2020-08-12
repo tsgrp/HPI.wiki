@@ -8,11 +8,23 @@ Release notes below will reference the following resources:
 
 # Releases
 
+## 3.4.2
+Note - this release is currently in progress
+
+Note - this release is only officially supported for the Policy and Procedure Content Accelerator.
+
 ## 3.4.1
-Note - this release is currently in process
 Note - this release is only officially supported for the Policy and Procedure Content Accelerator.
 
 ### Notable Enhancements
+Enhancement | Short Description | More Information
+--- | --- | ---
+Distribution Lists | Properties can be added to Quality Documents to set up distribution lists for groups and/or users | 
+Logo Asset Overrides | The default login page logo, login page background, header logo, and site favicon can be overridden in the ACA admin | 
+Generate Attestation Report Action | Generates an Excel report related to TBR workflow attestation status | 
+Effective Date Interval from Attribute | A document's Effective date can now be set based on an attribute automatically upon Approval | 
+Periodic Review Interval from Attribute | A document's periodic review interval can now be set on an attribute rather than always set to 2 years | 
+FTL Template Admin | FTL templates in OpenContent can be overridden in the ACA admin | 
 
 ### Full Update List
 - Issues and enhancements closed: https://github.com/tsgrp/hpi/issues?q=is%3Aissue+milestone%3A3.4.1+is%3Aclosed
