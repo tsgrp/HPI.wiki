@@ -337,6 +337,7 @@ Config Archiver | 3.0 | Yes | Yes | No | Yes | Yes
 Custom Header Links | 2.4 | Yes | Yes | Yes | Yes | Yes
 Custom Header Link Icons | 2.5 | Yes | Yes | Yes | Yes | Yes
 External Form Validation | 2.5 | Not Tested | Yes | Not Tested | Not Tested | Not Tested
+FTL Template Admin | 3.4.1 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Group Admin | 2.4 | No | No | No | Yes | No
 HotDocs Integration | 2.4 | Not Tested | Yes | N/A | Not Tested | Not Tested
 Non-Mandatory Aspects | 3.0 | No | Yes | N/A | N/A | N/A
