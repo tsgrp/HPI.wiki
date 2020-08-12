@@ -331,6 +331,7 @@ Question Grouping | 3.3 | Yes | Yes | Not Tested | No
 Feature | Version | Documentum | Alfresco | Solr | HBase | Dynamo
 --- | --- | --- | --- | --- | --- | --
 Add or Update OC License | 3.0 | Yes | Yes | Yes | Yes | Yes
+Asset Overrides in Admin (Logos) | 3.4.1 | Yes | Yes | Not Tested | Yes | Not Tested
 Attribute Driven Security | 2.5 | No | No | No | Yes | No
 Attribute Encryption at Rest<sup>1</sup> | 2.5 | N/A (vendor supported) | N/A (vendor supported) | No | Yes | N/A (vendor supported)
 Config Archiver | 3.0 | Yes | Yes | No | Yes | Yes
