@@ -11,6 +11,8 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[OCMS Administration Guide]]
 
+[[Release Notes]]
+
 [[Upgrade Information]]
 
 [[Feature Matrix]]
