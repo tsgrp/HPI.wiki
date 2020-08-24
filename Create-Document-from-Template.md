@@ -17,13 +17,22 @@ First, ensure that the template type is configured in OCMS and available to crea
 
 Next, navigate to a folder where you would like to place templates.  For example, this could be `/hpi/default/ocmsTemplates`, but doesn't have to be. **NOTE:** The security on this folder will determine who can create and manage templates.  Then, simply upload templates to the repository:
 
-1. Execute the Bulk Upload action with the desired templates
-  * Set the Object Type to the TSG Template Type
-  * Set the object name to the template name.  This is what users will see when creating a document from a template.
-  * Set the `tsgTargetType` attribute on each template being uploaded. (This must be the **OC Name** of an Object Type configured in OCMS)
-  * Ensure the `tsgTemplateType` is set to the value "Content" (either through admin default or a picklist depending on setup)
+Content Templates:
+* Navigate to the Template Management Config page in the Admin.
+* Select the Content Template Tab.
+* Select New Template.
+* Upload a new template.
+* Give the template a title and a description and upload.
 
-## Usage
+FreeMarker Templates:
+* Navigate to the Template Management Config page in the Admin.
+* Select the FreeMarkerTemplate Tab.
+* Select New Template.
+* Upload a new template.
+* Give the template a title and a description and upload.
+
+
+## Usage for Content Templates
 
 Once there are objects of type `tsgTemplate` in the repository a user can use this functionality while using the [Bulk Upload Action](https://github.com/tsgrp/hpi/wiki/Bulk-Upload). 
 
@@ -34,3 +43,7 @@ Once there are objects of type `tsgTemplate` in the repository a user can use th
 1. Click "Next"
 
 Then proceed with the rest of the [Bulk Upload Action](https://github.com/tsgrp/hpi/wiki/Bulk-Upload).
+
+## Usage for FreeMarker Templates
+These Templates should be pre installed into the repository and should already be available for modification in the admin. The FTL Templates are used for email population and creation when sending emails. 
+Any automated email service within ocms uses a configured ftl template.
