@@ -67,6 +67,7 @@ Un-comment the setCharacterEncodingFilter and its mapping in web.xml
             <param-name>encoding</param-name>
             <param-value>UTF-8</param-value>
         </init-param>
+        <async-supported>true</async-supported>
     </filter>
 
   <!-- ==================== Built In Filter Mappings ====================== -->
