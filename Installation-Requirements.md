@@ -94,7 +94,7 @@ Enable UTF-8 support for GET requests by adding ```URIEncoding="UTF-8"``` to the
 Restart Tomcat for changes to take effect.
 
 ### Encoded Path and Query Characters
-When running OpenContent on Tomcat 8+, the `relaxedQueryChars` and `relaxedPathChars` parameters are required on the 8080 connector:
+When running OpenContent on Tomcat 8+, the `relaxedQueryChars` and `relaxedPathChars` parameters are required on the Connector.  For example:
 
 ```xml
     <Connector port="8080" protocol="HTTP/1.1"
