@@ -21,14 +21,14 @@ One benefit to this approach is that the above command is how our Continuous Int
 ### Running Specific Tests
 As the unit test count grows higher (over 1500 plus as of Nov 2015!), running all of the unit tests is becoming slower. A command line option has been added to allow running a subset of the unit tests. All unit tests should still be run before committing code, but this option makes developing an individual module quicker to debug and rebuild. An example usage of the option is shown below:
 ```
-grunt clean build uglify:assets karma:jenkins --project=hpi-demo-dctm --env=your-env --specFilepathRegex=/ocquery*Spec.js/
+grunt clean build uglify:assets karma:jenkins --project=hpi-demo-dctm --env=your-env --isTest --specFilepathRegex=/ocquery*Spec.js/
 ```
 The above command runs unit tests for any unit tests whose filepath matches the /ocquery.*Spec\.js/ regex.
 
 For an expedited test, run:
 
 ```
-grunt clean build:debug karma:jenkins --project=hpi-demo-dctm --specFilepathRegex=/ocquery.*Spec\.js/
+grunt clean build:debug karma:jenkins --project=hpi-demo-dctm --isTest --specFilepathRegex=/ocquery.*Spec\.js/
 ```
 
 Note the difference here is we omitted `uglify:assets` and changed `build` to `build:debug`. This will process the assets files un-minified, drastically speeding up testing iterations.
