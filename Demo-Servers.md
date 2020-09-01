@@ -38,6 +38,8 @@ Alternatively, you can copy the entire `/ocms` webapp root folder to a separate 
   - Update the `"root"` property (look about 50 chars back from the appId) to modify the root URL to whatever you copied the wabapp to (`myclient-demo` in the case above)
 - In `/WEB-INF/jsp/index.jsp`
   - Update the base URL in the `<base>` tag as well as in the `CKEDITOR_BASEPATH` and any `<script>` tags
+- In `/assets/css/index.css`
+  - Update the appId for any style URLs that utilize `&appId=default`.  Change `default` to your target app id.
 
 Note - when going through this process, it's helpful to use the tomcat `/manager/html` application to start and stop individual applications vs. stopping the entire tomcat server.  This way, you can work on your client demo app without disturbing the core app.
 
