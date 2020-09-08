@@ -128,8 +128,17 @@ You will need to create a hpi-security-context.xml and place it in TOMCAT_HOME/s
 
     <!-- Logger for SAML messages and events -->
     <bean id="samlLogger" class="org.springframework.security.saml.log.SAMLDefaultLogger"/>
+       <bean id="keyManager" class="org.springframework.security.saml.key.JKSKeyManager">
+            <constructor-arg value="classpath:saml.keystore"/>
+            <constructor-arg type="java.lang.String" value="5msvN9TekV60"/>
+            <constructor-arg>
+            <map>
+                <entry key="paas-saml-key" value="5msvN9TekV60"/>
+            </map>
+            </constructor-arg>
+            <constructor-arg type="java.lang.String" value="paas-saml-key"/>
+    </bean>
 
-    <bean id="keyManager" class="org.springframework.security.saml.key.EmptyKeyManager"/>
     <!-- Entry point to initialize authentication, default values taken from properties file -->
     <bean id="samlEntryPoint" class="org.springframework.security.saml.SAMLEntryPoint">
         <property name="defaultProfileOptions">
