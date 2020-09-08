@@ -64,7 +64,7 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[Limiting User's Trac Access]]
 
-[[Single Sign On]]
+[[Single Sign On (SSO)]]
 
 [[Installing SSL]]
 
