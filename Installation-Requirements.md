@@ -12,7 +12,7 @@ The server setup required to run OCMS vary based on client needs as well as the 
 - OCMS can be installed as a Java web application (WAR) or as a JavaScript application on the web server.  If Single Sign-On (SSO) is required, then OCMS must be installed as a WAR to a Java application server.
 - As always, the more RAM the better.  TSG typically recommends a minimum of 4GB of heap on the application server.  At least 8GB is preferable.
 - When running older versions of OpenContent Services on Java 7 or lower, OC requires 256MB of PermGen space in the heap.  See the [OpenContent Memory Requirements](https://github.com/tsgrp/OpenContent/wiki/Installation-guide#memory-requirements) page.
-- If OpenContent is installed on a Linux server, a TrueType Font set including Arial is required to be installed onto the instance
+- If OpenContent is installed on a Linux server, a TrueType Font set including Arial is required to be installed onto the instance.  Read more here: [[Installation Requirements Font Install]]
 
 **Client Requirements**
 
