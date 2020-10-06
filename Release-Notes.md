@@ -21,7 +21,7 @@ Additional OpenContent Override Layer | OpenContent external properties can now 
 
 ### Full Update List
 - Issues and enhancements closed: https://github.com/tsgrp/hpi/issues?q=is%3Aissue+milestone%3A3.4.2+is%3Aclosed
-- [Feature Matrix](https://github.com/tsgrp/hpi/wiki/Feature-Matrix) Items listed for 3.4.2 release.
+- No feature matrix items required for the 3.4.2 release.
 
 ## 3.4.1
 Note - this release is only officially supported for the Policy and Procedure Content Accelerator.
