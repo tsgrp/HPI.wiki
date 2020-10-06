@@ -9,6 +9,15 @@ Release notes below will reference the following resources:
 # Releases
 
 ## 3.4.2
+This release was comprised of bug fixes and updates to allow for greater configurability.
+
+### Notable Enhancements
+Enhancement | Short Description | More Information
+--- | --- | ---
+OpenOverlay Improved Configurability with AEVT | When using the AEV Transformer (formerly OAT), OpenOverlay configurations can be overridden by placing an XML file in the repository.  Note that this is only available for certain clients and customers of Alfresco PaaS | 
+Manage Content Templates | Administrators can now create content templates in the admin UI |
+Manage FTL Templates | Administrators can now override FTL templates in the admin UI |
+Additional OpenContent Override Layer | OpenContent external properties can now be overridden by another AMP file | [see here](https://github.com/tsgrp/OpenContent/wiki/OC-Configuration-Files)
 
 ### Full Update List
 - Issues and enhancements closed: https://github.com/tsgrp/hpi/issues?q=is%3Aissue+milestone%3A3.4.2+is%3Aclosed
