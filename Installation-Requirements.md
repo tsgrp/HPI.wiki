@@ -96,6 +96,7 @@ Restart Tomcat for changes to take effect.
 
 ### Encoded Path and Query Characters
 When running OpenContent on Tomcat 8+, the `relaxedQueryChars` and `relaxedPathChars` parameters are required on the Connector.  This can be found in __${tomcat.home}/conf/server.xml__
+
 For example:
 
 ```xml
@@ -107,7 +108,7 @@ For example:
                relaxedPathChars="{}[]|" />
 ```
 
-You may need to add this to catalina.properties in your tomcat/conf folder depending on your tomcat version: ```tomcat.util.http.parser.HttpParser.requestTargetAllow=|{}```
+If you are using Tomcat older than version 8.5 - you may need to add this to catalina.properties in your tomcat/conf folder.: ```tomcat.util.http.parser.HttpParser.requestTargetAllow=|{}```
 
 ### Same Origin Policy
 Note that OCMS must be exposed on the same port as OpenContent.  In other words, if the user access OCMS using  `http://myserver:8080/hpi`, then OCMS must make Ajax requests to OpenContent at: `http://myserver:8080/OpenContent`.  This is due to the [Same Origin Policy](http://en.wikipedia.org/wiki/Same_origin_policy).  The easiest way to set this up is to install OCMS and OpenContent to the same application server.  However, you could also deploy to different application servers but proxy all OCMS and OpenContent requests through a web server such as Apache.  For example:
