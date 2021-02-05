@@ -3,6 +3,9 @@ Note - the 3.5 release is currently under development.
 ## OCMS Config Updates
 Most OCMS 3.5 actions should work with 3.4 configurations.  However, as with all releases, it's recommended that you backup your configs prior to the upgrade and visit all areas in the OCMS admin to verify and tweak configurations.  For production environments, it's recommended to perform the upgrade in a Dev/QA environment and then utilize the config archiver to move upgraded configs to higher environments.
 
+### Distribution List Attributes
+TODO - update this section to list out the steps needed to update configs to the new attribute names.  Background - in 3.5 we changed the "oc name" of the distribution list properties in order to better support non-ACS back end repositories.
+
 ### Send Notification Updates
 Sned Notification were overhauled to provide a more robust experience and will need to be reconfigured to work correctly.
 
