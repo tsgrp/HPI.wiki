@@ -8,6 +8,9 @@ Release notes below will reference the following resources:
 
 # Releases
 
+## 3.4.3
+This release adds support for Alfresco ACS 7.0.
+
 ## 3.4.2
 This release was comprised of bug fixes and updates to allow for greater configurability.
 
