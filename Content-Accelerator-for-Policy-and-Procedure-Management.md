@@ -49,6 +49,8 @@ In addition to the above steps in your custom AMP, you'll need to configure the 
 
 5. Add the `acme:document` object type to the `permissionsModel` bean.
 
+6. Add the `acme:document` object type to the `WizardQualityDocLifecycleApplicableTypes` bean in the `opencontent-override-config.xml`.
+
 For the three steps above, see the below for example configuration:
 
 ```xml
@@ -96,6 +98,16 @@ For the three steps above, see the below for example configuration:
     <entry key="aw:psi" 					                    value-ref="permissions_aw_psi"/>
     <entry key="acme:document"                                  value-ref="permissions_aw_quality_document"/>
 </util:map>
+
+<bean id="WizardQualityDocLifecycleApplicableTypes" class="java.util.ArrayList" >
+           <constructor-arg index="0">
+               <list>
+                     <value>Quality Document</value>
+                     <value>aw_legacyQualityDocument</value>
+                     <value>acms_document</value>
+               </list>
+           </constructor-arg>
+</bean>
 ```
 
 ### Modify Default Security Settings
