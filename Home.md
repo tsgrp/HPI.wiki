@@ -3,44 +3,44 @@ Welcome to the OpenContent Management Suite (OCMS) wiki!  Note that this product
 This is the current and latest version of the Wiki for the latest and greatest version of OCMS.
 
 ## Product Documentation
-[[High Level Design]]
+x [[High Level Design]]
 
-[[Installation Requirements]]
+x [[Installation Requirements]]
 
-[[Installation Guide]]
+D [[Installation Guide]]
 
-[[OCMS Administration Guide]]
+D [[OCMS Administration Guide]]
 
-[[Release Notes]]
+x [[Release Notes]]
 
-[[Upgrade Information]]
+x [[Upgrade Information]]
 
-[[Feature Matrix]]
+x [[Feature Matrix]]
 
-[[Feature Test Script Trace]]
+x [[Feature Test Script Trace]]
 
-[[Quality Document Matrix]]
+? [[Quality Document Matrix]]
 
-[[Issue and Enhancement Management]]
+x [[Issue and Enhancement Management]]
 
-[[Building And Deploying From Source]]
+? [[Building And Deploying From Source]]
 
-[[Configuring A New Instance]]
+x [[Configuring A New Instance]]
 
-[[Config Archiver]]
+x [[Config Archiver]]
 
-[[TSG Compliance Solution]]
+x [[TSG Compliance Solution]]
 
-[[Information Needed to Build]]
+? [[Information Needed to Build]]
 
-[[Quick Search Guide]]
+? [[Quick Search Guide]]
 
-[[Overriding Default Settings and Configurations]]
+[[Overriding Default Settings and Configurations]] - TODO should this be linked somewhere?
 
 ## Content Accelerators
-[[Content Accelerator for Claims Management]]
+x [[Content Accelerator for Claims Management]]
 
-[[Content Accelerator for Policy and Procedure Management]]
+x [[Content Accelerator for Policy and Procedure Management]]
 
 ### Continuous Integration
 [[Continuous Integration]]
@@ -50,85 +50,86 @@ This is the current and latest version of the Wiki for the latest and greatest v
 [[Edge Servers]]
 
 ### Advanced Configuration
-[[Creating Environmentally Agnostic Deployments]]
+
+? [[Creating Environmentally Agnostic Deployments]]
 
 [[Multiple User Communities]]
 
-[[Configuring Auto-Renditioning and Transformations for OCMS]]
+? [[Configuring Auto-Renditioning and Transformations for OCMS]]
 
-[[Running HPI on an Apache HTTP Server]]
+? [[Running HPI on an Apache HTTP Server]]
 
-[[Handling the Same Origin Policy]]
+? [[Handling the Same Origin Policy]]
 
-[[Front Tomcat with Apache]]
+? [[Front Tomcat with Apache]]
 
-[[Limiting User's Trac Access]]
+x [[Limiting User's Trac Access]]
 
-[[Single Sign On (SSO)]]
+? [[Single Sign On (SSO)]]
 
-[[Installing SSL]]
+? [[Installing SSL]]
 
-[[Java Updates needed for SSL SSO and other encryption uses]]
+? [[Java Updates needed for SSL SSO and other encryption uses]]
 
 ### OCMS Features
 
-[[Picklists]]
+x [[Picklists]]
 
-[[Conditions]]
+? [[Conditions]]
 
 [[Intro to Collections]]
 
-[[Related Objects]]
+x [[Related Objects]]
 
-[[Folder Notes & Document Notes]]
+x [[Folder Notes & Document Notes]]
 
 [[Folder Tags]]
 
 [[Send Email]]
 
-[[Notifications]]
+x [[Notifications]]
 
-[[External Notifications]]
+? [[External Notifications]]
 
-[[Scanning with OpenCapture]]
+x [[Scanning with OpenCapture]]
 
-[[Processing Outlook MSG Files]]
+x [[Processing Outlook MSG Files]]
 
 [[Export Folder]]
 
-[[Bulk Upload]]
+x [[Bulk Upload]]
 
 [[Bulk Promote and Demote]]
 
 [[Download Document / Export Native Content]]
 
-[[Edit Online Configurations]] - Google Drive and OneDrive
+x [[Edit Online Configurations]] - Google Drive and OneDrive
 
 [[Email Cloud Service Link Ingestion]]
 
 [[Email Cloud Service Upload]]
 
-[[Integration with DocuSign]]
+x [[Integration with DocuSign]]
 
-[[Limit Search Results]]
+x [[Limit Search Results]]
 
 [User Management Tab](https://github.com/tsgrp/HPI/wiki/User-Management-Tab)
 
-[[HPI Themes]]
+x [[HPI Themes]]
 
-[[Activiti Workflow Config]]
+x [[Activiti Workflow Config]]
 
 [[Controlled Print]]
 
-[[Send to Kira]]
+x [[Send to Kira]]
 
-[[OCMS Import Print]]
+x [[OCMS Import Print]]
 
-[Database Table View](https://github.com/tsgrp/HPI/wiki/Database-Table-View)
+x [Database Table View](https://github.com/tsgrp/HPI/wiki/Database-Table-View)
 
-[Refined Search in View All Documents](https://github.com/tsgrp/HPI/wiki/Refined-Search-in-View-All-Documents)
+x [Refined Search in View All Documents](https://github.com/tsgrp/HPI/wiki/Refined-Search-in-View-All-Documents)
 
-[Doc Info View](https://github.com/tsgrp/HPI/wiki/Doc-Info-View)
+x [Doc Info View](https://github.com/tsgrp/HPI/wiki/Doc-Info-View)
 
 ### Capture 2.0
 [[Derby DB Setup]]
@@ -137,7 +138,7 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 ## Developer Documentation
 
-[README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
+? [README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
 
 [[GitHub Information]]
 
@@ -154,25 +155,25 @@ This is the current and latest version of the Wiki for the latest and greatest v
 [[Linting]]
 -- Information on how to lint your code, generate reports, etc.
 
-[[Editorials]]
+? [[Editorials]]
 -- Some opinionated thoughts
 
-[[Backbone, Views, ViewModels, and Rendering]]
+? [[Backbone, Views, ViewModels, and Rendering]]
 
-[[Displaying Alerts, Errors, Confirmations]]
+? [[Displaying Alerts, Errors, Confirmations]]
 
 [[3rd Party Plugins and FrameWorks]] 
 -- Review before re-inventing the wheel or adding new frameworks
 
-[[Writing Unit Tests]]
+? [[Writing Unit Tests]]
 
-[[Running Unit Tests]]
+? [[Running Unit Tests]]
 
-[[Automated System Tests]]
+x [[Automated System Tests]]
 
-[TSG Utils](https://git.tsgrp.com/skovacinski/TSGUtils)
+? [TSG Utils](https://git.tsgrp.com/skovacinski/TSGUtils)
 
-[[Search Results View Testing Scenarios]]
+x [[Search Results View Testing Scenarios]]
 
 [[Creating Dashlets]]
 
@@ -182,23 +183,23 @@ This is the current and latest version of the Wiki for the latest and greatest v
 
 [[HPI Spinners]]
 
-[[Localization]]
+? [[Localization]]
 
-[[Custom Routers]]
+? [[Custom Routers]]
 
-[[Preventing Security Vulnerablities]]
+? [[Preventing Security Vulnerablities]]
 
-[[Development Troubleshooting and Tips]]
+? [[Development Troubleshooting and Tips]]
 
-[[Form Support]]
+? [[Form Support]]
 
-[[Exit Service]]
+? [[Exit Service]]
 
-[[Table View Indicator Icons]]
+x [[Table View Indicator Icons]]
 
-[[Gruntfile and Build Process Development]]
+? [[Gruntfile and Build Process Development]]
 
-[Excluding files from OCMS on build](https://github.com/tsgrp/HPI/wiki/Excluding-files-from-OCMS-on-build)
+? [Excluding files from OCMS on build](https://github.com/tsgrp/HPI/wiki/Excluding-files-from-OCMS-on-build)
 ### Design Patterns
 The following should be considered required reading for analysts and developers. 
 
