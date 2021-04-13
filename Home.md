@@ -71,6 +71,8 @@ x [[Limiting User's Trac Access]]
 
 ? [[Java Updates needed for SSL SSO and other encryption uses]]
 
+N/A [[Admin Training Scenario Outline]]
+
 ### OCMS Features
 
 x [[Picklists]]
