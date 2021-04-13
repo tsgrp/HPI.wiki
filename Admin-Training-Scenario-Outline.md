@@ -37,6 +37,7 @@ Need to find assets for the demo and include them in the pre-work zip
 - Configure forms
   - createObjectSales
     - Name as computed (customerNum-orderNum)
+    - Name as unique in repository
   - searchSales
   - viewProperties (edit existing)
     - Name as computed (customerNum-orderNum)
@@ -55,7 +56,8 @@ Need to find assets for the demo and include them in the pre-work zip
 - Related Objects
   - Folder Contents
   - Related Orders
-     - Match on customer number and status open
+     - Other Open Orders: Match on customer number and status open
+LEFT OFF - doc viewer config here
 
 ## Trac
 
