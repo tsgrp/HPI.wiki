@@ -57,9 +57,11 @@ Need to find assets for the demo and include them in the pre-work zip
   - Folder Contents
   - Related Orders
      - Other Open Orders: Match on customer number and status open
-LEFT OFF - doc viewer config here
+- Doc Viewer
+  - LEFT OFF - doc viewer config here
 
 ## Trac
+- Add Trac and choose configs
 
 ## Create Sales Folder
 - Go into share to create root folder
