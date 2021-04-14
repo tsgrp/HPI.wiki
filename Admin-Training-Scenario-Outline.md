@@ -58,13 +58,16 @@ Need to find assets for the demo and include them in the pre-work zip
   - Related Orders
      - Other Open Orders: Match on customer number and status open
 - Doc Viewer
-  - LEFT OFF - doc viewer config here
+  - Viewers
+  - Additional Properties - External  Launch Toggle, Attribute to Show (top of doc)
+  - Document actions: View Properties, View Versions, checkout, checkin, cancelCheckout, deleteDocument
 
 ## Trac
-- Add Trac and choose configs
+- Trac: Orders
+- Types: Customer Order, Order Doc
 
 ## Create Sales Folder
-- Go into share to create root folder
+- Go into share to show root folder (should have done this before hand)
   - Ensure permissions TODO - put permissions here
   - Mention - real system would have auto-filing rules, but for demo purposes this is fine
 - Create header action
