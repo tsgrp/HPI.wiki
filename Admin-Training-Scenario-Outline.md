@@ -1,5 +1,5 @@
 # Demo Model
-- Customer Order: Customer Number, Customer Name, Order Number, Salesperson, Status
+- Customer Order: Customer Number, Customer Name, Order Number, Salesperson, Close Date, Status
 - Order Document: Customer Number, Customer Name, Order Number, Tags
 # Terminology / Application Sections with screenshots
 Include this before training so that everyone knows the admin terminology prior to just diving in
