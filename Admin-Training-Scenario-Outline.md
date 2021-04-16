@@ -1,12 +1,10 @@
 # Demo Model
 - Customer Order: Customer Number, Customer Name, Order Number, Salesperson, Close Date, Status
 - Order Document: Customer Number, Customer Name, Order Number, Tags
+
 # Terminology / Application Sections with screenshots
 Include this before training so that everyone knows the admin terminology prior to just diving in
 
-- Dashboard
-  - Tab
-  - Dashlet
 - Search
   - Trac and Type chooser
   - QuickSearch / Saved Search
@@ -20,6 +18,9 @@ Include this before training so that everyone knows the admin terminology prior 
   - Related Objects
   - Workflow Info ???? Thinking no for this one for now
   - Doc Viewer
+- Dashboard
+  - Tab
+  - Dashlet
 
 # ACA Admin
 ## Basics – Logo, Header Logo, colors
