@@ -56,6 +56,7 @@ Other items to mention:
 
 ## Simple Picklists
 - Order Status (orderStatuses): Open, Closed Won, Closed Lost
+  - leave top option empty
 - show how you can click/drag to rearrange order
 - Talk about `default` checkbox
 
