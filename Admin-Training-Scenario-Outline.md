@@ -23,12 +23,36 @@ Include this before training so that everyone knows the admin terminology prior 
   - Dashlet
 
 # ACA Admin
-## Basics – Logo, Header Logo, colors
-Need to find assets for the demo and include them in the pre-work zip
+## App Config – Logo, Header Logo, colors
+TODO - use Cox or find Acme?  Need to include them in the pre-work zip
+
+- Choose appropriate images, 
+- Color updates
+  - Primary buttons - light blue
+  - Navigation bar item text - Use eyedropper to pull Cox blue
+- save OTC
+  - Mention - CSS changes are aggressively cached.  Will likely need to hard refresh, may need to logout / clear cache as well.
+- Show updates - go to dashboard and hard refresh
+
+- Icon chooser
+  - Show changing collections - glyphicons basic set
+
+Other items to mention:
+- Default Path
+- Timezone (talk through how this works)
+- Date / Time Format
+- Custom links
 
 ## Object Type Config and NMAC
-- Mention NMAC, point out OA IsAnnotated, 
-- Setup objects in OTC
+- Mention NMAC, point out OA IsAnnotated
+- OTC
+  - Add type: SalesDemo Order, SalesDemo Order Doc
+  - Label: Customer Order
+    - Container: True
+  - Label: Order Document
+    - NMAC - add OA Annotated
+- Save
+
 
 ## Simple Picklists
 - Order Status: Open, Closed Won, Closed Lost
