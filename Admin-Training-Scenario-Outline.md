@@ -155,14 +155,42 @@ Other items to mention:
       - Next To: Name
       - If value of `Is Annotated` `Exists`
       - Hover Text: "Document is annotated"
+- Actions - Available actions on a single document in search results
+  - Actions: Open in New Tab, Copy Text, View Properties
+  - Explain General Action Settings
+    - Label / Sub Title, Handler, Modal Size
+  - Open New Tab
+    - Selected Content Viewer: DocViewer 
+      - Stream: Simple browser stream
+      - Docviewer: will use associated stage config for the trac to figure out how to view the doc (AEV, AEV Video, etc)
+  - viewProperties
+    - Default settings for stage (right side action)
+    - Handler: Modal
+    - Everything else off
+    - Submit Action View - sometimes customers use view properties to do something else (but it's actually a property update).
 
 ### Facets
+- Enabled: Yes
+- Add both types
+- Customer Order
+  - Facet on: Order Status, Sales Person, Customer Name (order determines order of attrs in the user view)
+  - Predefined Views - outside the scope - used to auto-select facet categories.  Used in Claims Accelerator
+- Order Doc
+  - Facet on: Category, Customer Name
 
 ### Group Actions
-
-- Search results - setup indicator icons
-  - Actions: Open in new tab, view properties
-  - Group Actions: Open Each in new tab, Download as zip, Export to Excel, Generate Combined PDF (download only)
+- Add Actions: Open new tab Collection, Download as zip, Export Search Results, Advanced Combine to PDF
+- Open each in new tab
+  - Selected Content Viewer: DocViewer 
+- Download as zip
+  - Download as with Tags: Yes - will automatically create category folders within the zip
+  - PDF Renditions: Yes
+- Export Search Results
+  - Export visible and hidden: yes
+  - Stage URL - No, but explain
+- Combine PDF
+  - Tableview columns: Order Document
+  - Allow user to choose pages: Yes
 
 ## Stage
 - Stage Config name: customerOrder
