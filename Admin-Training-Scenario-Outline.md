@@ -109,8 +109,56 @@ Other items to mention:
     - Tags - autoComplete - orderDocCategories
     - Created Date / Modified Date - Date Time Box
 
+## Search
+- Search Config Name: customerOrder
+- Config Label: Customer Order
+- Form to Display: searchSales
+- Quick Search - point out - want full text search on
+- Disable search on wildcard characters - turn on, limit `*`
+- Enable saved search, mention public saved search and group restriction option
+
+### Attribute Search
+- Enabled: Yes (would be off if you only want Advanced Search)
+- Customer Order: Sort by Order Number
+- Note - Search on All Versions - only applicable for controlled documents in PnP accelerator
+- Order Doc: Sort by Modified Date Desc
+
+### Search Results
+- Search Result stats: On
+- Object Icon: Yes
+- Slickgrid options: use defaults
+- Type Configurations - add both types
+- Customer Order
+  - Sort Repeating Attributes - checked
+  - Enable Table View Reset - checked
+  - Color Indicators - currently just for timeline view (a 3.5 feature)
+  - Object Title - this is the field that will be clickable.  Make it Order Number.  Generally this field should be first in the table by default
+  - Indicator icons - usually don't make sense on folders, more later
+  - Link Resolver - explain, leave stage
+  - Attrs: 
+    - Default Visible:  Order Number, Customer Name, Order Status, Salesperson, Close date
+    - Default Hidden: Name, Customer Number, Created Date, Modified Date
+- Order Document
+  - Thumbnail View - Checked
+  - Sort Repeating Attributes - checked
+  - Enable Table View Reset - checked
+  - Object Title - Name
+  - Indicator Icons - based on a value in the table, include an icon next to the "Object Title"
+    - Add Lock/Key - adds default icons for document locked icons.  Note - may look weird.  Two "keys" due to Documentum differences - user display name is stored instead of id
+    - Add Comments icon - if document is annotated
+      - Icon - comments
+      - 
+
+### Facets
+
+### Group Actions
+
+- Search results - setup indicator icons
+  - Actions: Open in new tab, view properties
+  - Group Actions: Open Each in new tab, Download as zip, Export to Excel, Generate Combined PDF (download only)
+
 ## Stage
-Stage Config name: customerOrder
+- Stage Config name: customerOrder
 - Config Label: Customer Order
 
 ### Stage Info
@@ -142,15 +190,6 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
   - Document actions: View Properties, View Versions, checkout, checkin, cancelCheckout, deleteDocument
 
 ## Create Folder Action
-
-    
-## Search
-- Configure basic search
-- at least one field "below the fold"
-- skip thumbnails?
-- Search results - setup indicator icons
-  - Actions: Open in new tab, view properties
-  - Group Actions: Open Each in new tab, Download as zip, Export to Excel, Generate Combined PDF (download only)
 
 ## Trac
 - Trac: Orders
