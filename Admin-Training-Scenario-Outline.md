@@ -143,11 +143,18 @@ Other items to mention:
   - Sort Repeating Attributes - checked
   - Enable Table View Reset - checked
   - Object Title - Name
-  - Indicator Icons - based on a value in the table, include an icon next to the "Object Title"
+  - Indicator Icons - based on a value in the table, include an icon next to the "Object Title" - need to configure more before doing this
+  - Attrs: 
+    - Default Visible: Name, Category, Modified Date
+    - Default Hidden: Customer Number, Customer Name, Order Number, Created Date, lockOwner, isAnnotated
+  - Save and refresh
+  - Indicator Icons
     - Add Lock/Key - adds default icons for document locked icons.  Note - may look weird.  Two "keys" due to Documentum differences - user display name is stored instead of id
     - Add Comments icon - if document is annotated
       - Icon - comments
-      - 
+      - Next To: Name
+      - If value of `Is Annotated` `Exists`
+      - Hover Text: "Document is annotated"
 
 ### Facets
 
