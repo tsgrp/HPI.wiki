@@ -79,6 +79,7 @@ Other items to mention:
   - Order Doc
     - Attrs: Name, Customer Number, Customer Name, Order Number, Category
     - All fields required
+    - Name as unique in folder
     - Tags - autoComplete - orderDocCategories
 - searchSales
   - Customer Order
@@ -208,17 +209,83 @@ Note - Enable Collab (this is an upcoming 3.5 feature)
 Possible to group actions into multiple sections - this is rare.  Typically one section called "Folder Actions"
 - Section name: Folder Actions
 - Show Label: No
-- Actions: View Properties, View All Documents
-  - 
+- Folder Actions: View Properties, View All Documents, Add Document, Folder Notes (order notes), Send Email, Export Folder
+- View Props
+  - Modal
+- VAD
+  - Right Side, Full Pane, AutoLaunch
+  - Search Config: customerOrder
+  - Query Type Configuration
+    - Folder Query - default selected, this is what you typically use.  Runs a query to get documents in the target folder
+    - Ad Hoc Query - configure a query.  Useful if documents are grouped together, but actually aren't in the same folder in ACS
+    - Get Children - execute a getChildren call.  This is legacy.  Slower than folder query.
+  - Indicator icons - can be useful, but these DO NOT SCALE
+  - Collab: for 3.5
+- Bulk Upload / Add Documents
+  - Form to display: createObjectSales
+  - Common Config
+    - All off except:
+    - Copy Attributes from Folder: On
+    - MSG files: Repository
+    - Upload type: Asynch.  Asynch is faster.  Synch uploads can be helpful if there are behaviours or other items that could run into issues if documents are asynchronously uploaded.
+    - Email Attachment: Alfresco
+    - Zip Attachment: Alfresco
+  - Bulk Properties form - talk about but don't add
+  - Cloud Configuration - talk about but don't add
+  - Scanning - all off
+  - Required Document - Off
+  - Folder Notes - off
+  - Indexing mode - yes
+    - Location `/IndexerTemp` - TODO - verify for Claims Accelerator
+    - AEV Mode - Indexer (allows the user to select contents in the doc to pull over to properties)
+    - Record Position Data - if a user clicks to select metadata, record where the user clicked (requires additional properties, which we don't have)
+  - Print to repo: off - requires additional client software install
+  - Whitelist document types: discuss
+- Folder Notes
+  - Label: Order Notes
+  - Modal vs. right side / full pane - up to you
+  - Note Relationship: Alfresco one
+  - Everything else defaulted
+- Send Email
+  - Modal vs. right side / full pane - up to you
+  - Email Storage Location: clear this out and use folder tag - we don't actually want to create a subfolder
+  - Email Relationship: Alfresco
+  - Collection Attachments: No
+  - Integrate Folder Notes - no for now, but possible to have the user send email and create a note at the same time
+  - Document Type: Order Document
+    - Attrs: Name, Modified Date
+  - Email Templates - Show, but don't add one
+    - Ex: Order Status - email asking for the status of this order
+    - Features around attribute token replacement - 3.5
+  - Prefex: Order Number (not editable) - `$salesDemo_orderNumber$: ` (with a trailing space)
+  - Cloud Send: No - this is the integration with Citrix Sharefile
+- Export Folder
+  - Download with Tags: Yes
+  - Integrate with Folder Notes: No
 
 ### Related Objects
+- Folder Contents
+  - Type: Folder Tags
+  - Expected Results: Order Document
+  - Results Display and Sort: 25, display Name, sort by Name
+  - Link Resolver: defaults ok
+  - Info Block: On, Version Label
+  - Additional Options
+    - Auto Expand: Yes - determines if the related object should open when the stage opens.  Set this to "No" if there could be a lot of objects returned.  I.e. - don't want the hit of running the query each time - make the user choose to execute it.
+    - Hide Empty: No - Set to Yes if you want the section to disappear when no results are present
+- Related Orders
+  - Type: Query Based
+  - Expected Results: Customer Order
+  - Query Configuration:
+    - Customer Number equal to `salesDemo_customerNumber` (TODO - verify this value)
+    - Order Status equal to `salesDemo_orderStatus` (TODO - verify this value)
+  - Results Display and Sort: 25, display Name, sort by Name
+  - Info Block: Include Order Status, Salesperson
+  - Additional Options
+    - Expand Results with Tags: Yes
 
 ### Doc Viewer
-- Folder Actions: View Properties, View All Documents, Add Document, Folder Notes (order notes), Send Email, Export Folder
-- Related Objects
-  - Folder Contents
-  - Related Orders
-     - Other Open Orders: Match on customer number and status open
+  
 - Doc Viewer
   - Viewers
   - Additional Properties - External  Launch Toggle, Attribute to Show (top of doc)
