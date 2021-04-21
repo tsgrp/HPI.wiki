@@ -1,3 +1,5 @@
+TODO - left off - need to set up attachment related related objects sections?  Thinking no - maybe just talk to it, get Ben's input? 
+
 # Demo Model
 - Customer Order: Customer Number, Customer Name, Order Number, Salesperson, Close Date, Status
 - Order Document: Customer Number, Customer Name, Order Number, Tags
