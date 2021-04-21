@@ -261,7 +261,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
   - Type: Query Based
   - Expected Results: Customer Order
   - Query Configuration:
-    - Customer Number equal to `salesDemo_customerNumber` (TODO - verify this value)
+    - Customer Number equal to `salesDemo_customerNumber`
   - Results Display and Sort: 25, display Name, sort by Name
   - Info Block: Include Order Status, Salesperson
   - Additional Options
@@ -333,6 +333,8 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
   - View Doc / View and Edit Properties
 - Search for the folder we just created
 - Show example of adding a folder that already exists
+- Add another order for the same customer
+  - Show related folder functionality
 
 ## Dashboard
 - Set up "my deals" - Customer Orders where the logged in user is the salesperson
