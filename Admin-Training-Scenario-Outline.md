@@ -29,6 +29,7 @@ Other items to mention:
   - Add type: SalesDemo Order, SalesDemo Order Doc
   - Label: Customer Order
     - Container: True
+    - Salesperson: User Display Name Filter
   - Label: Order Document
     - NMAC - add OA Annotated
     - Change "Folder Tags" label to "Category"
