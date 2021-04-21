@@ -241,7 +241,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
   - Email Templates - Show, but don't add one
     - Ex: Order Status - email asking for the status of this order
     - Features around attribute token replacement - 3.5
-  - Prefex: Order Number (not editable) - `$salesDemo_orderNumber$: ` (with a trailing space)
+  - Prefix: Order Number (not editable) - `Order $salesDemo_orderNumber$: ` (with a trailing space)
   - Cloud Send: No - this is the integration with Citrix Sharefile
 - Export Folder
   - Download with Tags: Yes
@@ -329,8 +329,10 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
   - View / Edit Order Properties
   - Add a few documents
     - TODO - Figure out demo docs.  Also, prior to demo, put desired documents to add into a single folder locally for easy access
-  - Try out other folder actions
   - View Doc / View and Edit Properties
+- Other folder actions
+  - Add a folder note - mention form/picklist could be changed to change note types
+  - Send Email - note defaulted title text
 - Search for the folder we just created
 - Show example of adding a folder that already exists
 - Add another order for the same customer
