@@ -327,6 +327,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - View in Stage
   - View / Edit Order Properties
   - Add a few documents
+    - TODO - Figure out demo docs.  Also, prior to demo, put desired documents to add into a single folder locally for easy access
   - Try out other folder actions
   - View Doc / View and Edit Properties
 - Search for the folder we just created
