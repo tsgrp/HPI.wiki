@@ -138,7 +138,7 @@ Other items to mention:
     - Add Comments icon - if document is annotated
       - Icon - comments
       - Next To: Name
-      - If value of `Is Annotated` `Exists`
+      - If value of `Is Annotated` Equals `true`
       - Hover Text: "Document is annotated"
 - Actions - Available actions on a single document in search results
   - Actions: Open in New Tab, Copy Text, View Properties
