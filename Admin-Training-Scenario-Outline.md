@@ -66,7 +66,7 @@ Other items to mention:
 - searchSales
   - Customer Order
     - Attrs: Order Number, Order Status, Customer Name, Customer Number, Salesperson, Close Date
-    - Move Attrs to Secondary: Salesperson, Close Date, Customer Number
+    - Move Attrs to Secondary: Salesperson, Customer Number
     - Mention - "editable" and "required" checkboxes have no meaning for search forms
     - Salesperson - autocomplete - allUsers
     - Order Status - autocomplete - orderStatuses
@@ -84,7 +84,7 @@ Other items to mention:
     - Name as unique in repository
     - Order status -  Autocomplete - orderStatuses
     - Salesperson - Autocomplete - allUsers
-    - Close Date - datebox - talk through date options, but dont' set (for this system, it's ok to create an order in the past)
+    - Close Date - datebox - talk through date options, but don't set (for this system, we want to be able to set the close date to a date in the past or the future - i.e. expected close date)
     - Created Date / Modified Date - Date Time Box - Cannot make editable - these are read-only at the ACS level
   - Order Doc
     - Attrs: Name, Customer Number, Customer Name, Order Number, Category, Created Date, Modified Date
@@ -161,7 +161,7 @@ Other items to mention:
   - Facet on: Order Status, Sales Person, Customer Name (order determines order of attrs in the user view)
   - Predefined Views - outside the scope - used to auto-select facet categories.  Used in Claims Accelerator
 - Order Doc
-  - Facet on: Category, Customer Name
+  - Facet on: Category
 
 ### Group Actions
 - Add Actions: Open new tab Collection, Download as zip, Export Search Results, Advanced Combine to PDF
