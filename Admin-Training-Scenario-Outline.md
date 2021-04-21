@@ -285,12 +285,38 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
     - Expand Results with Tags: Yes
 
 ### Doc Viewer
-TODO - left off at doc viewer here...
-  
-- Doc Viewer
-  - Viewers
-  - Additional Properties - External  Launch Toggle, Attribute to Show (top of doc)
-  - Document actions: View Properties, View Versions, checkout, checkin, cancelCheckout, deleteDocument
+- Sliders are different - trying to move away from iOS style switches in 3.5
+- Viewers have a hierarchy, interface doesn't quite show it but basics are:
+  - AEV > PDF.js for PDFs
+  - AEV > Image Viewer for Images
+  - AEV Video > Video.js
+- Primary Viewers
+  - Turn off PDF.js, Video.js
+  - Turn On AEV Video
+  - Dicom - upcoming viewer in 3.5
+- Secondary viewers - what will happen if a format is encountered that a primary viewer can't handle
+- Document Info - provide additional properties / relationships above the document
+  - Not going to set up here, but if using, keep it small (1-3 properties)
+- Additional Properties
+  - Enable external launch toggle, Docviewer.  Show browser view -> most helpful if you want it to auto-print (TODO - is print an option on QA2?)
+- Document Actions: View Properties, View Versions, Checkout, Checkin, Cancel Checkout, Delete Document
+- View Properties
+  - Set form, turn everything else off.  This is the scenario where we _do_ want it right side.
+- View Versions
+  - Compare Versions - Off - Only can be used with Workshare Compare Integration
+  - Revert versions - Off - up to you.
+- Checkout - notthing to configure
+- Checkin - unfortunate that these booleans are worded as "disable..."  But saying "yes" here means that the feature won't appear.
+  - Disable: Checkin as Same, Checkin as Major
+  - Enable: Checkin as Minor, Comments
+  - Form - nothing to select here, but it's possible to create a form specifically for checkin.  I.e. - during checkin, also change certain properties.  Note that this is usually a separate form from the View Properties form.  When this has been used in the past, customers want a small subset of properties to be changeable during checkin.
+- Cancel Checkout
+  - Cloud Service: No - this is only used when checking out to Office Online / Google
+- Delete Document
+  - Folder Notes: Off
+  - Audit: Off - this adds an audit to the _folder_ when a document is deleted, not a doc audit.
+- Audit View
+  - Can turn this on, but we always recommend turning this off
 
 ## Create Folder Action
 
