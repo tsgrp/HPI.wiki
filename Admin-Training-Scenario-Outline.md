@@ -36,7 +36,7 @@ Other items to mention:
 
 
 ## Simple Picklists
-- Order Status (orderStatuses): Open, Closed Won, Closed Lost
+- Order Status (orderStatuses): Lead, Prospect, Closed Won, Closed Lost
   - leave top option empty
 - show how you can click/drag to rearrange order
 - Talk about `default` checkbox
@@ -323,6 +323,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - Go back to dashboard
 - Create a Customer Order
 - View in Stage
+  - View / Edit Order Properties
   - Add a few documents
   - Try out other folder actions
   - View Doc / View and Edit Properties
