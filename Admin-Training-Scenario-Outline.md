@@ -2,26 +2,6 @@
 - Customer Order: Customer Number, Customer Name, Order Number, Salesperson, Close Date, Status
 - Order Document: Customer Number, Customer Name, Order Number, Tags
 
-# Terminology / Application Sections with screenshots
-Include this before training so that everyone knows the admin terminology prior to just diving in
-
-- Search
-  - Trac and Type chooser
-  - QuickSearch / Saved Search
-  - Attribute Search / Facets
-  - Search Results
-  - Group Actions
-  - Advanced Search - mention, but say don't use it
-- Stage
-  - Stage Info
-  - Folder Actions
-  - Related Objects
-  - Workflow Info ???? Thinking no for this one for now
-  - Doc Viewer
-- Dashboard
-  - Tab
-  - Dashlet
-
 # ACA Admin
 ## App Config – Logo, Header Logo, colors
 TODO - use Cox or find Acme?  Need to include them in the pre-work zip
