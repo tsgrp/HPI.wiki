@@ -318,17 +318,34 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - Audit View
   - Can turn this on, but we always recommend turning this off
 
-## Create Folder Action
-
 ## Trac
-- Trac: Orders
+- Trac: orders (note that the trac name is used in URLS - hence no spaces, special chars, etc)
+- Label: Orders
 - Types: Customer Order, Order Doc
 
 ## Create Sales Folder
 - Go into share to show root folder (should have done this before hand)
-  - Ensure permissions TODO - put permissions here
+  - Ensure permissions.  `EVERYONE - Collaborator` is usually what we do for demos, but more complex setups are of course possible
   - Mention - real system would have auto-filing rules, but for demo purposes this is fine
-- Create header action
+- Application Config -> Header Actions -> Create Folder
+  - Choose trac - `orders`
+    - Note - if this option isn't visible, hard refresh
+  - Choose `createObjectSales` form
+    - Note - green unique attribute.  This view will warn you if a unique attr is not configured on the form
+  - Limit folder types - not needed in this scenario because we only have one folder type in the trac
+  - Path Config
+    - Type: Customer Order
+    - Path: `/Orders`
+
+## Test What We've Done So Far
+- Go back to dashboard
+- Create a Customer Order
+- View in Stage
+  - Add a few documents
+  - Try out other folder actions
+  - View Doc / View and Edit Properties
+- Search for the folder we just created
+- Show example of adding a folder that already exists
 
 ## Dashboard
 - Set up "my deals" - Customer Orders where the logged in user is the salesperson
