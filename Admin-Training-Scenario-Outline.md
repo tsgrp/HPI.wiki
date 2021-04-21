@@ -318,6 +318,8 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
     - Path: `/Orders`
 
 ## Test What We've Done So Far
+- Before testing - may need to hard refresh / clear cache / re-login
+  - Some configs are eagerly cached in order to prevent excessive repository `GET` requests
 - Go back to dashboard
 - Create a Customer Order
 - View in Stage
