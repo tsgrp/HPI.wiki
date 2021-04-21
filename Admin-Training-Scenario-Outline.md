@@ -59,6 +59,7 @@ Other items to mention:
     - Close Date - datebox - talk through date options, but don't set (for this system, it's ok to create an order in the past)
   - Order Doc
     - Attrs: Name, Customer Number, Customer Name, Order Number, Category
+    - Not Editable: Customer Number, Customer Name, Order Number
     - All fields required
     - Name as unique in folder
     - Tags - autoComplete - orderDocCategories
