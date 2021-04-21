@@ -88,6 +88,8 @@ Other items to mention:
     - Created Date / Modified Date - Date Time Box - Cannot make editable - these are read-only at the ACS level
   - Order Doc
     - Attrs: Name, Customer Number, Customer Name, Order Number, Category, Created Date, Modified Date
+    - Not Editable: Customer Number, Customer Name, Order Number
+      - Although some customers allow this - ex: autofile rules may move the document from one folder to another based on property edits
     - All fields required
     - Tags - autoComplete - orderDocCategories
     - Created Date / Modified Date - Date Time Box
