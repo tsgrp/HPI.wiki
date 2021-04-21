@@ -262,7 +262,6 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
   - Expected Results: Customer Order
   - Query Configuration:
     - Customer Number equal to `salesDemo_customerNumber` (TODO - verify this value)
-    - Order Status equal to `salesDemo_orderStatus` (TODO - verify this value)
   - Results Display and Sort: 25, display Name, sort by Name
   - Info Block: Include Order Status, Salesperson
   - Additional Options
