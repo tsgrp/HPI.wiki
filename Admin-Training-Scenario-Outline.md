@@ -285,7 +285,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - Document Info - provide additional properties / relationships above the document
   - Not going to set up here, but if using, keep it small (1-3 properties)
 - Additional Properties
-  - Enable external launch toggle, Docviewer.  Show browser view -> most helpful if you want it to auto-print (TODO - is print an option on QA2?)
+  - Enable external launch toggle, Docviewer.  Show browser view -> most helpful if you want it to auto-print
 - Document Actions: View Properties, View Versions, Checkout, Checkin, Cancel Checkout, Delete Document
 - View Properties
   - Set form, turn everything else off.  This is the scenario where we _do_ want it right side.
