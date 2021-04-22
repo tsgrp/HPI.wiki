@@ -26,6 +26,6 @@ You can optionally add a tag to the email object after it's created, typically s
 
 **Note:** If you have both the folder and document action configured for send email, you will want to have the same tags in both configurations.
 
-###Folder Notes Integration###
+### Folder Notes Integration ###
 
 Users can toggle attaching a folder note in addition to the rest of their email (default is Off). When a user turns on Folder Notes Integration, they must configure a chained action for Send Email to fire Folder Notes. Details are here: [[Chained Actions]]. Just like regular folder notes, a note requires a Note Object Type (defaults to *hpi_note*) and a Note Type (defaults to *Correspondence*). When Folder Notes Integration is enabled, a second editor will appear under the email body called Folder Note. If the note is sent without any content, the email's subject line will be substituted. The note that is created will be linked to the email being sent.
