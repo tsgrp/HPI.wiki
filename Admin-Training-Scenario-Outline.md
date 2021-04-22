@@ -1,5 +1,3 @@
-TODO - left off - need to set up attachment related related objects sections?  Thinking no - maybe just talk to it, get Ben's input? 
-
 # Demo Model
 - Customer Order: Customer Number, Customer Name, Order Number, Salesperson, Close Date, Status
 - Order Document: Customer Number, Customer Name, Order Number, Tags
@@ -268,6 +266,10 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
   - Info Block: Include Order Status, Salesperson
   - Additional Options
     - Expand Results with Tags: Yes
+- Talk to including:
+  - Email Attachments (repo relationship)
+  - Attached to Emails (repo relationship)
+  - Not going to configure for this demo, but if needed, look at Claims stage config for examples
 
 ### Doc Viewer
 - Sliders are different - trying to move away from iOS style switches in 3.5
