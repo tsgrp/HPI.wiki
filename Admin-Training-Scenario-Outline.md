@@ -343,5 +343,35 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
   - Show related folder functionality
 
 ## Dashboard
-- Set up "my deals" - Customer Orders where the logged in user is the salesperson
-- Point to admin guide for more dashlet types
+Set up "my deals" - Customer Orders where the logged in user is the salesperson:
+
+- Create New Dashlet
+  - Dashlet Id: myDeals - not should not contain spaces, can't change this after creating the dashlet
+  - Dashlet Name: My Deals
+  - Dashlet Type: Saved Search
+- Edit Dashlet
+  - User control visibility - Yes, for demo purposes.  Value is up to you.  Should a salesperson be able to hide this?
+  - Object Type: Customer Order
+  - Selected Attrs: Order Number, Customer Name, Close Date (example being this attr could mean expected close date if in the future...)
+  - Clickable attr: Order Number
+  - Trac Resolve to - nothing, which means "figure it out" with trac respolver.  If a type is in two tracs, then leaving this blank will force the user to choose.  To prevent that, set a trac name here to force objects to go to a certain trac
+  - Link to Indexer: None - out of scope for current Accelerators
+  - Default sort attr/order.  Set to close date, ascending. Can be anything, in the but should be something in the table
+  - Column sorting - Enable, up to you
+  - Search Criteria - where we narrow down what we want to show (everything that's open)
+    - Order Status != Closed Lost
+    - Order Status != Closed Won
+    - This is flexible, because if future statuses are added, they'll automatically show up here
+  - Actions - can be added here - usually used for documents, but we'll add one:
+    - View Properties - Modal, add form. Everything else off.
+  - Dashlet Visibility - real system would likely limit this dashlet to a group.  Feel free to set one, but for this demo I'm going to leave open to all (no allowed groups)
+  - Save
+- Above just creates the dashlet.  Have to add it to a tab
+  - Add dashlet to the "Home Tab"
+  - For tabs, be sure to click the **Save Tabs** button.  Save button at the bottom only saves dashlets, not tab settings
+- Save and Nav to Dashboard
+  - Issue with admin blank dashboard - hard refresh
+    - Known item
+    - Only affects the admin's browser
+    - Login / logout or hard refresh fixes the issue
+
