@@ -36,12 +36,14 @@ Other items to mention:
 - Save
 
 
-## Simple Picklists
+## Picklists
 - Order Status (orderStatuses): Lead, Prospect, Closed Won, Closed Lost
   - leave top option empty
-- show how you can click/drag to rearrange order
-- Talk about `default` checkbox
+  - show how you can click/drag to rearrange order
+  - Talk about `default` checkbox
 - Order Doc Categories (orderDocCategories): Agreements, Correspondence, Order Checklist, Purchase Order, Quote, Reports, Supporting
+- All Users: OpenContent picklist.  
+  - Note that this is typically for demo purposes only.  Does not scale well for production environments unless customer has low number of users.
 
 ## Forms and recommended structure
 
@@ -329,7 +331,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
   - Some configs are eagerly cached in order to prevent excessive repository `GET` requests
 - Go back to dashboard
 - Create a Customer Order
-  - Be sure to set your user as the "salesperson"  TODO - do they have the `allUsers` picklist? Configured?  If not, set to the logged in user's id (not display name)
+  - Be sure to set your user as the "salesperson"  If you didn't set up the `allUsers` picklist, set to the logged in user's id (not display name)
 - View in Stage
   - View / Edit Order Properties
   - Add a few documents
