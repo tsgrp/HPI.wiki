@@ -220,7 +220,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
   - Required Document - Off
   - Folder Notes - off
   - Indexing mode - yes
-    - Location `/IndexerTemp` - TODO - verify for Claims Accelerator
+    - Location `/IndexerTemp`
     - AEV Mode - Indexer (allows the user to select contents in the doc to pull over to properties)
     - Record Position Data - if a user clicks to select metadata, record where the user clicked (requires additional properties, which we don't have)
   - Print to repo: off - requires additional client software install
