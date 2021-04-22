@@ -44,6 +44,7 @@ Other items to mention:
 - Order Doc Categories (orderDocCategories): Agreements, Correspondence, Order Checklist, Purchase Order, Quote, Reports, Supporting
 - All Users: OpenContent picklist.  
   - Note that this is typically for demo purposes only.  Does not scale well for production environments unless customer has low number of users.
+    - For these cases, the `userQuery` picklist is used instead
 
 ## Forms and recommended structure
 
