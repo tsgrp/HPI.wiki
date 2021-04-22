@@ -3,8 +3,8 @@
 - Order Document: Customer Number, Customer Name, Order Number, Tags
 
 # ACA Admin
+
 ## App Config – Logo, Header Logo, colors
-TODO - use Cox or find Acme?  Need to include them in the pre-work zip
 
 - Choose appropriate images, 
 - Color updates
@@ -336,7 +336,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - View in Stage
   - View / Edit Order Properties
   - Add a few documents
-    - TODO - Figure out demo docs.  Also, prior to demo, put desired documents to add into a single folder locally for easy access
+    - TODO - List documents here
   - View Doc / View and Edit Properties
 - Other folder actions
   - Add a folder note - mention form/picklist could be changed to change note types
