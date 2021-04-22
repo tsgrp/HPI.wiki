@@ -329,6 +329,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
   - Some configs are eagerly cached in order to prevent excessive repository `GET` requests
 - Go back to dashboard
 - Create a Customer Order
+  - Be sure to set your user as the "salesperson"  TODO - do they have the `allUsers` picklist? Configured?  If not, set to the logged in user's id (not display name)
 - View in Stage
   - View / Edit Order Properties
   - Add a few documents
@@ -374,4 +375,5 @@ Set up "my deals" - Customer Orders where the logged in user is the salesperson:
     - Known item
     - Only affects the admin's browser
     - Login / logout or hard refresh fixes the issue
+  - For a demo, this dashlet may take the place of "Recent Folders".  Could hide the recent folders dashlet for demo "Salesperson" user.
 
