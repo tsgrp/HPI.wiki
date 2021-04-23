@@ -392,13 +392,20 @@ Set up "my deals" - Customer Orders where the logged in user is the salesperson:
     - Criteria: 
       - `salesDemo_orderStatus` Not Equal To Closed Won / Closed Lost
       - `salesDemo_orderStatus` Is Distinct
-    - Graph Title: TBD (TODO - finalize this)
+    - Graph Title: Customer Orders by Status
     - Graph Type - bar or pie
     - Date Range - Disable (but show - useful for line charts)
     - Configuration Mode: Field.  Json provides more granular control
     - Get All Documents: Enable
+    - If bar Chart:
+      - Enable trend line: disable
+      - Stacked: disable
+      - X-Axis: Status Values
+      - Y-Axis: Number of Orders
     - Visibility: up to you, but for this demo open to all
+
 - Above just creates the dashlet.  Have to add it to a tab
   - Add dashlet to the "Reports Tab"
   - For tabs, be sure to click the **Save Tabs** button.  Save button at the bottom only saves dashlets, not tab settings
 - Show Dashlet
+  - Switch from Pie to Bar
