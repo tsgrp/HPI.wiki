@@ -349,7 +349,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 ## Dashboard
 Set up "my deals" - Customer Orders where the logged in user is the salesperson:
 
-- Create New Dashlet
+- Create New My Deals Dashlet (Saved Search)
   - Dashlet Id: myDeals - not should not contain spaces, can't change this after creating the dashlet
   - Dashlet Name: My Deals
   - Dashlet Type: Saved Search
@@ -380,3 +380,25 @@ Set up "my deals" - Customer Orders where the logged in user is the salesperson:
     - Login / logout or hard refresh fixes the issue
   - For a demo, this dashlet may take the place of "Recent Folders".  Could hide the recent folders dashlet for demo "Salesperson" user.
 
+### Reporting Dashlet) If time
+- Create New Open Orders Dashlet (Reporting) - Would like to display a bar or pie chart showing the total open orders by order status
+  - Dashlet Id: openOrders
+  - Dashlet Name: Open Orders
+  - Dashlet Type: Reporting
+- Edit Dashlet
+  - Add Term
+    - Object Type: Customer Order
+    - Term Name: Orders by Status
+    - Criteria: 
+      - `salesDemo_orderStatus` Not Equal To Closed Won / Closed Lost
+      - `salesDemo_orderStatus` Is Distinct
+    - Graph Title: TBD (TODO - finalize this)
+    - Graph Type - bar or pie
+    - Date Range - Disable (but show - useful for line charts)
+    - Configuration Mode: Field.  Json provides more granular control
+    - Get All Documents: Enable
+    - Visibility: up to you, but for this demo open to all
+- Above just creates the dashlet.  Have to add it to a tab
+  - Add dashlet to the "Reports Tab"
+  - For tabs, be sure to click the **Save Tabs** button.  Save button at the bottom only saves dashlets, not tab settings
+- Show Dashlet
