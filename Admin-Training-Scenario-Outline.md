@@ -1,3 +1,5 @@
+# TODO - add breaks in here to indicate when to go back to slide deck....
+
 # Demo Model
 - Customer Order: Customer Number, Customer Name, Order Number, Salesperson, Close Date, Status
 - Order Document: Customer Number, Customer Name, Order Number, Tags
@@ -10,6 +12,9 @@
   - Default Path
   - Timezone (talk through how this works)
   - Date / Time Format
+  - Header Icons - Icon chooser
+    - Show changing collections - glyphicons basic set
+  - Custom links
 
 - Choose appropriate images, 
 - Color updates
@@ -19,11 +24,6 @@
   - Mention - CSS changes are aggressively cached.  Will likely need to hard refresh, may need to logout / clear cache as well.
 - Show updates - go to dashboard and hard refresh
 
-- Icon chooser
-  - Show changing collections - glyphicons basic set
-
-Other items to mention:
-- Custom links
 
 ## Object Type Config and NMAC
 - Mention NMAC, point out OA IsAnnotated
@@ -56,7 +56,7 @@ Other items to mention:
     - Close date - could see this _not_ existing on this form.  I.e. - can you create a order that's already closed in this system?
     - Required Fields: All except salesperson and close date
     - Mention repeating column.  If field isn't actually manually, only one will be saved
-    - Name as computed (customerNum-orderNum), required
+    - Name as computed (customerNum-orderNum), non-editable, required
     - Show Rules and External Rules
     - Name as unique in repository
     - Order status -  Autocomplete - orderStatuses
@@ -103,9 +103,10 @@ Other items to mention:
 - Search Config Name: customerOrder
 - Config Label: Customer Order
 - Form to Display: searchSales
-- Quick Search - point out - want full text search on
-- Disable search on wildcard characters - turn on, limit `*`
-- Enable saved search, mention public saved search and group restriction option
+- Sidebar
+  - Quick Search - point out - want full text search on
+  - Disable search on wildcard characters - turn on, limit `*`
+  - Enable saved search, mention public saved search and group restriction option
 
 ### Attribute Search
 - Enabled: Yes (would be off if you only want Advanced Search)
@@ -133,7 +134,7 @@ Other items to mention:
   - Sort Repeating Attributes - checked
   - Enable Table View Reset - checked
   - Object Title - Name
-  - Indicator Icons - based on a value in the table, include an icon next to the "Object Title" - need to configure more before doing this
+  - Indicator Icons - based on a value in the table, include an icon in a cell - need to configure more before doing this
   - Attrs: 
     - Default Visible: Name, Category, Modified Date
     - Default Hidden: Customer Number, Customer Name, Order Number, Created Date, lockOwner, isAnnotated
@@ -192,13 +193,13 @@ Other items to mention:
 - Attrs: Customer Name, Order Number, Order Status, SalesPerson
 - Tab Title: Order Num - Customer Name
 
-Note - Enable Collab (this is an upcoming 3.5 feature)
+- Note - save here...
 
 ### Folder Actions
 Possible to group actions into multiple sections - this is rare.  Typically one section called "Folder Actions"
 - Section name: Folder Actions
 - Show Label: No
-- Folder Actions: View Properties, View All Documents, Add Document, Folder Notes (order notes), Send Email, Export Folder
+- Folder Actions: View Properties, View All Documents, Bulk Upload, Folder Notes, Send Email, Export Folder
 - View Props
   - Modal
 - VAD
@@ -209,7 +210,6 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
     - Ad Hoc Query - configure a query.  Useful if documents are grouped together, but actually aren't in the same folder in ACS
     - Get Children - execute a getChildren call.  This is legacy.  Slower than folder query.
   - Indicator icons - can be useful, but these DO NOT SCALE
-  - Collab: for 3.5
 - Bulk Upload / Add Documents
   - Form to display: createObjectSales
   - Common Config
@@ -217,6 +217,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
     - Copy Attributes from Folder: On
     - MSG files: Repository
     - Upload type: Asynch.  Asynch is faster.  Synch uploads can be helpful if there are behaviours or other items that could run into issues if documents are asynchronously uploaded.
+    - Enforce Unique Names: On
     - Email Attachment: Alfresco
     - Zip Attachment: Alfresco
   - Bulk Properties form - talk about but don't add
@@ -246,7 +247,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
   - Email Templates - Show, but don't add one
     - Ex: Order Status - email asking for the status of this order
     - Features around attribute token replacement - 3.5
-  - Prefix: Order Number (not editable) - `Order $salesDemo_orderNumber$: ` (with a trailing space)
+  - Subject Prefix: Order Number (not editable) - `Order $salesDemo_orderNumber$: ` (with a trailing space)
   - Cloud Send: No - this is the integration with Citrix Sharefile
 - Export Folder
   - Download with Tags: Yes
