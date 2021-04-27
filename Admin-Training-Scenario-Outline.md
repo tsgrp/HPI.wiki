@@ -6,6 +6,11 @@
 
 ## App Config – Logo, Header Logo, colors
 
+- Mention:
+  - Default Path
+  - Timezone (talk through how this works)
+  - Date / Time Format
+
 - Choose appropriate images, 
 - Color updates
   - Primary buttons - light blue
@@ -18,9 +23,6 @@
   - Show changing collections - glyphicons basic set
 
 Other items to mention:
-- Default Path
-- Timezone (talk through how this works)
-- Date / Time Format
 - Custom links
 
 ## Object Type Config and NMAC
