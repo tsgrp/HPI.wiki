@@ -439,3 +439,40 @@ Set up "my deals" - Customer Orders where the logged in user is the salesperson:
 - Show Dashlet
   - Switch from Bar to Pie
     - Enable Legend
+
+# Back to slides
+
+## Config Archiver
+
+- Navigate to Tools -> Config Archiver
+- Export Configs
+  - Explain Include User Preferences - hardly ever need to enable this.
+  - Export Configs
+  - Explain - your zip will be called `default.zip`.  Don't change it!
+    - App IDs are outside the scope of this training (and really ACA Acceleartors in general)
+    - Future roadmap item - have more than one config "archive" in the same instance.  Currently only one.
+- Explain - going backwards is a bit harder because the config archiver doesn't clean up orphaned configs.
+  - Easiest approach - clear all configs and upload from archive
+  - This likely isn't what you'll want to be doing anyway.
+- Switch to Share
+  - Delete all folders under `/hpi/default/configs/` (but I'm going to do it under `/hpi/salesdemo/**`)
+  - Delete all objects under `/hpi/deafult/Assets/` (but I'm going to do it under `/hpi/salesdemo/**`)
+- Switch to my desktop
+  - Rename `salesdemo.zip` to `salesdemo.zip.final`
+  - Rename `salesdemo.zip.base` to `salesdemo.zip`
+- Back in ACA Config Archiver
+  - Drag and drop `salesdemo.zip` (base configs)
+  - Navigate to Dashboard and hard refresh - back to base claims
+  - Show Search - only Claims now
+- Now, let's restore the Customer Order trac
+  - This is the more likely scenario - start with Claims and add a demo scenario from the base instance (and it's much easier)
+- Switch to my desktop
+  - Rename `salesdemo.zip` to `salesdemo.zip.base`
+  - Rename `salesdemo.zip.final` to `salesdemo.zip`
+- Back in ACA Config Archiver
+  - Drag and drop `salesdemo.zip` (final configs)
+  - Navigate to Dashboard and hard refresh - back to customer order included
+  - Show search, logos, etc.
+
+
+# Back to slides
