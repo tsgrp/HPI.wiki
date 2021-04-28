@@ -433,4 +433,4 @@ Set up "my deals" - Customer Orders where the logged in user is the salesperson:
   - For tabs, be sure to click the **Save Tabs** button.  Save button at the bottom only saves dashlets, not tab settings
 - Show Dashlet
   - Switch from Bar to Pie
-    - EnableLegend
+    - Enable Legend
