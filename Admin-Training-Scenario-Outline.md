@@ -193,7 +193,7 @@
 - Attrs: Customer Name, Order Number, Order Status, SalesPerson
 - Tab Title: Order Num - Customer Name
 
-- Note - save here...
+- Note - save here...  Check to see if attrs were saved - sometimes it doesn't "take" for some reason
 
 ### Folder Actions
 Possible to group actions into multiple sections - this is rare.  Typically one section called "Folder Actions"
@@ -269,16 +269,15 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
   - Query Configuration:
     - Customer Number equal to `salesDemo_customerNumber`
   - Results Display and Sort: 25, display Name, sort by Name
-  - Info Block: Include Order Status, Salesperson
+  - Info Block: No
   - Additional Options
     - Expand Results with Tags: Yes
-- Talk to including:
+- Talk to other potential relationship sections including:
   - Email Attachments (repo relationship)
   - Attached to Emails (repo relationship)
   - Not going to configure for this demo, but if needed, look at Claims stage config for examples
 
 ### Doc Viewer
-- Sliders are different - trying to move away from iOS style switches in 3.5
 - Viewers have a hierarchy, interface doesn't quite show it but basics are:
   - AEV > PDF.js for PDFs
   - AEV > Image Viewer for Images
@@ -298,7 +297,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - View Versions
   - Compare Versions - Off - Only can be used with Workshare Compare Integration
   - Revert versions - Off - up to you.
-- Checkout - notthing to configure
+- Checkout - nothing to configure
 - Checkin - unfortunate that these booleans are worded as "disable..."  But saying "yes" here means that the feature won't appear.
   - Disable: Checkin as Same, Checkin as Major
   - Enable: Checkin as Minor, Comments
@@ -315,11 +314,14 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - Trac: orders (note that the trac name is used in URLS - hence no spaces, special chars, etc)
 - Label: Orders
 - Types: Customer Order, Order Doc
+- Sort - move order above claims
+  - This is the order that the search trac selector will use as the order
 
 ## Create Sales Folder
 - Go into share to show root folder (should have done this before hand)
   - Ensure permissions.  `EVERYONE - Collaborator` is usually what we do for demos, but more complex setups are of course possible
   - Mention - real system would have auto-filing rules, but for demo purposes this is fine
+- **Hard refresh ACA** - otherwise trac won't show up in the Create Folder action
 - Application Config -> Header Actions -> Create Folder
   - Choose trac - `orders`
     - Note - if this option isn't visible, hard refresh
@@ -336,11 +338,14 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - Go back to dashboard
 - Create a Customer Order
   - Be sure to set your user as the "salesperson"  If you didn't set up the `allUsers` picklist, set to the logged in user's id (not display name)
+
+### Test Stage
 - View in Stage
   - View / Edit Order Properties
   - Add a few documents
     - TODO - List documents here
   - View Doc / View and Edit Properties
+- Show VAD
 - Other folder actions
   - Add a folder note - mention form/picklist could be changed to change note types
   - Send Email - note defaulted title text
@@ -348,6 +353,12 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - Show example of adding a folder that already exists
 - Add another order for the same customer
   - Show related folder functionality
+
+### Test Search
+- Search for order
+- Search for order docs
+
+# Back to Slides
 
 ## Dashboard
 Set up "my deals" - Customer Orders where the logged in user is the salesperson:
@@ -366,6 +377,7 @@ Set up "my deals" - Customer Orders where the logged in user is the salesperson:
   - Default sort attr/order.  Set to close date, ascending. Can be anything, in the but should be something in the table
   - Column sorting - Enable, up to you
   - Search Criteria - where we narrow down what we want to show (everything that's open)
+    - Salesperson = $user.loginName
     - Order Status != Closed Lost
     - Order Status != Closed Won
     - This is flexible, because if future statuses are added, they'll automatically show up here
@@ -382,8 +394,10 @@ Set up "my deals" - Customer Orders where the logged in user is the salesperson:
     - Only affects the admin's browser
     - Login / logout or hard refresh fixes the issue
   - For a demo, this dashlet may take the place of "Recent Folders".  Could hide the recent folders dashlet for demo "Salesperson" user.
+- Navigate to one of My Deals and change Salesperson to another user
+  - Drops off of My Deals dashlet
 
-### Reporting Dashlet) If time
+### Reporting Dashlet - If time
 - Create New Open Orders Dashlet (Reporting) - Would like to display a bar or pie chart showing the total open orders by order status
   - Dashlet Id: openOrders
   - Dashlet Name: Open Orders
@@ -396,10 +410,12 @@ Set up "my deals" - Customer Orders where the logged in user is the salesperson:
       - `salesDemo_orderStatus` Not Equal To Closed Won / Closed Lost
       - `salesDemo_orderStatus` Is Distinct
     - Graph Title: Customer Orders by Status
-    - Graph Type - bar or pie
+    - Graph Type - bar or pie (choose bar)
     - Date Range - Disable (but show - useful for line charts)
+      - See Claims Reporting Dashlets for examples
     - Configuration Mode: Field.  Json provides more granular control
-    - Get All Documents: Enable
+    - Get All Documents: Disable
+    - Show Legend: Enable
     - If bar Chart:
       - Enable trend line: disable
       - Stacked: disable
@@ -411,4 +427,4 @@ Set up "my deals" - Customer Orders where the logged in user is the salesperson:
   - Add dashlet to the "Reports Tab"
   - For tabs, be sure to click the **Save Tabs** button.  Save button at the bottom only saves dashlets, not tab settings
 - Show Dashlet
-  - Switch from Pie to Bar
+  - Switch from Bar to Pie
