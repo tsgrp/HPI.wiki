@@ -338,6 +338,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - Go back to dashboard
 - Create a Customer Order
   - Be sure to set your user as the "salesperson"  If you didn't set up the `allUsers` picklist, set to the logged in user's id (not display name)
+  - Set the Close Date to sometime in the near future (for ad-hoc reporting)
 
 ### Test Stage
 - View in Stage
@@ -396,6 +397,10 @@ Set up "my deals" - Customer Orders where the logged in user is the salesperson:
   - For a demo, this dashlet may take the place of "Recent Folders".  Could hide the recent folders dashlet for demo "Salesperson" user.
 - Navigate to one of My Deals and change Salesperson to another user
   - Drops off of My Deals dashlet
+
+### Ad-Hoc Reporting
+- Show how the proximity date search and export search results can be used to do ad-hoc reporting
+  - Search for orders with a close date in the next XYZ - export to excel
 
 ### Reporting Dashlet - If time
 - Create New Open Orders Dashlet (Reporting) - Would like to display a bar or pie chart showing the total open orders by order status
