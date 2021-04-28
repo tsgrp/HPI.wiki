@@ -1,5 +1,3 @@
-# TODO - add breaks in here to indicate when to go back to slide deck....
-
 # Demo Model
 - Customer Order: Customer Number, Customer Name, Order Number, Salesperson, Close Date, Status
 - Order Document: Customer Number, Customer Name, Order Number, Tags
@@ -24,6 +22,7 @@
   - Mention - CSS changes are aggressively cached.  Will likely need to hard refresh, may need to logout / clear cache as well.
 - Show updates - go to dashboard and hard refresh
 
+# Back to slides
 
 ## Object Type Config and NMAC
 - Mention NMAC, point out OA IsAnnotated
@@ -47,6 +46,8 @@
 - All Users: OpenContent picklist.  
   - Note that this is typically for demo purposes only.  Does not scale well for production environments unless customer has low number of users.
     - For these cases, the `userQuery` picklist is used instead
+
+# Back to slides
 
 ## Forms and recommended structure
 
@@ -98,6 +99,7 @@
     - All fields required
     - Tags - autoComplete - orderDocCategories
     - Created Date / Modified Date - Date Time Box
+# Back to Slides
 
 ## Search
 - Search Config Name: customerOrder
@@ -182,6 +184,7 @@
 - Combine PDF
   - Tableview columns: Order Document
   - Allow user to choose pages: Yes
+# Back to slides
 
 ## Stage
 - Stage Config name: customerOrder
@@ -310,6 +313,8 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - Audit View
   - Can turn this on, but we always recommend turning this off
 
+# Back to slides
+
 ## Trac
 - Trac: orders (note that the trac name is used in URLS - hence no spaces, special chars, etc)
 - Label: Orders
@@ -359,7 +364,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - Search for order
 - Search for order docs
 
-# Back to Slides
+# Back to slides
 
 ## Dashboard
 Set up "my deals" - Customer Orders where the logged in user is the salesperson:
