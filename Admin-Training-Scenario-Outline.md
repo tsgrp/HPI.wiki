@@ -349,7 +349,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - View in Stage
   - View / Edit Order Properties
   - Add a few documents
-    - TODO - List documents here
+    - Sales Quote docx, MSA, Parts Purchase Order
   - View Doc / View and Edit Properties
 - Show VAD
 - Other folder actions
