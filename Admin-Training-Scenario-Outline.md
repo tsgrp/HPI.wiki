@@ -10,6 +10,7 @@
   - Default Path
   - Timezone (talk through how this works)
   - Date / Time Format
+  - Header Links
   - Header Icons - Icon chooser
     - Show changing collections - glyphicons basic set
   - Custom links
