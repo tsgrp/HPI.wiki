@@ -55,7 +55,7 @@
 - createObjectSales
   - Customer Order
     - Attrs: Name, Customer Number, Customer Name, Order Number, Order Status, Salesperson, Close date
-    - Close date - could see this _not_ existing on this form.  I.e. - can you create a order that's already closed in this system?
+    - Close date - could see this _not_ existing on this form.  I.e. - can you create a order that's already closed in this system?  For this system, we're also going to use close date as an "expected close date".
     - Required Fields: All except salesperson and close date
     - Mention repeating column.  If field isn't actually manually, only one will be saved
     - Name as computed (customerNum-orderNum), non-editable, required
