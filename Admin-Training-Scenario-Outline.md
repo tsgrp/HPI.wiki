@@ -58,12 +58,12 @@
     - Close date - could see this _not_ existing on this form.  I.e. - can you create a order that's already closed in this system?  For this system, we're also going to use close date as an "expected close date".
     - Required Fields: All except salesperson and close date
     - Mention repeating column.  If field isn't actually manually, only one will be saved
-    - Name as computed (customerNum-orderNum), non-editable, required
     - Show Rules and External Rules
     - Name as unique in repository
+    - Name as computed (customerNum-orderNum), non-editable, required
     - Order status -  Autocomplete - orderStatuses
     - Salesperson - Autocomplete - allUsers
-    - Close Date - datebox - talk through date options, but don't set (for this system, it's ok to create an order in the past)
+    - Close Date - datebox - talk through date options, but don't set anything
   - Order Doc
     - Attrs: Name, Customer Number, Customer Name, Order Number, Category
     - Not Editable: Customer Number, Customer Name, Order Number
@@ -98,6 +98,7 @@
     - Not Editable: Customer Number, Customer Name, Order Number
       - Although some customers allow this - ex: autofile rules may move the document from one folder to another based on property edits
     - All fields required
+    - Name - unique in folder
     - Tags - autoComplete - orderDocCategories
     - Created Date / Modified Date - Date Time Box
 # Back to Slides
@@ -125,7 +126,6 @@
 - Customer Order
   - Sort Repeating Attributes - checked
   - Enable Table View Reset - checked
-  - Color Indicators - currently just for timeline view (a 3.5 feature)
   - Object Title - this is the field that will be clickable.  Make it Order Number.  Generally this field should be first in the table by default
   - Indicator icons - usually don't make sense on folders, more later
   - Link Resolver - explain, leave stage
@@ -192,7 +192,7 @@
 - Config Label: Customer Order
 
 ### Stage Info
-- Lable: Order Info
+- Label: Order Info
 - Properties for current Folder - Customer Order
 - Attrs: Customer Name, Order Number, Order Status, SalesPerson
 - Tab Title: Order Num - Customer Name
@@ -206,6 +206,7 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - Folder Actions: View Properties, View All Documents, Bulk Upload, Folder Notes, Send Email, Export Folder
 - View Props
   - Modal
+  - Set form and turn everything else off
 - VAD
   - Right Side, Full Pane, AutoLaunch
   - Search Config: customerOrder
@@ -289,7 +290,6 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - Primary Viewers
   - Turn off PDF.js, Video.js
   - Turn On AEV Video
-  - Dicom - upcoming viewer in 3.5
 - Secondary viewers - what will happen if a format is encountered that a primary viewer can't handle
 - Document Info - provide additional properties / relationships above the document
   - Not going to set up here, but if using, keep it small (1-3 properties)
@@ -346,6 +346,11 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
   - Be sure to set your user as the "salesperson"  If you didn't set up the `allUsers` picklist, set to the logged in user's id (not display name)
   - Set the Close Date to sometime in the near future (for ad-hoc reporting)
 
+Demo Customer to Create:
+
+- Customer Name: Acme
+- Customer Number: 777777
+
 ### Test Stage
 - View in Stage
   - View / Edit Order Properties
@@ -356,10 +361,12 @@ Possible to group actions into multiple sections - this is rare.  Typically one 
 - Other folder actions
   - Add a folder note - mention form/picklist could be changed to change note types
   - Send Email - note defaulted title text
-- Search for the folder we just created
-- Show example of adding a folder that already exists
+
 - Add another order for the same customer
   - Show related folder functionality
+  - Add the Vehicle purchase order to the new folder, show side by side
+
+- Show example of adding a folder that already exists
 
 ### Test Search
 - Search for order
@@ -377,7 +384,7 @@ Set up "my deals" - Customer Orders where the logged in user is the salesperson:
 - Edit Dashlet
   - User control visibility - Yes, for demo purposes.  Value is up to you.  Should a salesperson be able to hide this?
   - Object Type: Customer Order
-  - Selected Attrs: Order Number, Customer Name, Close Date (example being this attr could mean expected close date if in the future...)
+  - Selected Attrs: Order Number, Order Status, Customer Name, Close Date (example being this attr could mean expected close date if in the future...)
   - Clickable attr: Order Number
   - Trac Resolve to - nothing, which means "figure it out" with trac respolver.  If a type is in two tracs, then leaving this blank will force the user to choose.  To prevent that, set a trac name here to force objects to go to a certain trac
   - Link to Indexer: None - out of scope for current Accelerators
@@ -450,8 +457,6 @@ Set up "my deals" - Customer Orders where the logged in user is the salesperson:
   - Explain Include User Preferences - hardly ever need to enable this.
   - Export Configs
   - Explain - your zip will be called `default.zip`.  Don't change it!
-    - App IDs are outside the scope of this training (and really ACA Acceleartors in general)
-    - Future roadmap item - have more than one config "archive" in the same instance.  Currently only one.
 - Explain - going backwards is a bit harder because the config archiver doesn't clean up orphaned configs.
   - Easiest approach - clear all configs and upload from archive
   - This likely isn't what you'll want to be doing anyway.
