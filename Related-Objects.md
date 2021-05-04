@@ -25,15 +25,14 @@ Query-based related objects should be used when no repository relationship is av
 In the above case, we could setup a query based relationship to show related claims.  You would set up a query-based relationship that looks for 'Claim' objects that have a policy_number equal to the policy_number of the current folder loaded in the stage.
 
 ### Folder Tags 
-
-Originally a feature in HPI 1.x, folder tags (also known as categories) sort child documents on the stage based off a repeating attribute on documents. It sorts them under fake sub folders keyed by the values of the 'folder tags' attribute. The default attribute is 'keywords' for Documentum and 'hpi_folderTags' for Alfresco.
+Folder tags (also known as categories) sort child documents on the stage based on a repeating attribute on documents. Tags can be used in View All Documents to filter documents by category as well as in related objects to list documents under fake sub folders keyed by the values of the 'folder tags' attribute. The default attribute is 'keywords' for Documentum and 'hpi_folderTags' for Alfresco.
 
 If you want to change the folder tags attribute from the default attribute, edit your property overrides file in OC and set the attribute `hpi.tags.trackingattr` to the desired attribute.  Defaults can be found in `dctm-defaults.propertes` and `alfresco-defaults.properties` for Documentum and Alfresco, respectively.
 
 **Note** - to get Folder Tags to work properly, you must:
 * The base `Folder` type configured in the Object Type Config (OTC)
 * The case 'Folder' (or whatever folder type you are using in your trac) must be configured to be a container in the OTC.  This defaults to false for all types as of Dec 2013, so you must be sure to update it to true.
-* In Alfresco, you must add `hpi:folderTaggable` as a mandatory aspect on your type.  This sets up the default repeating attribute expected by `hpi.tags.trackingattr`.
+* In Alfresco, you must add `hpi:folderTaggable` as a mandatory aspect on your target document type(s).  This sets up the default repeating attribute expected by `hpi.tags.trackingattr`.
 
 ### External Relation
 This configuration should be used when a relation is stored in an external service. It requires the development of a custom OpenContent endpoint. The current implementation assumes that the endpoint configured is an endpoint in OpenContent that returns an array of OpenContentObjects. The custom OpenContent endpoint makes a call to one or more external services and uses information from the response to determine which respository objects to display.
