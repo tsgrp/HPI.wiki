@@ -13,6 +13,7 @@
   - Header Links
   - Header Icons - Icon chooser
     - Show changing collections - glyphicons basic set
+    - Collections - cart-in
   - Custom links
 
 - Choose appropriate images, 
