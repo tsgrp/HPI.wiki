@@ -71,182 +71,174 @@ C-E / D? [[Installing SSL]]
 
 ? [[Java Updates needed for SSL SSO and other encryption uses]]
 
-N/A [[Admin Training Scenario Outline]]
+C-P [[Admin Training Scenario Outline]]
 
 ### OCMS Features
 
-x [[Picklists]]
+D [[Picklists]]
 
-? [[Conditions]]
+C-E [[Conditions]]
 
-[[Intro to Collections]]
+C-P [[Intro to Collections]]
 
-x [[Related Objects]]
+D [[Related Objects]]
 
-x [[Folder Notes & Document Notes]]
+D [[Folder Notes & Document Notes]]
 
-[[Folder Tags]]
+x [[Folder Tags]]
 
-[[Send Email]]
+D / C-E [[Send Email]]
 
-x [[Notifications]]
+D [[Notifications]]
 
-? [[External Notifications]]
+D [[External Notifications]]
 
-x [[Scanning with OpenCapture]]
+C-E / D? [[Scanning with OpenCapture]]
 
-x [[Processing Outlook MSG Files]]
+x / C-E? [[Processing Outlook MSG Files]]
 
-[[Export Folder]]
+x [[Export Folder]]
 
-x [[Bulk Upload]]
+D [[Bulk Upload]]
 
-[[Bulk Promote and Demote]]
+C-E? [[Bulk Promote and Demote]]
 
-[[Download Document / Export Native Content]]
+D [[Download Document / Export Native Content]]
 
-x [[Edit Online Configurations]] - Google Drive and OneDrive
+D [[Edit Online Configurations]] - Google Drive and OneDrive
 
-[[Email Cloud Service Link Ingestion]]
+C-E? [[Email Cloud Service Link Ingestion]]
 
-[[Email Cloud Service Upload]]
+C-E / D? [[Email Cloud Service Upload]]
 
-x [[Integration with DocuSign]]
+D [[Integration with DocuSign]]
 
-x [[Limit Search Results]]
+D [[Limit Search Results]]
 
-[User Management Tab](https://github.com/tsgrp/HPI/wiki/User-Management-Tab)
+x [User Management Tab](https://github.com/tsgrp/HPI/wiki/User-Management-Tab)
 
-x [[HPI Themes]]
+D [[HPI Themes]]
 
-x [[Activiti Workflow Config]]
+C-E [[Activiti Workflow Config]]
 
-[[Controlled Print]]
+x [[Controlled Print]]
 
-x [[Send to Kira]]
+C-E / D? [[Send to Kira]]
 
-x [[OCMS Import Print]]
+C-E / D? [[OCMS Import Print]]
 
-x [Database Table View](https://github.com/tsgrp/HPI/wiki/Database-Table-View)
+C-E [[Database Table View]]
 
-x [Refined Search in View All Documents](https://github.com/tsgrp/HPI/wiki/Refined-Search-in-View-All-Documents)
+D [[Refined Search in View All Documents]]
 
-x [Doc Info View](https://github.com/tsgrp/HPI/wiki/Doc-Info-View)
+D [Doc Info View](https://github.com/tsgrp/HPI/wiki/Doc-Info-View)
 
 ### Capture 2.0
-[[Derby DB Setup]]
+x [[Derby DB Setup]]
 
-[[Suggestr Setup]]
+x [[Suggestr Setup]]
 
 ## Developer Documentation
 
-? [README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
+C-E [README before starting development](https://github.com/tsgrp/OpenContent/wiki/TSG-Development-Practices) - Development Best Practices
 
-[[GitHub Information]]
+x [[GitHub Information]]
 
-[[TSG Communication with Slack]]
+x [[TSG Communication with Slack]]
 
-[[Getting Started at TSG]]
+x [[Getting Started at TSG]]
 
-[[TSG HTML Standards]]
+x [[TSG HTML Standards]]
 -- Read me before writing html
 
-[[Best Practices]]
+x [[Best Practices]]
 -- Just a dump of some random notes
 
-[[Linting]]
+x [[Linting]]
 -- Information on how to lint your code, generate reports, etc.
 
-? [[Editorials]]
+x [[Editorials]]
 -- Some opinionated thoughts
 
-? [[Backbone, Views, ViewModels, and Rendering]]
+C-E [[Backbone, Views, ViewModels, and Rendering]]
 
-? [[Displaying Alerts, Errors, Confirmations]]
+C-E [[Displaying Alerts, Errors, Confirmations]]
 
-[[3rd Party Plugins and FrameWorks]] 
+C-E / x? [[3rd Party Plugins and FrameWorks]] 
 -- Review before re-inventing the wheel or adding new frameworks
 
-? [[Writing Unit Tests]]
+C-E [[Writing Unit Tests]]
 
-? [[Running Unit Tests]]
+C-E [[Running Unit Tests]]
 
-x [[Automated System Tests]]
+C-E [[Automated System Tests]]
 
-? [TSG Utils](https://git.tsgrp.com/skovacinski/TSGUtils)
+C-E [TSG Utils](https://git.tsgrp.com/skovacinski/TSGUtils)
 
-x [[Search Results View Testing Scenarios]]
+C-E [[Search Results View Testing Scenarios]]
 
-[[Creating Dashlets]]
+C-E [[Creating Dashlets]]
 
-[[Date Formatting]]
+C-E [[Date Formatting]]
 
-[[Chained Actions]]
+x? [[Chained Actions]]
 
-[[HPI Spinners]]
+C-E [[HPI Spinners]]
 
-? [[Localization]]
+C-E [[Localization]]
 
-? [[Custom Routers]]
+C-E [[Custom Routers]]
 
-? [[Preventing Security Vulnerablities]]
+C-E [[Preventing Security Vulnerablities]]
 
-? [[Development Troubleshooting and Tips]]
+C-E [[Development Troubleshooting and Tips]]
 
-? [[Form Support]]
+C-E? [[Form Support]]
 
-? [[Exit Service]]
+C-E? [[Exit Service]]
 
-x [[Table View Indicator Icons]]
+D [[Table View Indicator Icons]]
 
-? [[Gruntfile and Build Process Development]]
+C-E [[Gruntfile and Build Process Development]]
 
-? [Excluding files from OCMS on build](https://github.com/tsgrp/HPI/wiki/Excluding-files-from-OCMS-on-build)
+C-E [Excluding files from OCMS on build](https://github.com/tsgrp/HPI/wiki/Excluding-files-from-OCMS-on-build)
+
 ### Design Patterns
 The following should be considered required reading for analysts and developers. 
 
-[[Pattern Intro]]
+C-E [[Pattern Intro]]
 
-[[Adding Custom Action Configs]]
+C-E [[Adding Custom Action Configs]]
 
-[[Creating a New Module]] - Modules include (Admin, Search, Dashboard, Stage)
+C-E [[Creating a New Module]] - Modules include (Admin, Search, Dashboard, Stage)
 
 ### Style
 
-[[Stylus and General CSS Guidelines]]
+C-E [[Stylus and General CSS Guidelines]]
 
-[[Stylus in HPI]]
+C-E [[Stylus in HPI]]
 
-[[Styling Your HPI Modules]]
+C-E [[Styling Your HPI Modules]]
 
-[[Styling HPI for Clients]]
+C-E / x? [[Styling HPI for Clients]]
 
 ### Customizations
 
-[[HPI 2.1 Extension Examples]]
+C-E / x? [[HPI 2.1 Extension Examples]]
 
 ### Developing Actions and Conditions
-[[Intro To Actions]]
+C-E / x? [[Intro To Actions]]
 
-[[Add configuration to your actions]]
+C-E / x? [[Add configuration to your actions]]
 
-[[HPI 2.1 Action Conventions]]
+C-E / x? [[HPI 2.1 Action Conventions]]
 
-[[Adding Custom Action Configs]]
+C-E / x? [[Adding Custom Action Configs]]
 
-[[Overriding an Action]]
+C-E / x? [[Overriding an Action]]
 
-[[Actions and in-use custom parameters]]
+C-E / x? [[Actions and in-use custom parameters]]
 
-[[Resetting the page as a result of action complete]]
+C-E / x? [[Resetting the page as a result of action complete]]
 
-[[Action Service Methodology]]
-
-### OCMS Administration Guide
-[[Tracs]]
-
-[[Dashboard]]
-
-[[Search]]
-
-[[Stage]]
+C-E / x? [[Action Service Methodology]]
