@@ -3,51 +3,51 @@ Welcome to the OpenContent Management Suite (OCMS) wiki!  Note that this product
 This is the current and latest version of the Wiki for the latest and greatest version of OCMS.
 
 ## Product Documentation
-x [[High Level Design]]
+C-E [[High Level Design]]
 
-x [[Installation Requirements]]
+C-E [[Installation Requirements]]
 
 D [[Installation Guide]]
 
 D [[OCMS Administration Guide]]
 
-x [[Release Notes]]
+C-P [[Release Notes]]
 
-x [[Upgrade Information]]
+C-E [[Upgrade Information]]
 
-x [[Feature Matrix]]
+C-P [[Feature Matrix]]
 
-x [[Feature Test Script Trace]]
+C-P [[Feature Test Script Trace]]
 
 ? [[Quality Document Matrix]]
 
 x [[Issue and Enhancement Management]]
 
-? [[Building And Deploying From Source]]
+C-E [[Building And Deploying From Source]]
 
-x [[Configuring A New Instance]]
+C-E [[Configuring A New Instance]]
 
-x [[Config Archiver]]
+D [[Config Archiver]]
 
-x [[TSG Compliance Solution]]
+C-P [[TSG Compliance Solution]]
 
-? [[Information Needed to Build]]
+C-E [[Information Needed to Build]]
 
-? [[Quick Search Guide]]
+C-E [[Quick Search Guide]]
 
 [[Overriding Default Settings and Configurations]] - TODO should this be linked somewhere?
 
 ## Content Accelerators
-x [[Content Accelerator for Claims Management]]
+C-P [[Content Accelerator for Claims Management]]
 
-x [[Content Accelerator for Policy and Procedure Management]]
+C-P [[Content Accelerator for Policy and Procedure Management]]
 
 ### Continuous Integration
-[[Continuous Integration]]
+C-E? [[Continuous Integration]]
 
-[[Demo Servers]]
+? [[Demo Servers]]
 
-[[Edge Servers]]
+? [[Edge Servers]]
 
 ### Advanced Configuration
 
