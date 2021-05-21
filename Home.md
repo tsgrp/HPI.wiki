@@ -45,29 +45,29 @@ C-P [[Content Accelerator for Policy and Procedure Management]]
 ### Continuous Integration
 C-E? [[Continuous Integration]]
 
-? [[Demo Servers]]
+C-E? [[Demo Servers]]
 
-? [[Edge Servers]]
+C-E? [[Edge Servers]]
 
 ### Advanced Configuration
 
-? [[Creating Environmentally Agnostic Deployments]]
+C-E? [[Creating Environmentally Agnostic Deployments]]
 
-[[Multiple User Communities]]
+C-E? [[Multiple User Communities]]
 
-? [[Configuring Auto-Renditioning and Transformations for OCMS]]
+C-E [[Configuring Auto-Renditioning and Transformations for OCMS]]
 
-? [[Running HPI on an Apache HTTP Server]]
+C-E [[Running HPI on an Apache HTTP Server]]
 
-? [[Handling the Same Origin Policy]]
+C-E / D? [[Handling the Same Origin Policy]]
 
-? [[Front Tomcat with Apache]]
+C-E / D? [[Front Tomcat with Apache]]
 
-x [[Limiting User's Trac Access]]
+D [[Limiting User's Trac Access]]
 
-? [[Single Sign On (SSO)]]
+C-E / D? [[Single Sign On (SSO)]]
 
-? [[Installing SSL]]
+C-E / D? [[Installing SSL]]
 
 ? [[Java Updates needed for SSL SSO and other encryption uses]]
 
