@@ -38,7 +38,7 @@ C-E [[Quick Search Guide]]
 [[Overriding Default Settings and Configurations]] - TODO should this be linked somewhere?
 
 ## Content Accelerators
-C-P [[Content Accelerator for Claims Management]]
+D [[Content Accelerator for Claims Management]]
 
 C-P [[Content Accelerator for Policy and Procedure Management]]
 
