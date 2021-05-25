@@ -40,7 +40,7 @@ C-E [[Quick Search Guide]]
 ## Content Accelerators
 D [[Content Accelerator for Claims Management]]
 
-C-P [[Content Accelerator for Policy and Procedure Management]]
+D [[Content Accelerator for Policy and Procedure Management]]
 
 ### Continuous Integration
 C-E? [[Continuous Integration]]
