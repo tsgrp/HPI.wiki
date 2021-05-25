@@ -11,7 +11,7 @@ D [[Installation Guide]]
 
 D [[OCMS Administration Guide]]
 
-C-P [[Release Notes]]
+C-P? [[Release Notes]] - this may be superseded by product release notes
 
 C-E [[Upgrade Information]]
 
