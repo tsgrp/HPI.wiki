@@ -104,7 +104,7 @@ For the three steps above, see the below for example configuration:
                <list>
                      <value>Quality Document</value>
                      <value>aw_legacyQualityDocument</value>
-                     <value>acms_document</value>
+                     <value>acme_document</value>
                </list>
            </constructor-arg>
 </bean>
