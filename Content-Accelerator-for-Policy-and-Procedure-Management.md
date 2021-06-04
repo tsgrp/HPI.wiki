@@ -125,7 +125,7 @@ The Policy and Procedure solution includes a dynamic security model that allows 
 </util:map>
 ```
 
-2. Create a `permissions_acme_document` bean and update its value refs to point to new permission sets, as needed. If we only need to update the Superseded permissions, for instance, see the below example.
+2. Create a `permissions_acme_document` bean and update its value refs to point to new permission sets, as needed.  If we want the subtype to simply follow the exact permissions as the out of the box parent, simply set the permissions model to the existing permissions, likely `permissions_aw_quality_document` for document subtypes and `permissions_aw_psi` for subtypes.  However, if we want to make changes for our subtype, see the below example where the Superseded permissions are changed for a document subtype.
 
 Original permission set:
 
