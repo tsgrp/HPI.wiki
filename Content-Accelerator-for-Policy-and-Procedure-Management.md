@@ -55,7 +55,7 @@ For the three steps above, see the below for example configuration:
 
 ```xml
 <!-- Behaviour to applied to Quality Documents in order to update aspects, tsg:status, and remove minor versions upon promotion. -->
-<bean id="tsgQualityDocBehaviours"	class="com.tsgrp.alfresco.behaviour.TSGQualityDocumentBehaviors"	init-method="init" depends-on="com.tsgrp.openContent.dictionaryBootstrap">
+<bean id="tsgQualityDocBehaviours"	class="com.tsgrp.alfresco.behaviour.TSGQualityDocumentBehaviors"	init-method="init" depends-on="com.tsgrp.openContent.dictionaryBootstrap,pnp-sample-extension-project.dictionaryBootstrap">
     <property name="policyComponent" ref="policyComponent" />
     <property name="serviceRegistry" ref="ServiceRegistry" />
     <property name="behaviorFilter" ref="policyBehaviourFilter" />
@@ -75,7 +75,7 @@ For the three steps above, see the below for example configuration:
 </bean>
 
 <!-- Contains the version policy and related necessary behaviors to control document versioning schema -->
-<bean id="tsgControlledDocVersionPolicies"	class="com.tsgrp.alfresco.behaviour.ControlledDocumentVersionPolicy"	init-method="init" depends-on="com.tsgrp.openContent.dictionaryBootstrap">
+<bean id="tsgControlledDocVersionPolicies"	class="com.tsgrp.alfresco.behaviour.ControlledDocumentVersionPolicy"	init-method="init" depends-on="com.tsgrp.openContent.dictionaryBootstrap,pnp-sample-extension-project.dictionaryBootstrap">
     <property name="policyComponent" ref="policyComponent" />
     <property name="serviceRegistry" ref="ServiceRegistry" />
     <property name="behaviorFilter" ref="policyBehaviourFilter" />
