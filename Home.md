@@ -25,7 +25,7 @@ x [[Issue and Enhancement Management]]
 
 C-E [[Building And Deploying From Source]] - MOVED
 
-C-E [[Configuring A New Instance]]
+C-E [[Configuring A New Instance]] - MOVED
 
 D [[Config Archiver]]
 
