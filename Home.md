@@ -3,7 +3,7 @@ Welcome to the OpenContent Management Suite (OCMS) wiki!  Note that this product
 This is the current and latest version of the Wiki for the latest and greatest version of OCMS.
 
 ## Product Documentation
-C-E [[High Level Design]]
+C-E [[High Level Design]] - MOVED
 
 D [[Installation Requirements]]
 
@@ -13,11 +13,11 @@ D [[OCMS Administration Guide]]
 
 C-P? [[Release Notes]] - this may be superseded by product release notes
 
-C-E [[Upgrade Information]] - DONE
+C-E [[Upgrade Information]] - MOVED
 
-C-P [[Feature Matrix]] - DONE
+C-P [[Feature Matrix]] - MOVED
 
-C-P [[Feature Test Script Trace]] - DONE
+C-P [[Feature Test Script Trace]] - MOVED
 
 x [[Quality Document Matrix]]
 
