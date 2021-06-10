@@ -13,7 +13,7 @@ D [[OCMS Administration Guide]]
 
 C-P? [[Release Notes]] - this may be superseded by product release notes
 
-C-E [[Upgrade Information]]
+C-E [[Upgrade Information]] - DONE
 
 C-P [[Feature Matrix]]
 
