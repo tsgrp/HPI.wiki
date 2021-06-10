@@ -5,7 +5,7 @@ This is the current and latest version of the Wiki for the latest and greatest v
 ## Product Documentation
 C-E [[High Level Design]] - MOVED
 
-D [[Installation Requirements]]
+D (Alfresco only), C-E (Non-Alfresco) [[Installation Requirements]]
 
 D [[Installation Guide]]
 
