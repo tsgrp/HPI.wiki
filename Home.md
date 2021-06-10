@@ -35,7 +35,7 @@ C-E [[Information Needed to Build]]
 
 C-E [[Quick Search Guide]]
 
-[[Overriding Default Settings and Configurations]] - TODO should this be linked somewhere?
+[[Overriding Default Settings and Configurations]] - Need better documentation for creating an external AMP and overriding configs and beans
 
 ## Content Accelerators
 D [[Content Accelerator for Claims Management]]
