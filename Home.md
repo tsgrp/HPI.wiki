@@ -23,7 +23,7 @@ x [[Quality Document Matrix]]
 
 x [[Issue and Enhancement Management]]
 
-C-E [[Building And Deploying From Source]]
+C-E [[Building And Deploying From Source]] - MOVED
 
 C-E [[Configuring A New Instance]]
 
