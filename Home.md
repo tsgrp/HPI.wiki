@@ -15,9 +15,9 @@ C-P? [[Release Notes]] - this may be superseded by product release notes
 
 C-E [[Upgrade Information]] - DONE
 
-C-P [[Feature Matrix]]
+C-P [[Feature Matrix]] - DONE
 
-C-P [[Feature Test Script Trace]]
+C-P [[Feature Test Script Trace]] - DONE
 
 x [[Quality Document Matrix]]
 
