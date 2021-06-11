@@ -31,7 +31,7 @@ D [[Config Archiver]]
 
 C-P [[TSG Compliance Solution]] - MOVED
 
-C-E [[Information Needed to Build]]
+C-E [[Information Needed to Build]] - MOVED
 
 C-E [[Quick Search Guide]]
 
