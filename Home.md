@@ -33,7 +33,7 @@ C-P [[TSG Compliance Solution]] - MOVED
 
 C-E [[Information Needed to Build]] - MOVED
 
-C-E [[Quick Search Guide]]
+x [[Quick Search Guide]] - this page needs to be fleshed out before moving
 
 [[Overriding Default Settings and Configurations]] - Need better documentation for creating an external AMP and overriding configs and beans
 
