@@ -29,7 +29,7 @@ C-E [[Configuring A New Instance]] - MOVED
 
 D [[Config Archiver]]
 
-C-P [[TSG Compliance Solution]]
+C-P [[TSG Compliance Solution]] - MOVED
 
 C-E [[Information Needed to Build]]
 
