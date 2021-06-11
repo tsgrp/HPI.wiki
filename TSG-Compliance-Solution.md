@@ -1,1 +1,1 @@
-Moved to Alfresco Confluence wiki.  Renamed to "Policy and Procedure Accelerator Overview"
+Moved to Alfresco Confluence wiki.  Renamed to "Policy and Procedure Accelerator"
