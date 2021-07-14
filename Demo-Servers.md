@@ -19,19 +19,14 @@ Client demo configs should be in /hpi/*my-client-demo*/configs
 
 To create your configs, follow these steps:
 
-1. Login to OCMS on release1 or release2 as an hpi_administrator
+1. Login to OCMS on release1 or release2 (or edge if you're feeling brave) as an hpi_administrator
 1. Navigate to the Config Archiver in the admin.  Export the application configs.  It's up to you if you want user preferences to come along.  This will download a `default.zip`
 1. Rename `default.zip` to something like `myclient-demo.zip`.  Use the Import tool to import the new configs.
 1. Navigate to the config root folder `/hpi` in either DA or Share to make sure the `/hpi/myclient-demo` folder was created successfully and `/hpi/default` is untouched.
-1. Update permissions on the `user` and `configs` folders under `/hpi/myclient-demo` appropriately [as described here](https://github.com/tsgrp/HPI/wiki/Config-Archiver#application-id-creation---set-security).
+1. Delete all the templates in `/hpi/myclient-demo/hpiTemplates`.  Templates are currently stored within the appId folder, but are application wide.  If you don't do this step, all templates will be duplicated when viewing them in Bulk Upload.
+1. Update permissions on the subfolders under `/hpi/myclient-demo` appropriately [as described here](https://github.com/tsgrp/HPI/wiki/Config-Archiver#application-id-creation---set-security).  View the permissions under `/hpi/default/...` for examples.
 
-Now, update the OCMS appId on the deployed OCMS instance by editing the `ocms-require-{hash}`.js and configure your demo!  [See this page](https://github.com/tsgrp/HPI/wiki/Building-and-Deploying-From-Source#organizing-a-new-hpi-project) for more information on setting the app ID.
-
-Before configuring, make a small change to something (ex: App Config) and make sure the modified date changes on the expected object (your demo config, not the config in `/hpi/default/configs`) just to be sure the app ID change has taken effect.
-
-After your demo is complete, change the OCMS app ID back to `default`.  Note that the Edge environments will do this automatically every night and the Release environments will automatically revert when rebuilt (twice a month).
-
-Alternatively, you can copy the entire `/ocms` webapp root folder to a separate `/myclient-demo` webapp folder.  If you go this route, you'll also need to modify a few items:
+Now, copy the entire `/ocms` webapp root folder to a separate `/myclient-demo` webapp folder to create the new webapp.
 
 - In `assets\ocms-require-{hash}.js`
   - Update the app id by searching for `{appId:"` (release2) or `"appId": "` (edge2) and change the value from `default` to whatever your new application ID is
@@ -42,6 +37,8 @@ Alternatively, you can copy the entire `/ocms` webapp root folder to a separate 
   - Update the base URL in the `<base>` tag as well as in the `CKEDITOR_BASEPATH` and any `<script>` tags
 
 Note - when going through this process, it's helpful to use the tomcat `/manager/html` application to start and stop individual applications vs. stopping the entire tomcat server.  This way, you can work on your client demo app without disturbing the core app.
+
+**IMPORTANT** - Before configuring, make a small change to something (ex: App Config) using `/myclient-demo` and make sure the modified date changes on the expected object (your demo config, not the config in `/hpi/default/configs`) just to be sure the app ID change has taken effect.
 
 ## Demo Environment Users and Scenarios
 **Note** - The dmadmin (Documentum) and admin (Alfresco) passwords are **not** available for general use.  You should NOT be logging in as these users for demos or edge testing!
