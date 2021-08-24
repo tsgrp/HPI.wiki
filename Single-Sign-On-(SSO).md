@@ -210,7 +210,7 @@ You will need to create a hpi-security-context.xml and place it in TOMCAT_HOME/s
     <!-- SAML Authentication Provider responsible for validating of received SAML messages -->
     <bean id="samlAuthenticationProvider" class="org.springframework.security.saml.web.IDPSAMLAuthenticationProvider"/>
 
-    <!-- HTTP contextProvider (make all this configurable) -->
+    <!-- HTTP contextProvider (make all this configurable) for a load balanced env -->
     <bean id="contextProvider" class="org.springframework.security.saml.context.SAMLContextProviderLB">
         <property name="scheme" value="${scheme}"/>
         <property name="serverName" value="${serverName}"/>
@@ -219,6 +219,12 @@ You will need to create a hpi-security-context.xml and place it in TOMCAT_HOME/s
         <property name="contextPath" value="${contextPath}"/>
     </bean>
 
+<!-- for a non load-balanced enviornment
+<bean id="contextProvider" class="org.springframework.security.saml.context.SAMLContextProviderImpl">
+  <property name="storageFactory">
+    <bean class="org.springframework.security.saml.storage.EmptyStorageFactory"/>
+  </property>
+</bean> -->
     <!-- Processing filter for WebSSO profile messages -->
     <bean id="samlWebSSOProcessingFilter" class="org.springframework.security.saml.SAMLProcessingFilter">
         <property name="authenticationManager" ref="authenticationManager"/>
