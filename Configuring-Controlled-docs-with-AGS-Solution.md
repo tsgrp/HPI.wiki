@@ -1,5 +1,3 @@
-# Configuring Controlled docs with AGS
-
 ## Background: 
 
 ### Why this exists: 
