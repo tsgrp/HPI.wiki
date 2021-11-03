@@ -42,6 +42,8 @@ D [[Content Accelerator for Claims Management]]
 
 D [[Content Accelerator for Policy and Procedure Management]]
 
+D [Configuring Controlled Docs with AGS solution](https://github.com/tsgrp/HPI/wiki/Configuring-Controlled-docs-with-AGS-Solution)
+
 ### Continuous Integration
 C-E? [[Continuous Integration]]
 
@@ -202,8 +204,6 @@ D [[Table View Indicator Icons]]
 C-E [[Gruntfile and Build Process Development]]
 
 C-E [Excluding files from OCMS on build](https://github.com/tsgrp/HPI/wiki/Excluding-files-from-OCMS-on-build)
-
-D [Configuring Controlled Docs with AGS solution](https://github.com/tsgrp/HPI/wiki/Configuring-Controlled-docs-with-AGS-Solution)
 
 ### Design Patterns
 The following should be considered required reading for analysts and developers. 
