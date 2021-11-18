@@ -42,6 +42,8 @@ D [[Content Accelerator for Claims Management]]
 
 D [[Content Accelerator for Policy and Procedure Management]]
 
+D [[Extension Content Accelerator (Custom Amp)]]
+
 D [Configuring Controlled Docs with AGS solution](https://github.com/tsgrp/HPI/wiki/Configuring-Controlled-docs-with-AGS-Solution)
 
 ### Continuous Integration
