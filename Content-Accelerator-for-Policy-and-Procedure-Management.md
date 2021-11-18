@@ -13,7 +13,7 @@ While the Content Accelerator administration console provides powerful UI-based 
 ### Update the Change Request Form and Workflow
 Form and workflow updates are made in the WizardAdmin application.  See the ACA Administration guide for more information.
 
-### Extend Quality Document Type
+### Extend Quality Document Type (Before ACA version 3.5)
 
 The default Quality Document object type is the out-of-the-box available controlled document type. If you wish to add additional properties or aspects to your Policy and Procedure solution, you can extend the quality document type using the following steps.
 
@@ -110,9 +110,99 @@ For the three steps above, see the below for example configuration:
 </bean>
 ```
 
-### Modify Default Security Settings
+### Extend Quality Document Type  (ACA version 3.5 and above)
 
-The Policy and Procedure solution includes a dynamic security model that allows documents to be secured independently based on lifecycle state. To override the existing security settings, override the following beans in the `opencontent-override-module-context.xml`. This example extends the above `acme:document` example of a custom object type extending the `tsg:qualityDocument` object type, so please follow those steps above first.
+The default Quality Document object type is the out-of-the-box available controlled document type. If you wish to add additional properties or aspects to your Policy and Procedure solution, you can extend the quality document type using the following steps.
+
+In a custom Alfresco AMP (See https://github.com/tsgrp/HPI/wiki/Extension-Content-Accelerator-(Custom-Amp) on what is expected of a custom ACA amp and how to set it up properly), define your custom Alfresco object model, then do the following:
+
+1. Extend the `aw:qualityDocument` type in your object model.
+
+```xml
+<type name="acme:document">
+  <title>Sample Document Type</title>
+  <parent>aw:qualityDocument</parent>
+</type>
+```
+
+You can define whatever additional properties, aspects, associations etc that you wish on your custom object type.
+
+1. You'll need to import the `aw` namespace - `<import uri="http://www.activewizard.com/model/content/1.0" prefix="aw" />` 
+
+2. In the custom Amps module-context, override the `com.tsgrp.openContent.dictionaryBootstrap` bean and add your custom model (https://github.com/tsgrp/HPI/wiki/Extension-Content-Accelerator-(Custom-Amp)#how-to-add-custom-alfresco-models)
+
+Next in your custom amps module-context.xml file (Named opencontent-extension-override-module-context.xml in the example project)
+
+3. Define the `tsgQualityDocBehaviours`, `tsgControlledDocVersionPolicies`, and `permissionsModel` beans.
+
+4. Add the `acme:document` object type to the `validDoctypesForTSGVersionControl` property lists for the first three beans.
+
+5. Add the `acme:document` object type to the `permissionsModel` bean.
+
+6. Add the `acme:document` object type to the `WizardQualityDocLifecycleApplicableTypes` bean in the `opencontent-extension-override-config.xml`.
+
+For the three steps above, see the below for example configuration:
+
+```xml
+<!-- Behaviour to applied to Quality Documents in order to update aspects, tsg:status, and remove minor versions upon promotion. -->
+<bean id="tsgQualityDocBehaviours"	class="com.tsgrp.alfresco.behaviour.TSGQualityDocumentBehaviors"	init-method="init" depends-on="com.tsgrp.openContent.dictionaryBootstrap">
+    <property name="policyComponent" ref="policyComponent" />
+    <property name="serviceRegistry" ref="ServiceRegistry" />
+    <property name="behaviorFilter" ref="policyBehaviourFilter" />
+    <property name="newTSGControlledDocPermissionAspect" value="{http://www.tsgrp.com/model/tsg/1.0}qualityDraft" />
+    <property name="controlledDocOwnerName" value="admin" />
+    <property name="namespacePrefixResolver">
+        <ref bean="namespaceService" />
+    </property>
+    <property name="validDoctypesForTSGVersionControl">
+        <list>
+            <value>aw:psi</value>
+            <value>aw:controlledDocument</value>
+            <value>aw:qualityDocument</value>
+            <value>acme:document</value>
+        </list>
+    </property>
+</bean>
+
+<!-- Contains the version policy and related necessary behaviors to control document versioning schema -->
+<bean id="tsgControlledDocVersionPolicies"	class="com.tsgrp.alfresco.behaviour.ControlledDocumentVersionPolicy"	init-method="init" depends-on="com.tsgrp.openContent.dictionaryBootstrap">
+    <property name="policyComponent" ref="policyComponent" />
+    <property name="serviceRegistry" ref="ServiceRegistry" />
+    <property name="behaviorFilter" ref="policyBehaviourFilter" />
+    <property name="namespacePrefixResolver">
+        <ref bean="namespaceService" />
+    </property>
+    <property name="validDoctypesForTSGVersionControl">
+        <list>
+            <value>aw:psi</value>
+            <value>aw:qualityDocument</value>
+            <value>aw:controlledDocument</value>
+            <value>acme:document</value>
+        </list>
+    </property>
+</bean>
+
+<util:map id="permissionsModel">
+    <entry key="aw:qualityDocument" 		               value-ref="permissions_aw_quality_document"/>
+    <entry key="aw:controlledDocument"		                value-ref="permissions_aw_controlled_document"/>
+    <entry key="aw:psi" 					value-ref="permissions_aw_psi"/>
+    <entry key="acme:document"                                  value-ref="permissions_aw_quality_document"/>
+</util:map>
+
+<bean id="WizardQualityDocLifecycleApplicableTypes" class="java.util.ArrayList" >
+           <constructor-arg index="0">
+               <list>
+                     <value>Quality Document</value>
+                     <value>aw_legacyQualityDocument</value>
+                     <value>acme_document</value>
+               </list>
+           </constructor-arg>
+</bean>
+```
+
+### Modify Default Security Settings 
+
+The Policy and Procedure solution includes a dynamic security model that allows documents to be secured independently based on lifecycle state. To override the existing security settings, override the following beans in the `opencontent-override-module-context.xml` (or the `opencontent-extension-override-module-context.xml` if using ACA 3.5 and above). This example extends the above `acme:document` example of a custom object type extending the `tsg:qualityDocument` object type, so please follow those steps above first.
 
 1. Update the `permissionsModel` bean with a new value ref for the `acme:document` type (eg `permissions_acme_document` in the below example)
 
