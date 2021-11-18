@@ -8,7 +8,8 @@ There are a few requirements that your custom amp must meet to work with the exi
 
 ## How to override ACA overlay configurations
 To override the ACA default overlay configurations, the custom amp will need to inject a file called `opencontent-override-overlay-spring-config.xml` into the `alfresco/module/com.tsgrp.opencontent` location. This file should contain similar looking beans to this:
-`<?xml version="1.0" encoding="UTF-8" ?>
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
 
 <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd">
 
@@ -26,11 +27,12 @@ To override the ACA default overlay configurations, the custom amp will need to 
 			<ref bean="overlayConfigBean" />
 		</property>
 	</bean>
-</beans>`
+</beans>
+```
 
 ## How to add custom Alfresco models
 To add custom alfresco models you will need to define a `com.tsgrp.openContent.dictionaryBootstrap` bean in the aca extension accelerators module context file. This bean will need to extend any models that other accelerators would need. For instance, this is what it might look like to add onto the claims or pnp accelerators:
-`
+```xml
 <bean id="com.tsgrp.openContent.dictionaryBootstrap" parent="dictionaryModelBootstrap"	depends-on="dictionaryBootstrap,com.tsgrp.autofile.dictionaryModelBootstrap,com.tsgrp.alfresco.chained.versionable">
    <property name="models">
       <list>
@@ -44,4 +46,4 @@ To add custom alfresco models you will need to define a `com.tsgrp.openContent.d
      </list>
    </property>
 </bean>
-`
+```
