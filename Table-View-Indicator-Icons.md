@@ -17,8 +17,3 @@ In table view config, expand the type you would like to apply icons to.  Go to t
   - *Regex or value* - if you're using Matches or Equals, type the regular expression or value here
 - Hover Text - optional hover text for the icon when it appears
 
-## Future Enhancements
-The following enhancements are planned for this functionality.  For more information [see the issue here](https://github.com/tsgrp/HPI/issues/873)
-
-1. Tokens for using user information (ex: user ID, Name) in the criteria for showing the icon or not
-2. Ability to replace the text in a column with an icon.
