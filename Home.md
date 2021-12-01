@@ -79,25 +79,25 @@ C-P [[Admin Training Scenario Outline]]
 
 ### OCMS Features
 
-D [[Picklists]]
+D [[Picklists]] (Admin guide)
 
 C-E [[Conditions]]
 
 C-P [[Intro to Collections]]
 
-D [[Related Objects]]
+D [[Related Objects]] (Admin Guide)
 
 D [[Folder Notes & Document Notes]]
 
 x [[Folder Tags]]
 
-D / C-E [[Send Email]]
+D [[Send Email]]
 
 D [[Notifications]]
 
 D [[External Notifications]]
 
-C-E / D? [[Scanning with OpenCapture]]
+D [[Configuring Scanning in Bulk Upload]]
 
 x / C-E? [[Processing Outlook MSG Files]]
 
