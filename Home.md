@@ -67,7 +67,7 @@ C-E / D? [[Handling the Same Origin Policy]]
 
 C-E / D? [[Front Tomcat with Apache]]
 
-D [[Limiting User's Trac Access]]
+D [[Limiting User's Trac Access]] (D - Ensure Trac Security is covered in admin guide)
 
 C-E / D? [[Single Sign On (SSO)]]
 
