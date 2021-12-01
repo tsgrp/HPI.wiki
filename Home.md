@@ -85,6 +85,8 @@ C-E [[Conditions]]
 
 C-P [[Intro to Collections]]
 
+D [[Bulk Upload]]
+
 D [[Related Objects]] (Admin Guide)
 
 D [[Folder Notes & Document Notes]]
@@ -99,37 +101,35 @@ D [[External Notifications]]
 
 D [[Configuring Scanning in Bulk Upload]]
 
-x / C-E? [[Processing Outlook MSG Files]]
+C-E [[Processing Outlook MSG Files]]
 
 x [[Export Folder]]
 
-D [[Bulk Upload]]
-
-C-E? [[Bulk Promote and Demote]]
+C-E [[Bulk Promote and Demote]]
 
 D [[Download Document / Export Native Content]]
 
 D [[Edit Online Configurations]] - Google Drive and OneDrive
 
-C-E? [[Email Cloud Service Link Ingestion]]
+C-E [[Email Cloud Service Link Ingestion]]
 
-C-E / D? [[Email Cloud Service Upload]]
+C-E [[Email Cloud Service Upload]]
 
 D [[Integration with DocuSign]]
 
-D [[Limit Search Results]]
+D [[Limit Search Results]] (Admin Guide)
 
 x [User Management Tab](https://github.com/tsgrp/HPI/wiki/User-Management-Tab)
 
-D [[HPI Themes]]
+D [[HPI Themes]] (Admin Guide)
 
 C-E [[Activiti Workflow Config]]
 
 x [[Controlled Print]]
 
-C-E / D? [[Send to Kira]]
+C-E [[Send to Kira]]
 
-C-E / D? [[OCMS Import Print]]
+C-E [[OCMS Import Print]]
 
 C-E [[Database Table View]]
 
@@ -201,7 +201,7 @@ C-E? [[Form Support]]
 
 C-E? [[Exit Service]]
 
-D [[Table View Indicator Icons]]
+D [[Table View Indicator Icons]] (Admin Guide)
 
 C-E [[Gruntfile and Build Process Development]]
 
