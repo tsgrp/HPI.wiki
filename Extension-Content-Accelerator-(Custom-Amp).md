@@ -31,19 +31,15 @@ To override the ACA default overlay configurations, the custom amp will need to 
 ```
 
 ## How to add custom Alfresco models
-To add custom alfresco models you will need to define a `com.tsgrp.openContent.dictionaryBootstrap` bean in the aca extension accelerators module context file. This bean will need to extend any models that other accelerators would need. For instance, this is what it might look like to add onto the claims or pnp accelerators:
+To add custom alfresco models you will need to define a bean that has a parent of `dictionaryModelBootstrap` and depends-on `dictionaryBootstrap,com.tsgrp.openContent.dictionaryBootstrap` in the aca extension accelerators module context file. This bean will need to extend any models that other accelerators would need. For instance, this is what it might look like to add onto the claims or pnp accelerators:
 ```xml
-<bean id="com.tsgrp.openContent.dictionaryBootstrap" parent="dictionaryModelBootstrap"	depends-on="dictionaryBootstrap,com.tsgrp.autofile.dictionaryModelBootstrap,com.tsgrp.alfresco.chained.versionable">
+<bean id="accelerator-extension-dictionaryBootstrap" parent="dictionaryModelBootstrap"	depends-on="dictionaryBootstrap,com.tsgrp.openContent.dictionaryBootstrap">
    <property name="models">
       <list>
-         <value>alfresco/extension/model/tsgModel.xml</value>
-         <value>alfresco/extension/model/hpiModel.xml</value>
-         <value>alfresco/extension/model/oaModel.xml</value>
-         <value>alfresco/extension/model/autofileModel.xml</value>
-         <value>alfresco/extension/model/awModel.xml</value>
-	 <value>alfresco/extension/model/insuranceModel.xml</value>
          <value>alfresco/extension/model/customModel.xml</value>
      </list>
    </property>
 </bean>
 ```
+## Example Extension Amp
+https://git.tsgrp.com/root/alfresco-accelerators
