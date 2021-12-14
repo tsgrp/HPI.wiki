@@ -20,7 +20,7 @@ Some notes:
 The purpose of this is to configure properties (like the ones above) externally (on the tomcat) so that you can easily move the ocms.war across environments without having to modify environment specific properties on the war itself. In order to do this, you must:
 
 1. Create a file hpi-overrides.properties in your tomcat's shared/classes folder (from the properties setup above) and add values for each of the properties that we are injecting.
-       * If you don't have the shared/classes folder in your tomcat, create it. Take a look at [the External Properties wiki](https://github.com/tsgrp/OpenContent/wiki/External-Properties) on how to set this up. 
+       * If you don't have the shared/classes folder in your tomcat, create it. Take a look at [the External Properties wiki](https://github.com/tsgrp/OpenContent/wiki/External-Configurations-and-Properties) on how to set this up. 
 
 Somethings to note: 
 1. All URLs in your overrides file should be relative to the base url. For example, openAnnotateURL should be `openAnnotateURL=/OpenAnnotate`, not `openAnnotateURL=myEnv:8080/OpenAnnotate`. If a fully qualified URL is needed, it will create it for you and strip out any chars that aren't digits, words or `/`. Therefore if you have a `:` it will sanitize it. Below is an example hpi-overrides.properties file. 
