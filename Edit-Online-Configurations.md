@@ -24,7 +24,7 @@ Follow these steps if your version of Java runs into issues with the SSL Certifi
 
 1. Download and install OpenSSL
 1. From a command prompt, run this command:
-    - 1openssl s_client -showcerts -host graph.microsoft.com -port 443`
+    - `openssl s_client -showcerts -host graph.microsoft.com -port 443`
 1. For the first certificate returned (there are usually 2), mark the lines starting with `-----BEGIN CERTIFICATE-----` up to `-----END CERTIFICATE-----` and copy them into a text editor and save to a file on the Alfresco server.
 1. Run this command on the Alfresco server to add the certificate to the Java keystore:
     - `<ALFRESCO_HOME>\java\bin\keytool.exe -import -trustcacerts -alias <give the certificate an alias> -file <path to file from the previous step> -keystore <ALFRESCO_HOME>\java\lib\security\cacerts`
