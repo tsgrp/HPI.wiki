@@ -43,4 +43,4 @@ To add custom alfresco models you will need to define a bean that has a parent o
 </bean>
 ```
 ## Example Extension Amp
-https://git.tsgrp.com/root/alfresco-accelerators
+https://git.tsgrp.com/root/alfresco-accelerators/-/tree/master/com.alfresco.accelerator.demo/com.alfresco.accelerator.demo-platform/src
