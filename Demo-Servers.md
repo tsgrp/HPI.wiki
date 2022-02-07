@@ -31,6 +31,7 @@ Now, copy the entire `/ocms` webapp root folder to a separate `/myclient-demo` w
 - In `assets\ocms-require-{hash}.js`
   - Update the app id by searching for `{appId:"` (release2) or `"appId": "` (edge2) and change the value from `default` to whatever your new application ID is
   - Update the `"root"` property (look about 50 chars back from the appId) to modify the root URL to whatever you copied the wabapp to (`myclient-demo` in the case above)
+  - (Optional) - add a separate admin group to the `allowedHpiAdminGroups` configuration
 - In `/assets/css/index.css`
   - Update the appId for any style URLs that utilize `&appId=default`.  Change `default` to your target app id.
 - In `/WEB-INF/jsp/index.jsp`
