@@ -1,6 +1,6 @@
-OCMS issues and enhancements are all managed in [OCMS's GitHub Issue Tracker](https://github.com/tsgrp/hpi/issues).  This page describes how TSG manages the HPI issue list.
-
 **NOTE: as of February 2022, ACA and AEV issue and enhancement tracking has been moved to an internal Jira.  All new issues will be tracked there.  The issues in this GitHub repository can referenced for historical purposes, but any new issues created here are not guaranteed to be tracked in Jira.**
+
+OCMS issues and enhancements are all managed in [OCMS's GitHub Issue Tracker](https://github.com/tsgrp/hpi/issues).  This page describes how TSG manages the OCMS/HPI issue list.
 
 ## Item Labels
 All items should be given labels to allow for quick filtering on the main issues page.
