@@ -23,6 +23,8 @@ Once your cloud solution has been chosen, the following steps must be completed 
 Follow these steps if your version of Java runs into issues with the SSL Certificate, usually manifesting in `PKIX` errors in the log files:
 
 1. Download and install OpenSSL
+1. Ensure you are on the same network as the target server
+    - For TSG edge/release servers, this just means you need to be on the TSG network (i.e. - on TSG VPN or at the office)
 1. From a command prompt, run this command:
     - `openssl s_client -showcerts -host graph.microsoft.com -port 443`
 1. For the first certificate returned (there are usually 2), mark the lines starting with `-----BEGIN CERTIFICATE-----` up to `-----END CERTIFICATE-----` and copy them into a text editor and save to a file on the Alfresco server.
