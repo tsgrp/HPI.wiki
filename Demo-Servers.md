@@ -23,7 +23,7 @@ To create your configs, follow these steps:
 1. Navigate to the Config Archiver in the admin.  Export the application configs.  It's up to you if you want user preferences to come along.  This will download a `default.zip`
 1. Rename `default.zip` to something like `myclient-demo.zip`.  Use the Import tool to import the new configs.
 1. Navigate to the config root folder `/hpi` in either DA or Share to make sure the `/hpi/myclient-demo` folder was created successfully and `/hpi/default` is untouched.
-1. Delete all the templates in `/hpi/myclient-demo/hpiTemplates`.  Templates are currently stored within the appId folder, but are application wide.  If you don't do this step, all templates will be duplicated when viewing them in Bulk Upload.
+1. Delete all the content templates in `/hpi/myclient-demo/hpiTemplates`.  Do not delete any AW Word Templates.  Content templates are currently stored within the appId folder, but are application wide.  If you don't do this step, all templates will be duplicated when viewing them in Bulk Upload.
 1. Update permissions on the subfolders under `/hpi/myclient-demo` appropriately [as described here](https://github.com/tsgrp/HPI/wiki/Config-Archiver#application-id-creation---set-security).  View the permissions under `/hpi/default/...` for examples.
 
 Now, copy the entire `/ocms` webapp root folder to a separate `/myclient-demo` webapp folder to create the new webapp.
