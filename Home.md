@@ -7,9 +7,9 @@ C-E [[High Level Design]] - MOVED
 
 D (Alfresco only), C-E (Non-Alfresco) [[Installation Requirements]]
 
-D [[Installation Guide]]
+x [[Installation Guide]]
 
-D [[OCMS Administration Guide]]
+x [[OCMS Administration Guide]]
 
 C-P? [[Release Notes]] - this may be superseded by product release notes
 
