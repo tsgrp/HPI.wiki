@@ -69,7 +69,7 @@ C-E / D? [[Front Tomcat with Apache]]
 
 D [[Limiting User's Trac Access]] (D - Ensure Trac Security is covered in admin guide)
 
-C-E / D? [[Single Sign On (SSO)]]
+D [[Single Sign On (SSO)]]
 
 C-E / D? [[Installing SSL]]
 
