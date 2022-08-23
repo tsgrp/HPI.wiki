@@ -1,11 +1,5 @@
 The Bulk Upload action encompasses the functionality of the deprecated Add Documents action. Bulk Upload allows a user to select multiples files to upload, edit common properties for all documents, edit individual document properties and upload all documents. Additionally, Bulk Upload has support for scanning, generating a cover page (drop-off scanning) and MSG file parsing.
 
-## Browser Differences
-
-In browsers that support HTML5, Bulk Upload allows a user to utilize Drag & Drop functionality as well as a more complete document status navigation bar along the top of the action. Most notably, the status bar allows a user to scroll between the list of documents being uploaded and jump to a specific document to edit. Additionally, the user is able to return to the list of documents to upload and remove or add more documents without closing the Bulk Upload action.
-
-In browsers that do not support HTML5 (IE8 and IE9), Bulk Upload is rendered using the Uploadify Flash plugin for file uploads. The main differences are that once a user selects the list of documents to upload, that list can not be edited without closing and re-opening the action. Additionally, there is no way to "jump" between documents as there is no document status bar - the user must navigate the documents one at a time using the "Next" and "Previous" buttons.
-
 ## General Configuration
 
 The general Bulk Upload action configuration options are as follows (see below for special functionality configuration):
