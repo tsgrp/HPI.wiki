@@ -83,7 +83,7 @@ D [[Picklists]] (Admin guide)
 
 C-E [[Conditions]]
 
-C-P [[Intro to Collections]]
+D [[Intro to Collections]]
 
 D [[Bulk Upload]]
 
