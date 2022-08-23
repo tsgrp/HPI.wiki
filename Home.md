@@ -101,7 +101,7 @@ D [[External Notifications]]
 
 D [[Configuring Scanning in Bulk Upload]]
 
-C-E [[Processing Outlook MSG Files]]
+C-E / D [[Processing Outlook MSG Files]] - user-facing material should be in user guide
 
 x [[Export Folder]]
 
