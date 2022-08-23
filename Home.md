@@ -103,7 +103,7 @@ D [[Configuring Scanning in Bulk Upload]]
 
 C-E / D [[Processing Outlook MSG Files]] - user-facing material should be in user guide
 
-x [[Export Folder]]
+D [[Export Folder]]
 
 C-E [[Bulk Promote and Demote]]
 
