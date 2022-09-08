@@ -1,4 +1,4 @@
-This page has been moved to the Alfresco Confluence wiki.
+Upgrade information starting with the 3.5 release will be included as part of the release documentation.
 
 Legacy OCMS and HPI upgrade information can be found below:
 
