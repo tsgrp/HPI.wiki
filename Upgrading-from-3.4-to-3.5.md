@@ -21,7 +21,7 @@ Notifications are now sent with information setup in an Ad Hoc Form. The form ca
 * bpm_workflowDueDate - Datebox
 * bpm_comment - TextArea configured with WYSIWYG option
 
-Note: Only bpm_assignees and bpm_groupAssignee are required for notification to work. However, the notification interface will still show columns for bpm_notificationType, bpm_workflowDueDate and bpm_comment.
+Note: Only bpm_assignees and bpm_groupAssignee are required for notification to work. However, if not present in the form the ACA notification interface will still show columns for Notification Type, Due Date and Comment.  Any values missing on the form will result in a column that only contains blank values.
 
 2. **Workflow Config**
 
