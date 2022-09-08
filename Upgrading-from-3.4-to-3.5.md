@@ -16,7 +16,7 @@ Sned Notification were overhauled to provide a more robust experience and will n
 Notifications are now sent with information setup in an Ad Hoc Form. The form can have any type of attributes configured, but there are five named attributes that are associated to the Notification action
 
 * bpm_assignees - Repeating dropdown of all users
-* bpm_groupAssignee - Repeating dropdown of all groups
+* bpm_groupAssignee - Repeating dropdown of all groups (optional)
 * bpm_notificationType - Dropdown notification classification type
 * bpm_workflowDueDate - Datebox
 * bpm_comment - TextArea configured with WYSIWYG option
