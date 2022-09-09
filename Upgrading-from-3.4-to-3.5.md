@@ -22,7 +22,7 @@ Follow these steps to add the aboave features to existing Policy and Procedure C
 1. Add the following attributes to `Quality Document`. Attribute labels will default to sensible values but can be changed as needed.
   - `tsg_trainingPeriod`
   - `periodic_review_interval`
-1. TODO - left off here, more to come
+1. TODO - left off here, more to come (update forms (incl help text), add subscription actions, add Subscribed Documents dashlet... anything else?)
 
 
 ### Send Notification Updates
