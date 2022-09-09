@@ -5,8 +5,25 @@ Most OCMS 3.5 actions should work with 3.4 configurations.  However, as with all
 
 TODO - Need to update the claims and PnP default configs for this release.  As part of this process, document what is needed to make the configs work on 3.5 for existing customers who may not want to start over with the default configs.
 
-### Distribution List Attributes
-TODO - update this section to list out the steps needed to update configs to the new attribute names.  Background - in 3.5 we changed the "oc name" of the distribution list properties in order to better support non-ACS back end repositories.
+### Policy and Procedure Updates 
+A number of new features were added to the 3.5 release for the Policy and Procedure Accelerator:
+
+- Document Subscriptions
+- Document Distribution Lists
+- Automated Training Period
+- Periodic Review Interval per-document
+
+Follow these steps to add the aboave features to existing Policy and Procedure Configs.  Note that all of the above are optional.  Steps for the above (all or in part) can be skipped as desired.
+
+1. Add the following aspects to the Non-Mandatory Aspect Config.  The Aspect Label can be anything, it is not shown to users. Attribute labels will default to sensible values but can be changed as needed.
+  - `tsg_distributionsAttrs`
+  - `tsg_subscriptionAttrs`
+1. In the Object Type Config, add the aspects added in the last step to the `Quality Document` type.  If the label of this type was changed, look for the type with `ocName` set to `Quality Document`.
+1. Add the following attributes to `Quality Document`. Attribute labels will default to sensible values but can be changed as needed.
+  - `tsg_trainingPeriod`
+  - `periodic_review_interval`
+1. TODO - left off here, more to come
+
 
 ### Send Notification Updates
 Sned Notification were overhauled to provide a more robust experience and will need to be reconfigured to work correctly.
