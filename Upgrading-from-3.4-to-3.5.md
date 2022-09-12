@@ -16,13 +16,34 @@ A number of new features were added to the 3.5 release for the Policy and Proced
 Follow these steps to add the aboave features to existing Policy and Procedure Configs.  Note that all of the above are optional.  Steps for the above (all or in part) can be skipped as desired.
 
 1. Add the following aspects to the Non-Mandatory Aspect Config.  The Aspect Label can be anything, it is not shown to users. Attribute labels will default to sensible values but can be changed as needed.
-  - `tsg_distributionsAttrs`
-  - `tsg_subscriptionAttrs`
+    - `tsg_distributionsAttrs`
+    - `tsg_subscriptionAttrs`
 1. In the Object Type Config, add the aspects added in the last step to the `Quality Document` type.  If the label of this type was changed, look for the type with `ocName` set to `Quality Document`.
 1. Add the following attributes to `Quality Document`. Attribute labels will default to sensible values but can be changed as needed.
-  - `tsg_trainingPeriod`
-  - `periodic_review_interval`
-1. TODO - left off here, more to come (update forms (incl help text), add subscription actions, add Subscribed Documents dashlet... anything else?)
+    - `tsg_trainingPeriod`
+    - `periodic_review_interval`
+1. Edit the `createObjectControlledDocs` form:
+    - Add the Training Period property
+      - Control Type: Textbox
+      - Suggested Options Settings:
+        - Regex: `^[\d]*$`
+        - Regex Validation Message: `as a whole number`
+        - Help Text: `The number of days between the Approved Date and Effective Date of this document. This date can be modified post-Approval if desired.`
+      - Editable, Not Required, Not Repeating
+    - Add the Periodic Review Interval property
+      - Control Type: Textbox
+      - Suggested Options Settings:
+        - Default Value: `730`
+        - Regex: `^[\d]*$`
+        - Regex Validation Message: `as a whole number`
+        - Help Text: `The number of days between the Effective Date and the Periodic Review Date. Documents must undergo Periodic Review and be accepted as is, versioned, or obsoleted prior to the Periodic Review Date.`
+      - Editable, Not Required, Not Repeating
+1. Edit the `viewProperties` form:
+  - Add the same properties with the same settings as the `create` form above.  Exceptions:
+    - Periodic Review Interval should _not_ have a default value in the `viewProperties` form
+1. 
+
+TODO - left off here, more to come (update forms (incl help text), add subscription actions, add Subscribed Documents dashlet... anything else?)
 
 
 ### Send Notification Updates
