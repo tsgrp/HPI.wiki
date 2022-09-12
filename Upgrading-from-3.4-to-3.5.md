@@ -12,6 +12,7 @@ A number of new features were added to the 3.5 release for the Policy and Proced
 - Document Distribution Lists
 - Automated Training Period
 - Periodic Review Interval per-document
+- Ad-Hoc Form Supporting Documents
 
 Follow these steps to add the aboave features to existing Policy and Procedure Configs.  Note that all of the above are optional.  Steps for the above (all or in part) can be skipped as desired.
 
@@ -73,10 +74,13 @@ Follow these steps to add the aboave features to existing Policy and Procedure C
           - Value: `$user.loginName`
     - Save the dashlet config
     - In the Dashboard Tabs section, add the `My Subscriptions` dashlet to the `Home` tab.  Order the dashlets as desired and then click `Save Tabs`.
-
- 
-TODO - left off here, more to come (update forms (incl help text), add subscription actions, add Subscribed Documents dashlet... anything else?)
-
+1. Edit the `wizard` Stage config and navigate to the Folder Actions config.  Edit the `Wizard Actions` section.
+  - Add the `manageAdHocDocuments` action to the list of selected actions.
+    - Action order in the list can be set as desired, but it's recommended to place this action above or below the `manageWorkflowDocuments` action.
+  - Edit the `manageAdHocDocuments` action:
+    - Under Advanced Properties, Common Configuration:
+      - In the Set Default Values dropdown, choose `Alfresco` and click the `Set Defaults` button.  This should set the Relation Name to `aw:supportingDocument` and the Relation Type to `Two Way Relation`
+    - The above `Set Defaults` will also update the Search Result Configuration section.  Inspect the Selected Attributes and update if desired.
 
 ### Send Notification Updates
 Sned Notification were overhauled to provide a more robust experience and will need to be reconfigured to work correctly.
