@@ -4,15 +4,16 @@ Note - the 3.5 release is currently under development.
 Most OCMS 3.5 actions should work with 3.4 configurations.  However, as with all releases, it's recommended that you backup your configs prior to the upgrade and visit all areas in the OCMS admin to verify and tweak configurations.  For production environments, it's recommended to perform the upgrade in a Dev/QA environment and then utilize the config archiver to move upgraded configs to higher environments.
 
 ### Policy and Procedure Updates 
-A number of new features were added to the 3.5 release for the Policy and Procedure Accelerator:
+A number of new features were added to the default configurations for the 3.5 release in the Policy and Procedure Accelerator:
 
 - Document Subscriptions
 - Document Distribution Lists
 - Automated Training Period
 - Periodic Review Interval per-document
 - Ad-Hoc Form Supporting Documents
+- Review Comments Documents
 
-Follow these steps to add the aboave features to existing Policy and Procedure Configs.  Note that all of the above are optional.  Steps for the above (all or in part) can be skipped as desired.
+Follow these steps to add the above features to existing Policy and Procedure Configs.  Note that all of the above are optional.  Steps for these features (all or in part) can be skipped as desired.
 
 1. Add the following aspects to the Non-Mandatory Aspect Config.  The Aspect Label can be anything, it is not shown to users. Attribute labels will default to sensible values but can be changed as needed.
     - `tsg_distributionsAttrs`
