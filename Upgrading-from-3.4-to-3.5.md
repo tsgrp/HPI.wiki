@@ -85,11 +85,13 @@ Sned Notification were overhauled to provide a more robust experience and will n
 
 Notifications are now sent with information setup in an Ad Hoc Form. The form can have any type of attributes configured, but there are five named attributes that are associated to the Notification action
 
-* bpm_assignees - Repeating dropdown of all users
-* bpm_groupAssignee - Repeating dropdown of all groups (optional)
-* bpm_notificationType - Dropdown notification classification type
-* bpm_workflowDueDate - Datebox
-* bpm_comment - TextArea configured with WYSIWYG option
+Name | Label | Control Type | Notes |
+--- | --- | --- | --- |
+bpm_assignees | Users | AutoComplete | Repeating dropdown of all users.  Can be set to `allUsers` picklist or another if desired
+bpm_groupAssignee | Groups | AutoComplete | Repeating dropdown of all groups.  Optional, can be omitted if desired.
+bpm_notificationType | Notification Type | AutoComplete | Dropdown notification classification type.
+bpm_workflowDueDate | Due Date | DateBox | Suggested due date for the notification.  Suggested to configure that the date must be today or in the future.
+bpm_comment | Comment | Textarea | Suggested to configure with WYSIWYG option on.
 
 Note: Only bpm_assignees and bpm_groupAssignee are required for notification to work. However, if not present in the form the ACA notification interface will still show columns for Notification Type, Due Date and Comment.  Any values missing on the form will result in a column that only contains blank values.
 
