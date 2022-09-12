@@ -38,11 +38,43 @@ Follow these steps to add the aboave features to existing Policy and Procedure C
         - Regex Validation Message: `as a whole number`
         - Help Text: `The number of days between the Effective Date and the Periodic Review Date. Documents must undergo Periodic Review and be accepted as is, versioned, or obsoleted prior to the Periodic Review Date.`
       - Editable, Not Required, Not Repeating
+    - Add the Distributions Group List property
+      - Control Type: Autocomplete
+      - Suggested Options Settings:
+        - Picklist: `allGroups`
+        - Help Text: `Groups selected here will receive a notification when this document is Approved, Effective or Obsolete.`
+      - Editable, Not Required, Repeating
 1. Edit the `viewProperties` form:
-  - Add the same properties with the same settings as the `create` form above.  Exceptions:
-    - Periodic Review Interval should _not_ have a default value in the `viewProperties` form
-1. 
+    - Add the same properties with the same settings as the `create` form above.  Exceptions:
+      - Periodic Review Interval should _not_ have a default value in the `viewProperties` form
+1. Edit the `controlleddocs` Stage config and navigate to the DocViewer config
+    - Add the following Document Actions:
+      - subscribe
+      - unsubscribe
+    - Default settings and action order can be changed as desired
+1. Navigate to the Dashboard config and:
+    - Add a new "My Subscriptions" dashlet
+      - ID: `mySubscriptions`
+      - Name: `My Subscriptions`
+      - Type: `Saved Search`
+    - Edit the new dashlet and update the following:
+      - Saved Search Config:
+        - Allow User to Control Visibility: checked (suggested, can be unchecked if desired)
+        - Select an Object Type for the Dashlet: `Quality Document`
+        - Selected Attributes (suggested, can be set as desired):
+          - Document Number, Status, Version Label, Modified Date
+        - Select the Attribute that will be Clickable: `Document Number` (or whichever selected attribute desired)
+        - Default Sort Attribute: `Modified Date`
+        - Default Sort Order: `Descending`
+      - Search Criteria for Saved Search Results:
+        - Add the following criteria:
+          - Attribute: `Subscription User List`
+          - Operator: `Is Equal To`
+          - Value: `$user.loginName`
+    - Save the dashlet config
+    - In the Dashboard Tabs section, add the `My Subscriptions` dashlet to the `Home` tab.  Order the dashlets as desired and then click `Save Tabs`.
 
+ 
 TODO - left off here, more to come (update forms (incl help text), add subscription actions, add Subscribed Documents dashlet... anything else?)
 
 
