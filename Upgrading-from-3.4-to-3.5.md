@@ -123,7 +123,7 @@ Name | Label | Control Type | Notes |
 --- | --- | --- | --- |
 bpm_assignees | Users | AutoComplete | Repeating dropdown of all users.  Can be set to `allUsers` picklist or another if desired
 bpm_groupAssignee | Groups | AutoComplete | Repeating dropdown of all groups.  Optional, can be omitted if desired.
-bpm_notificationType | Notification Type | AutoComplete | Dropdown notification classification type.
+notificationType | Notification Type | AutoComplete | Dropdown notification classification type.
 bpm_workflowDueDate | Due Date | DateBox | Suggested due date for the notification.  Suggested to configure that the date must be today or in the future.
 bpm_comment | Comment | Textarea | Suggested to configure with WYSIWYG option on.
 
