@@ -80,6 +80,37 @@ Follow these steps to add the above features to existing Policy and Procedure Co
     - Under Advanced Properties, Common Configuration:
       - In the Set Default Values dropdown, choose `Alfresco` and click the `Set Defaults` button.  This should set the Relation Name to `aw:supportingDocument` and the Relation Type to `Two Way Relation`
     - The above `Set Defaults` will also update the Search Result Configuration section.  Inspect the Selected Attributes and update if desired.
+  - Edit the `completeWizardReviewRoute` action:
+    - Under the Comments Section, enable the `Allow Uploading Comment Documents` slider.  Suggested settings:
+      - Allow Upload of Multiple Documents: selected
+      - Allowed Filetypes: `pdf,docx,doc,xls,xlsx`
+      - Comment Document Relationship: `aw:relCommentsDocument (alfresco)`
+      - Make File Title Unique: selected
+      - Dynamic Filenames for Comment Docs: selected
+        - Update pattern so the value is: `Review Comment - $displayName$ - $currentDate$ $currentTime$`
+1. In the `wizard` stage config, navigate to Related Objects and:
+  - Add a New Relation Configuration:
+    - Label: `Related Review Comments`
+    - Relationship Type: `Relation Based`
+    - Expected Results: `Attached Document`
+  - Order the new section as desired.  Suggested to be immediately above or below `Supporting Documents`
+  - Edit the new Related Review Comments relation:
+    - Relation Configuration:
+      - Show `aw_rel_comments_document` relation
+      - For the `Children`
+      - of the current `Folder` in the stage
+    - Results Display and Sort Options:
+      - Number of Results Displayed: 25
+      - Display the attribute: `Title`
+      - Sort Order: `Ascending`
+      - Sort the results by: `Title`
+    - Link Resolver Options:
+      - Resolver: `Stage`
+      - Resolver Trac: `Do not Switch Tracs`
+    - Info Block Options:
+      - Enable Info Block: `No`
+    - Additional Options:
+      - Defaults acceptable.  Update as desired
 
 ### Send Notification Updates
 Sned Notification were overhauled to provide a more robust experience and will need to be reconfigured to work correctly.
