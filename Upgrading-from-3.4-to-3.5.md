@@ -14,11 +14,25 @@ Name | Label | Control Type | Notes |
 --- | --- | --- | --- |
 bpm_assignees | Users | AutoComplete | Repeating dropdown of all users.  Can be set to `allUsers` picklist or another if desired
 bpm_groupAssignee | Groups | AutoComplete | Repeating dropdown of all groups.  Optional, can be omitted if desired.
-notificationType | Notification Type | AutoComplete | Dropdown notification classification type.
+notificationType | Notification Type | AutoComplete | Dropdown notification classification type.  **NOTE** - if the configuration contains a Notification Type field with `name = notification_type` (use the More button next to the field name to check) or any other value other than `notificationType`, it is recommended to follow the steps outlined below this table.
 bpm_workflowDueDate | Due Date | DateBox | Suggested due date for the notification.  Suggested to configure that the date must be today or in the future.
 bpm_comment | Comment | Textarea | Suggested to configure with WYSIWYG option on.
 
-  Note: Only bpm_assignees and bpm_groupAssignee are required for notification to work. However, if not present in the form the ACA notification interface will still show columns for Notification Type, Due Date and Comment.  Any values missing on the form will result in a column that only contains blank values.
+Note: Only bpm_assignees and bpm_groupAssignee are required for notification to work. However, if not present in the form the ACA notification interface will still show columns for Notification Type, Due Date and Comment.  Any values missing on the form will result in a column that only contains blank values.
+
+**Notification Type** - if the name of the Notification Type field is not properly configured as described above, follow these steps:
+
+  - Click the AutoComplete Options button in the Notification Type field row.  Note which Picklist is configured.  If any help text was configured, note this as well.
+  - Delete the Notification Type row in the table using the `X` icon in the `Remove` column of the table
+  - Click the `Delete Custom Attributes` button.  Check the box next to `Notification Type` and click `Delete Selected Attributes`
+  - Click `Create Custom Attribute` and fill out the following:
+    - Name: `notificationType`
+    - Label: `Notification Type`
+    - Click `Add Attribute`
+  - Click `Add Attributes` and choose the Notification Type attribute.  Set:
+    - Control Type: `AutoCommplete`
+    - Under Options, choose the picklist noted above and add back in any help text if needed
+  - Click `Save Config`
 
 2. **Workflow Config**
 In the Workflow Config section of the Admin, select the HPI Notification workflow. Add the Ad Hoc form configured above as both the Start Form and View Notification.
