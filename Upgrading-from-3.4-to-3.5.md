@@ -3,6 +3,38 @@ Note - the 3.5 release is currently under development.
 ## OCMS Config Updates
 Most OCMS 3.5 actions should work with 3.4 configurations.  However, as with all releases, it's recommended that you backup your configs prior to the upgrade and visit all areas in the OCMS admin to verify and tweak configurations.  For production environments, it's recommended to perform the upgrade in a Dev/QA environment and then utilize the config archiver to move upgraded configs to higher environments.
 
+### Send Notification Updates
+Send Notification were overhauled to provide a more robust experience and will need to be reconfigured to work correctly.
+
+1. **Ad Hoc Form**
+
+Notifications are now sent with information setup in an Ad Hoc Form. The form can have any type of attributes configured, but there are five named attributes that are associated to the Notification action
+
+Name | Label | Control Type | Notes |
+--- | --- | --- | --- |
+bpm_assignees | Users | AutoComplete | Repeating dropdown of all users.  Can be set to `allUsers` picklist or another if desired
+bpm_groupAssignee | Groups | AutoComplete | Repeating dropdown of all groups.  Optional, can be omitted if desired.
+notificationType | Notification Type | AutoComplete | Dropdown notification classification type.
+bpm_workflowDueDate | Due Date | DateBox | Suggested due date for the notification.  Suggested to configure that the date must be today or in the future.
+bpm_comment | Comment | Textarea | Suggested to configure with WYSIWYG option on.
+
+  Note: Only bpm_assignees and bpm_groupAssignee are required for notification to work. However, if not present in the form the ACA notification interface will still show columns for Notification Type, Due Date and Comment.  Any values missing on the form will result in a column that only contains blank values.
+
+2. **Workflow Config**
+In the Workflow Config section of the Admin, select the HPI Notification workflow. Add the Ad Hoc form configured above as both the Start Form and View Notification.
+
+3. **Action Config**
+In the sendNotification Action Config, there will be an option "Select Form to Display". Select the Ad Hoc form created in step one.
+
+### Bulk Upload Updates
+Bulk upload contains a number of updates that should be reviewed when upgrading an existing ACA instance.  For each instance of the Bulk Upload action (either as a header action or Stage Folder action):
+
+1. In Advanced Properties -> Indexing Mode
+    - Validate the list of extensions that should show the document preview window while uploading.  If a user uploads a document with an extension not in the list, the document preview will not display during upload for that document.
+1. Advanced Properties -> Saved Sessions
+    - Determine if users would like saved session functionality.  Saved sessions is useful when Bulk Upload actions regularly take users a non-trivial amount of effort.  If users generally fill out Bulk Upload forms in less than 5 minutes, Saved Sessions may not be needed.
+1. Whether or not any updates were made, save the config.
+
 ### Policy and Procedure Updates 
 A number of new features were added to the default configurations for the 3.5 release in the Policy and Procedure Accelerator:
 
@@ -111,26 +143,3 @@ Follow these steps to add the above features to existing Policy and Procedure Co
         - Enable Info Block: `No`
       - Additional Options:
         - Defaults acceptable.  Update as desired
-
-### Send Notification Updates
-Sned Notification were overhauled to provide a more robust experience and will need to be reconfigured to work correctly.
-
-1. **Ad Hoc Form**
-
-Notifications are now sent with information setup in an Ad Hoc Form. The form can have any type of attributes configured, but there are five named attributes that are associated to the Notification action
-
-Name | Label | Control Type | Notes |
---- | --- | --- | --- |
-bpm_assignees | Users | AutoComplete | Repeating dropdown of all users.  Can be set to `allUsers` picklist or another if desired
-bpm_groupAssignee | Groups | AutoComplete | Repeating dropdown of all groups.  Optional, can be omitted if desired.
-notificationType | Notification Type | AutoComplete | Dropdown notification classification type.
-bpm_workflowDueDate | Due Date | DateBox | Suggested due date for the notification.  Suggested to configure that the date must be today or in the future.
-bpm_comment | Comment | Textarea | Suggested to configure with WYSIWYG option on.
-
-  Note: Only bpm_assignees and bpm_groupAssignee are required for notification to work. However, if not present in the form the ACA notification interface will still show columns for Notification Type, Due Date and Comment.  Any values missing on the form will result in a column that only contains blank values.
-
-2. **Workflow Config**
-In the Workflow Config section of the Admin, select the HPI Notification workflow. Add the Ad Hoc form configured above as both the Start Form and View Notification.
-
-3. **Action Config**
-In the sendNotification Action Config, there will be an option "Select Form to Display". Select the Ad Hoc form created in step one.
