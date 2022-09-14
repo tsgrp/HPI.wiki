@@ -44,7 +44,7 @@ In the sendNotification Action Config, there will be an option "Select Form to D
 Bulk upload contains a number of updates that should be reviewed when upgrading an existing ACA instance.  For each instance of the Bulk Upload action (either as a header action or Stage Folder action):
 
 1. In Advanced Properties -> Indexing Mode
-    - Validate the list of extensions that should show the document preview window while uploading.  If a user uploads a document with an extension not in the list, the document preview will not display during upload for that document.
+    - Validate the list of extensions that should show the document preview window while uploading.  When users upload documents using the Bulk Upload action, the document preview will only display if the document's extension is in the configured list.  Otherwise, for extensions not in the list, the preview pane will not display.
 1. Advanced Properties -> Saved Sessions
     - Determine if users would like saved session functionality.  Saved sessions is useful when Bulk Upload actions regularly take users a non-trivial amount of effort.  If users generally fill out Bulk Upload forms in less than 5 minutes, Saved Sessions may not be needed.
 1. Whether or not any updates were made, save the config.
