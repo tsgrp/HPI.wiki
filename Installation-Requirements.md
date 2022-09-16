@@ -41,6 +41,11 @@ To work around the issue on the Alfresco Tomcat itself, add the following config
 -Dorg.apache.tomcat.util.buf.UDecoder.ALLOW_ENCODED_SLASH=true
 ```
 
+OR you can add the following to the catalina.properties in {alfresco}/tomcat/conf
+```
+org.apache.tomcat.util.buf.UDecoder.ALLOW_ENCODED_SLASH=true
+```
+
 To work around the issue on Apache, add the following configuration to the `httpd-vhosts.conf` file for the host(s) OCMS is running on:
 
 ```
