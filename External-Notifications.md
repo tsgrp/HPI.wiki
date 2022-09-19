@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 External notifications are available starting with the ACA 3.4 release.  Basic workflow task notification support on both Slack and MS Teams is supported.
 
 ## OC Setup
