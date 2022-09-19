@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 ## Relation Types
 
 ### Relation Based
