@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 ## Overview
 This feature allows the user to perform an additional search on a container from the View All Documents action. In some situations, such as a long-tail insurance claim, the total number of documents in a given container may exceed the repository's search result limit. The "Refined Search" feature gives the user more control over what documents from the container are returned to View All Documents by allowing providing more specific search criteria. This feature can still be used when that limit has not been reached by the initial view all documents query.
 
