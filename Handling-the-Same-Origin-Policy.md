@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 Since HPI executes as a JavaScript application in the browser and communicates with OpenContent on the server, you must account for the [Same-Origin Policy](https://en.wikipedia.org/wiki/Same-origin_policy).  There are two ways to handle this:
 
 1. Deploy `hpi.war` to the same Application Server that's running OpenContent.  This ensures that HPI is sourced from the same server and port as OpenContent.  Note - for this to work, the application server port must be accessible to the end user's browser.
