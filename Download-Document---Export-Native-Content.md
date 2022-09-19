@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 The Download Document / Export Native Content action allows a user to download the native content or a PDF rendition of the current document being viewed in the stage.
 
 ## Configuration Options
