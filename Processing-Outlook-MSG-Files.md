@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 HPI provides some out of the box components to allow the repository to process MSG files when they are added to the system.  The general goals and requirements are to:
 
 1. Parse the MSG file for any attachments and allow the user to specify an object type and individual properties for each attachment.
