@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco docuemntation
+
 It's possible to change the theme that HPI uses in the Application Config within HPI admin.
 
 ## Changing Colors
