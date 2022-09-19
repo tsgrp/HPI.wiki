@@ -1,3 +1,5 @@
+# This page is being moved to the Alfresco documentation
+
 If you're looking for instructions on how to configure existing picklists in HPI, [click here](#configuring-picklists-in-hpi).  If you'd like to configure new picklists in HPI, the following sections overview the different types of picklists available in HPI.  
 
 ## Simple Picklist
