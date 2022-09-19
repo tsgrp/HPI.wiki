@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 In table view, it's possible to place icons in the table based on result data.  This can be useful to display extra information to the user at a glance.
 
 ## Configuring table view
