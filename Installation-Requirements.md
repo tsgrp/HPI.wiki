@@ -1,4 +1,4 @@
-# This is being moved to "Install Content Accelerator" page in the Alfresco Documentation
+# This is being moved to the Alfresco Documentation
 
 The server setup required to run OCMS vary based on client needs as well as the type of OCMS being installed.  Below are some general guidelines and TSG recommendations.
 
