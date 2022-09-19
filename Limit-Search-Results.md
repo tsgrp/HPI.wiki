@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 In the OCMS Admin's search configuration, it's possible for the administrator to define a search results limit.  Based on the underlying repository, however, there are some items to keep in mind:
 
 ## Documentum
