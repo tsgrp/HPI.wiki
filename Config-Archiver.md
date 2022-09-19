@@ -1,3 +1,5 @@
+# This is being moved to the Alfresco Documentation
+
 > The Config Archiver makes moving HPI config files to, from, and between any OpenContent repository easy. It is located in the "Tools" section within HPI admin. 
 
 Note that the Config Archiver tool only works for OpenContent back ends that utilize the repository to store configurations.  By default, OC for Alfresco and Documentum utlilize the repository, whereas Hbase and Solr utilize the filesystem.  Plans are in place to move the HBase implementation to the repository config service.  No such plans for OC on Solr currently exist.  If you are using Solr or Hbase with filesystem configs, you can 'archive' and the configs by zipping up the filesystem configs root folder rather than using this tool.
