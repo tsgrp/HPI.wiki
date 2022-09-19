@@ -1,3 +1,5 @@
+# This is being moved to the alfresco documentation
+
 # Configuring Single Sign On (SSO)
 
 ### SSO settings
