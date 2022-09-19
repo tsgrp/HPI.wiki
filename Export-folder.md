@@ -1,3 +1,5 @@
+# This file is being moved to the alfresco documentation
+
 ##Configuration##
 
 Export folder must be configured as a folder action - it will throw an error if it is a document action.
