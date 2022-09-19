@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 ## What are Folder and Document Notes?
 
 ### Folder Notes
