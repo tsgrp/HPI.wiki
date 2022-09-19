@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 OCMS has the capability to edit documents online leveraging either the Google Drive or Microsoft OneDrive cloud solutions. In order to enable this functionality, you must have the **checkoutToCloudService** and **checkinFromCloudService** document actions configured in your trac's DocViewer stage actions.
 
 The configs for these actions will require you to specify either Google Drive or OneDrive as your cloud solution of choice.
