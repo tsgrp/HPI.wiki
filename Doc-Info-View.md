@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 ## Overview
 The purpose of this feature is to display an additional informational pane that can contain specified attributes and associations for documents that abide by restrictions that are configured through OCMS Admin. In order for this informational pane to show up, the view must be enabled in OCMS Admin and the document opened in Docviewer must match the given configuration restrictions.
 
