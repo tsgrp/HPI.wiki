@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 Send Email is a Folder and Stage action that sends email to recipients. When sending an email, only the email body is included in the email. The copy stored in the docbase includes any content from the To:, Cc:, Bcc:, Subject, and body fields.
 
 An email may be sent with an optional attachment from the parent folder's children, so long as the child is a document. 
