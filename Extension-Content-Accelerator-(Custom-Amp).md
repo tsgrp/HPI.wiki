@@ -1,3 +1,5 @@
+#This page is being moved to the alfresco documentation
+
 The Extension Content Accelerator is a generic content accelerator that a client can make to add custom configurations and code to an existing accelerator. 
 
 ## How to add the Extension Content Accelerator onto existing Accelerators
