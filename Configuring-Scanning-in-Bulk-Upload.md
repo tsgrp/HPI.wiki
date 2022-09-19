@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 Follow the steps on this page to setup Scanning paper documents into OCMS. Currently, this functionality is set using HTML5 and Dynamic Web TWAIN (DWT) Version 12.3.1.
 
 
