@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 The Bulk Upload action encompasses the functionality of the deprecated Add Documents action. Bulk Upload allows a user to select multiples files to upload, edit common properties for all documents, edit individual document properties and upload all documents. Additionally, Bulk Upload has support for scanning, generating a cover page (drop-off scanning) and MSG file parsing.
 
 ## General Configuration
