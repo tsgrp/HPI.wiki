@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 # Steps to Set up SSL From HPI
 
 Update the config.properties as well as hpi.properties to point to the proper port (usually 8443) and have the https. If you have a DER file you may skip straight to the Java installation instructions.
