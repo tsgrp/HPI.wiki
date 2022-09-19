@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 Use the Instructions below to front OCMS/OpenAnnotate/ActiveWizard installed on a webserver such as Tomcat with Apache.  This page assumes you're on the TSG network.  For a client environment, appropriate server values should be used.  
 
 This page also assumes that you're deploying OCMS with the following setup:
