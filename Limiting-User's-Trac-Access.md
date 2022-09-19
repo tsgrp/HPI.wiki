@@ -1,3 +1,5 @@
+# This is being moved to the alfresco documentation
+
 ## How To Limit a User's Trac Access
 As of HPI 2.5, Trac Security can be configured based on repository groups in the HPI admin. 
 
