@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation 
+
 The Alfresco Content Accelerator for Policy and Procedure Management helps companies maintain quality processes of their essential documents that require strict control over content lifecycle, reviews, and approvals.  The intuitive interface facilitates consistency, collaboration, electronic review and approval for knowledge workers and provides 21 CFR Part 11 compliant electronic signatures.  Document annotations are supported through using the build in Alfresco Enterprise Viewer to efficiently facilitate document review and approval. Customers will benefit from the following: 
 
 - Time & Cost Savings – Significant cost and time savings for customers that are using email and manual processes to gather signatures. 
