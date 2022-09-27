@@ -11,7 +11,7 @@ This area holds the high level configurations for these integrations.
 
 
 ### Application Config
-1. Set the collaboration url. These collaboration features require the AEV socket server to be installed. If you installed the defaults according to the installation guide then the socket server will be running on port 3000. Update the url to have the correct host and port. ex: http://ec2-54-86-156-128.compute-1.amazonaws.com:3000
+1. Set the collaboration url. These collaboration features require the AEV socket server to be installed. If you installed the defaults according to the installation guide then the socket server will be running on port 3000. Update the url to have the correct host and port. ex: https://edge2.tsgrp.com:3000 or http://localhost:3000
 
 
 2. Enable Zoom integration if desired by toggling the switch to on
