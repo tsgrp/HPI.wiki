@@ -31,15 +31,6 @@ To do so, in the ACA admin interface, navigate to the Stage configuration you wi
 
 ### OpenContent Config
 The final piece is to configure the teams integration information that Open Content requires. To do so, add the following properties to your `opencontent-override-placeholders.properties`
-> teams.team.id=
-
-> teams.app.id=
-
-> teams.service.account.username=
-
-> teams.service.account.password=
-
-> teams.service.account.id=
 
 > teams.redirectURL=
 
