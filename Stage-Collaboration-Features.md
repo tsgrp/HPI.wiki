@@ -32,13 +32,31 @@ To do so, in the ACA admin interface, navigate to the Stage configuration you wi
 ### OpenContent Config
 The final piece is to configure the teams integration information that Open Content requires. To do so, add the following properties to your `opencontent-override-placeholders.properties`
 
+**Required by both zoom and teams collaborations**
+
 > annotation.collabEndpoint= {endpoint to the collaboration server ex: http://localhost:3000}
+
+**Required by teams collaboration**
 
 > teams.redirectURL= {opencontent endpoint to redirect teams to ex: http://localhost:8080/alfresco/OpenContent/annotation/teamsAuth}
 
 > teams.clientId= {client id from teams marketplace}
 
 > teams.clientSecret= {client secret from teams marketplace}
+
+**Required by zoom collaboration**
+
+> zoom.redirectURL= {opencontent endpoint to redirect teams to ex: http://localhost:8080/alfresco/OpenContent/annotation/zoomAuth}
+
+> zoom.clientID= {client id from zoom marketplace}
+
+> zoom.clientKey= {client secret from zoom marketplace}
+
+> zoom.jwtTokenExpiration= {The time in seconds until the jwtToken expires}
+
+> zoom.recordMeetings={Flag of whether we should auto-record meetings or not}
+
+> zoom.createMeetingRecordingObject={Flag of whether we should create a related object for the meeting and fetch a meeting recording once it's done}
 
 ## Registering Your Application and Configuring its Settings in Azure AD
 1. Sign in to the **Azure Portal**
