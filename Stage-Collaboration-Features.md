@@ -122,6 +122,8 @@ In order to automatically record the Zoom meetings and upload them to Zoom's clo
 *  zoom.recordMeetings=true
     * This controls whether meetings will be automatically recorded and uploaded to Zoom's cloud storage or not
 
+**Optional: Setting up Meeting Recordings to save as a related object in the repo - NOT YET SUPPORTED AS OF 3.5**
+
 If you want to set up the meeting recordings to be downloaded and stored on a related object then we need to set up another Zoom app that will provide access to Zoom's API without requiring user authentication. If your account already has JWT Credentials then you can just open the existing JWT app and skip to step 4.
 1. Create an application in the zoom marketplace: https://marketplace.zoom.us/
 2. Pull open the dropdown that says Develop and click build app - select JWT for the app type
