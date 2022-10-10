@@ -114,7 +114,7 @@ You will need to import the SSL certificate into the truststore of the Java that
     * `{JAVA_HOME}/bin/keytool -import -trustcacerts -alias collaborationServerCertificate -file {THE_CERTIFICATE}.cer -keystore {TRUSTSTORE_LOCATION}`
     * The default password for the truststore should be `changeit`
 
-**Optional: Setting up Meeting Recordings**
+**Optional: Setting up Meeting Recordings - EXPIREMENTAL FEATURE**
 
 We can set up Zoom meetings to automatically start recording and create related objects for the recording. The recording is stored in the cloud where we can download it and store it on the related object if wanted. This has two configurables, one part to decide if meetings should be automatically recorded and uploaded to Zooms cloud storage, and a second part to download those recordings to a related object.
 
@@ -122,7 +122,7 @@ In order to automatically record the Zoom meetings and upload them to Zoom's clo
 *  zoom.recordMeetings=true
     * This controls whether meetings will be automatically recorded and uploaded to Zoom's cloud storage or not
 
-**Optional: Setting up Meeting Recordings to save as a related object in the repo - NOT YET SUPPORTED AS OF 3.5**
+**Optional: Setting up Meeting Recordings to save as a related object in the repo - EXPIREMENTAL FEATURE**
 
 If you want to set up the meeting recordings to be downloaded and stored on a related object then we need to set up another Zoom app that will provide access to Zoom's API without requiring user authentication. If your account already has JWT Credentials then you can just open the existing JWT app and skip to step 4.
 1. Create an application in the zoom marketplace: https://marketplace.zoom.us/
