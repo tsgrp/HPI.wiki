@@ -55,9 +55,9 @@ The final piece is to configure the teams integration information that Open Cont
 
 > zoom.jwtTokenExpiration= {The time in seconds until the jwtToken expires}
 
-> zoom.recordMeetings={Flag of whether we should auto-record meetings or not}
+> zoom.recordMeetings={Flag of whether we should auto-record meetings or not, **This is an experimental feature. We recommend setting this to false**}
 
-> zoom.createMeetingRecordingObject={Flag of whether we should create a related object for the meeting and fetch a meeting recording once it's done}
+> zoom.createMeetingRecordingObject={Flag of whether we should create a related object for the meeting and fetch a meeting recording once it's done, **This is an experimental feature. We recommend setting this to false**}
 
 ## Teams Setup via Azure
 1. Sign in to the **Azure Portal**
