@@ -55,9 +55,9 @@ The final piece is to configure the teams integration information that Open Cont
 
 > zoom.jwtTokenExpiration= {The time in seconds until the jwtToken expires}
 
-> zoom.recordMeetings={Flag of whether we should auto-record meetings or not, **This is an experimental feature. We recommend setting this to false**}
+> zoom.recordMeetings=false
 
-> zoom.createMeetingRecordingObject={Flag of whether we should create a related object for the meeting and fetch a meeting recording once it's done, **This is an experimental feature. We recommend setting this to false**}
+> zoom.createMeetingRecordingObject=false
 
 ## Teams Setup via Azure
 1. Sign in to the **Azure Portal**
@@ -113,26 +113,3 @@ You will need to import the SSL certificate into the truststore of the Java that
 4. Import the certficate into the truststore using the java keytool command line tool
     * `{JAVA_HOME}/bin/keytool -import -trustcacerts -alias collaborationServerCertificate -file {THE_CERTIFICATE}.cer -keystore {TRUSTSTORE_LOCATION}`
     * The default password for the truststore should be `changeit`
-
-**Optional: Setting up Meeting Recordings - EXPIREMENTAL FEATURE**
-
-We can set up Zoom meetings to automatically start recording and create related objects for the recording. The recording is stored in the cloud where we can download it and store it on the related object if wanted. This has two configurables, one part to decide if meetings should be automatically recorded and uploaded to Zooms cloud storage, and a second part to download those recordings to a related object.
-
-In order to automatically record the Zoom meetings and upload them to Zoom's cloud storage we need to add one injectable to OC properties.
-*  zoom.recordMeetings=true
-    * This controls whether meetings will be automatically recorded and uploaded to Zoom's cloud storage or not
-
-**Optional: Setting up Meeting Recordings to save as a related object in the repo - EXPIREMENTAL FEATURE**
-
-If you want to set up the meeting recordings to be downloaded and stored on a related object then we need to set up another Zoom app that will provide access to Zoom's API without requiring user authentication. If your account already has JWT Credentials then you can just open the existing JWT app and skip to step 4.
-1. Create an application in the zoom marketplace: https://marketplace.zoom.us/
-2. Pull open the dropdown that says Develop and click build app - select JWT for the app type
-3. Name it whatever you would like and fill out the Company Name and Developer Contact Information
-4. Go to App Credentials and take note of the API Key and API Secret to set in the injectables in step 5
-5. Now we need to add 4 more injectables to the OC properties.
-    * zoom.createMeetingRecordingObject=true
-        * This controls whether a new object is created for a meeting recording each time a meeting is created. If this is set to true then the job GetMeetingRecordings needs to be set to true in order to actually download the meeting recordings. Otherwise an object will be created for the meeting recording but it will never get content set on it.
-    * jobs.getMeetingRecordings.jwt.key = {API Key from the JWT app}
-    * jobs.getMeetingRecordings.jwt.secret = {API Secret from the JWT app}
-    * zoom.jwtTokenExpiration= {Number of seconds until the JWT token should expire}
-        * This token is recreated for every call made to the API for a recording so this should be as small a value as possible depending on the speed of your system
