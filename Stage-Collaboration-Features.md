@@ -32,11 +32,13 @@ To do so, in the ACA admin interface, navigate to the Stage configuration you wi
 ### OpenContent Config
 The final piece is to configure the teams integration information that Open Content requires. To do so, add the following properties to your `opencontent-override-placeholders.properties`
 
-> teams.redirectURL=
+> annotation.collabEndpoint= {endpoint to the collaboration server ex: http://localhost:3000}
 
-> teams.clientId=
+> teams.redirectURL= {opencontent endpoint to redirect teams to ex: http://localhost:8080/alfresco/OpenContent/annotation/teamsAuth}
 
-> teams.clientSecret=
+> teams.clientId= {client id from teams marketplace}
+
+> teams.clientSecret= {client secret from teams marketplace}
 
 ## Registering Your Application and Configuring its Settings in Azure AD
 1. Sign in to the **Azure Portal**
