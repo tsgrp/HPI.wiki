@@ -1,3 +1,5 @@
+** This is being moved over to the Alfresco Docs page **
+
 Note - the 3.5 release is currently under development.
 
 ## OCMS Config Updates
