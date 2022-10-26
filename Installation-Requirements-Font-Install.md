@@ -1,3 +1,5 @@
+##Moving to alfrecso docs
+
 In order to have OpenOverlay apply the expected fonts to overlays/watermarks, the Truetype Arial font is expected to be installed on the server that runs OpenContent. Arial is typically installed on Windows servers by default. Here are some instructions for other operating systems below:
 
 ### Ubuntu
