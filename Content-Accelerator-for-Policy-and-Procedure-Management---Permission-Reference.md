@@ -1,3 +1,5 @@
+# This page has been moved to the alfresco docs
+
 ocPermissionDefinitions.xml
 
 ```xml
