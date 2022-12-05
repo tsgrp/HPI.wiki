@@ -1,3 +1,5 @@
+# This page is being moved to the alfresco documentation
+
 ## Install Workshare Compare
 1. Download and install CompareService-(version).exe
 1. During installing, you will be prompted to set an HTTP and TCP port. 
